@@ -1,4 +1,5 @@
 
+from base64 import urlsafe_b64decode
 from flask import Flask, render_template, request
 import jieba
 import os
@@ -19,11 +20,11 @@ class Posting(object):
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 STOPWORDS_PATH = os.path.join(BASE_DIR, 'data', '停用词.txt')
 USER_DICT_PATH = os.path.join(BASE_DIR, 'data', '自定义词典.txt')
-CRAWLED_HTMLS_DIR = os.path.join(BASE_DIR, 'data', 'crawled_htmls')
+#CRAWLED_HTMLS_DIR = os.path.join(BASE_DIR, 'data', 'crawled_htmls')
 file_path_1=os.path.join(BASE_DIR, 'data', 'term_docid_pairs_2_5.pkl')
 file_path_2=os.path.join(BASE_DIR, 'data', 'doc_length_2_5.pkl')
 file_path=os.path.join(BASE_DIR, 'data', 'inverted_index_2_5.pkl')
-
+urls_path=os.path.join(BASE_DIR, 'data','url_2_5.pkl')
 def load_stopwords(file_path): #加载停用词表
     stopwords=set()
     if os.path.exists(file_path):
@@ -38,8 +39,10 @@ stopwords=load_stopwords(STOPWORDS_PATH)
 #添加自定义词典
 jieba.load_userdict(USER_DICT_PATH)
 #倒排索引构建样例，找出所有正文信息
-collections=[file for file in os.listdir(CRAWLED_HTMLS_DIR) if os.path.splitext(file)[1]=='.txt']
+#collections=[file for file in os.listdir(CRAWLED_HTMLS_DIR) if os.path.splitext(file)[1]=='.txt']
 #print(collections)
+with open(urls_path, 'rb') as fin:
+            collections = pickle.load(fin)
 
 #依次打开每个保存正文信息的文本文件，分词，构造term_docid_pairs，计算文本长度
 log_func=np.vectorize(lambda x:1.0+np.log10(x) if x>0 else 0.0)
@@ -49,34 +52,15 @@ def read_file_term_docid_pairs_and_doc_length(file_path_1,file_path_2):
             term_docid_pairs = pickle.load(fin)
         with open(file_path_2, 'rb') as fin:
             doc_length = pickle.load(fin)
-    else:
-        term_docid_pairs=[]
-        doc_length=[]
-        for docid,filename in enumerate(collections):
-            with open(os.path.join(CRAWLED_HTMLS_DIR,filename),encoding='utf-8')as f:
-        
-                terms=[term for term in jieba.cut_for_search(f.read()) if len(term.strip())>1 and term.strip() not in stopwords]
-                #构造term_docid_pairs
-                for term in terms:
-                    term_docid_pairs.append((term,docid))
-                #统计tf
-                term_counts=np.array(list(Counter(terms).values()))
-                log_tf=log_func(term_counts)
-                doc_length.append(np.sqrt(np.sum(log_tf**2)))
-        with open(file_path_1, 'wb') as fout:
-            pickle.dump(term_docid_pairs, fout)
-        with open(file_path_2,'wb')as fout:
-            pickle.dump(doc_length,fout)
-
     return (term_docid_pairs,doc_length)
 
 term_docid_pairs,doc_length=read_file_term_docid_pairs_and_doc_length(file_path_1,file_path_2)
 # print(term_docid_pairs)
 #print(doc_length)
 
-for docid,filename in enumerate(collections):
-    with open(os.path.join(CRAWLED_HTMLS_DIR,filename),encoding='utf-8')as f:
-        collections[docid]=f.readline().strip()
+#for docid,filename in enumerate(collections):
+    #with open(os.path.join(CRAWLED_HTMLS_DIR,filename),encoding='utf-8')as f:
+        #collections[docid]=f.readline().strip()
 
 term_docid_pairs=sorted(term_docid_pairs)
 #构造倒排索引  
