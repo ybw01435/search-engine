@@ -1,0 +1,2 @@
+data/inverted_index_2_5.pkl filter=lfs diff=lfs merge=lfs -text
+data/term_docid_pairs_2_5.pkl filter=lfs diff=lfs merge=lfs -text
