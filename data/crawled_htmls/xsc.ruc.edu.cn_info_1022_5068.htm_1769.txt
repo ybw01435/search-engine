@@ -1,0 +1,388 @@
+http://xsc.ruc.edu.cn/info/1022/5068.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>党委学工部（处）第一时间传达学习学校新学期工作部署会精神-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,党委,学工部,学工,工部,第一时间,第一,一时间,一时,时间,传达,学习,学校,新学期,新学,学期,工作部署,工作部,工作,部署,精神" />
+<META Name="description" Content="3月1日上午，学校2022-2023学年春季学期工作部署会暨2022年度先进个人和先进集体表彰仪式在明德堂举行。党委书记张东刚主持并讲话，校长、党委副书记林尚立部署学期全面工作，校党委副书记、纪委书记，国家监委驻中国人民大学监察专员吴付来部署学期纪检监察工作。学校领导班子成员，党委常委，校长助理，党委委员、纪委委员，学校教代会常设主席团成员，学校学术委员会副主任、各学部学术委员会主要负责人，学校学位评定委员会..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5068,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>党委学工部（处）第一时间传达学习学校新学期工作部署会精神</h3>
+            <i>发布日期：2023-03-01　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;"><span style="font-size: 16px;">3月1日上午，学校2022-2023学年春季学期工作部署会暨2022年度先进个人和先进集体表彰仪式在明德堂举行。党委书记张东刚主持并讲话，校长、党委副书记林尚立部署学期全面工作，校党委副书记、纪委书记，国家监委驻中国人民大学监察专员吴付来部署学期纪检监察工作。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">学校领导班子成员，党委常委，校长助理，党委委员、纪委委员，学校教代会常设主席团成员，学校学术委员会副主任、各学部学术委员会主要负责人，学校学位评定委员会副主席、各分会主要负责人，学校各民主党派基层组织负责人、无党派人士代表，各学院（系）、书院，机关各部、处及直（附）属单位负责人，片区组织员，获表彰的集体和个人代表参加会议。</span></p>
+<p style="text-align: center">
+ <img src="/__local/6/07/B7/DE6E89310C6DDE4B7D7EA414778_99D85D79_FE2AC.png" width="500" vsbhref="vurl" vurl="/_vsl/607B7DE6E89310C6DDE4B7D7EA414778/99D85D79/FE2AC" vheight="" vwidth="500" orisrc="/__local/6/07/B7/DE6E89310C6DDE4B7D7EA414778_99D85D79_FE2AC.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">会议结束后，党委学生工作部（处）随即召开部（处）班子成员扩大会议，第一时间传达学习学校新学期工作部署会精神，并结合本部门工作进行再部署再动员。</span></p>
+<p style="text-align: center">
+ <img src="/__local/3/77/80/EF59C0BA2B3E20905BFCC85DA3E_F4DFAD7D_153AD.jpg" width="500" vsbhref="vurl" vurl="/_vsl/37780EF59C0BA2B3E20905BFCC85DA3E/F4DFAD7D/153AD" vheight="" vwidth="500" orisrc="/__local/3/77/80/EF59C0BA2B3E20905BFCC85DA3E_F4DFAD7D_153AD.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">会议表示，党委学工部（处）及全校学工干部在2022年度先进个人和先进集体表彰中荣获多项荣誉，充分体现了学校党委对学校学生工作的高度肯定、对广大学工干部的高度肯定、对新征程上学校学生党建与思想政治工作的更高期待。成绩属于过去，未来不可辜负。在全面贯彻党的二十大精神的开局之年，在落实习近平总书记考察调研中国人民大学时重要讲话精神和学校第十五次党代会部署的关键一年，在学校全面实施、全面铺开、全面落实新路建设“十大工程”等新发展战略的重要一年，我们必须拿出滚石上山、愚公移山、咬定青山的勇气韧劲，激发敢于斗争、善于斗争、赢得斗争的智慧力量，以强大的自我革命精神，锐意改革、开拓创新，以学生工作的高质量发展支撑学校人才培养工作的高质量发展、支撑学校整体事业的高质量发展，在新时代新征程上谱写人大学工战线的新辉煌。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">会议指出，学生工作是学校三全育人综合改革的“主引擎”，对思想政治工作这条高校各项工作的“生命线”扮演着“守护者”的重要角色。过去一年，我们面对极其严峻的风险挑战，在学校党委的坚强领导下，努力危中求机、转危为机，推动以学生为中心的理念更加深入人心、全员育人协同发力的意识得到加强、深入学生解决问题的机制初具雏形、学生工作信息化水平得到明显提升、学生工作队伍在一线得到充分锻炼。但同时必须清醒认识到，中华民族伟大复兴战略全局和世界百年未有之大变局交织将带来前所未有的交流交融交锋，我国新的发展机遇、新的战略任务、新的战略环境将在高等教育领域引发前所未有的深刻变革，教育、科技、人才在中国式现代化建设进程中也将前所未有地发挥基础性战略性支撑作用。这些变革、转型、发展所蕴含的机遇和挑战，都将转化为学校在“走新路、开新局、创一流”迈上发展新征程之际对每一个部门、每一位师生的具体要求。学校学生工作只有大胆进行革命性的重塑，才能继续一如既往地为一流人才培养提供战略支撑、为一流学科发展提供战略支点、为一流大学建设提供战略资源。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">会议要求，要以学习贯彻落实此次新学期部署会精神为抓手，推动学习贯彻落实习近平总书记考察调研中国人民大学时重要讲话精神和学校第十五次党代会部署，身先士卒、走在前列、干在实处，当好“施工队长”、当好“冲锋队长”、当好“督查队长”，在学校学生党建与思想政治工作委员会具体引领下，以牵头实施“先锋闯将”培育工程为抓手，以先锋精神培育先锋，以闯将干劲培育闯将，扎扎实实升级学生思想教育工作体系、重构学生集体成长工作体系、规范学生事务管理工作体系、赋能学生心理健康工作体系、提高学生工作信息化水平，全面加强学生工作队伍建设，全力推动学生党建与思想政治工作深度融合，以人大学工人的宽肩膀、硬肩膀，在“走新路、开新局、创一流”的新征程中作出新的人大学工贡献。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">会议还对近期校园安全稳定工作做了研究部署。</span></p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5070.htm">声声叮咛语铿锵 | 学校举行新学期学生参军入伍役前座谈会</a></p>
+        <p>下一条：<a href="5067.htm">学校春季学期首场师生座谈会举行 林尚立校长与上学期未到校本科新生亲切交流</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

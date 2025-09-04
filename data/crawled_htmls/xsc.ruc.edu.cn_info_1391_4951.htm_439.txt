@@ -1,0 +1,396 @@
+http://xsc.ruc.edu.cn/info/1391/4951.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>[人民日报]周晓辉：党和人民需要“一大批这样的先锋分子”（人民论坛）-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,先锋践学,人民日报,人民日,人民,日报,周晓辉,周晓,党和人民,民需,需要,一大批,一大,大批,这样,先锋,分子,论坛" />
+<META Name="description" Content="在中国人民大学明德堂的大厅里，镌刻着1937年毛泽东同志为陕北公学成立时的题词——“要造就一大批人，这些人是革命的先锋队。这些人具有政治远见。这些人充满着斗争精神和牺牲精神。这些人是胸怀坦白的，忠诚的，积极的，与正直的。这些人不谋私利，唯一的为着民族与社会的解放。这些人不怕困难，在困难面前总是坚定的，勇敢向前的。这些人不是狂妄分子，也不是风头主义者，而是脚踏实地富于实际精神的人们。中国要有一大群这..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1391,'/content.jsp',4951,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1391" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1391" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/banner.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+先锋践学</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../xjh_cxl_dxf.htm">学讲话·闯新路·当先锋</a>
+
+                 -&gt; 
+                <a href="../../xjh_cxl_dxf/xfjx.htm">先锋践学</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>[人民日报]周晓辉：党和人民需要“一大批这样的先锋分子”（人民论坛）</h3>
+            <i>发布日期：2022-05-18　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<div></div>
+<div>
+ <p>
+  <img class="img_vsb_content" src="/__local/1/7E/21/F248E315E0B0FC9944D13CE6EB8_13427C3E_3798B.jpg?e=.jpg" alt="" width="605" height="867" srcset="https://news.ruc.edu.cn/wp-content/uploads/2022/05/rmrb2022051704_b.jpg 400w, https://news.ruc.edu.cn/wp-content/uploads/2022/05/rmrb2022051704_b-105x150.jpg 105w, https://news.ruc.edu.cn/wp-content/uploads/2022/05/rmrb2022051704_b-209x300.jpg 209w" sizes="(max-width: 605px) 100vw, 605px" title="" vsbhref="vurl" vurl="/_vsl/17E21F248E315E0B0FC9944D13CE6EB8/13427C3E/3798B?e=.jpg" vheight=" auto" vwidth="605" orisrc="/__local/1/7E/21/F248E315E0B0FC9944D13CE6EB8_13427C3E_3798B.jpg" style="border: 0px; box-shadow: rgba(0, 0, 0, 0.3) 0px 1px 3px; max-width: 490px; height: auto; margin-left: auto; border-radius: 4px; display: block; margin-right: auto;"></p>
+ <p style="text-indent: 2em;">在中国人民大学明德堂的大厅里，镌刻着1937年毛泽东同志为陕北公学成立时的题词——</p>
+ <p style="text-indent: 2em;">“要造就一大批人，这些人是革命的先锋队。这些人具有政治远见。这些人充满着斗争精神和牺牲精神。这些人是胸怀坦白的，忠诚的，积极的，与正直的。这些人不谋私利，唯一的为着民族与社会的解放。这些人不怕困难，在困难面前总是坚定的，勇敢向前的。这些人不是狂妄分子，也不是风头主义者，而是脚踏实地富于实际精神的人们。中国要有一大群这样的先锋分子，中国革命的任务就能够顺利的解决。”</p>
+ <p style="text-indent: 2em;">这是毛泽东同志给陕北公学的第一次题词，一共163个字，当年整齐地写在用白灰粉刷过的陕北公学照墙上和救亡室的墙上。</p>
+ <p style="text-indent: 2em;">2022年5月10日，习近平总书记在庆祝中国共产主义青年团成立100周年大会上的重要讲话中引用了这段题词，强调：“今天，党和人民同样需要一大批这样的先锋分子，党中央殷切希望共青团能够培养出一大批这样的先锋分子。这是党的殷切期待，也是祖国和人民的殷切期待！”谆谆话语，鼓舞人心，催人奋进，激励广大青年在实现中华民族伟大复兴的时代洪流中踔厉奋发、勇毅前行。</p>
+ <p style="text-indent: 2em;">近代以后，当国家蒙辱、人民蒙难、文明蒙尘，青年的使命是挽救民族危亡。从全国各地奔赴延安、突破重重困难到达陕北公学的莘莘学子，在战火中成长，艰苦奋斗、坚定不移，很快成长为“革命的先锋队”。今天，当代中国青年生逢盛世，是无比幸运的一代，有最好的学习条件，有最好的成长环境。站在了巨人的肩膀上，面对百年未有之大变局，我们这一代青年的使命是实现中华民族伟大复兴的中国梦。时代各有不同，青春一脉相承，青年敢做开路先锋和事业闯将，国家就能行稳致远，青年有志于成为“一大批这样的先锋分子”，民族复兴就指日可待。</p>
+ <p style="text-indent: 2em;">前不久，习近平总书记在中国人民大学考察调研时，勉励全国广大青年：“牢记党的教诲，立志民族复兴，不负韶华，不负时代，不负人民，在青春的赛道上奋力奔跑，争取跑出当代青年的最好成绩！”从大学校园到庆祝中国共产主义青年团成立100周年大会的现场，习近平总书记对青年总是饱含期待、满怀深情。“青年是社会中最有生气、最有闯劲、最少保守思想的群体，蕴含着改造客观世界、推动社会进步的无穷力量。”一个有远见的民族，总是把关注的目光投向青年；一个有远见的政党，总是把组织的基础植根于青年。只有一代代青年不断地觉醒、追求进步，中华民族才能一直拥有“一大批这样的先锋分子”。</p>
+ <p style="text-indent: 2em;">人生最浪漫的事莫过于：祖国召唤时，我们正青春。在抗击疫情的医务人员中，有近一半的90后、00后；2022年5月4日，13名珠峰科考队员完成“巅峰使命”成功登顶珠穆朗玛峰，让五星红旗站在最高点，这支珠峰科考队由80后、90后组成。奋斗者，正青春，奋斗是青春最亮丽的底色，行动是青年最有效的磨砺，把青春的大好时光，投入最壮丽的事业中去，才能绽放最绚丽的花。作为新时代的青年，要把自己发展的“小目标”融汇在时代发展的大蓝图中，永葆精进向上的“能动力”，激发攻破难关的“创造力”。</p>
+ <p style="text-indent: 2em;">奋力走好新时代的长征路，青年要努力成为“一大批这样的先锋分子”，以青春之勇奋力奔跑，争当伟大理想的追梦人，争做伟大事业的生力军，让青春在祖国和人民最需要的地方绽放绚丽之花！</p>
+ <p style="text-indent: 2em;">（作者周晓辉，系中国人民大学新闻学院博士研究生。原文刊载于《人民日报》2022年5月17日第04版）</p>
+ <p style="text-indent: 2em;">原文链接：<a href="http://paper.people.com.cn/rmrb/html/2022-05/17/nw.D110000renmrb_20220517_3-04.htm">[人民日报]周晓辉：党和人民需要“一大批这样的先锋分子”（人民论坛）</a></p>
+ <p style="text-indent: 2em;">（责任编辑：刘晓阳 何睿）</p>
+</div>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4949.htm">习近平：今天，党和人民同样需要一大批这样的先锋分子！</a></p>
+        <p>下一条：<a href="4952.htm">[中国纪检监察报]周晓辉：青春不负家国梦</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,410 @@
+http://xsc.ruc.edu.cn/info/1022/1148.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学“求是思源”计划举办论坛研讨“传承与开拓：新时代的青年责任”-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学“求是思源”计划举办论坛研讨“传承与开拓：新时代的青年责任”" />
+<META Name="description" Content="党的十九大闭幕以来，中国人民大学青年学子深入学习十九大精神，热议青年时代使命。“求是思源”优秀学生培养计划于2017年11月22日下午举行“传承与开拓：新时代的青年责任”主题论坛，结合十九大精神学习和暑期实践..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1148,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学“求是思源”计划举办论坛研讨“传承与开拓：新时代的青年责任”</h3>
+            <i>发布日期：2017-11-25　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<div><p class="vsbcontent_start">党的十九大闭幕以来，中国人民大学青年学子深入学习十九大精神，热议青年时代使命。“求是思源”优秀学生培养计划于2017年11月22日下午举行“传承与开拓：新时代的青年责任”主题论坛，结合十九大精神学习和暑期实践成果分享，共同研讨身为人大青年，应该如何传承学校红色基因和优良传统，开拓进取，奋进在时代前列，“扬帆新时代、建功新征程”，担当起新时代的责任和使命。</p>
+</div><div><p>中国光华科技基金会永庚公益基金执行负责人王灿女士，中国人民大学教育基金会副秘书长王志成、校党委学生工作部副部长邓晖、校友会副秘书长耿希继、校友会联络服务部主任孟繁颖、校党委学生工作部思想教育科科长金添和商学院分团委书记袁世琨等各期项目指导教师代表出席活动。本次分享会还特邀活动主旨演讲嘉宾、中国人民大学马克思主义学院师资博士后杨子强。“求是思源”各期辅导员、各期学员以及部分2017级新生参加活动。</p>
+</div><div><p><strong>暑期实践成果分享</strong></p>
+</div><div><p>“求是思源”项目为期三年，分别以“关爱和社会责任”、“创新与社会发展”、“沟通和全球视野”为主题组织学员开展学习实践活动，引导学员在参与、学习、体验、服务和分享的过程中获得成长。通过深入的调研实践，同学们在学习十九大报告的时候，对报告精神有了更深刻的体悟。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/1/A8/89/8DB3777806709F9851419C0694F_EDF9DD1A_12ECA.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p>“求是思源”五期学员代表吴爱旌就其暑期赴重庆市城口县支教调研过程中的感悟进行了分享。她提到，城口之行让她看到，即便是在直辖市重庆也依然有发展滞后的地方，这让她对十九大报告中提到的发展不平衡不充分的问题有了更深入的认识，并认为面临这样的情况，当代青年应该勇敢、积极地承担责任，用踏实与努力“让情怀落地”。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/0/DD/56/E54B91F0A5BDCA7C66548E6D323_6E783723_16909.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p>“求是思源”四期学员代表车宗凯分享了四期“思源人”在“珠三角”调研行程中的收获和思考。他以“年轻”、“多元”、“创新”为关键词，结合六个小组的调研实例讲述了他们眼中的“南方奇迹”。青年兴，则国家兴；青年强，则国家强。他相信这次调研让四期思源人更加意识到了时代的呼唤与要求，更加坚定地相信：未来可期。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/9/0B/23/9E9E0EC97BDAD7017A047A0B0BC_E820C5F2_15C64.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p>“求是思源”三期学员代表徐贵荣分享了在美国参访调研行程中的感悟。他从朱伟人先生和尹集成先生在美国国际领导力培养课程开幕式上的讲话谈起，分享了在美国期间的一系列参访、会议、座谈、展示的经历和感受。他谈到，担当和责任的意识是跨国界的，但是它的内容却各有不同。作为中国青年，人大青年，我们要用这样一种“舍我其谁”的担当去做新时代的开拓者，扛起“为美好生活奋斗”的责任一起去绘就“中国梦”的美好生活蓝图。</p>
+</div><div><p><strong>“传承与开拓：新时代的青年责任”主题论坛</strong></p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/1/2F/1B/87948FED8C50F8E32A550318AA3_286FEC0C_176AE.jpg?e=.jpg"> </p>
+</div><div><p>“求是思源”主题论坛伊始，中国人民大学马克思主义学院师资博士后杨子强以“站在新时代的第一排”为题，与大家分享了他关于“新时代的青年责任”的思考。他认为新时代的青年应当像传统木工中的“榫卯”一样，在喧嚣中“凹得进去”，在需要时“凸得出来”，并因为心中有温度、有关怀，而历经时间的洗礼成为被历史铭记的“万年牢”。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/F/79/6F/1656F6BD65CE457634139E72681_253867C6_111B6.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p>随后，五期学员王亨鑫以“追光者”为题，与大家分享了他关于“责任”与“信仰”的想法。他以支教过程中一个学生的故事为切入口，以曾经的“偶像”芮成钢为参照，认为当代青年不应该成为功利的奴仆，而应该怀揣最开始的善良与志向，既凭微薄之力承担责任，又以坚定信仰立成脊梁。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/8/70/50/A6F8A2ED30FF836A9DC7AF431BA_02465436_16F1E.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p>五期学员童思艺以“打开一扇窗”为题，与教育视角出发，与大家分享她在支教过程中的反思。她在支教过程中发现大多数孩子们不仅缺书，更缺正确的引导。她认为，作为青年，我们能带给孩子们的不仅是一扇窗，更重要的是打开这扇窗的方法。面对新时代，除了坚定的信念以外，当代青年还需要注重方法，正确、高效地贡献青年力量。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/D/62/B3/D366D9B324E4AA026580FD27425_56F85AD2_1024D.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p>三期学员董晨妍以“思源er教给我关于学习这件事”为题，从学习的角度与大家分享了她的观点。她结合三年来在思源团队里的所思所想，认为当代青年担当自己的责任要有能力，只有更多地提升自己的本领，应当“不止于合格”“不止于专业”“不止于模仿”，有了过硬的能力，才能更好地承担责任。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/5/18/32/B9B607EF6E09540AC1B61E48CF0_AF3E8DC3_13344.jpg?e=.jpg" style="width: 500px;"> </p>
+</div><div><p>四期学员常伶颖以“‘新时代’与‘新青年’：我们的责任与担当”为题与大家分享了她关于时代、国家与青年的思考。她讲述了也门撤侨事件和百年前《新青年》带给自己的触动，也分享了她与同伴参与志愿服务帮助煎饼摊主人完成转型发展的故事，并以此告诉大家：我们完全可以凭借自己的专业能力，为这个时代做出一些力所能及的贡献。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/6/2C/AE/8CBFAFAD79BF9904754BEC901D4_9F687C02_18A4B.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p>三期学员李嘉贝以“一个新闻人的中国梦”为题，结合十九大精神、自身的专业与经历展开了阐述。她认为青年人最强大的背景就是祖国。“青年兴则国家兴，青年强则国家强”，作为一名当代青年，应当清晰地认识到：我们的梦想、命运都与背后的国家紧密相连。 </p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/E/4E/67/C5BB55A2D7FE2D35B1E8F12BF6B_B7CEC1F2_F949.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p>四期学员叶青以“不忘初心，勇担责任” 为题，与大家分享了她关于何谓青年责任的一些想法。她结合暑假调研的经历，认为“青年责任”并不抽象，也并不宏大，它深藏在我们对生活的热爱，对所处环境的关心，对身边之人的体贴中。</p>
+</div><div><p><strong>嘉宾点评总结</strong></p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/7/68/FA/FB96EEBCEE384DF4A012009CA45_E7C21DA5_14D8B.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p>五期指导教师耿希继老师对论坛发言进行了点评。他指出思源计划的特色之一便是让学员由西部到东部，再到海外，在实践中认识社会，认识自己。通过今天的分享，他认为学员们的确在思源的活动中得到了成长，希望大家能在接下来的生活中继续坚持，继续发扬“受助、自助、助人”的精神。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/9/22/07/7970D296AD1249141699B5C6660_BCF9C781_1121F.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p>中国光华科技基金会永庚公益基金执行负责人王灿女士发表总结讲话。她表达了对见证六年来“求是思源”项目成长的欣喜，并向“求是思源”师生表示衷心的感谢和由衷的期望。她在讲话中提到，思源项目的一切设计都与领导力的培养有关。从西部的讲台，到东部实践，再到海外参访，她很高兴地看到“求是思源”学员在这个过程中的成长。同时，她也强调，每一次成功的实践的背后，都倾注了老师们大量的心血，学员们在成长的同时也要懂得感恩。最后，她提到，梁启超《少年中国说》中的少年，其实就是当下的青年，项目发起人朱伟人先生和她都相信中国的未来在青年手里，最伟大的中国梦也将由青年实现。</p>
+</div><div><p>在这次分享会上，各期思源学员交流了自己在暑期活动中的收获和感悟，也在新时代青年责任的问题上碰撞出了思想的火花。相信所有“思源人”都不会辜负老师的期望，担起那份应当的责任，在不远的未来真正做到饮水思源，回馈社会。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/5/0A/8F/3629005F83EC7AE5BBEB08433AB_94739E67_1D194.jpg?e=.jpg" style="width: 500px;"></p>
+</div><div><p class="vsbcontent_end">中国人民大学“求是思源”优秀学生培养计划是中国人民大学与中国光华科技基金会永庚公益基金于2012 年11 月起合作设立的优秀学生培养项目。该项目是永庚公益基金光华思源工程在清华大学、中国人民大学、吉林大学、复旦大学、厦门大学、中山大学等六所高校开展的学生培养计划之一，也是我校本科人才培养改革路线图十六个重点项目中“先进性与领导力训练”项目的重要组成部分。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1150.htm">中国人民大学2016-2017学年光华奖学金颁奖仪式举行</a></p>
+        <p>下一条：<a href="1143.htm">十九大代表宋鱼水校友作学习贯彻党的十九大精神专题报告</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,425 @@
+http://xsc.ruc.edu.cn/info/1022/1790.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学“以梦为马，飞扬青春”2014年毕业季系列活动圆满结束-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学“以梦为马,飞扬青春”2014年毕业季系列活动圆满结束" />
+<META Name="description" Content="2014年“毕业季”系列活动为“以梦为马”为主题，出自于海子的诗《祖国》（又名《以梦为马》），今年又恰逢生肖马年，希望毕业生们把自己的梦想作为前进的方向和动力，追逐青春梦想，让青春飞扬！在今年的毕业季中，..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1790,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学“以梦为马，飞扬青春”2014年毕业季系列活动圆满结束</h3>
+            <i>发布日期：2014-06-29　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<div><p class="vsbcontent_start">2014年“毕业季”系列活动为“以梦为马”为主题，出自于海子的诗《祖国》（又名《以梦为马》），今年又恰逢生肖马年，希望毕业生们把自己的梦想作为前进的方向和动力，追逐青春梦想，让青春飞扬！</p>
+</div><div><p>在今年的毕业季中，学校及各学院将全方位紧扣“中国梦”开展系列活动，引领毕业生将“我的梦”、“人大梦”和“中国梦”有机结合，回顾大学时光，展望未来发展，传递青春正能量，彰显“人大人”的责任与担当。</p>
+</div><div><p>今年的毕业季活动特色鲜明，形式各异，创意十足、异彩纷呈，深受广大毕业生的喜爱，毕业生们在各种丰富多彩的活动中回顾大学生活、留下珍贵记忆、收藏精彩瞬间，感恩母校情怀，放飞青春梦想，让这段最美好美好毕业记忆永驻心间！</p>
+</div><div>   </div><div><p><strong>独特创意，吸引眼球——毕业银行、成长拍卖会</strong></p>
+</div><div><p><strong> “毕业银行”—妙趣横生，玩转毕业季</strong></p>
+</div><div><p>带着一份独特的毕业纪念品离开，珍藏四年美好的记忆！毕业银行当属毕业季的最大创意！</p>
+</div><div><p>2014年的“毕业银行”是串联起整个“毕业季”活动的纽带，毕业生通过参与“毕业季”的各项精彩活动赚取“iRUC纪念币”，并“存入”“毕业银行”；在毕业前夕，毕业生可以用积攒的“iRUC纪念币”参加特别毕业纪念品的拍卖活动。</p>
+</div><div><p>毕业银行为每位毕业生发放了每人10000元的基础资金，大家可以通过志愿服务、活动赚取、物品捐赠、幸运彩票、服务赚取等形式换取更多的纪念币，通过毕业竞拍获得准备好的神秘大奖。</p>
+</div><div><p>毕业纪念币发放总额总计约1亿5千万元毕业纪念币，参与班级数量也超过毕业班总数的一半，毕业活动吸引力强，参与度高。</p>
+</div><div><p>通过毕业银行来融会贯通毕业季的各项活动，吸引毕业生踊跃参与各项活动，增强活动参与的广泛性、连续性与影响力，让活动更加具有趣味性，在活动中收获欢乐，回顾大学成长历程，感恩母校培育之情，留下珍贵毕业记忆！</p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/3/80/B2/622BBF93186CDA8F35B951AA3E5_76EEDBF8_1D2EF.jpg?e=.jpg" style="width: 500px;"> </p>
+</div><div> </div><div> </div><div><p><strong> 成长拍卖会——追寻大学的美好回忆</strong></p>
+</div><div><p>成长拍卖会广泛征集毕业生们有价值有意义的物品或服务，传递幸福与感动！ </p>
+</div><div><p>成长拍卖会分为网络拍卖会和现场拍卖会。网络拍卖会在天地人大和品知人大两个校园BBS平台举行，共举办了三场，后两场的网络拍卖会总交易额11889000元毕业纪念币，累计在线人数逾千人，累计竞价993次，单件拍品毕业典礼亲友票最多人次竞价75次，最高竞拍价格出现在天地人大拍场为150万（纪念茶具）。现场拍卖会—“大拍”，共计40个班级代表和65名个人报名的毕业生参与了实体拍卖会，竞拍价最高拍品前三类为毕业晚宴，靳诺书记、陈雨露校长签名的情侣毕业衫，以及在明德主楼14层穿着学位服和书记、校长合影。竞拍最激烈的是情侣衫，竞价次数超100次。此外，还有30个班级拍得了与校领导在毕业典礼上合影的机会。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/5/E3/98/EADA65CF83A11CD188034227034_0641E51E_C532.jpg?e=.jpg" style="width: 360px;"> </p>
+</div><div>   </div><div><p><strong>精彩活动连连不断——毕业宣誓、“毕业十星”评选、毕业生座谈会、毕业校园游、祝福留言活动、毕业捐书</strong></p>
+</div><div><p><strong> 说出青春梦想，做出青春承诺—毕业宣誓</strong></p>
+</div><div><p>毕业宣誓自2007年开始成为我校毕业典礼上的一项特色活动，每年都会举办并在全校范围内征集毕业誓词。为了吸引广大毕业生参与到毕业宣誓活动中来，广泛征集毕业誓词和领誓人，参与活动的同学都会有一定数额的毕业纪念币奖励。毕业誓词卡片封面设计清新自然，中间印有一匹飞奔的骏马和2014毕业季iRUC字样，彰显着毕业季“以梦为马”的主题，誓词内容体现着人大人“国民表率，社会栋梁”的坚定信念。“我是中国人民大学2014届毕业生，在毕业之际我郑重宣誓：明德博学，求是笃行；勤勉为新，朴实友爱。锲而不舍，争做国民表率；驰而不息，勇为社会栋梁。弘扬人大精神，感念浓浓母校情；肩负时代使命，共筑巍巍中国梦！”毕业典礼上的宣誓气势磅礴，久久回荡世纪馆内，凸显出人大学子无比的青春力量，显示着人大人的对自己的坚定信心和勇挑重担的责任感！</p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/8/F8/30/B41E1595D5B0A45FCC4359839D1_4113785F_17D78.jpg?e=.jpg" style="width: 360px;"> x`</p>
+</div><div> </div><div><p><strong> 星光闪耀，传递人大精神——“毕业十星”评选活动</strong></p>
+</div><div><p>截止到2014年，“毕业十星”评选活动已举办了六届，今年的活动以引导积极向上的毕业文化，深入挖掘和宣传表彰大学生先进典型，展现人大毕业生的精神风貌为宗旨，进一步扩大宣传力度，与“毕业银行”活动紧密结合，对“十星”获得者、提名奖和参与者给予不同数额的毕业纪念币奖励，改进和完善评选活动。</p>
+</div><div><p>“毕业十星”候选人采取学院推荐和个人自荐相结合的形式产生，经过初审、确定入围名单，入围名单投票，领导审批等环节，最终评出“毕业十星”和提名奖获得者共30人。</p>
+</div><div><p>入围学生事迹，在毕业专题网上公开登载、供大家浏览与学习。“毕业十星”及提名奖获得者的先进事迹和经典语录将集结成册，作为2014级学弟学妹的入学教育材料，将2014届毕业生宝贵的大学记忆和奋斗精神永远留存学校并在未来的人大人继续传承下去。</p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/E/32/76/9453912E615CF5CD814D60EE466_3988CCD1_2AF11.jpg?e=.jpg" style="width: 500px;"> </p>
+</div><div>   </div><div><p><strong> 让青春梦想飞翔，为母校建言献策——毕业生座谈会</strong></p>
+</div><div><p>6月23日下午，以“感悟大学放飞青春梦想，建言献策助推母校腾飞”为主题的2014届优秀毕业生代表座谈会在明德主楼召开，党委书记靳诺、校长陈雨露、党委副书记吴付来、副校长洪大用与23名毕业生交流座谈。优秀毕业生们在座谈会上畅所欲言，分享了自己在中国人民大学的收获和成长，并结合自己的经历体会，从学科建设、课程建设、提升国际性、大学形象建设、校园文化建设、加强对特殊群体学生的引导与帮助、整合利用教学资源等各方面对母校发展建设提出了建议和期望。陈雨露校长向各位毕业生的优秀表现表示祝贺并给予肯定。他指出，同学们都是在中国人民大学这座学术高原上屹立的山峰，希望大家以此作为人生中的重要支点，坚持自信，努力跨越障碍，迎接挑战，不断取得新的成绩。希望同学们共同坚守“人民”这一人民大学的精神理念和终极价值，坚持以人民为本，深怀对人民的敬畏，不断实现更大的超越。希望同学们在未来的实践中继续保持对学术的挚爱，保持清正之气，保持对真理的追求，让自己实现更为优秀的成长。</p>
+</div><div><p>靳诺书记在总结讲话中向同学们提出了期望。希望大家牢记习近平总书记五四讲话精神，努力培育和践行社会主义核心价值观，不仅要扣好人生的第一粒“扣子”，更要为勤学、修德、明辨、笃实扣好一生的“扣子”；希望大家珍惜人大人的身份和文化标识，坚守“人民、人文、人本”情怀；希望大家在未来的道路上坚持实事求是，不断追求梦想，志存高远，脚踏实地，努力为国家和民族服务；希望大家内外兼修，关心他人，关注社会，不断提升道德修养和文化素养。</p>
+</div><div><p>座谈会后，靳诺书记和陈雨露校长为毕业衫签名，作为毕业礼物送给2014届毕业生，衷心祝福2014届毕业生！</p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/0/59/89/8A1B160BE467469F6ACCD5ECA96_BBCABEF8_21FB5.jpg?e=.jpg" style="width: 500px;"> </p>
+</div><div> </div><div><p><strong> 串起点滴回忆，重游美丽校园——毕业校园游</strong></p>
+</div><div><p>6月22日上午，一年一度的“校园记忆”毕业校园游活动举行。“校园记忆”毕业校园游活动是“以梦为马”2014毕业季校园活动之一，毕业生可以领取特制的人大手绘地图，到各大景点集齐纪念戳。学校的每一个地方在我们的校园记忆中都曾留下难忘的片段，承载着各种的美好回忆。在这个毕业的季节，学校为即将离校的同学们奉上了特别的礼物——2014毕业季限量手绘地图！简单的铅笔素描，清新的画风，形象地展现出中国人民大学校园风貌，还有特别制作的人大校友景点纪念戳，为2014毕业的同学们留住青春的记忆。20多位来自多个院系的志愿者在各景点等候大家的寻觅。活动于上午9点准时开始，在标志性的东门求是石、缀满爬山虎的求是楼、小而美的一勺池、高大上的图书馆、欢乐的教二大草坪、晨读的百家廊，还有人大老校区等15个景点，活跃着辛勤的志愿者们，为广大毕业生同学发放毕业纪念地图，加盖纪念邮戳。众多穿着学位服的毕业生们纷纷前来盖章，活动总计发放了200多张纪念地图，毕业生们踊跃参加，地图上满满的毕业纪念邮戳承载了毕业生们的人大记忆，为自己的青春留下一份独一无二的纪念！</p>
+</div><div> </div><div><p><strong> “信手相牵，寝情传递”——毕业生祝福留言活动</strong></p>
+</div><div><p>公寓辅导员联合公寓学生自我管理委员会（自管会）自主设计了一套《青春•梦》主题的明信片。在充满大学四年美好回忆的明信片上，毕业生们以宿舍为单位写下对2014级新生的期许和祝福。这种方式既给毕业生们一个对大学生活倾诉感情的机会，同时也为新生献上了入学后的第一份礼物，加快他们对校园新生活的了解。截止6月底，共发放明信片514张，回收率100%，每个参与活动的宿舍获得人均2000元纪念币奖励。9月开学后，辅导员和自管会同学将把这些明信片逐一发到新生宿舍中。</p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/C/DE/E8/A887E333F25437F36E160257180_1EA3B7AF_187D5.jpg?e=.jpg" style="width: 500px;"> </p>
+</div><div>    </div><div><p><strong> “书海不竭，捐捐永流”—毕业捐书</strong></p>
+</div><div><p>本次捐书活动分为“毕业生捐书”和“图书漂流”两个阶段，先是鼓励毕业生同学捐赠图书，然后这些书籍经过整理分类后将会被放置在各公寓楼的“拾光小屋”阅读室，活动室及学习室里，专业教材及考试用书，通过后续的“图书漂流活动”转赠给有需要的低年级同学。捐书的同学会根据所捐图书价格获得相应数额的奖励毕业纪念币。共有150多名毕业生参与捐书活动，捐增书籍2000多本，捐书总价近四万元，奖励纪念币465万元。这些书籍几乎囊括了专业教材、教辅资料，考试资料、课外读物等。捐书活动旨在通过“图书捐赠漂流”这种分享智慧，共建节约型校园的方式，将毕业生的浓浓爱心传递，营造感恩回馈母校的良好离校氛围。</p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/3/7F/4B/2761BCABB584AE5EBBE3DD4239C_97BB6315_1378F.jpg?e=.jpg" style="width: 360px;"> </p>
+</div><div>   </div><div><p><strong> 制作精美、寓意深远——温馨赠品留住大美毕业时光</strong></p>
+</div><div><p>今年的毕业季纪念品种类繁多，形式多样，精美的纪念品包含着母校对毕业生的深深祝福与浓厚期望。</p>
+</div><div><p><strong> 感动人心——2014届毕业视频</strong></p>
+</div><div><p>一段精彩的毕业视频仿佛让时光回转，带领着我们重温了大学的灿烂生活，一缕缕珍贵记忆回荡在脑海，酸甜苦辣，伴随其中，正是由于大学生活的酸甜苦辣一应俱全，才更加真实，更加丰富，更加精彩，让我们愈发珍重，愈发怀念，愈发追寻人生意义。大学生生活中有欢笑，也有泪水，有成功，也有遗憾，一路走来，我们昂首阔步走向前进，都成为了我们最最珍贵的人生记忆。伴随着毕业视频的播放，毕业生们感怀着，也感动着。</p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/2/77/C2/F3754F6227EF85D7EBE21DC43AD_F653F00A_9BEDD.png?e=.png" style="width: 500px;"> </p>
+</div><div> </div><div><p><strong> 以梦为马，放飞梦想——创意毕业衫</strong></p>
+</div><div><p>毕业衫底色为黑、白、灰、蓝、红五种颜色。主体图案是由金、白、黄、红等多种明亮色彩涂抹成的抽象图形，一匹飞马踏在实事求是石上（设计灵感来源于马踏飞燕），马上坐着三位带着学位服学子，三位学子既与人大校徽交相映衬，又预示着人大学子马上腾飞，前途无量。主题明确、色彩清新明快、形象简洁且意涵丰富，整体极富创造力和感染力。整体设计力图表现出梦想与生肖马年的元素，充分体现了人大人的人文底蕴和社会关怀，寓意了2014届毕业生将满怀青春的热情与对梦想的执着，以“国民表率”、“社会栋梁”的精神面貌去放飞多彩“人大梦”，实现“中国梦”。</p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/4/45/A4/651EE56A3117EA6987CE227B498_7C1E269C_14D6A.jpg?e=.jpg" style="width: 360px;"> </p>
+</div><div> </div><div><p><strong> 惊喜不断、趣味多多——毕业银行彩票</strong></p>
+</div><div><p class="vsbcontent_end">“毕业银行彩票”是“毕业银行”系列活动的重要组成单元之一，趣味性极强，与毕业生们日常关注的生活细节与体育活动相结合，竞猜内容包括北京市海淀区的实时气温、世界杯小组赛的结果、NBA夺冠热门预测等，竞猜成功的同学会获得丰厚的毕业纪念币奖励。在活动中收获惊喜与感动，满足毕业生的愿望，见证好运的降临。自2014年6月9日起至6月21日，毕业彩票共发行6期，面向全校师生。每期彩票都有不同的精致设计，可供毕业生收藏留念。</p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/5/40/25/C06ACF08C80D081EBEC3382C269_D2861BE7_E1429.jpg?e=.jpg" style="width: 500px;"> </p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1789.htm">国际分析心理学会专委会主席John Beebe来我校讲学</a></p>
+        <p>下一条：<a href="1791.htm">中国人民大学2014届毕业典礼：“守住生命重心，守护人大精神”</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

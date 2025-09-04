@@ -1,0 +1,400 @@
+http://xsc.ruc.edu.cn/info/1022/4228.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>学雷锋冲在人前，战疫场美丽风景-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,学雷锋,雷锋,冲在,人前,美丽,丽风,风景" />
+<META Name="description" Content="“人的生命是有限的，可是，为人民服务是无限的，我要把有限的生命，投入到无限的为人民服务之中去。”六十年前，有一位伟大的战士——雷锋，他团结人民、无私付出、舍己为人，其行为被人铭记，其精神为人传承。六十年后，庚子新春，疫情肆虐，一场没有硝烟的人民战争打响，数以万计的医护人员冲锋在战“疫”前线，他们不怕牺牲、一心为民、甘愿奉献，构筑起人民群众的健康防线。今天，让我们走近四位人大学子，他们的家人都是..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4228,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>学雷锋冲在人前，战疫场美丽风景</h3>
+            <i>发布日期：2020-03-07　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">“人的生命是有限的，可是，为人民服务是无限的，我要把有限的生命，投入到无限的为人民服务之中去。”六十年前，有一位伟大的战士——雷锋，他团结人民、无私付出、舍己为人，其行为被人铭记，其精神为人传承。六十年后，庚子新春，疫情肆虐，一场没有硝烟的人民战争打响，数以万计的医护人员冲锋在战“疫”前线，他们不怕牺牲、一心为民、甘愿奉献，构筑起人民群众的健康防线。今天，让我们走近四位人大学子，他们的家人都是志愿奋战在援鄂一线抗击疫情的白衣战士、新时代的活雷锋。父母大爱的胸怀、忘我的精神、进取的锐气，激励着他们向父母学习，弘扬雷锋精神，传承公而忘私的风格、奋不顾身的斗志，矢志为社会贡献自己的青春力量。</p>
+ <p style="text-indent: 0em;"><strong><em>01 <strong>直面疫情冲向前，此间精神永灼灼</strong></em></strong></p>
+ <p>公共管理学院易昊明同学的父亲是陕西省首批援鄂医疗队队长易智。当得知援鄂医疗队急需一名牵头负责人，陕西省人民医院副院长、多年从事医院感控管理的专家易智，主动请缨、出征武汉。从大年初一直至现在，易智和陕西省援鄂医疗队的同志们一直奋斗在抗疫一线。长时间远离家乡、辛勤工作使很多队员身心疲惫。作为医疗队队长，易智不仅要做好手头的业务工作，还要关心队员的身体状况，安抚队员的心理情绪。情人节那天，易智买来玫瑰花，挨个敲开了医护人员的房门，给予大家一份情人节别样的浪漫。白衣天使们在武汉度过了一个特殊而有意义的情人节。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/DB/BC/D1963783F67ABC677FFC52FE944_5163149C_1C5DD.jpg" vsbhref="vurl" vurl="/_vsl/2DBBCD1963783F67ABC677FFC52FE944/5163149C/1C5DD" vheight="" vwidth="500" orisrc="/__local/2/DB/BC/D1963783F67ABC677FFC52FE944_5163149C_1C5DD.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">易昊明的父亲出征</span></p>
+ <p>父亲的出征，让易昊明同学深深感受到何为责任和担当。父亲奔赴前线后，易昊明便成了家里的主力，学业、家务都毫不耽误。她总是积极关注新闻热点，把重要的信息转发到家庭群里，关心、提醒家人。她相信，一方有难八方支援，在大家的共同努力之下，阴霾终会散去，迎接我们的必定是温暖柔和的阳光。在学雷锋纪念日这个特殊的日子里，她想对父亲说一句：“爸爸，谢谢您！您是我们的骄傲！”</p>
+ <p style="text-indent: 0em;"><strong><em>02 <strong>勇做战“疫”螺丝钉，身在后方做贡献</strong></em></strong></p>
+ <p>中国人民大学中法学院本科生刘思远的父亲目前在武汉雷神山医院进行中医治疗工作，母亲则正参与着上海市的防控战疫。作为医护人员家属，刘思远同学深刻感受到一线医生们的难以想象的辛苦与付出，他们每一个人都生动体现着动人的雷锋精神。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/B8/2D/D2557E9F349DA38B7BC800B2465_F8452EE9_DC55.jpg" vsbhref="vurl" vurl="/_vsl/CB82DD2557E9F349DA38B7BC800B2465/F8452EE9/DC55" vheight="" vwidth="500" orisrc="/__local/C/B8/2D/D2557E9F349DA38B7BC800B2465_F8452EE9_DC55.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">刘思远的父亲出征</span></p>
+ <p>父母在前线抗疫，榜样的力量也激励着刘思远同学。他一方面积极支持父母，一方面投身志愿服务工作。疫情期间，他主动参加社区疫情防控工作，协助小区居委会，帮助工作人员进行小区大门口的进出登记管理和处理快递相关问题。网上不时出现一些来路不明的信息，刘思远同学每次发现后都第一时间与父亲沟通了解真实情况，主动站出来批驳谣言，稳定大家的情绪。刘思远同学表示，抗击疫情，人人有责，我们当积极弘扬雷锋精神，抗疫必将取得胜利，温暖的春天已经不远！</p>
+ <p style="text-indent: 0em;"><strong><em>03 <strong>雷锋精神永存，志愿于我人人</strong></em></strong></p>
+ <p>商学院邵本原同学的母亲参与过2003年抗击非典的战斗，今年新春，她又毫不犹豫地奔赴武汉新冠肺炎疫情防控前线，在武汉中西医结合医院负责感染防控、医护人员管理与督导工作。邵本原动情地说，母亲在工作中要随时进行工作整体把控和人员培训，承担着很大的压力，非常辛苦。他盼望在全国人民的共同努力下，疫情早日被击垮，母亲和其他所有医护工作者能够早日平安归来。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/8/E3/0D/0DC7FC6C5F3829EC37304EFF304_CB0C36D5_12855.jpg" vsbhref="vurl" vurl="/_vsl/8E30D0DC7FC6C5F3829EC37304EFF304/CB0C36D5/12855" vheight="" vwidth="500" orisrc="/__local/8/E3/0D/0DC7FC6C5F3829EC37304EFF304_CB0C36D5_12855.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">邵本原与父母</span></p>
+ <p>邵本原说，母亲以及千千万万医护工作者身上体现的奉献精神，令他敬佩与动容。在母亲的激励下，他很早就开始了志愿服务工作。暑假期间，他前往江苏支教，与同伴为当地留守儿童讲解趣味知识，丰富他们的假日时光。疫情期间，他一边关心着战斗在一线的母亲，一边认真完成好自己的学业，并努力做些力所能及的事情。在学雷锋纪念日里，邵本原认为，疫情面前，雷锋精神落在当下，行在实处，就是要听从指挥服务大局，少出门不添乱，做志愿帮站岗，全民同心同力打赢这场人民战争。</p>
+ <p style="text-indent: 0em;"><strong><em>04 <strong>寄赤心与椿萱，话诺言向未来</strong></em></strong></p>
+ <p>劳动人事学院叶学盈同学的母亲是广东省佛山市中医院三水医院急诊科护士长。元宵节当天，本该是阖家团圆的日子，然而当医院召集支援武汉的电话打来，叶母一口答应下来，志愿前往武汉江汉方舱医院，参与疫情防护一线工作。母亲的工作十分辛苦，叶学盈很是心疼，看到身边一个个生动鲜活的事迹，她对母亲以及其他所有医护人员一心助人、无私奉献的雷锋精神表示由衷的敬佩与感动。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/2B/14/84BDD6BCE6ABEC535E64C9EF8A5_44BC7FDA_CE0B.jpg" vsbhref="vurl" vurl="/_vsl/A2B1484BDD6BCE6ABEC535E64C9EF8A5/44BC7FDA/CE0B" vheight="" vwidth="500" orisrc="/__local/A/2B/14/84BDD6BCE6ABEC535E64C9EF8A5_44BC7FDA_CE0B.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">叶学盈送母亲出征</span></p>
+ <p>叶学盈同学表示，自己身在后方，一定会严格遵守居家防疫要求，在日常琐碎小事中，把防疫落到实处，为抗疫做一份贡献，同时认真完成好自己的学业，照顾好自己的生活，让母亲放心。最后，叶学盈同学想给自己的母亲寄去一声嘱托，希望她注意身体，万事小心，自己一定会守好后方，等待花开之日。</p>
+ <p class="vsbcontent_end">只要心怀温暖，春天总会来临；只要心怀希望，胜利不会遥远。在抗击疫情的关键时刻，雷锋精神正处处闪耀光芒，榜样就在人大学子的身边，一位位新时代的活雷锋激励着每一个人，传承弘扬好雷锋精神，大家拧成一根绳，形成一股力，为防疫抗疫奉献自己的一份力，我们有理由相信，疫情的严冬即将过去，温暖的春天已在前方！</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4233.htm">最可爱的人|人大辅导员的战“疫”故事（四）</a></p>
+        <p>下一条：<a href="4226.htm">学院疫情防控工作进行时（二）</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

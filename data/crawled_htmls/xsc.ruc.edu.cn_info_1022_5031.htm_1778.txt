@@ -1,0 +1,478 @@
+http://xsc.ruc.edu.cn/info/1022/5031.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>人大师生集体收看第二十届中央政治局常委同中外记者见面会-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,人大,大师,师生,集体,收看,第二十,第二,二十,十届,中央政治局常委,中央政治局,中央,政治局常委,政治局,政治,常委,中外记者,中外,记者,见面会,见面,面会" />
+<META Name="description" Content="10月23日，刚刚在中国共产党第二十届中央委员会第一次全体会议上当选的中共中央总书记习近平和中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希在北京人民大会堂同中外记者亲切见面。习近平总书记发表重要讲话。人民大会堂金色大厅华灯璀璨、气氛热烈庄重。600多名中外记者来到这里，向全球报道新一届中共中央政治局常委的首次集体亮相。12时5分，习近平总书记等在热烈的掌声中步入大厅，向在场的中外记者挥手致意..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5031,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>人大师生集体收看第二十届中央政治局常委同中外记者见面会</h3>
+            <i>发布日期：2022-10-23　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center">
+ <img src="/__local/0/F7/23/62FF1B77C2B1981AE3D8B81AE93_02A0F88C_1702E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0F72362FF1B77C2B1981AE3D8B81AE93/02A0F88C/1702E" vheight="" vwidth="500" orisrc="/__local/0/F7/23/62FF1B77C2B1981AE3D8B81AE93_02A0F88C_1702E.jpg" class="img_vsb_content"></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; visibility: visible; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">10月23日，刚刚在中国共产党第二十届中央委员会第一次全体会议上当选的中共中央总书记习近平和中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希在北京人民大会堂同中外记者亲切见面。习近平总书记发表重要讲话。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; visibility: visible; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;">人民大会堂金色大厅华灯璀璨、气氛热烈庄重。600多名中外记者来到这里，向全球报道新一届中共中央政治局常委的首次集体亮相。</span></p>
+<p style="text-align: center">
+ <img src="/__local/1/6D/F0/E37647B59E67BCB0E1E864720FE_193654D9_A16A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/16DF0E37647B59E67BCB0E1E864720FE/193654D9/A16A" vheight="" vwidth="500" orisrc="/__local/1/6D/F0/E37647B59E67BCB0E1E864720FE_193654D9_A16A.jpg" class="img_vsb_content"></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; visibility: visible; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">12时5分，习近平总书记等在热烈的掌声中步入大厅，向在场的中外记者挥手致意。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; visibility: visible; overflow-wrap: break-word !important;"><span style="text-indent: 2.1333em; font-family: 宋体, SimSun;">10月22日，中国共产党第二十次全国代表大会在选举产生新一届中央委员会和中央纪律检查委员会，通过关于十九届中央委员会报告的决议、关于十九届中央纪律检查委员会工作报告的决议、关于《中国共产党章程（修正案）》的决议后，在人民大会堂胜利闭幕。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">中国共产党第二十次全国代表大会关于十九届中央委员会报告的决议中指出，中国共产党第二十次全国代表大会批准习近平同志代表十九届中央委员会所作的报告。大会高举中国特色社会主义伟大旗帜，坚持马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观，全面贯彻习近平新时代中国特色社会主义思想，分析了国际国内形势，提出了党的二十大主题，回顾总结了过去五年的工作和新时代十年的伟大变革，阐述了开辟马克思主义中国化时代化新境界、中国式现代化的中国特色和本质要求等重大问题，对全面建设社会主义现代化国家、全面推进中华民族伟大复兴进行了战略谋划，对统筹推进“五位一体”总体布局、协调推进“四个全面”战略布局作出了全面部署，为新时代新征程党和国家事业发展、实现第二个百年奋斗目标指明了前进方向、确立了行动指南。大会通过的十九届中央委员会的报告，是党和人民智慧的结晶，是党团结带领全国各族人民夺取中国特色社会主义新胜利的政治宣言和行动纲领，是马克思主义的纲领性文献。<br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会认为，报告阐明的大会主题是大会的灵魂，是党和国家事业发展的总纲。<br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会指出，我们党立志于中华民族千秋伟业，致力于人类和平与发展崇高事业，责任无比重大，使命无上光荣。<br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会高度评价十九届中央委员会的工作。<br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会强调，党的十八大召开十年来，我们经历了对党和人民事业具有重大现实意义和深远历史意义的三件大事：一是迎来中国共产党成立一百周年，二是中国特色社会主义进入新时代，三是完成脱贫攻坚、全面建成小康社会的历史任务，实现第一个百年奋斗目标。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会强调，新时代十年的伟大变革，是在以习近平同志为核心的党中央坚强领导下、在习近平新时代中国特色社会主义思想指引下全党全国各族人民团结奋斗取得的。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会强调，马克思主义是我们立党立国、兴党兴国的根本指导思想。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会提出，从现在起，中国共产党的中心任务就是团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会指出，在新中国成立特别是改革开放以来长期探索和实践基础上，经过党的十八大以来在理论和实践上的创新突破，我们党成功推进和拓展了中国式现代化。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会指出，全面建成社会主义现代化强国，总的战略安排是分两步走：从二〇二〇年到二〇三五年基本实现社会主义现代化；从二〇三五年到本世纪中叶把我国建成富强民主文明和谐美丽的社会主义现代化强国。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><br style="margin: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; overflow-wrap: break-word !important;" /></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会强调，全面建设社会主义现代化国家，是一项伟大而艰巨的事业，前途光明，任重道远。前进道路上，必须牢牢把握以下重大原则：坚持和加强党的全面领导，坚持中国特色社会主义道路，坚持以人民为中心的发展思想，坚持深化改革开放，坚持发扬斗争精神。全党必须坚定信心、锐意进取，主动识变应变求变，主动防范化解风险，不断夺取全面建设社会主义现代化国家新胜利。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会同意报告对未来一个时期党和国家事业发展作出的战略部署。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会强调，国家安全是民族复兴的根基，社会稳定是国家强盛的前提。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会强调，如期实现建军一百年奋斗目标，加快把人民军队建成世界一流军队，是全面建设社会主义现代化国家的战略要求。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会强调，“一国两制”是中国特色社会主义的伟大创举，是香港、澳门回归后保持长期繁荣稳定的最佳制度安排，必须长期坚持。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会同意报告对国际形势的分析和外交工作的部署。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">——大会强调，全面建设社会主义现代化国家、全面推进中华民族伟大复兴，关键在党。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">大会号召，全党全军全国各族人民紧密团结在以习近平同志为核心的党中央周围，牢记空谈误国、实干兴邦，坚定信心、同心同德，埋头苦干、奋勇前进，为全面建设社会主义现代化国家、全面推进中华民族伟大复兴而团结奋斗！</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><br /></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">10月23日，中国共产党第二十届中央委员会第一次全体会议举行。</span><span style="font-family: 宋体, SimSun; text-indent: 2.125em;">出席全会的有中央委员203人，候补中央委员168人。中央纪律检查委员会委员列席会议。习近平同志主持会议并在当选中共中央委员会总书记后作了重要讲话。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;">全会选举了中央政治局委员、中央政治局常务委员会委员、中央委员会总书记；根据中央政治局常务委员会的提名，通过了中央书记处成员，决定了中央军事委员会组成人员；批准了二十届中央纪律检查委员会第一次全体会议选举产生的书记、副书记和常务委员会委员人选。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.125em; overflow-wrap: break-word !important;"><strong style="text-indent: 2.125em;"><span style="font-family: 宋体, SimSun;">学校党委理论学习中心组（扩大）举行专题学习会</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/6/62/4E/1B3B1DF4355A26105840F3C041B_1C5CD2D9_23C91.jpg" width="500" vsbhref="vurl" vurl="/_vsl/6624E1B3B1DF4355A26105840F3C041B/1C5CD2D9/23C91" vheight="" vwidth="500" orisrc="/__local/6/62/4E/1B3B1DF4355A26105840F3C041B_1C5CD2D9_23C91.jpg" class="img_vsb_content"></p>
+<p><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">&nbsp; 中国人民大学师生热切关注、及时收看第二十届中央政治局常委同中外记者见面会直播，全体在校校领导、党委委员、纪委委员和有关部处负责同志在明德楼主楼13层第一会议室集体收看电视直播。直播结束后，学校党委理论学习中心组（扩大）专题学习会举行，学校领导以书面形式发表学习体会，党委副书记郑水泉受党委书记张东刚委托主持会议。</span></p>
+<p style="text-align: center">
+ <img src="/__local/5/E1/3F/5FBF0F4F43768385049625B6DA5_46501A18_21D09.jpg" width="500" alt="21D09" vsbhref="vurl" vurl="/_vsl/5E13F5FBF0F4F43768385049625B6DA5/46501A18/21D09" vheight="" vwidth="500" orisrc="/__local/5/E1/3F/5FBF0F4F43768385049625B6DA5_46501A18_21D09.jpg" class="img_vsb_content"></p>
+<p style="text-align: left;"><strong><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">张东刚的学习体会</span></strong><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;"><br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">张东刚以《党和人民的郑重选择》为题作书面发言。他表示，伟大的事业薪火相传，伟大的政党生生不息。中华民族正以不可阻挡的步伐迈向伟大复兴，坚强的领导核心、科学的指导思想是党和人民事业发展成功的根本和关键。党的二十届一中全会选举产生了以习近平同志为核心的新一届中央领导集体，充分彰显亿万人民拥护人民领袖的共同意志，充分体现亿万人民跟随核心、砥砺前行的坚定决心，是党之大幸、国之大幸，为全面建设社会主义现代化国家、全面推进中华民族伟大复兴提供了坚强的组织保证和政治引领。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">党的十八大以来，习近平总书记以非凡的理论勇气、卓越的政治智慧、高超的领导能力、强烈的使命担当，团结带领全党全国各族人民开创了中国特色社会主义新时代，赢得了全党全国各族人民衷心拥护，当之无愧地成为党中央的核心、全党的核心。习近平总书记的核心地位，是在长期实践中、在新的伟大斗争中、在与人民群众的密切联系中形成的，是时代的呼唤、人民的期盼、实践的锻造。这是党和人民的郑重选择。<br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">张东刚强调，新时代十年的伟大变革充分说明，“两个确立”是党和国家事业取得历史性成就、发生历史性变革的最根本政治保障。有习近平总书记的掌舵领航，有习近平新时代中国特色社会主义思想的科学指引，我们党就一定能够经受风高浪急甚至惊涛骇浪的重大考验，带领全党全国各族人民胜利实现第二个百年奋斗目标。<br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">张东刚特别强调，作为党创办的第一所新型正规大学，中国人民大学党委将牢记习近平总书记的殷切嘱托，不断把对“两个确立”决定性意义的深刻理解转化为自觉践行“两个维护”的具体行动，以昂扬奋进的精神状态和强烈的历史主动精神贯彻落实好党的二十大精神，把学习成果转化为奋进新征程、建功新时代的实际行动，努力在学习贯彻习近平新时代中国特色社会主义思想上作表率，在始终同以习近平同志为核心的党中央保持高度一致上作表率，在坚决贯彻落实党中央各项决策部署上作表率，永葆自我革命精神，坚持为党育人、为国育才，全面贯彻党的教育方针，落实立德树人根本任务，办好人民满意的教育，培养德智体美劳全面发展的社会主义建设者和接班人，坚定不移走好建设中国特色、世界一流大学的新路，为全面建设社会主义现代化国家、全面推进中华民族伟大复兴而团结奋斗。<br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><br /></p>
+<p style="text-align: left;"><strong><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">林尚立的学习体会</span></strong><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;"><br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">党委副书记、校长林尚立以《众望所归、党心所向、民心所盼》为题作书面发言。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">他表示，目标越是远大，使命任务越是艰巨，越需要领导核心掌舵领航，越需要科学理论指引方向。在全面建设社会主义现代化国家的新征程上，在向第二个百年奋斗目标进军的关键时刻，新当选的中共中央总书记习近平是新时代中国共产党当之无愧的坚强核心，是9600多万名党员的领路人，是14亿多人民的主心骨。新一届中央政治局常委同中外记者见面，令人振奋，备受鼓舞。这是历史的选择、时代的选择、人民的选择，是众望所归、党心所向、民心所盼。<br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">林尚立指出，中国共产党是中国最广大人民群众根本利益的忠实代表者，始终坚持一切以人民为中心。确立和维护马克思主义政党的领导核心，是马克思主义建党学说的一个基本观点；用科学的理论武装全党，是马克思主义政党走向成熟的一个重要标志。“两个确立”具有深厚的实践基础、理论基础和群众基础，是党的十八大以来习近平总书记带领全党励精图治、顽强奋斗的必然逻辑，是习近平新时代中国特色社会主义思想强大创造力、凝聚力、战斗力的必然体现，是全党全军全国各族人民对党的领袖和党的指导思想高度认同和坚决拥护的必然结果。我们坚决拥护以习近平同志为核心的新一届党中央领导集体。<br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">林尚立强调，我们要把对“两个确立”的衷心拥护和坚定支持，转化为增强“四个意识”、坚定“四个自信”、做到“两个维护”的政治自觉，转化为提高斗争本领、应对风险挑战的能力水平，转化为真抓实干、破解难题的自觉行动。党的二十大发出了“实施科教兴国战略，强化现代化建设人才支撑”的伟大号召，立足新时代，奋进新征程，中国人民大学将更加紧密地团结在以习近平同志为核心的党中央周围，在学习宣传贯彻党的二十大精神上举旗帜、当旗手、作先锋，在应对风险挑战中主动作为，在顽强拼搏中攻坚克难，在大战大考中接受洗礼，坚守“为党育人、为国育才”的初心使命，展现“党办的大学让党放心、人民的大学不负人民”的精神品格，进一步提高人才培养质量，加快建设高质量教育体系，推进学校治理体系和治理能力现代化，踔厉奋发、勇毅前行，把党的二十大精神落实到办学治校的各方面、全过程，在建设“让党放心、人民满意、世界一流”大学的道路上展现新气象、实现新作为。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><br /></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: left; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 0em; overflow-wrap: break-word !important;"><strong><span style="font-family: 宋体, SimSun; text-indent: 2.125em;">吴付来的学习体会</span></strong></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;">党委副书记、纪委书记，国家监委驻中国人民大学监察专员吴付来表示，党的二十届一中全会选举产生的新一届中央领导集体众望所归、民心所向。习近平总书记代表新一届中央领导集体所作的重要讲话，充分彰显了新一届中央领导集体坚持和发展新时代中国特色社会主义的使命担当。我们坚信新一届中央领导集体必将以“赶考”的清醒，坚定答好新时代答卷。学校纪检监察机构将深入学习领会党的二十大精神，牢记习近平总书记关于党的自我革命重要论述，自觉强化理论武装，努力做好学习贯彻，以永远在路上的坚韧和执着，协助学校党委推进全面从严治党，加强党风廉政建设，组织协调反腐败工作，一体推进“三不腐”，持续纠“四风”树新风，深化校园廉洁文化建设，以高质量监督保障高质量发展，为走好建设中国特色、世界一流大学新路保驾护航。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;"><br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 0em; overflow-wrap: break-word !important;"><strong><span style="font-family: 宋体, SimSun; text-indent: 2.125em;">郑水泉的学习体会</span></strong></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;">党委副书记郑水泉表示，新一届中央政治局常委同中外记者见面会现场掌声热烈，这是全党同志发自内心的崇敬爱戴，是亿万人民追求梦想的情感认同，以习近平同志为核心的新一届中央领导集体必将团结带领全党全国各族人民，为全面建设社会主义现代化国家、全面推进中华民族伟大复兴而奋斗，引领和保障中国特色社会主义巍巍巨轮乘风破浪、行稳致远。通过学习二十大报告，收看新一届中央政治局常委记者见面会，聆听习近平总书记的重要讲话，进一步增强了捍卫“两个确立”的坚定。我们一定要深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，不断增强政治判断力、政治领悟力、政治执行力，在思想上政治上行动上与以习近平同志为核心的党中央保持高度一致。进一步增强了实现中华民族伟大复兴的信心。相信有习近平总书记的举旗定向、掌舵领航，有习近平新时代中国特色社会主义思想的科学指引，党的二十大规划的各项目标任务一定能够实现，中华民族必将迎来伟大复兴。进一步增强了践行“三个务必”的自觉。我们一定要始终牢记“三个务必”，牢记习近平总书记对中国人民大学的殷殷嘱托，传承红色基因，勇担历史使命，在新时代新征程上踔厉奋发、勇毅前行。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;"><br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 0em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;"><strong style="white-space: normal;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">杜鹏的学习体会</span></strong></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;">副校长杜鹏认为，举世瞩目的中国共产党第二十次全国代表大会在北京胜利闭幕，习近平同志当选中央委员会总书记。我为党在习近平新时代中国特色社会主义思想引领下取得的历史性成就感到无比振奋，一定深入学习宣传贯彻落实党的二十大精神，坚定捍卫“两个确立”，坚决做到“两个维护”，踔厉奋发、勇毅前行，为全面建设社会主义现代化国家、全面推进中华民族伟大复兴贡献力量。习近平新时代中国特色社会主义思想开辟了马克思主义中国化时代化的新境界，中国式现代化为新时代新征程党和国家事业发展、实现第二个百年奋斗目标指明了前进方向、确立了行动指南。教育、科技、人才是全面建设社会主义现代化国家的基础性、战略性支撑，我将在深入学习宣传贯彻落实习近平新时代中国特色社会主义思想和党的二十大精神过程中，在教育工作中做好凝心铸魂，在科学研究中切实做好宣传阐释工作，以更加昂扬奋进的姿态，把党的二十大精神落到实处。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;"><br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 0em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;"><strong style="white-space: normal;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">朱信凯的学习体会</span></strong></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;">副校长朱信凯表示，今天上午，我们党产生了以习近平同志为核心的新一届中央领导集体和中央领导机构，这是9600万党员同志的选择，是14多亿中国人民的选择，更是历史的选择、时代的选择。在习近平总书记的领航掌舵下，中国共产党必将团结带领全国各族人民，在全面建设社会主义现代化国家新征程上谱写更加绚丽的华章。面对党的二十大绘就的宏伟蓝图，我们要更加紧密地团结在以习近平同志为核心的党中央周围，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚决贯彻落实党的二十大精神，深刻认识教育、科技、人才在全面建设社会主义现代化国家中的基础性、战略性支撑作用，全面推进新时代“人才强校”战略，引导全校教师做“经师”和“人师”的统一者，全力打造人文社会科学研究和教学领域的重要人才中心和创新高地，加快建设一流的“多区校园”，不断塑造学校发展新动能新优势，为建设“让党放心、人民满意、世界一流”大学奠定坚实基础。</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;"><br /></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 0em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;"><strong style="white-space: normal;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">齐鹏飞的学习体会</span></strong></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; text-align: justify; white-space: normal; background-color: rgb(255, 255, 255); text-indent: 2.1333em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em;">党委副书记齐鹏飞提出，党的二十届一中全会选举产生了新一届中央领导集体，选举习近平同志为中央委员会总书记，充分彰显了中国特色社会主义事业兴旺蓬勃、薪火相传，让我们备受鼓舞。习近平总书记代表新一届中央领导集体所作的重要讲话，站在历史和时代的高度，发出了奋进新征程的伟大宣言，让我们倍感振奋。我们要在学深悟透党的二十大精神的基础上，深刻领会其精神实质和丰富内涵，把握好、坚持好、运用好贯穿其中的立场观点方法，以高度的思想自觉、理论自觉和行动自觉做好党的二十大精神“三进”工作和宣讲阐释工作，深入贯彻新时代党的建设总要求和新时代党的组织路线，持之以恒强组织、建队伍、聚人才，为党的二十大精神在人民大学落地生根并形成生动实践提供坚强保障。</span></p>
+<section powered-by="xiumi.us" style="margin: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; overflow-wrap: break-word !important;">
+ <section style="margin: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; overflow-wrap: break-word !important; text-align: justify; line-height: 2;">
+  <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; text-indent: 2.1333em; white-space: normal; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;"><br /></span></p>
+ </section>
+</section>
+<section powered-by="xiumi.us" style="margin: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; overflow-wrap: break-word !important;">
+ <section style="margin: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; overflow-wrap: break-word !important; text-align: justify;">
+  <section powered-by="xiumi.us" style="margin: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; overflow-wrap: break-word !important;">
+   <section style="margin: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; overflow-wrap: break-word !important; white-space: normal;">
+    <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; overflow-wrap: break-word !important;"><strong><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">王轶的学习体会</span></strong></p>
+    <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">&nbsp; 副校长王轶认为，在全党全国各族人民迈上全面建设社会主义现代化国家新征程、向第二个百年奋斗目标团结奋进的关键时刻，以习近平同志为核心的新一届中央领导集体的产生意义重大、令人振奋，为全面建设社会主义现代化国家、全面推进中华民族伟大复兴引领航向、凝聚力量。我们要把学习贯彻党的二十大精神作为当前和今后的首要政治任务，肩负政治责任，认真学习党章，严格遵守党章，深刻领悟“两个确立”的决定性意义，始终在思想上政治上行动上同以习近平同志为核心的党中央保持高度一致。要心怀“国之大者”，立足中国实际，解决中国问题，在研究解决事关党和国家全局性、根本性、关键性的重大问题上拿出真本事、取得好成果。要聚焦使命任务，立足“独树一帜”优势，加快构建以中国自主的知识体系为内核的中国特色哲学社会科学学科体系、学术体系、话语体系，以更强的斗争意志、更高的斗争本领投身新时代的伟大实践。</span></p>
+    <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;"><br /></span></p>
+    <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; overflow-wrap: break-word !important;"><strong><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">胡百精的学习体会</span></strong></p>
+    <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun; text-indent: 2.125em; color: rgb(64, 48, 34); font-size: 16px; letter-spacing: 1px; text-align: justify;">&nbsp; 党委副书记、副校长胡百精提出，党的二十大已经胜利闭幕，这是一次高举旗帜、凝聚力量、团结奋进的大会。以习近平同志为核心的新一届中央领导集体，将继续带领我们迈上全面建设社会主义现代化国家新征程，向第二个百年奋斗目标进军，以中国式现代化全面推进中华民族伟大复兴。作为中国共产党创办的第一所新型正规大学，中国人民大学始终与党和国家同呼吸、共命运，始终坚持党的全面领导，传承红色基因，扎根中国大地办大学，落实立德树人根本任务，肩负为党育人、为国育才的光荣使命。我将持续深入学习宣传阐释习近平新时代中国特色社会主义思想新发展和党的二十大精神，立足新时代新征程，推动学校大中小思政一体化建设，完善德智体美劳全面发展的高水平人才培养体系，不断为党和国家培养一批又一批的“复兴栋梁、强国先锋”。</span></p>
+    <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; overflow-wrap: break-word !important;"><span style="color: rgb(64, 48, 34); font-family: 宋体, SimSun; font-size: 16px; letter-spacing: 1px; text-indent: 2.125em;">&nbsp;&nbsp;</span></p>
+    <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; overflow-wrap: break-word !important;"><span style="color: rgb(64, 48, 34); font-family: 宋体, SimSun; font-size: 16px; letter-spacing: 1px; text-indent: 2.125em;"><br /></span></p>
+    <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; overflow-wrap: break-word !important;"><span style="color: rgb(64, 48, 34); font-family: 宋体, SimSun; font-size: 16px; letter-spacing: 1px; text-indent: 2.125em;">&nbsp; 受张东刚书记委托，会议向全校师生员工提出，要深刻领悟思想伟力，深刻领悟核心力量，深刻领悟人民情怀。习近平总书记在见面会上的重要讲话是党的二十大精神的重要组成部分，学习贯彻落实党的二十大精神是当前和今后一段时间的首要政治任务。全校各级党组织和全体师生要深入学习、认真领会好党的二十大精神，牢记嘱托、感恩奋进，更加自觉地坚定捍卫“两个确立”、坚决做到“两个维护”，始终在思想上政治上行动上同以习近平同志为核心的党中央保持高度一致，坚定不移沿着习近平总书记指引的道路奋勇前进。</span></p>
+    <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; overflow-wrap: break-word !important;"><span style="color: rgb(64, 48, 34); font-family: 宋体, SimSun; font-size: 16px; letter-spacing: 1px; text-indent: 2.125em;">&nbsp;&nbsp;</span><span style="color: rgb(64, 48, 34); font-family: 宋体, SimSun; font-size: 16px; letter-spacing: 1px; text-indent: 2.125em;">学校党政办、党委组织部、党委宣传部、党委统战部、纪委办公室（监察处）、党委巡视办、党委教师工作部、党委学生工作部（处）、党委研究生工作部、党委保卫部（处）、研究生院、教务处、发展规划处、科研处、理工学科建设处、人才办、人事处、招生就业处、国际交流处、校工会、校团委等部门负责人集体收看直播并参加中心组学习。</span></p>
+    <p style="text-align: center">
+     <img src="/__local/3/89/97/B2D8E0C2C44F07C5EED083C18EE_D579D600_187B3.jpg" width="500" vsbhref="vurl" vurl="/_vsl/38997B2D8E0C2C44F07C5EED083C18EE/D579D600/187B3" vheight="" vwidth="500" orisrc="/__local/3/89/97/B2D8E0C2C44F07C5EED083C18EE_D579D600_187B3.jpg" class="img_vsb_content"></p>
+    <p style="text-align: center">
+     <img src="/__local/8/1E/D3/2C477CCEDD8D09AA5FDF3011F6C_CB0C5FC8_16485.jpg" width="500" vsbhref="vurl" vurl="/_vsl/81ED32C477CCEDD8D09AA5FDF3011F6C/CB0C5FC8/16485" vheight="" vwidth="500" orisrc="/__local/8/1E/D3/2C477CCEDD8D09AA5FDF3011F6C_CB0C5FC8_16485.jpg" class="img_vsb_content"></p>
+    <p style="text-align: center">
+     <img src="/__local/E/79/0E/7DE1045F9A118A5CF44A3307C9B_222A6523_14C30.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E790E7DE1045F9A118A5CF44A3307C9B/222A6523/14C30" vheight="" vwidth="500" orisrc="/__local/E/79/0E/7DE1045F9A118A5CF44A3307C9B_222A6523_14C30.jpg" class="img_vsb_content"></p>
+    <p style="text-align: center">
+     <img src="/__local/B/CA/6E/CDC3333AACCB602AD531C82C3F5_861C61A8_12048.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BCA6ECDC3333AACCB602AD531C82C3F5/861C61A8/12048" vheight="" vwidth="500" orisrc="/__local/B/CA/6E/CDC3333AACCB602AD531C82C3F5_861C61A8_12048.jpg" class="img_vsb_content"></p>
+    <p style="text-align: center">
+     <img src="/__local/B/AB/43/6B8683001E915FC4A69DEF86FEC_44749870_18A7A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BAB436B8683001E915FC4A69DEF86FEC/44749870/18A7A" vheight="" vwidth="500" orisrc="/__local/B/AB/43/6B8683001E915FC4A69DEF86FEC_44749870_18A7A.jpg" class="img_vsb_content"></p>
+    <p style="text-align: center">
+     <img src="/__local/0/7E/92/543C9177D9393CED2379C73A5E4_309EBDE1_19214.jpg" width="500" vsbhref="vurl" vurl="/_vsl/07E92543C9177D9393CED2379C73A5E4/309EBDE1/19214" vheight="" vwidth="500" orisrc="/__local/0/7E/92/543C9177D9393CED2379C73A5E4_309EBDE1_19214.jpg" class="img_vsb_content"></p>
+    <p style="text-align: center">
+     <img src="/__local/2/52/7C/8D316794A417CB39D69F7A99E2F_E1A02620_12002.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2527C8D316794A417CB39D69F7A99E2F/E1A02620/12002" vheight="" vwidth="500" orisrc="/__local/2/52/7C/8D316794A417CB39D69F7A99E2F_E1A02620_12002.jpg" class="img_vsb_content"></p>
+    <p style="text-align: center">
+     <img src="/__local/9/1C/E2/932687D8A7F55CBBD960819E266_1C22D014_17894.jpg" width="500" vsbhref="vurl" vurl="/_vsl/91CE2932687D8A7F55CBBD960819E266/1C22D014/17894" vheight="" vwidth="500" orisrc="/__local/9/1C/E2/932687D8A7F55CBBD960819E266_1C22D014_17894.jpg" class="img_vsb_content"></p>
+    <p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; overflow-wrap: break-word !important;"><br /></p>
+   </section>
+  </section>
+ </section>
+</section>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5032.htm">凝聚党心民意，推进复兴伟业！人大学子热切关注新一届中央政治局常委与中外记者见面会</a></p>
+        <p>下一条：<a href="5030.htm">以先锋闯将精神培育先锋闯将！——人大班主任辅导员热议党的二十大报告</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

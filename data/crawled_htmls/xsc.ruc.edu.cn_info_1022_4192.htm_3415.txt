@@ -1,0 +1,393 @@
+http://xsc.ruc.edu.cn/info/1022/4192.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>北京市委教育工委领导慰问人民大学寒假春节留校学生-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,北京市委,北京市,北京,市委,教育,工委,领导,慰问,问人,人民大学,人民,大学,寒假,春节,留校,学生" />
+<META Name="description" Content="1月20日上午，中国人民大学举办留校学生贺新春茶话会。北京市委教育工作委员会常务副书记郑吉春、办公室主任刘晓明，中国人民大学党委副书记郑水泉、齐鹏飞，校长助理、学校办公室主任顾涛出席慰问活动。学校相关部门和学院负责人以及留校过春节的学生代表参加贺新春茶话会。党委学生工作部部长罗建晖汇报了寒假春节留校学生相关情况、学校暖心资助工作及寒假期间资助育人和实践项目的开展情况。2020年寒假，学校制订了以“四会..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4192,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>北京市委教育工委领导慰问人民大学寒假春节留校学生</h3>
+            <i>发布日期：2020-01-20　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">1月20日上午，中国人民大学举办留校学生贺新春茶话会。北京市委教育工作委员会常务副书记郑吉春、办公室主任刘晓明，中国人民大学党委副书记郑水泉、齐鹏飞，校长助理、学校办公室主任顾涛出席慰问活动。学校相关部门和学院负责人以及留校过春节的学生代表参加贺新春茶话会。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/61/F8/698074AB3644F6329A932FB6EB6_316A563C_12D96.jpg" vsbhref="vurl" vurl="/_vsl/A61F8698074AB3644F6329A932FB6EB6/316A563C/12D96" vheight="" vwidth="500" orisrc="/__local/A/61/F8/698074AB3644F6329A932FB6EB6_316A563C_12D96.jpg" class="img_vsb_content"></p>
+ <p>党委学生工作部部长罗建晖汇报了寒假春节留校学生相关情况、学校暖心资助工作及寒假期间资助育人和实践项目的开展情况。2020年寒假，学校制订了以“四会”为主体的寒假春节留校学生关爱工作方案，继续开展学生返乡一折机票活动，组织“人大使者家乡行”、“街巷中国”等社会调研活动，鼓励广大同学度过一个温馨充实的假期，切实提升资助育人实效。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/8E/10/E4CE2706C5284B01C4A29D11774_EE49070D_BECA.jpg" vsbhref="vurl" vurl="/_vsl/A8E10E4CE2706C5284B01C4A29D11774/EE49070D/BECA" vheight="" vwidth="500" orisrc="/__local/A/8E/10/E4CE2706C5284B01C4A29D11774_EE49070D_BECA.jpg" class="img_vsb_content"></p>
+ <p>参加茶话会的留校学生代表对北京市委教育工委和学校全方位的关爱表示感谢，大家总结了过去一年的收获与成长，并许下对新一年美好的祝福与期待，表示将合理规划假期时间，多学习，多阅读、多实践，度过一个充实、有意义的寒假。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/8/62/52/E267BEC2E9A0D605335E0CB354C_0BE08E58_10A9B.jpg" vsbhref="vurl" vurl="/_vsl/86252E267BEC2E9A0D605335E0CB354C/0BE08E58/10A9B" vheight="" vwidth="500" orisrc="/__local/8/62/52/E267BEC2E9A0D605335E0CB354C_0BE08E58_10A9B.jpg" class="img_vsb_content"></p>
+ <p>齐鹏飞表示，学校在新春到来之际举行茶话会，是希望让春节留校的同学们感受到“年味”、“家味”。同学们利用寒假时间保持学习、不断充电之余，也要劳逸结合，科学安排时间，将春节作为一个“间歇期”，更好积蓄能量，创造新的佳绩。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/58/F2/2786170F013579C675241A147EC_814CCFA7_1097A.jpg" vsbhref="vurl" vurl="/_vsl/A58F22786170F013579C675241A147EC/814CCFA7/1097A" vheight="" vwidth="500" orisrc="/__local/A/58/F2/2786170F013579C675241A147EC_814CCFA7_1097A.jpg" class="img_vsb_content"></p>
+ <p>郑水泉代表学校感谢北京市委、市政府对人大师生的关爱，感谢市委教育工委郑吉春常务副书记一行专程为人大师生带来新春祝福。他指出，刚刚过去的2019年是不平凡的一年，2020年即将实现第一个百年奋斗目标，希望留校过节的同学们做到与安全为伴，与书籍为友，潜心思考，珍惜时间，不断奋斗，振奋精神，以饱满昂扬的状态再出发，争做新时代的追梦人。郑水泉叮嘱同学们要多和家人联系，祝福同学们度过一个祥和快乐的新春佳节。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/5/2B/FE/FC01BA91AA45A44D2D6EDC54B55_D3CCDE3F_BDEE.jpg" vsbhref="vurl" vurl="/_vsl/52BFEFC01BA91AA45A44D2D6EDC54B55/D3CCDE3F/BDEE" vheight="" vwidth="500" orisrc="/__local/5/2B/FE/FC01BA91AA45A44D2D6EDC54B55_D3CCDE3F_BDEE.jpg" class="img_vsb_content"></p>
+ <p>郑吉春认真听取了留校学生代表的发言并询问交流。他指出，2019年国家迎来70华诞，许多同学亲身参与庆典，收获难忘的回忆。今年是“十三五”规划收官之年，我们国家即将实现第一个百年奋斗目标，同学们是百年奋斗目标的亲历者、参与者、见证者，希望大家将个人成长的小目标融入国家发展的大目标，努力学习，长知识、长才干，在实现两个一百年奋斗目标的历史进程中找到自己的定位、贡献个人的价值。郑吉春祝福同学们在新的一年身体健康，学业有成。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/6/24/1E/20EF4407D4800F27E3DAD0BBEE5_4B06CB0C_9C84.jpg" vsbhref="vurl" vurl="/_vsl/6241E20EF4407D4800F27E3DAD0BBEE5/4B06CB0C/9C84" vheight="" vwidth="500" orisrc="/__local/6/24/1E/20EF4407D4800F27E3DAD0BBEE5_4B06CB0C_9C84.jpg" class="img_vsb_content"></p>
+ <p>郑吉春、刘晓明、郑水泉、齐鹏飞、顾涛向留校学生代表赠送了新春祝福礼包。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/B/75/ED/20FA96069DB6FDC8A2E332F1145_F06EBB8D_12CF7.jpg" vsbhref="vurl" vurl="/_vsl/B75ED20FA96069DB6FDC8A2E332F1145/F06EBB8D/12CF7" vheight="" vwidth="500" orisrc="/__local/B/75/ED/20FA96069DB6FDC8A2E332F1145_F06EBB8D_12CF7.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_end">为确保留校学生度过多彩充实的寒假，在温暖祥和的校园气氛中欢度新春，中国人民大学精心组织了观影会、棋牌会、除夕饺子宴等系列活动，让留校学生切实感受到学校的暖心关怀与贴心陪伴，共同迎接庚子鼠年。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4193.htm">欢喜年夜饭 共叙人大情</a></p>
+        <p>下一条：<a href="4187.htm">党委学生工作部（处）、党委人民武装部召开“不忘初心、牢记使命” 主题教育总结评估会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

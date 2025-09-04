@@ -1,0 +1,997 @@
+http://keyan.ruc.edu.cn/Home/Hzxgg/Hkyxm4/413e92c75e2a4d959e58e4b6ce00810b.blk.htm
+<!doctype html>
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"> 
+<meta content="IE=11,10,9,edge" http-equiv="X-UA-Compatible"> 
+<meta content="IE=edge,Chrome=1" http-equiv="X-UA-Compatible"> 
+<title>
+            中国人民大学科研处
+        </title> 
+<meta name="Keywords" content="中国人民大学科研处"> 
+<meta name="Description" content="中国人民大学科研处"> 
+<link href="../../../css/swiper-4.1.6.min.css" rel="stylesheet"> 
+<link href="../../../css/global.css" rel="stylesheet"> 
+<link href="../../../css/style.css" rel="stylesheet"> 
+<link href="../../../css/share_style0_16.css" rel="stylesheet"> 
+<script src="../../../js/share.js"></script> 
+<style>
+					.Crumbs_r>ul a:nth-of-type(2){
+		     display:none;
+		}
+		
+		.Crumbs_r>ul a+a+a+a::before {
+			content: '/';
+			height: 20px;
+			line-height: 20px;
+			font-weight: 400;
+		}
+				</style><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="科研项目" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="科研项目" /><meta name="author" content="郭亚冉" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ArticleTitle" content="2017年度国家法治与法学理论研究项目课题指南" /><meta name="PubDate" content="2017-06-22 14:31:38" /><meta name="ContentSource" content="本站原创" /><meta name="Image" content="null" /><meta name="Url" content="null" /><script type='text/javascript' src='/publish/gPublic/all.js'></script><link rel='shortcut icon' href=''></head><body >
+
+    
+        <!-- 头部 -->
+
+<div class="header w">
+            <div class="header_wrapper clearfix">
+                <h1 class="header_wrapper_left">
+                    <a class="logo" href="../../index.blk.htm">
+                        <img alt="" src="../../../images/logo.png" title="中国人民大学"/>
+                    </a>
+                </h1>
+                <div class="header_wrapper_right clearfix">
+                    <div class="login">
+                        <a href="../../index.blk.htm" >
+                            登陆内网
+                        </a>
+                       
+                    <a href="http://research.ruc.edu.cn">科研系统</a>
+                    </div>
+                    <div class="search">
+                        <form action="/cms/web/search/index.jsp" id="form" method="post">
+                            <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                                <input class="search_icon" name="" type="submit" value="" >
+                                <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                            </input>
+                            
+                        </form>
+
+                    </div>
+                    <script>
+                        function submit(){
+                            $('#form').submit();
+                        }
+                        function submit1(){
+                            $('#form1').submit();
+                        }
+                    </script>
+                </div>
+                <div class="phone_header_right">
+                    <span class="phone_header_right_nav">
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                    </span>
+                    <span class="phone_header_right_btn">
+                    </span>
+                </div>
+                <div "="" class="psoogee" style="display:none;">
+                    <a href="../../index.blk.htm" style="font-size:12px; color:#9d9d9d;  ">
+                        登陆内网
+                    </a>
+                    
+                 <a href="http://research.ruc.edu.cn">科研系统</a>
+                </div>
+            </div>
+        </div>
+        <!-- 手机端浏览下搜索框 -->
+        <div class="phone_search">
+            <div class="phone_search_conment clearfix">
+                <div class="form_input">
+                    <form action="/cms/web/search/index.jsp" id="form1" method="post">
+                        <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                            <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                        </input>
+
+                    </form>
+                </div>
+                <div class="btn">
+                    <span onclick="submit1()">
+                        搜索
+                    </span>
+                </div>
+            </div>
+        </div>
+        <!-- 导航 -->
+        <div class="nav">
+            <ul class="clearfix w">
+                <li class="home">
+                    <a href="../../index.blk.htm">
+                        首页
+                    </a>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hzhjs/index.blk.htm">
+                        关于我们
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                           部门简介
+                        </a>
+                        <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                           人员分工
+                        </a>
+                        <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                           科研秘书通讯录
+                        </a>
+                        <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                           综合信息
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                        科研项目
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                           国家级
+                        </a>
+                        <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                           省部级
+                        </a>
+                        <a href="../../Hkyxm/Hqt/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../rdzs/index.blk.htm">
+                        人大指数
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../rdzs/fbhxw2/index.blk.htm">
+                           发布会新闻
+                        </a>
+                        <a href="../../rdzs/zsbg2/index.blk.htm">
+                           指数报告
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kyjx2/index.blk.htm">
+                        科研奖项
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                           高等学校科学研究优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                           国家社会科学基金项目优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                           北京市哲学社会科学优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                           北京市科学技术奖
+                        </a>
+                        <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                           吴玉章人文社会科学终身成就奖
+                        </a>
+                        <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                           中国人民大学科学研究优秀成果奖
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyjg/index.blk.htm">
+                        科研机构
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                           高端智库
+                        </a>
+                        <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                           教育部人文社会科学重点研究基地
+                        </a>
+                        <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                           北京高校高精尖创新中心
+                        </a>
+                        <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                           北京市哲学社会科学研究基地
+                        </a>
+                        <a href="../../Hkyjg/cxgd/index.blk.htm">
+                           创新高地
+                        </a>
+                        <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                           校级科研机构
+                        </a>
+                        <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                           院级科研机构
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kygjh/index.blk.htm">
+                        合作拓展
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kygjh/gnhztz/index.blk.htm">
+                           国内合作拓展
+                        </a>
+                        <a href="../../kygjh/gjhztz/index.blk.htm">
+                           国际合作拓展
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hgzzd/index.blk.htm">
+                        规章制度
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                           全国哲学社会科学工作办公室
+                        </a>
+                        <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                           全国教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                           国家自然科学基金委员会
+                        </a>
+                        <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                           教育部（社科类）
+                        </a>
+                        <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                           教育部（科技类）
+                        </a>
+                        <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                           科技部
+                        </a>
+                        <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                           北京市哲学社会科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                           北京市教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                           北京市社科联
+                        </a>
+                        <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                           北京市科委
+                        </a>
+                        <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                           中国人民大学
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                           北京市教育委员会
+                        </a>
+                        <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                           科研活动与经费管理规范
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hdqgz/index.blk.htm">
+                        党群工作
+                    </a>
+                    <div class="nav-down">
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hcyxz/index.blk.htm">
+                        常用下载
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                           科研项目
+                        </a>
+                        <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                           研究成果
+                        </a>
+                        <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                           科研机构
+                        </a>
+                        <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                           科研系统
+                        </a>
+                        <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                           科研日历
+                        </a>
+                        <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                           科研队伍
+                        </a>
+                        <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+        <!-- 手机端导航 -->
+        <div class="phone_nav">
+            <div class="fl">
+                <ul>
+                    <li>
+                        <a href="../../index.blk.htm">
+                            <em>
+                                首页
+                            </em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../../Hzhjs/index.blk.htm">
+                            <em>
+                                关于我们
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                                  部门简介
+                               </a>
+                               <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                                  人员分工
+                               </a>
+                               <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                                  科研秘书通讯录
+                               </a>
+                               <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                                  综合信息
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/index.blk.htm">
+                            <em>
+                                科研项目
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                                  国家级
+                               </a>
+                               <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                                  省部级
+                               </a>
+                               <a href="../../Hkyxm/Hqt/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                            <em>
+                                人大指数
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../rdzs/fbhxw2/index.blk.htm">
+                                  发布会新闻
+                               </a>
+                               <a href="../../rdzs/zsbg2/index.blk.htm">
+                                  指数报告
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    
+                    <li>
+                        <a href="../../kyjx2/index.blk.htm">
+                            <em>
+                                科研奖项
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                                  高等学校科学研究优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                                  国家社会科学基金项目优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                                  北京市哲学社会科学优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                                  北京市科学技术奖
+                               </a>
+                               <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                                  吴玉章人文社会科学终身成就奖
+                               </a>
+                               <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                                  中国人民大学科学研究优秀成果奖
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyjg/index.blk.htm">
+                            <em>
+                                科研机构
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                                  高端智库
+                               </a>
+                               <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                                  教育部人文社会科学重点研究基地
+                               </a>
+                               <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                                  北京高校高精尖创新中心
+                               </a>
+                               <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                                  北京市哲学社会科学研究基地
+                               </a>
+                               <a href="../../Hkyjg/cxgd/index.blk.htm">
+                                  创新高地
+                               </a>
+                               <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                                  校级科研机构
+                               </a>
+                               <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                                  院级科研机构
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../kygjh/index.blk.htm">
+                            <em>
+                                合作拓展
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kygjh/gnhztz/index.blk.htm">
+                                  国内合作拓展
+                               </a>
+                               <a href="../../kygjh/gjhztz/index.blk.htm">
+                                  国际合作拓展
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hgzzd/index.blk.htm">
+                            <em>
+                                规章制度
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                                  全国哲学社会科学工作办公室
+                               </a>
+                               <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                                  全国教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                                  国家自然科学基金委员会
+                               </a>
+                               <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                                  教育部（社科类）
+                               </a>
+                               <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                                  教育部（科技类）
+                               </a>
+                               <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                                  科技部
+                               </a>
+                               <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                                  北京市哲学社会科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                                  北京市教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                                  北京市社科联
+                               </a>
+                               <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                                  北京市科委
+                               </a>
+                               <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                                  中国人民大学
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                                  北京市教育委员会
+                               </a>
+                               <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                                  科研活动与经费管理规范
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hdqgz/index.blk.htm">
+                            <em>
+                                党群工作
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hcyxz/index.blk.htm">
+                            <em>
+                                常用下载
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                                  科研项目
+                               </a>
+                               <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                                  研究成果
+                               </a>
+                               <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                                  科研机构
+                               </a>
+                               <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                                  科研系统
+                               </a>
+                               <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                                  科研日历
+                               </a>
+                               <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                                  科研队伍
+                               </a>
+                               <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div class="masking">
+        </div>        <!-- 部门概况中间区域内容 -->
+        <div class="RUC_DepartmentProfile clearfix">
+            <div class="w ">
+                <!-- 左边区域 -->
+                <div class="RUC_DepartmentProfile_l"></div>
+                <!-- 右边区域 -->
+                <div class="RUC_DepartmentProfile_r" style="margin:0 auto;float:none;">
+                    <div class="Crumbs">
+                        <h6>
+                           科研项目
+                        </h6>
+                        <div class="Crumbs_r">
+                            <ul>
+                               <a href="../../../index.htm">首页</a>
+                               <a href="../../index.blk.htm">内网首页</a>
+                               <a href="../index.blk.htm">最新公告</a>
+                               <a href="index.blk.htm">科研项目</a>
+                              
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text_conment">
+                        <h3 class="xs_tile">
+                           2017年度国家法治与法学理论研究项目课题指南
+                        </h3>
+                        <p class="xs_data">
+                            发布时间：2017.06.22 
+                        </p>
+                        <p>
+                        </p>
+                        <P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　关于发布《<SPAN lang=EN-US>2017</SPAN>年度国家法治与法学理论研究项目课题指南》及受理课题申报的公告<SPAN lang=EN-US><?xml:namespace prefix = "o" ns = "urn:schemas-microsoft-com:office:office" /><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　根据司法部《法治建设与法学理论研究部级科研项目管理办法（试行）》<SPAN lang=EN-US> [</SPAN>司发通<SPAN lang=EN-US>(2001)057</SPAN>号<SPAN lang=EN-US>] </SPAN>（以下简称《管理办法》）的规定，<SPAN lang=EN-US>2017</SPAN>年度国家法治与法学理论研究项目课题面向全国公开申报。现将我校相关安排通知如下：</SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　一、<B>指导原则</B><SPAN lang=EN-US>&nbsp;<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　（一）全面落实党的十八大和十八届三中、四中、五中、六中全会精神，以邓小平理论、<SPAN lang=EN-US>“</SPAN>三个代表<SPAN lang=EN-US>”</SPAN>重要思想、科学发展观为指导，深入贯彻习近平总书记系列重要讲话精神和治国理政新理念新思想新战略，围绕全面推进依法治国总目标，以国家法治建设中的重大理论和实践问题为重点，深入开展理论研究，为国家法治建设的立法、执法、司法和法律服务实践提供理论支持。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　（二）坚持应用对策研究为主、基础理论研究为辅。在注重应用对策研究的同时，适当兼顾法学基础理论研究。鼓励开展有针对性的应用对策理论研究和有前瞻性的法学基础理论研究，注重新兴学科研究、边缘学科研究和跨学科的交叉综合研究。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<B>二、课题类别和资助经费标准</B><SPAN lang=EN-US>&nbsp;<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　（一）课题类别<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　课题类别分为<STRONG>重点课题、一般课题、中青年课题和专项任务课题。<SPAN lang=EN-US><o:p></o:p></SPAN></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　（二）资助经费标准<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>1</SPAN>、<FONT color=#ff0000>重点课题：最终研究成果为正式出版物的，资助经费不超过<SPAN lang=EN-US>10</SPAN>万元；最终研究成果为非正式出版物的（包括论文、报告等），资助经费不超过<SPAN lang=EN-US>6</SPAN>万元。<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>2</SPAN>、<FONT color=#0000ff>一般课题和中青年课题：最终研究成果为正式出版物的，资助经费不超过<SPAN lang=EN-US>5</SPAN>万元；最终研究成果为非正式出版物的（包括论文、研究报告等），资助经费不超过<SPAN lang=EN-US>3</SPAN>万元。<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>3</SPAN>、专项任务课题：司法部不资助经费，课题申请人或申请单位自筹经费。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<B>三、申报要求</B><SPAN lang=EN-US>&nbsp;<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　（一）申报受理范围<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　全国各级党委、人大、政府、政协和司法机关，高等院校、科研机构、法学类社团、企事业单位的在职人员，符合本公告规定的申报条件者均可申报。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　（二）申请者条件<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>1.</SPAN>申请者应具有良好的政治素质，遵守宪法和法律，坚持四项基本原则。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>2.</SPAN>申请者应具有较强的科研能力，对申报课题已有一定的研究基础，有足够时间专心研究。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>3.</SPAN><STRONG><FONT color=#ff0000>申请者（课题组全体成员）应具有本科以上学历。申请重点课题者，课题主持人须具有正高级职称或副厅（局）级以上职务；申请一般课题和专项任务课题者，主持人须具有副高级以上职称或正处级以上职务或已取得博士学位；申请中青年课题者，主持人和课题组成员年龄均不超过<SPAN lang=EN-US>39</SPAN>周岁（<SPAN lang=EN-US>1978</SPAN>年<SPAN lang=EN-US>8</SPAN>月<SPAN lang=EN-US>15</SPAN>日后出生），并且均具有副高级以上职称或正处级以上职务或已取得博士学位。<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<STRONG><FONT color=#ff0000>（三）申报注意事项<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt"><STRONG><FONT color=#ff0000>　　<SPAN lang=EN-US>1.</SPAN>申请重点课题、一般课题和专项任务课题者，需提供主持人的资格证书（职称证书或学位证书或人事部门的职务任免文件）复印件一份；申请中青年课题者，须提供主持人和课题组成员的资格证书（职称证书或学位证书或人事部门的职务任免文件）复印件各一份。没有证书或任免文件者，需出具所在单位人事部门书面证明。<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt"><STRONG><FONT color=#ff0000>　　<SPAN lang=EN-US>2.</SPAN>每个课题主持人只能申报一个课题，且不能作为课题组成员参加其他课题的申报；课题组成员最多可以参加两个课题的申报（所列课题组成员必须征得本人同意），否则视为违规申报，参与申报材料无效。<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt"><STRONG><FONT color=#ff0000>　　<SPAN lang=EN-US>3.</SPAN>申请课题，原则上课题组由不少于两人、不超过六人（主持人除外）组成；确实认为本人已有足够的研究成果，有能力和时间按期保质完成研究任务的，可以单独申报，无需专门组成课题组。<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>4.</SPAN>专项任务课题的申请者须自筹<SPAN lang=EN-US>3</SPAN>万元以上的研究经费（不含出版经费），并附经费资助单位的证明材料。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>5.</SPAN>课题题目：《课题指南》为课题的研究范围，重点课题和一般课题申报题目原则上从《课题指南》中选定，也可对申报题目作适当调整；有重大研究价值的课题，可不受《课题指南》限制；中青年课题和专项任务课题题目可以自拟。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>6</SPAN>、<STRONG>课题不资助博士论文，不能以博士论文相同或相似的内容参加课题申报。<SPAN lang=EN-US><o:p></o:p></SPAN></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>7.</SPAN>课题研究成果形式包括专著、编著、译著、教材、论文、研究报告、调查咨询报告或其他。研究成果为专著、编著、译著、教材的，须正式出版；研究成果为论文的，重点课题的课题组须在全国中文核心期刊发表与课题研究相关的论文<SPAN lang=EN-US>3</SPAN>篇以上，其他课题须发表<SPAN lang=EN-US>2</SPAN>篇以上；研究成果为研究报告、调查咨询报告的，须有省（部）级以上单位出具的采用证明。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>8.</SPAN>课题的研究期限一般为<STRONG><FONT color=#ff0000>两年</FONT></STRONG>。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>9</SPAN>．<STRONG><FONT color=#0000ff>凡具有下列情况之一的人员，不得作为主持人申报本次项目。<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt"><STRONG><FONT color=#0000ff>　　（<SPAN lang=EN-US>1</SPAN>）正在承担国家社科基金、教育部、司法部、科技部等项目未结项的课题负责人。<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt"><STRONG><FONT color=#0000ff>　　（<SPAN lang=EN-US>2</SPAN>）正在承担中国法学会批准的同一或类似课题研究内容的课题负责人。<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt"><STRONG><FONT color=#0000ff>　　（<SPAN lang=EN-US>3</SPAN>）曾经主持司法部课题被撤项未满<SPAN lang=EN-US>3</SPAN>年的课题负责人。<SPAN lang=EN-US><o:p></o:p></SPAN></FONT></STRONG></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>10.</SPAN>凡在课题申请中弄虚作假者，一经发现并查实后，司法部有权随时撤销已立项课题，追回课题资助经费，两年内无资格申报司法部课题。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<B>四、申报办法</B><SPAN lang=EN-US>&nbsp;<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>(</SPAN>一<SPAN lang=EN-US>)</SPAN>课题申报受理工作原则上由申报单位集中办理。申报材料请从<SPAN lang=EN-US>“</SPAN>司法部官方网站<SPAN lang=EN-US>”(</SPAN>网址<SPAN lang=EN-US>:http://www.moj.gov.cn/)</SPAN>登录，在机构设置中点击直属单位<SPAN lang=EN-US>“</SPAN>司法部司法研究所（研究室）<SPAN lang=EN-US>”</SPAN>后下载。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>(</SPAN>二<SPAN lang=EN-US>)</SPAN>申请者请认真阅读《管理办法》、《课题指南》，按照要求填写《申请评审书》。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>(</SPAN>三<SPAN lang=EN-US>)</SPAN>课题申请者所在单位应对申请者资格及申报材料进行审核，并按规定签署审核意见。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>(</SPAN>四<SPAN lang=EN-US>)</SPAN>申报材料使用<SPAN lang=EN-US>WORD</SPAN>软件录入、<SPAN lang=EN-US>A4</SPAN>纸打印的《申请评审书》一式<SPAN lang=EN-US>10</SPAN>份<SPAN lang=EN-US>(</SPAN>含原件<SPAN lang=EN-US>1</SPAN>份，资格证书或证明只需<SPAN lang=EN-US>1</SPAN>份，放在原件材料中<SPAN lang=EN-US>)</SPAN>及电子版<SPAN lang=EN-US>1</SPAN>份<SPAN lang=EN-US>(</SPAN>发送电子邮件<SPAN lang=EN-US>)</SPAN>。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<B>五、申报时间</B><SPAN lang=EN-US>&nbsp;<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　即日起至2017年7月21日截止</SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">&nbsp;&nbsp;&nbsp; </SPAN><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt"><B>六、材料寄送</B><SPAN lang=EN-US>&nbsp;<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　学校联系人： 吴瑾 62513759 <A href="mailto:wujin@ruc.edu.cn">wujin@ruc.edu.cn</A></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">&nbsp;&nbsp;&nbsp; 司法部</SPAN><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">联系人<SPAN lang=EN-US>:</SPAN>吴玲　庄春英　郑丽娟　姜楠<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　联系电话<SPAN lang=EN-US>:010-65152726</SPAN>　<SPAN lang=EN-US>010-65152728<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>010-65152749</SPAN>　<SPAN lang=EN-US>010-65152794<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　传真<SPAN lang=EN-US>:010-65152794<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>E-mail:ky2726@sfbyjs.com<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　附件<SPAN lang=EN-US>:<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>2017</SPAN>年度国家法治与法学理论研究项目课题指南目录<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: right; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=right><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　科研处</SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: right; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=right><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>2017</SPAN>年<SPAN lang=EN-US>6</SPAN>月<SPAN lang=EN-US>22 </SPAN>日<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN lang=EN-US style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">&nbsp;<o:p></o:p></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">附件<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<B><SPAN lang=EN-US>2017</SPAN>年度国家法治与法学理论研究项目 课题指南目录</B><SPAN lang=EN-US>&nbsp;<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<B>重点课题</B><SPAN lang=EN-US>&nbsp;<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>1. </SPAN>民法典合同法编纂问题与建议<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>2. </SPAN>优化司法机关职权配置研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>3. </SPAN>最高法院统一法律适用研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>4. </SPAN>国家监察体制改革的宪法问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>5. </SPAN>行政公益诉讼研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>6. </SPAN>社区矫正重大现实问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>7. </SPAN>《律师法》修改研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>8. </SPAN>公共法律服务体系构建研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>9. </SPAN>互联网理财监管法律问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>10. </SPAN>以完善社会主义法律体系为宗旨的环境法调整范围问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<B>一般课题</B><SPAN lang=EN-US>&nbsp;<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>11. </SPAN>法治文化在依法治国中的功能研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>12. </SPAN>党内法规的功能与作用<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>13. </SPAN>地方的司法改革研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>14. </SPAN>法官员额制的运行实施研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>15. </SPAN>人工智能发展中的科技伦理与法律规制<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>16. </SPAN>司法认知偏差及其纠正机制研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>17. </SPAN>民族地区乡村法治研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>18. </SPAN>乡贤组织在基层社会矛盾化解中的有效性和规范化建设研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>19. </SPAN>唐代明代职官考核制度研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>20. </SPAN>清末民国财政法制史研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>21. </SPAN>新中国刑事政策和刑事立法变迁史研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>22. </SPAN>全面深化改革与宪法修改<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>23. </SPAN>地方立法权研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>24. </SPAN>我国学龄前儿童受教育权法律保障研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>25. </SPAN>政府权责边界问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>26. </SPAN>政府与社会资本合作立法研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>27. </SPAN>行政权力委托问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>28. </SPAN>行政案件跨区域集中管辖与行政审判体制改革研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>29. </SPAN>行政诉讼一并审理民事争议研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>30. </SPAN>行政协议理论与审判实务问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>31. </SPAN>规范性文件一并审查制度研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>32. </SPAN>刑事政策与公共政策的关系<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>33. </SPAN>防范和打击新型网络犯罪问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>34. </SPAN>重大生产安全责任事故的刑事责任认定与犯罪预防机制研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>35. </SPAN>毒品滥用防控戒治体系研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>36. </SPAN>新形势下人民检察院法律监督权研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>37. </SPAN>深化监狱体制改革问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>38. </SPAN>刑事案件认罪认罚从宽制度研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>39. </SPAN>刑事案件证人出庭问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>40. </SPAN>刑事诉讼中的财产权保护<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>41. </SPAN>论民事诉讼法中法律审与事实审的界分<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>42. </SPAN>民事诉讼中法官庭外调查研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>43. </SPAN>我国法院副卷制度改革的实证研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>44. </SPAN>公证工作改革发展问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>45. </SPAN>法律援助值班律师制度研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>46. </SPAN>中国民法施行法立法问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>47. </SPAN>中国遗产管理法律制度的完善<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>48. </SPAN>农村土地三权分置的制度内容与风险防范<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>49. </SPAN>数据的法律保护研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>50. </SPAN>中国商事通则立法研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>51. </SPAN>商事登记制度改革中的信用风险防范<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>52. </SPAN>商个人制度完善的重大理论与立法问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>53. </SPAN>股东平等原则理念下的类别股制度探讨<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>54. </SPAN>互联网市场限制竞争行为法律规则研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>55. </SPAN>事权与支出责任的法治化研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>56. </SPAN>非税收入相关法律问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>57. </SPAN>《劳动法》修改研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>58. </SPAN>退休金给付法律保障研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>59. </SPAN>外国人服务与管理法律问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>60. </SPAN>国有企业境外投资中的资产流失防范机制研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>61. “</SPAN>一带一路<SPAN lang=EN-US>”</SPAN>战略下中国对外投资企业法律制度研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>62. </SPAN>中美域外取证的法律冲突与博弈<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>63. </SPAN>英国<SPAN lang=EN-US>“</SPAN>脱欧<SPAN lang=EN-US>”</SPAN>对中英双边法律制度的影响研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>64. </SPAN>地下水污染法律问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="TEXT-ALIGN: left; MARGIN: 0cm 0cm 0pt; mso-pagination: widow-orphan; mso-margin-top-alt: auto; mso-margin-bottom-alt: auto" align=left><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 宋体; mso-bidi-font-family: 宋体; mso-font-kerning: 0pt">　　<SPAN lang=EN-US>65. </SPAN>生态环境损害赔偿制度研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="MARGIN: 0cm 0cm 0pt"><SPAN lang=EN-US><o:p><FONT size=3 face=Calibri>&nbsp;</FONT></o:p></SPAN></P> 
+                        <p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 底部 -->
+
+        <div class="footer">
+            <div class="footer-wrapper">
+                <div class="footer_wrapper_l">
+                    <div class="comprehensive">
+                        <div class="all_management">
+                            <h6>
+                                综合管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1108
+                            </p>
+                            <span>
+                                82509386
+                            </span>
+                        </div>
+                        <div class="project">
+                            <h6>
+                                项目管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1109
+                            </p>
+                            <span>
+                                62511037
+                            </span>
+                        </div>
+                        <div class="Research">
+                            <h6>
+                                研究机构与智库管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1101
+                            </p>
+                            <span>
+                                82509381
+                            </span>
+                        </div>
+                        <div class="Achievements">
+                            <h6>
+                                成果管理办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p class="p1">
+                                明德主楼1107
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62513695
+                            </span>
+                        </div>
+                        <div class="Scientific">
+                            <h6>
+                                科研服务平台办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p>
+                                学校综合服务中心
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62515625/82501759
+                            </span>
+                        </div>
+                        <div class="cooperation">
+                            <h6>
+                                合作拓展办公室
+                            </h6>
+                            <p>
+                                明德主楼1107
+                            </p>
+                            <span>
+                                82504518
+                            </span>
+                        </div>
+                    </div>
+                    <div class="Support">
+                        <p class="text">
+                            Copyright ©2018中国人民大学科学研究处
+                            <a herf="http://www.soogee.com/">
+                                升星时代提供服务
+                            </a>
+                        </p>
+                        <div class="join">
+                            <div class="bdsharebuttonbox bdshare-button-style0-16" data-bd-bind="1598883181765">
+                                <a class="bds_more" data-cmd="more" href="http://keyan.ruc.edu.cn/#">
+                                </a>
+                                <a class="bds_tsina" data-cmd="tsina" href="http://keyan.ruc.edu.cn/#" title="分享到新浪微博">
+                                </a>
+                                <a class="bds_weixin" data-cmd="weixin" href="http://keyan.ruc.edu.cn/#" title="分享到微信">
+                                </a>
+                                <a class="bds_qzone" data-cmd="qzone" href="http://keyan.ruc.edu.cn/#" title="分享到QQ空间">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_wrapper_r">
+                    <p class="pic">
+                        <img alt="" height="100" src="../../../images/erweima.jpeg" width="100">
+                            <span>
+                                官方微信
+                            </span>
+                        </img>
+                    </p>
+                    <!-- pc隐藏友情连接 -->
+                    <div class="hide_join">
+                        <div class="form_box">
+                            <p>
+                                友情链接
+                                <span>
+                                </span>
+                            </p>
+                        </div>
+                        <ul style="display: none;">
+ 
+                            <li>
+                                <a href="http://www.nopss.gov.cn/">
+                                    全国哲学社会科学工作办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.nsfc.gov.cn/">
+                                    国家自然科学基金委员会
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://onsgep.moe.edu.cn/">
+                                    全国教育科学规划领导小组
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A13/">
+                                    教育部社会科学司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A16/">
+                                    教育部科学技术司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.sinoss.net/">
+                                    中国高校人文社会科学信息网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://shekzx.moe.edu.cn/">
+                                    教育部高校社科发展研究中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://cssrac.nju.edu.cn/index.html">
+                                    中国社会科学研究评价中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.bjsk.org.cn/">
+                                    北京市社会科学界联合会   北京市哲学社会科学规划办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.gh.bjedu.cn/">
+                                    北京教育科学规划网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.ruc.edu.cn">
+                                    中国人民大学官网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://fo.ruc.edu.cn/">
+                                    中国人民大学财务处
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://v.ruc.edu.cn/">
+                                    微人大
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        		<script src="../../../js/jquery.min.js">
+        </script>
+        <script src="../../../js/swiper-4.1.6.min.js">
+        </script>
+        <script src="../../../js/jquery.SuperSlide.2.1.1.js" type="text/javascript">
+        </script>
+        <script type="text/javascript">
+            jQuery(".slideTxtBox").slide();
+        </script>
+        <script src="../../../js/moment.js">
+        </script>
+        <script>
+            $(function(){
+        $(".text_conment table").attr('align','center');
+
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".nav_list>ul>li>a").click(function(){
+        $(this).parent().find(">ul").toggle(500);
+     })
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".text_conment img").css("height","auto")
+ })
+        </script>
+        <script>
+            window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];
+        </script>
+    <script type="text/javascript">
+    jQuery.ajax({
+        url: '/wm/api/visit/write/article',
+        type: 'get',
+        data: {
+            siteID: 'a60122d9dfa94581ac8ef87e99a1803c',
+            articleID:'413e92c75e2a4d959e58e4b6ce00810b ',
+            articleName:encodeURIComponent("2017年度国家法治与法学理论研究项目课题指南")
+        }
+    })
+</script><script type='text/javascript' src='../../../g_style/g_article.js'></script><link rel='stylesheet' href='/publish/gPublic/all.css'><script src='/cms/web/writeLog.jsp?siteID=0adfa1438c26494f90483faf3432a121&channelID=cd071679418e4159932701d034537d62&contentID=413e92c75e2a4d959e58e4b6ce00810b' async='async'></script><style type="text/css">
+    .divPlayerImgResponsive{max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2{text-align:center;max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2 video{width:100%;height: auto;}
+    .article i.iconfont{font-style: normal;}
+</style>
+<script type="text/javascript">
+    //2025-07-02 21:11:50
+    if (typeof jQuery == 'undefined') {
+        var myScript= document.createElement("script");
+        myScript.type = "text/javascript";
+        myScript.src="/publish/gpowersoft/js/jquery-3.5.1.min.js";
+        document.head.appendChild(myScript);
+    }
+</script>
+<script src="/publish/gpowersoft/js/videojs-ie8.min.js"></script>
+<script src="/publish/gpowersoft/js/video.js"></script>
+<script src="/publish/gpowersoft/js/videojs-flash.min.js"></script>
+<script src="/publish/gpowersoft/js/share-video-player.js"></script>
+<link href="/publish/gpowersoft/css/video-js-default.css" rel="stylesheet" type="text/css"/><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

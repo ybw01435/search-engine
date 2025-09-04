@@ -1,0 +1,411 @@
+http://xsc.ruc.edu.cn/info/1022/3350.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学思想政治教育抓住契机 十七大精神学习火热开展取得实效-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学思想政治教育抓住契机,十七大精神学习火热开展取得实效" />
+<META Name="description" Content="2007年10月，中国共产党第十七次全国代表大会在北京隆重举行。组织学生深入学习，理解和贯彻十七大精神，是今年学生思想政治教育的一项重要工作。在今年的学习过程中，中国人民大学以学生为本，抓住契机，创新形式，..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',3350,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学思想政治教育抓住契机 十七大精神学习火热开展取得实效</h3>
+            <i>发布日期：2008-05-01　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_img"><img height="382" width="477" alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/200805/2008050121124935470.jpg" style="width: 499px;"></p>
+<p>2007年10月，中国共产党第十七次全国代表大会在北京隆重举行。组织学生深入学习，理解和贯彻十七大精神，是今年学生思想政治教育的一项重要工作。在今年的学习过程中，中国人民大学以学生为本，抓住契机，创新形式，运用主体教育理念，充分激发学生自身的学习积极性与主观能动性，通过安排十七大开幕式网上直播，举办电视观看十七大开幕式活动，“领会时代宣言解读科学发展——知名学者联袂导读十七大”报告会，“我们的时代，我们的未来”学习“十七大”文件辅导报告等一系列同学喜闻乐见的学习活动，免费发放《复兴之路》大型主题展览门票，为同学提供丰富的学习资源，及时满足同学们的学习需求，引导学生自觉参与学习，开展讨论，共同关注国家的改革与发展，学习贯彻十七大重要思想和精神。</p>
+<p>同学们对这一系列活动均表现出了高度的热情，校园内各层次的学习火热开展，校园内形成了“热议十七大、学习十七大、紧随十七大”的氛围，表现出了当代大学生心系国是，关注发展，积极向上的精神风貌。学生思想政治教育在学校与同学的良好互动中取得实效。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/200805/2008050121135187903.jpg"></p>
+<p>在十七大开幕当天，除了在学生活动中心举办现场收看开幕式的活动，各党团支部和班级还纷纷利用学校提供的网络直播、新华网等主流媒体的网络直播、广播等途径，在教室里组织同学收看开幕式，开展座谈和讨论活动。经济学院2004级经济学基地班党支部等多个基层党团组织以及部分班级在15日上午均组织支部成员、积极分子或班级成员在教室集体收看开幕式，就十七大报告精神进行学习和讨论。新闻学院2006级本科学生党支部在开幕式举行当晚也开展了学习十七大报告的座谈会，组织支部成员谈自己对胡锦涛同志的精彩报告以及当前形势的体会和思考，进行了积极而热烈的讨论。</p>
+<p>相关学习活动在十七大进行期间火热开展，劳动人事学院2007级人力资源管理一班团支部，开展了一场以喜迎十七大、学习十七大精神为主题的“五个一”学习活动。即“一份简报、一次点击、一场讨论、一篇感想、一轮总结”。在班级内部编发《十七大快报》，组织同学点击学习主流媒体新闻，开展讨论交流，写作学习心得，并通过总结表彰来促进相关活动的开展。经济学院2006级基地班的同学每人写了一篇学习心得，共同讨论交流。信息学院充分发挥班级政治辅导员的作用，在党支部和班级开展深入的学习活动。历史学院则是在党支部深入开展多种形式的学习，清史所、历史系2007级博士生党支部联合开展“喜迎十七大”主题党日活动，清史所2005级博士生党支部召开民主生活会，座谈对十七大的认识和思考。校学生会也组织学生骨干开展学习，并结合十七大报告，温家宝总理视察我校为广大青年学生提出的三点希望以及胡锦涛总书记为青年学生提出的争做“四个新一代”的要求开展讨论。 </p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/200805/2008050121142554066.jpg"></p>
+<p>由学校或学院组织的专家报告会亦深受同学欢迎，17日下午，列席十七大开幕式，亲自聆听胡锦涛总书记所作重要报告的郑功成教授为劳动人事学院本科新生作题为“我们的时代，我们的未来”的十七大文件学习辅导报告，受到学院新生的欢迎。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/200805/2008050121145842154.jpg"></p>
+<p>19日下午，校党委学生工作部主办的“领会时代宣言 解读科学发展——知名学者联袂导读十七大”报告会，邀请马克思主义学院秦宣教授、财政金融学院郭庆旺教授、经济学院张宇教授、公共管理学院毛寿龙教授以及法学院姚辉教授，联袂为大家解读十七大精神，更是场面火爆，整场报告会座无虚席，大家都聚精会神地聆听专家解读，很多同学一直站着听完报告，提问互动环节发言也非常踊跃，很多同学报告会后还意犹未尽，纷纷围住作报告的老师继续提问。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/200805/2008050121153270112.jpg"></p>
+<p>22日，为深入学习十七大报告精神，哲学院特邀十七大代表、中共海南省委常委、宣传部长周文彰博士为学院博士生解读十七大报告，亦得到博士生的好评。</p>
+<p>在十七大胜利闭幕后，深入学习贯彻十七大精神的活动还在进一步开展。[NextPage]10月22日，劳动人事学院分团委组织同学收看新一届政治局常委与媒体的见面会，交流学习经验，并就进一步深入学习十七大精神作出部署。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/200805/2008050121160313427.jpg"></p>
+<p>与此同时，《复兴之路》大型主题展览也吸引了大批同学前去参观，学校提供的参观入场券十分抢手，近两千张入场券在领票通知发布当天就有近半数被领走，所有入场券在不到一周的时间里全部发完。各党团支部和班级纷纷以集体名义领票，利用这一机会开展集体学习活动。不少未能领到票的支部和班级都希望学校再协调提供一些入场券。</p>
+<p>通过调研发现，本科生和研究生在这一系列学习活动中表现均十分踊跃，其中研究生在学习中更注重理论探索与思考，报告会和参观深受研究生的欢迎。很多研究生在收看十七大开幕式，学习十七大报告后，都能结合自身专业去进一步领会这一重要报告的深刻内涵，在“领会时代宣言解读科学发展——知名学者联袂导读十七大”报告会中，大批研究生看到海报自发前来听讲，一些相关专业的研究生还结合自己的研究和思考向专家提问，促进了同学们对报告的深入学习。在《复兴之路》大型主题展览入场券发放过程中，研究生党支部和班级也特别积极，通知一发布就纷纷来电咨询，前来领票组织参观的研究生支部和班级近三十个。</p>
+<p>同学们在学习中表示，党的十七大是在我国经济社会发展进入关键阶段召开的一次重要会议，是全党全国各族人民政治生活中的一件大事，对于我们党团结带领全国各族人民全面建设小康社会、加快推进社会主义现代化具有十分重要的意义。作为当代大学生，祖国未来的建设者，社会主义事业的接班人，我们应该带着高度的责任感和使命感，认真学习贯彻十七大精神，领会这一时代宣言，紧随党的步伐不断奋进，争做“国民表率、社会栋梁”。</p>
+<p>（党委学生工作部）</p>
+<p>我校学习活动受到了社会媒体的广泛关注，新华社对我校同学收看十七大开幕式的活动进行了报道，光明日报、中国教育报等多家主流媒体，以及新华网、人民网、政府网、教育部网站等多个网络媒体也对我校 “领会时代宣言 解读科学发展——知名学者联袂导读十七大”报告会进行了报道：</p>
+<p>[政府网]校园热话十七大</p>
+<p><a href="http://www.gov.cn/jrzg/2007-10/20/content_780851.htm">http://www.gov.cn/jrzg/2007-10/20/content_780851.htm</a></p>
+<p>[教育部网站]发展蓝图激荡人心，共建和谐服务人民——各地高校师生认真学习十七大精神</p>
+<p><a href="http://www.moe.edu.cn/edoas/website18/level3.jsp?tablename=2368&infoid=34157">http://www.moe.edu.cn/edoas/website18/level3.jsp?tablename=2368&infoid=34157</a></p>
+<p>[新华社]清华人大大学生热议十七大报告</p>
+<p><a href="http://news.xinhuanet.com/newscenter/2007-10/15/content_6886690.htm">http://news.xinhuanet.com/newscenter/2007-10/15/content_6886690.htm</a></p>
+<p>[新华网]校园热话十七大</p>
+<p><a href="http://news.xinhuanet.com/photo/2007-10/20/content_6914198.htm">http://news.xinhuanet.com/photo/2007-10/20/content_6914198.htm</a></p>
+<p>[人民网]中国人民大学知名教授联袂解读十七大(组图)</p>
+<p><a href="http://www.022net.com/2007/10-21/464631313151265.html">http://www.022net.com/2007/10-21/464631313151265.html</a></p>
+<p>[光明网]校园热话十七大</p>
+<p><a href="http://www.gmw.cn/content/2007-10/20/content_686270.htm">http://www.gmw.cn/content/2007-10/20/content_686270.htm</a></p>
+<p>[中国网]校园热话十七大</p>
+<p><a href="http://www.china.com.cn/17da/2007-10/20/content_9095629.htm">http://www.china.com.cn/17da/2007-10/20/content_9095629.htm</a></p>
+<p>[21cn网]校园热话十七大</p>
+<p class="vsbcontent_end"><a href="http://news.21cn.com/zhuanti/domestic/shiqida/2007/10/20/3761900.shtml">http://news.21cn.com/zhuanti/domestic/shiqida/2007/10/20/3761900.shtml</a></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="3327.htm">欢乐温馨联欢会 关心自强未来路——记我校2008年“尊重、关心、互助、自强”师生新年联欢会</a></p>
+        <p>下一条：<a href="3470.htm">我校举行2006年寒假在校学生春节团拜会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

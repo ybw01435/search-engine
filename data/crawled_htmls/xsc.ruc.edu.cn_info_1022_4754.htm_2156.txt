@@ -1,0 +1,422 @@
+http://xsc.ruc.edu.cn/info/1022/4754.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学2021年学生奖励颁奖典礼举行-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,2021,20,21,学生,奖励,颁奖典礼,颁奖,典礼,举行" />
+<META Name="description" Content="12月29日下午，中国人民大学举行2021年学生奖励颁奖典礼。学校党委书记张东刚、校长刘伟，副校长顾涛、胡百精，荣誉一级教授郭湛、袁卫出席典礼并为获奖学生代表颁奖。张东刚对同学们在各方面取得的进步和成绩表示祝贺，向辛勤耕耘、潜心育人的各位老师致以敬意！张东刚向同学们提出四点要求。第一，胸怀理想，做信仰坚定的“有志青年”。作为我们党创办的第一所新型正规大学，始终与党和国家同呼吸共命运，是中国人民大学与生..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4754,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学2021年学生奖励颁奖典礼举行</h3>
+            <i>发布日期：2021-12-30　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;">12月29日下午，中国人民大学举行2021年学生奖励颁奖典礼。学校党委书记张东刚、校长刘伟，副校长顾涛、胡百精，荣誉一级教授郭湛、袁卫出席典礼并为获奖学生代表颁奖。</p>
+<p style="text-align: center">
+ <img src="/__local/9/82/BD/E5035D9AD0AFC2BC735BACB577C_BF1F5AC2_EDA0.jpeg" width="500" alt="EDA0" vsbhref="vurl" vurl="/_vsl/982BDE5035D9AD0AFC2BC735BACB577C/BF1F5AC2/EDA0" vheight="" vwidth="500" orisrc="/__local/9/82/BD/E5035D9AD0AFC2BC735BACB577C_BF1F5AC2_EDA0.jpeg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/A/CA/74/2C64D22B5CA5F7A7C4906444AC6_E15A60FB_151C6.jpeg" width="500" alt="151C6" vsbhref="vurl" vurl="/_vsl/ACA742C64D22B5CA5F7A7C4906444AC6/E15A60FB/151C6" vheight="" vwidth="500" orisrc="/__local/A/CA/74/2C64D22B5CA5F7A7C4906444AC6_E15A60FB_151C6.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">张东刚对同学们在各方面取得的进步和成绩表示祝贺，向辛勤耕耘、潜心育人的各位老师致以敬意！</p>
+<p style="text-indent: 2em;">张东刚向同学们提出四点要求。</p>
+<p style="text-indent: 2em;"><strong>第一，胸怀理想，做信仰坚定的“有志青年”。</strong></p>
+<p style="text-indent: 2em;">作为我们党创办的第一所新型正规大学，始终与党和国家同呼吸共命运，是中国人民大学与生俱来的红色基因。同学们作为人民大学的优秀学子，更应传承红色基因、涵育家国情怀，不断坚定对马克思主义的信仰、对中国特色社会主义的信念、对实现中华民族伟大复兴中国梦的信心，把自己的“小我”融入祖国的“大我”、人民的“大我”之中，践行新时代人大人的爱国志、报国情。</p>
+<p style="text-indent: 2em;"><strong>第二，崇德修身，做品行端正的“有德青年”。</strong></p>
+<p style="text-indent: 2em;">对于正处于“拔节孕穗期”的同学们而言，要传承和发扬好前辈们正心修身的优良品德，将社会主义核心价值观作为自己立身处世的根本遵循，做到心有所畏、言有所戒、行有所止，用品德润身、用公德善心、用大德铸魂，切实筑牢精神防线。</p>
+<p style="text-indent: 2em;"><strong>第三，治学求真，做素质过硬的“有才青年”。</strong></p>
+<p style="text-indent: 2em;">希望大家充分珍惜在大学的宝贵时光，把学习作为一种责任、一种使命、一种追求、一种生活方式，以时不我待的责任感、只争朝夕的紧迫感，抓紧时间学习知识，既读好课堂上的有字之书，又善读社会这本“无字之书”，将学科内的理论基础和专业知识内化于心，下得苦功夫、求得真学问，切实增强报效祖国、奉献人民的本领。</p>
+<p style="text-indent: 2em;"><strong>第四，知行合一，做勇担重任的“有为青年”。</strong></p>
+<p style="text-indent: 2em;">如果把实现中华民族伟大复兴的中国梦比作一场接力跑，同学们所肩负着的就是离终点最近、最为关键的冲刺一棒。希望大家积极向身边的榜样学习，把握历史发展的时与势，把“天下事”和“少年心”结合起来，把“大时代”和“小坐标”结合起来，始终保持“舍我其谁”的勇气担当，树立起为党分忧、为国尽责、为民服务的前进方向，不断奋进在新时代前列，让青春在奋斗中焕发出绚丽光彩。</p>
+<p style="text-indent: 2em;">张东刚强调，今天的颁奖典礼是对同学们过去一年优异成绩的高度肯定，更是对同学们在之后学习工作中行而不辍、继续求索的激励与鞭策。希望受到表彰的同学珍惜荣誉，知责于心、担责于身、履责于行。希望全校同学见贤思齐，学有榜样、做有标尺、比学赶超，在“请党放心、强国有我”的赶考之路上书写人生出彩的篇章，以优异的学习实践成绩迎接党的二十大胜利召开。</p>
+<p style="text-align: center">
+ <img src="/__local/C/BE/ED/D7BC852E43FCF730D028AEEA1FC_A97D1032_11849.jpeg" width="500" alt="11849" vsbhref="vurl" vurl="/_vsl/CBEEDD7BC852E43FCF730D028AEEA1FC/A97D1032/11849" vheight="" vwidth="500" orisrc="/__local/C/BE/ED/D7BC852E43FCF730D028AEEA1FC_A97D1032_11849.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">刘伟宣读了2021年国家奖学金、国家励志奖学金、特设类奖学金、学习学术类奖学金、服务贡献类奖学金、文艺体育类奖学金、三好学生荣誉称号、竞赛展评支持奖励、发展支持奖励、十佳班集体荣誉称号、示范班集体荣誉称号、先进班集体荣誉称号、文明宿舍荣誉称号等学生奖励获奖名单。</p>
+<p style="text-indent: 2em;">刘伟指出，希望获得奖励的同学和集体珍惜荣誉，再接再厉，牢记“实事求是”校训，在未来的学习与工作中不忘初心，用奋斗回答时代之问，用实际行动彰显人大学子应有的情怀与担当。他强调，全校同学向受到表彰与奖励的优秀学子和先进集体学习，将个人“小我”融入国家“大我”，永远奋进在时代前列，为中华民族的伟大复兴贡献力量。</p>
+<p style="text-align: center">
+ <img src="/__local/4/36/FA/8E20D98AB8844019635CEDC2EAE_9BEEB5BE_163B0.jpeg" width="500" alt="163B0" vsbhref="vurl" vurl="/_vsl/436FA8E20D98AB8844019635CEDC2EAE/9BEEB5BE/163B0" vheight="" vwidth="500" orisrc="/__local/4/36/FA/8E20D98AB8844019635CEDC2EAE_9BEEB5BE_163B0.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">张东刚为10名获得吴玉章奖学金的获奖学生颁奖。</p>
+<p style="text-align: center">
+ <img src="/__local/0/94/76/6727DC6592BF0542A2D3B69D03C_1B0C0173_14064.jpeg" width="500" alt="14064" vsbhref="vurl" vurl="/_vsl/094766727DC6592BF0542A2D3B69D03C/1B0C0173/14064" vheight="" vwidth="500" orisrc="/__local/0/94/76/6727DC6592BF0542A2D3B69D03C_1B0C0173_14064.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">刘伟为获得校长特别奖学金的获奖学生国际关系学院2018级本科生万文祥颁奖。万文祥同学于今年8月在空军总医院完成造血干细胞捐献，是学校第八例造血干细胞捐献者。</p>
+<p style="text-align: center">
+ <img src="/__local/4/CE/37/75D9169C39822C6C14729C8724E_08643D1A_16589.jpeg" width="500" alt="16589" vsbhref="vurl" vurl="/_vsl/4CE3775D9169C39822C6C14729C8724E/08643D1A/16589" vheight="" vwidth="500" orisrc="/__local/4/CE/37/75D9169C39822C6C14729C8724E_08643D1A_16589.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">顾涛、胡百精为8名获得宝钢优秀学生奖、京东特等奖学金的学生代表颁奖。</p>
+<p style="text-align: center">
+ <img src="/__local/A/96/FC/D213B7D3283D3BB0351A306E7B2_B26FC756_17767.jpeg" width="500" alt="17767" vsbhref="vurl" vurl="/_vsl/A96FCD213B7D3283D3BB0351A306E7B2/B26FC756/17767" vheight="" vwidth="500" orisrc="/__local/A/96/FC/D213B7D3283D3BB0351A306E7B2_B26FC756_17767.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">郭湛、袁卫为10名获得本科生国家奖学金、本科生国家励志奖学金、研究生国家奖学金的学生代表颁奖。</p>
+<p style="text-indent: 2em;">理学院化学系2017级高分子化学与物理专业的直博生徐小奇，经济学院2018级本科生崔梦莹分别作为获奖代表发言。</p>
+<p style="text-indent: 2em;">学校办公室、党委组织部、党委宣传部、党委学生工作部、党委研究生工作部、研究生院、教务处、招生就业处、国际交流处、财务处、校团委、教育基金会、后勤集团等单位负责人为学习优秀奖学金、学习进步奖学金、优秀学生干部奖学金、社会工作与志愿服务奖学金、优秀社团骨干奖学金、文体优秀奖学金、十佳班集体、十佳宿舍荣誉称号、国防奖学金、三好学生荣誉称号等获奖学生代表颁奖。</p>
+<p style="text-align: center">
+ <img src="/__local/F/E2/58/E247782559754776AC4B4C13E97_7B4FE039_16012.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/FE258E247782559754776AC4B4C13E97/7B4FE039/16012" vheight="" vwidth="500" orisrc="/__local/F/E2/58/E247782559754776AC4B4C13E97_7B4FE039_16012.jpeg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/4/91/36/F11EBBB9424F71417C99DF2F1A7_B61CD1DA_15BA5.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/49136F11EBBB9424F71417C99DF2F1A7/B61CD1DA/15BA5" vheight="" vwidth="500" orisrc="/__local/4/91/36/F11EBBB9424F71417C99DF2F1A7_B61CD1DA_15BA5.jpeg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/1/46/5B/686397B394F1D44A9962404E302_BF48CE3D_16960.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/1465B686397B394F1D44A9962404E302/BF48CE3D/16960" vheight="" vwidth="500" orisrc="/__local/1/46/5B/686397B394F1D44A9962404E302_BF48CE3D_16960.jpeg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/8/0B/98/C9872F0008FFE0397154C8A69AB_261CEC82_17768.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/80B98C9872F0008FFE0397154C8A69AB/261CEC82/17768" vheight="" vwidth="500" orisrc="/__local/8/0B/98/C9872F0008FFE0397154C8A69AB_261CEC82_17768.jpeg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/1/D2/F6/633B3921482DD26A492509BDE3B_DEB29909_17599.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/1D2F6633B3921482DD26A492509BDE3B/DEB29909/17599" vheight="" vwidth="500" orisrc="/__local/1/D2/F6/633B3921482DD26A492509BDE3B_DEB29909_17599.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">党委学生工作部副部长邓晖介绍了2021年学生奖励资助工作情况。学校学生工作委员会成员单位、教育基金会负责人、各学院（书院）负责人、专职辅导员和获奖学生代表参加表彰。</p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4755.htm">奋楫笃行 | 学生工作部2021年亮点工作汇编</a></p>
+        <p>下一条：<a href="4753.htm">胡百精副校长参加机关党委学生工作部（处）党支部“向史而新、循脉而行”联学活动</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

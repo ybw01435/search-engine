@@ -1,0 +1,428 @@
+http://xsc.ruc.edu.cn/info/1021/1504.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>【奔走相告】“达人来了”第二弹——学术专场来袭！报名从速！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,【奔走相告】“达人来了”第二弹——学术专场来袭！报名从速！" />
+<META Name="description" Content="他们有着对这个社会发展规律独特的思考和关注。他们的名字出现在核心学术期刊、学术会议，甚至一排排新上架的学术著作上。他们，就是走在学术路上的人。很多同学憧憬着能在大学期间，发表一篇高质量的学术论文，或..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',1504,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>【奔走相告】“达人来了”第二弹——学术专场来袭！报名从速！</h3>
+            <i>发布日期：2014-11-19　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">他们有着对这个社会发展规律独特的思考和关注。</p>
+<p>他们的名字出现在核心学术期刊、学术会议，甚至一排排新上架的学术著作上。</p>
+<p>他们，就是走在学术路上的人。</p>
+<p>很多同学憧憬着能在大学期间，发表一篇高质量的学术论文，或是参与一次创新性的学术研究，又或是潜心钻研，在一本学术著作上署上自己的名字。而今，将有一群走在学术前头的人引领你开启属于自己漫漫学术路，你准备好了吗？</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/D/A9/5B/F0C39985A69D3769CC8BF995F67_F783014D_7826F.jpg?e=.jpg" style="width: 500px;"></p>
+<p>由我校学生工作部主办、法学院分团委协办、学生工作通讯社承办的“达人来啦”系列交流分享会第二场“学术达人专场”即将重磅开幕！我们以对话式的访谈带领同学们与“达人”近距离互动、面对面交流，搭建新生与老生、在校生与毕业生之间的交流平台。</p>
+<p>本期活动中，我们将邀请到三位学术达人，让我们一起倾听他们做学术的那些事儿，走进他们的世界，感受学术的魅力吧！</p>
+<p><strong>吕利丹（2014年学术之星）</strong></p>
+<p>她这样解释自己的名字:吕洞宾的吕，专门利人的利，修道炼丹的丹。</p>
+<p>她的个性签名是： “好好学习，天天炼丹”。 “好好学习” 是她追求的“英雄心”，勉励自己做好博士生的本职工作、对学术有所贡献；“天天炼丹”则是想要告诫自己修炼一颗“平常心”，只问耕耘、不计成败，拿得起、放得下。</p>
+<p>在攻读人口学博士期间收获大满贯，荣获吴玉章奖学金、国家奖学金、京津冀研究生人口与发展论坛论文一等奖、市级优秀毕业生，连续三年获得研究生基本奖学金一等奖，在学科领域重要核心期刊发表了八篇论文。2013 年5月以来，被联合国儿童基金会的“中国教育公平 研究”和“中国少数民族儿童生存发展状况研究”两项国际项目相继聘为研究顾问。</p>
+<p><strong>翁之颢（2014年挑战之星提名奖）</strong> </p>
+<p>他喜欢接受挑战，勇于在全新的领域探索与开拓。他的青春无所畏惧，只为走在梦想前头。</p>
+<p>他在2014年春季学期的微信课程开始时，送给新闻学院12级同学这样一句话:“年轻不要吝惜自己的面子”。</p>
+<p>本科期间获学习类一等奖学金、优秀学生干部奖学金等奖励，曾任新闻学院学生会副主席，作为大陆学生代表参加海峡两岸大学生新闻营。2012年获得推荐免试攻读硕士学位机会，研究生期间学分绩点3.89，课程优秀率100%，获研究生国家奖学金。2014年获得硕博连读资格，保送攻读本院新闻学博士学位。2012年至今署名参著、参编教材、学术专著4本，在全国核心期刊发表论文三篇。2013年提出微信媒体应用课题受到学界和业界的高度重视，13年受邀参加央视新闻微信研讨工作，14 年主持中央人民广播电台微信布局项目，并于13年秋季学期起参与教学工作，为本科生开设微信传播课程。</p>
+<p><strong>郑日强（2014年诚信之星获得者）</strong></p>
+<p>“内诚于心，外信于人”是郑日强师兄笃信的箴言。在郑日强眼中，“内诚于心”就是不自欺，对己诚实。“外信于人”则是不欺人，对自己承担的事情一定要全力以赴地实行。就是在这样一种信念的支撑下，他一路披荆斩棘，保持真我，最终取得了骄人的成绩：硕士期间平均学分绩3.92，名列班级第一和专业第一，由此荣获研究生国家奖学金、优秀研究生、优秀学生干部、校级优秀共青团员、社会工作与志愿服务等各类奖学金，不仅在核心期刊发表论文，而且承担郑杭生社会发展基金会学子项目，作为主要成员参与国家社科基金、教育部重点基地项目，并参编教材。不仅如此，他还连续两年被评为中国人民大学学生社会实践优秀辅导员，现担任“求是思源” 第二期辅导员，社会与人口学院常务副书记。</p>
+<p>在这里，学术达人会与你分享做学术的寂寞与快乐。</p>
+<p>你想走进他们的世界，感受学术的魅力吗？不妨来到学术达人分享会现场，一起倾听他们做学术的那些事儿吧！</p>
+<p>这么好的机会，别再犹豫！名额有限，欲报从速！预约成功者我们会提前告知活动地点，并进行确认。</p>
+<p><strong>报名方式：请将姓名、学院、年级、学历、学号、联系方式于11月21日（周五）中午12：00前发送至<a href="mailto:rucnews@163.com">rucnews@163.com</a>，并在邮件标题中注明所要参加的场次，如学术专场。</strong></p>
+<p class="vsbcontent_end">接下来11月30日（周日）的下午，我们会继续与你相约实践专场，更多达人等你来，敬请关注活动公告！</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

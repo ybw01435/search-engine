@@ -1,0 +1,421 @@
+http://xsc.ruc.edu.cn/info/1022/1069.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>我校荣获教育部2017年“国防教育特色学校”荣誉称号-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,我校荣获教育部2017年“国防教育特色学校”荣誉称号" />
+<META Name="description" Content="近日,教育部下发《关于公布2017年国防教育特色学校名单的通知》，我校被评为教育部2017年“国防教育特色学校”。此次评选是教育部全面贯彻党的十九大精神，深化学校国防教育改革，提高学生综合国防素质和国防意识的一..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1069,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>我校荣获教育部2017年“国防教育特色学校”荣誉称号</h3>
+            <i>发布日期：2018-03-01　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">近日,教育部下发《关于公布2017年国防教育特色学校名单的通知》，我校被评为教育部2017年“国防教育特色学校”。此次评选是教育部全面贯彻党的十九大精神，深化学校国防教育改革，提高学生综合国防素质和国防意识的一项重要举措。</p>
+<p>长期以来，我校领导高度重视国防教育，秉承光荣革命传统，将国防教育同学校人才培养工作紧密结合，作为思想政治教育工作的重要组成部分，工作机制和保障体系不断健全，教育成效明显、形成鲜明特色，成为全国高校国防教育的排头兵。</p>
+<p><strong>军政结合熔铸党员先锋队伍，锻造国防后备优秀人才</strong></p>
+<p>我校以新生党员和入党积极分子为教育主体，于2012年组建“红船领航”党员先锋营，并在此基础上与海淀区武装部合作成立民兵双37高炮营，继承陕北公学三分军事、七分政治的国防教育思路，以严格纪律强化组织观念，以政治学习促进思想动员，致力于引导学生增强党员意识，培养厚重品质，增强军政素养，强化报国信念。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/C/0F/6C/FC445C946881FFFD897341925E8_82A2C479_B671.jpg?e=.jpg" style="width: 380px;"></p>
+<p>（“红船领航”计划党员先锋营学员在校田径运动会入场式上展示队列训练成果）</p>
+<p>自项目开展以来，“红船领航”党员先锋营已经逐渐形成了以军事化模式实现日常管理，“理想信念”、“根本宗旨”、“意志品质”、“行为习惯”、“党史党情”、“团队协作”等六大教育模块共同培养的人才教育模式。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/0/1F/7F/7DE3F325104F1913D265586B091_96F1C618_8B37.jpg?e=.jpg" style="width: 380px;"> </p>
+<p>（“红船领航”计划党员先锋营学员在校田径运动会开幕式上表演擒敌拳）</p>
+<p>六年来，“红船领航”计划党员先锋营学员中涌现出了大批学生骨干，更有部分学员经过一年的熔铸锻炼，坚定了从军报国志向，在校期间积极报名参军，或从普通生转为国防生，作出模范表率。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/2/4A/4E/03D9B808EC77BE0F9CEED26A144_D6497C21_6D95.jpg?e=.jpg" style="width: 380px;"> </p>
+<p>（“红船领航”计划党员先锋营前往部队观摩学习）</p>
+<p>目前这一模式还推广到校党校学生发展对象培训班，每年数百名发展对象均在校踊跃参加军事训练。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/C/2A/91/0D429FCA76D8E635FCC2FF4B5FA_C24DDD8A_BD34.jpg?e=.jpg" style="width: 380px;"></p>
+<p>（校党校学生发展对象培训班学员清晨出早操）</p>
+<p><strong>注重质量完善教学训练，全面提升军事课水平</strong></p>
+<p>我校邀请国防大学相关教研室专家教授与我校经济学院长期从事国防经济学研究的教授共同为学生授课，为学生提供理论联系实际，高水平、高质量的军事理论教育，并在长期实践过程中建立起一套融爱国主义教育、军事技能学习、军事素质锻炼、组织纪律强化、行为习惯养成、意志品质磨砺、团队精神塑造、领导力培养为一体的军事训练方案。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/2/2F/66/8B48B18303CD3C341A27A82DADE_2FD05BA4_FB60.jpg?e=.jpg" style="width: 380px;"></p>
+<p>（2017年本科生军训闭营式）</p>
+<p>近年来，结合学校及承训单位条件和特色，学校为学生安排了军体拳、坦克兵体操、特种兵方阵、心理战训练、战伤救护、旗语、消防演习、值班岗哨、紧急集合、拉练等一系列富有特色、卓有成效的训练内容，让学生能够通过训练掌握实用军事知识技能，提升军事素质；强化集体荣誉、学会团队合作；体验吃苦过程，磨砺意志品质。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/2/A5/81/40A80E838DAEF39C4D9B6EC2103_9869AB2F_D2ED.jpg?e=.jpg" style="width: 380px;"></p>
+<p>（2017年本科生军训团组织野外徒步行军拉练及穿越烟雾训练）</p>
+<p>以军训团为依托设立临时党组织，以军训连为单位设立临时党支部的举措强化思想引领。校史讲座、军史纪录片观看、军歌合唱、拔河比赛、球赛、广播、板报宣传等多种形式的文化活动，引领学生感悟校史，传承红色基因，感悟军人奉献精神，接受思想洗礼。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/9/19/93/B520E8EF23935C95316CC0CA6B3_67A06141_B9F6.jpg?e=.jpg" style="width: 380px;"></p>
+<p>（2017年本科生军训团组织参训学生合唱《陕北公学校歌》）</p>
+<p><strong>激发热情丰富教育活动，国防教育融入人才培养全过程</strong></p>
+<p>依托国防生群体，组建武警国防生国旗护卫队，在开学典礼、毕业典礼、校运会等重大活动上举行庄严升国旗仪式，对全校同学进行潜移默化的理想信念教育和爱国主义洗礼。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/0/C8/77/650B5B25C234D8493D1C7D62E6B_9330AAB0_D76F.jpg?e=.jpg" style="width: 380px;"></p>
+<p>（升国旗主题教育活动）</p>
+<p>国防教育与形势与政策教育紧密结合，邀请名家主讲，引领学生回顾革命历史，正确认识国际政治军事形势，增强危机意识、忧患意识</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/A/9C/C2/EEFB7B5571AEAC23482BA576B3A_DEE7190A_72BF.jpg?e=.jpg" style="width: 380px;"></p>
+<p>（金一南将军为学生带来精彩讲座）</p>
+<p>“读史读经典”推荐名著名篇，引领学生了解和思考国防的历史与现实，学会从历史视角来分析国防形势和自身责任。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/E/43/E6/EEC0FD32FE0362FEFB20E704A0B_BB9E842B_77AD.jpg?e=.jpg" style="width: 380px;"></p>
+<p>（张广生教授为学生解读《伯罗奔尼撒战争史》）</p>
+<p><strong>做好宣传动员落实政策保障，激发学生爱国热情与报国之志</strong></p>
+<p>深入学习贯彻习近平总书记给南开大学新入伍学生回信精神，号召广大学生把爱国之心化为报国之行，到军队这个大舞台上施展才华，在军营这个大熔炉里淬炼成钢，书写绚烂、无悔的青春篇章。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/3/82/56/271A919B0AACDCE32EAC006EBC8_696488EB_D74E.jpg?e=.jpg" style="width: 380px;"></p>
+<p>（深入学习贯彻习近平总书记给南开大学新入伍大学生回信精神师生代表座谈会）</p>
+<p>积极树立模范典型，采访并推送退役大学生经历故事，举办“达人来啦”退伍兵事迹专场分享会，宣传优秀事迹，号召广大同学继承和发扬学校光荣传统，积极响应祖国号召，踊跃报名应征入伍。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/5/36/36/CE3ED28971A209384D9086968AE_617BED92_B1B1.jpg?e=.jpg" style="width: 380px;"></p>
+<p>（优秀退役大学生谭晓通获评学校“毕业十星”之“开拓之星”，并作为毕业生代表在毕业典礼上发言）</p>
+<p>积极落实征兵、优抚相关多项政策保障，积极成立征兵工作领导小组、征兵工作站。截至2017年，我校共有103名同学光荣参军入伍，退役返校学生中共有1人荣立二等功，18人荣立三等功，绝大部分都获得优秀士兵荣誉称号。此外，我校也连续多年被北京市、海淀区评为征兵工作先进集体。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/5/63/F4/FBDEFA1351C51107F9447B86598_795281B4_6E8A.jpg?e=.jpg" style="width: 380px;"></p>
+<p class="vsbcontent_end">（优秀退役大学生周晓辉作为学生代表在中国人民大学80周年校庆大会上发言）</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1065.htm">中国人民大学十九大精神学习宣传活动喜获佳绩</a></p>
+        <p>下一条：<a href="1065.htm">中国人民大学十九大精神学习宣传活动喜获佳绩</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,525 @@
+http://xsc.ruc.edu.cn/info/1022/4750.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>春风化雨润人心，五年来，我们一直在路上-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,春风化雨,春风,风化,化雨,雨润,人心,五年,年来,我们,一直在,一直,路上" />
+<META Name="description" Content="2016年12月7日至8日，全国高校思想政治工作会议在京召开，这是一次具有里程碑意义的重要会议。习近平总书记在会上发表的重要讲话，是指导新形势下高校思想政治工作的纲领性文件，揭开了高校思想政治工作新的历史篇章。五年来，在学校党委的坚强领导下，党委学生工作部坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻落实全国高校思想政治工作会议精神，紧紧围绕“培养什么人、怎样培养人、为谁培养人”这个根本问题，..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4750,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>春风化雨润人心，五年来，我们一直在路上</h3>
+            <i>发布日期：2021-12-15　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;">2016年12月7日至8日，全国高校思想政治工作会议在京召开，这是一次具有里程碑意义的重要会议。习近平总书记在会上发表的重要讲话，是指导新形势下高校思想政治工作的纲领性文件，揭开了高校思想政治工作新的历史篇章。</p>
+<p style="text-indent: 2em;">五年来，在学校党委的坚强领导下，党委学生工作部坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻落实全国高校思想政治工作会议精神，紧紧围绕“培养什么人、怎样培养人、为谁培养人”这个根本问题，坚持把立德树人作为中心环节，把思想政治工作贯穿教育教学全过程，扎实推进“三全育人”综合改革，强化思想引领，推进精准思政，优化辅导服务，打造质量工程，不断提升育人成效，取得了一系列积极进展。学校入选全国首批“三全育人”综合改革试点高校，被评为“国防教育特色学校”，党委学生工作部党支部入选“全国党建工作样板支部”培育创建名单，多个思政工作项目荣获教育部以及北京市大学生思想政治工作奖励和表彰。</p>
+<p style="text-align: center">
+ <img src="/__local/5/97/17/48C85BEE83B9026BB197C7DDB39_117F32DD_134A3.jpeg" width="500" alt="134A3" vsbhref="vurl" vurl="/_vsl/5971748C85BEE83B9026BB197C7DDB39/117F32DD/134A3" vheight="" vwidth="500" orisrc="/__local/5/97/17/48C85BEE83B9026BB197C7DDB39_117F32DD_134A3.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">党委书记张东刚实地走访学工系统各单位</p>
+<p style="text-indent: 2em; text-align: center;">了解学生工作开展情况，与师生座谈交流</p>
+<p style="text-align: center">
+ <img src="/__local/9/82/E3/2289246E222113CEC85567A501D_6E8D768E_2DB1F.jpeg" width="500" alt="2DB1F" vsbhref="vurl" vurl="/_vsl/982E32289246E222113CEC85567A501D/6E8D768E/2DB1F" vheight="" vwidth="500" orisrc="/__local/9/82/E3/2289246E222113CEC85567A501D_6E8D768E_2DB1F.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">校长刘伟出席本科生军训闭营仪式</p>
+<p style="text-indent: 2em; text-align: center;">暨2017年参军入伍学生欢送大会</p>
+<p style="text-indent: 0em;"><span style="text-indent: 2em;"> </span><strong><span style="text-indent: 2em;">一、抓住契机深化主题教育&nbsp;</span><span style="text-indent: 2em;">加强学生思想引领</span></strong></p>
+<p style="text-indent: 2em; text-align: center;"><strong>科学部署&nbsp;<span style="text-indent: 2em;">全方位有序开展疫情防控工作</span></strong></p>
+<p style="text-indent: 2em;">新冠肺炎疫情爆发以来，在做好常态化疫情防控工作的基础上，党委学生工作部充分用好抗疫时代大课堂，切实开展系列教育活动。结合“使命在肩 奋斗有我”主题教育，推出“九思微课”系列微课视频、系列疫情防控线上讲座、“达人来啦”线上交流活动，发起优秀作品征集活动，推出防控一线的感人故事、主流媒体的分析评论、身边师生校友的战“疫”宣言，挖掘学生志愿服务典型事迹，引领学生感悟抗击疫情一线的科学精神、人文精神、敬业精神、奉献精神。</p>
+<p style="text-align: center">
+ <img src="/__local/1/4A/1C/F3C0825DFC4C3F2EC71E595B3E2_C6A28C00_20AA1.jpeg" width="500" alt="20AA1" vsbhref="vurl" vurl="/_vsl/14A1CF3C0825DFC4C3F2EC71E595B3E2/C6A28C00/20AA1" vheight="" vwidth="500" orisrc="/__local/1/4A/1C/F3C0825DFC4C3F2EC71E595B3E2_C6A28C00_20AA1.jpeg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/F/0E/B5/C1068925C3D215D2530B0C5A098_D68B9720_F45B.jpeg" width="500" alt="F45B" vsbhref="vurl" vurl="/_vsl/F0EB5C1068925C3D215D2530B0C5A098/D68B9720/F45B" vheight="" vwidth="500" orisrc="/__local/F/0E/B5/C1068925C3D215D2530B0C5A098_D68B9720_F45B.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>广泛开展年度主题教育系列活动&nbsp;<span style="text-indent: 2em;">树牢学生理想信念</span></strong></p>
+<p style="text-indent: 2em;">党委学生工作部紧密结合时政热点组织开展各项主题教育活动。深入开展“四史”学习、党史学习教育系列活动，不断创新党史学习教育的形式方法，切实加强学生思想引领，帮助学生了解党史党情，传承红色基因，鼓励学生学史明理，学史增信，学史崇德，学史力行。把握中华人民共和国成立70周年重要契机，开展“我和我的祖国”爱国主义教育，引导学生弘扬爱国精神，树立报国之志，以实际行动为新中国七十华诞献礼。深入开展关于冬奥会、全面建成小康社会等重要事件主题教育，鼓励学生胸怀“国之大者”。广泛开展纪念改革开放四十周年主题教育活动，通过学生喜闻乐见的各类活动，引导学生深刻认识改革开放四十年来国家发生的巨变，引领学生树立远大志向。开展“学报告、见行动、创新绩”学习十九大精神主题教育活动，并结合八十周年校庆开展主题教育活动，引领学生继承并弘扬红色基因，勇担时代使命，争做新时代新青年。</p>
+<p style="text-align: center">
+ <img src="/__local/8/42/CE/AD9AABF8FDEDD3787F9667040AC_3D6FF6EF_1C34B.jpeg" width="500" alt="1C34B" vsbhref="vurl" vurl="/_vsl/842CEAD9AABF8FDEDD3787F9667040AC/3D6FF6EF/1C34B" vheight="" vwidth="500" orisrc="/__local/8/42/CE/AD9AABF8FDEDD3787F9667040AC_3D6FF6EF_1C34B.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">组织师生参观中国共产党历史展览馆</p>
+<p style="text-align: center">
+ <img src="/__local/1/E0/7B/5778D916D0AB7ED4A7EEFD77BB2_DB59E524_1E19B.jpeg" width="500" alt="1E19B" vsbhref="vurl" vurl="/_vsl/1E07B5778D916D0AB7ED4A7EEFD77BB2/DB59E524/1E19B" vheight="" vwidth="500" orisrc="/__local/1/E0/7B/5778D916D0AB7ED4A7EEFD77BB2_DB59E524_1E19B.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">我校参赛同学获北京市学生“四史”学习知识竞赛总决赛高校组一等奖</p>
+<p style="text-align: center">
+ <img src="/__local/E/86/D4/8590C4A75D2924A5BF05FE24E53_A337A8E2_18973.jpeg" width="500" alt="18973" vsbhref="vurl" vurl="/_vsl/E86D48590C4A75D2924A5BF05FE24E53/A337A8E2/18973" vheight="" vwidth="500" orisrc="/__local/E/86/D4/8590C4A75D2924A5BF05FE24E53_A337A8E2_18973.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">“红船领航”计划学员代表为庆祝中国共产党成立一百周年录制视频</p>
+<p style="text-align: center">
+ <img src="/__local/9/3E/4C/6C8AEAF2FB21AFECC3996C68B57_11FF7D4F_128B0.jpeg" width="500" alt="128B0" vsbhref="vurl" vurl="/_vsl/93E4C6C8AEAF2FB21AFECC3996C68B57/11FF7D4F/128B0" vheight="" vwidth="500" orisrc="/__local/9/3E/4C/6C8AEAF2FB21AFECC3996C68B57_11FF7D4F_128B0.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">举办“薪火相传学四史，砥砺奋进奔小康”第十五届国情知识竞赛</p>
+<p style="text-align: center">
+ <img src="/__local/E/B9/3F/E00C8A45B9DC02F6ADB85EB2E48_E2F1CCB7_29FB4.jpeg" width="500" alt="29FB4" vsbhref="vurl" vurl="/_vsl/EB93FE00C8A45B9DC02F6ADB85EB2E48/E2F1CCB7/29FB4" vheight="" vwidth="500" orisrc="/__local/E/B9/3F/E00C8A45B9DC02F6ADB85EB2E48_E2F1CCB7_29FB4.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">组织学生观看庆祝中华人民共和国成立70周年大会直播</p>
+<p style="text-align: center">
+ <img src="/__local/F/58/90/1D50CC1A42CBF28946B73F12537_C1D8127C_1B446.jpeg" width="500" alt="1B446" vsbhref="vurl" vurl="/_vsl/F58901D50CC1A42CBF28946B73F12537/C1D8127C/1B446" vheight="" vwidth="500" orisrc="/__local/F/58/90/1D50CC1A42CBF28946B73F12537_C1D8127C_1B446.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">开展“我和我的祖国”主题班会</p>
+<p style="text-align: center">
+ <img src="/__local/C/3C/6A/79037076FC2600528844550460C_6563EF40_1F593.jpeg" width="500" alt="1F593" vsbhref="vurl" vurl="/_vsl/C3C6A79037076FC2600528844550460C/6563EF40/1F593" vheight="" vwidth="500" orisrc="/__local/C/3C/6A/79037076FC2600528844550460C_6563EF40_1F593.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">举行纪念改革开放四十周年知识竞赛</p>
+<p style="text-align: center">
+ <img src="/__local/D/EB/25/171C7DF9F0F4A3C9D3E96D0A155_8A85AF01_1EFD2.jpeg" width="500" alt="1EFD2" vsbhref="vurl" vurl="/_vsl/DEB25171C7DF9F0F4A3C9D3E96D0A155/8A85AF01/1EFD2" vheight="" vwidth="500" orisrc="/__local/D/EB/25/171C7DF9F0F4A3C9D3E96D0A155_8A85AF01_1EFD2.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">组织“红船领航”计划学员参观“伟大的变革——庆祝改革开放40周年大型展览”</p>
+<p style="text-align: center">
+ <img src="/__local/7/C7/45/4F7B7B4E1C25689661F0A5370F0_202426C2_175E9.jpeg" width="500" alt="175E9" vsbhref="vurl" vurl="/_vsl/7C7454F7B7B4E1C25689661F0A5370F0/202426C2/175E9" vheight="" vwidth="500" orisrc="/__local/7/C7/45/4F7B7B4E1C25689661F0A5370F0_202426C2_175E9.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">邀请宋鱼水校友来校宣讲十九大精神</p>
+<p style="text-align: center">
+ <img src="/__local/E/BC/42/BAFDF87F36A5700840CD2231FFE_7E85D758_ED220.png" width="500" alt="ED220" vsbhref="vurl" vurl="/_vsl/EBC42BAFDF87F36A5700840CD2231FFE/7E85D758/ED220" vheight="" vwidth="500" orisrc="/__local/E/BC/42/BAFDF87F36A5700840CD2231FFE_7E85D758_ED220.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">举办“青年共学十九大，以知促行做先锋”国情知识竞赛</p>
+<p><br /></p>
+<p style="text-indent: 2em; text-align: center;"><strong>对标对表不断完善专题教育项目&nbsp;<span style="text-indent: 2em;">着力提升教育实效</span></strong></p>
+<p style="text-indent: 2em;">党委学生工作部认真落实立德树人根本任务，不断完善特色育人项目，探索建设学生喜闻乐见、成效入脑入心的思想政治工作载体。强化学生思想引领，培育和践行社会主义核心价值观，持续推进“红船领航”计划、“读史读经典”项目，“升国旗”主题教育、“理想人生”名家讲坛、科学道德与学风建设等品牌教育项目深入开展；把握学生成长成才规律，不断完善“精彩第一年”新生引航工程、“毕业季”主题教育等特色育人项目；充分挖掘校史育人功能，积极弘扬中华优秀传统文化、革命文化、社会主义先进文化；积极推进国防教育探索创新，加强征兵工作宣讲动员，引领学生提升国防意识，从军报效国家。</p>
+<p style="text-align: center">
+ <img src="/__local/C/96/3A/419A31A4D8BE67A848D741F6F13_D994F3F8_27C2E.jpeg" width="500" alt="27C2E" vsbhref="vurl" vurl="/_vsl/C963A419A31A4D8BE67A848D741F6F13/D994F3F8/27C2E" vheight="" vwidth="500" orisrc="/__local/C/96/3A/419A31A4D8BE67A848D741F6F13_D994F3F8_27C2E.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">“红船领航”计划部分学员合影</p>
+<p style="text-align: center">
+ <img src="/__local/5/6B/BD/E6A61C431E407963513A961DBF9_326C8B13_29BA1.jpeg" width="500" alt="29BA1" vsbhref="vurl" vurl="/_vsl/56BBDE6A61C431E407963513A961DBF9/326C8B13/29BA1" vheight="" vwidth="500" orisrc="/__local/5/6B/BD/E6A61C431E407963513A961DBF9_326C8B13_29BA1.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><span style="text-indent: 28px;"> 毕业典礼</span></p>
+<p style="text-indent: 2em;"><span style="text-indent: 28px;"></span></p>
+<p style="text-align: center">
+ <img src="/__local/2/64/92/977AD6EA721D2F2BE9E8FBF7FE9_07ED16A8_29093.jpeg" width="500" alt="29093" vsbhref="vurl" vurl="/_vsl/26492977AD6EA721D2F2BE9E8FBF7FE9/07ED16A8/29093" vheight="" vwidth="500" orisrc="/__local/2/64/92/977AD6EA721D2F2BE9E8FBF7FE9_07ED16A8_29093.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">开学第一课</p>
+<p style="text-align: center">
+ <img src="/__local/C/36/14/0D73BBA313342B7B0E8B91A1B9A_AAEE9487_266AD.jpeg" width="500" alt="266AD" vsbhref="vurl" vurl="/_vsl/C36140D73BBA313342B7B0E8B91A1B9A/AAEE9487/266AD" vheight="" vwidth="500" orisrc="/__local/C/36/14/0D73BBA313342B7B0E8B91A1B9A_AAEE9487_266AD.jpeg" class="img_vsb_content"></p>
+<p style="white-space: normal; text-indent: 2em; text-align: center;">组织学生前往人民大会堂参加科学道德与学风建设宣讲教育报告会</p>
+<p style="text-align: center">
+ <img src="/__local/6/3B/D8/7FDBB6FA302C8C2E486A06517F7_833A69A6_2B173.jpeg" width="500" alt="2B173" vsbhref="vurl" vurl="/_vsl/63BD87FDBB6FA302C8C2E486A06517F7/833A69A6/2B173" vheight="" vwidth="500" orisrc="/__local/6/3B/D8/7FDBB6FA302C8C2E486A06517F7_833A69A6_2B173.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">2019年新闻学院学生周晓辉获“全国模范退役军人”荣誉称号</p>
+<p style="text-align: center">
+ <img src="/__local/7/D4/30/F4B1C3B4376C86A8DB7150EF456_F8B20857_B0C74.png" width="500" alt="B0C74" vsbhref="vurl" vurl="/_vsl/7D430F4B1C3B4376C86A8DB7150EF456/F8B20857/B0C74" vheight="" vwidth="500" orisrc="/__local/7/D4/30/F4B1C3B4376C86A8DB7150EF456_F8B20857_B0C74.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><span style="text-indent: 2em;"> 校外辅导员、国家电网许启金同志主讲“信仰照初心，永远跟党走”新生入学教育报告会</span><br /></p>
+<p><br /></p>
+<p style="text-indent: 0em;"><strong>二、创新平台打造精品项目&nbsp;</strong><span style="text-indent: 2em;">推进精准思政探索</span></p>
+<p style="text-indent: 2em;">五年来，党委学生工作部着力强化党的领导，优化育人协同，完善评价机制、落实精准思政，根据学生特点及发展诉求，创新推出系列精品项目，积极探索思政工作有效模式，打造精品育人品牌。</p>
+<p style="text-indent: 2em; text-align: center;"><strong>“形势与政策课”教学改革</strong></p>
+<p style="text-indent: 2em;">与马克思主义学院联合推进“形势与政策课”教学改革，通过集体备课、协同教学等机制设计，实现领导干部、思政课教师、专家学者、专职辅导员、还有英模人物和一线工作者等各支力量在思政课教学中全面协同、各展所长，不断探索完善精品讲座、专题研讨、实践教学等特色教学模式，优化内容供给，强化学习体验，上好新时代的“大思政课”。</p>
+<p style="text-align: center">
+ <img src="/__local/E/A1/39/C68BC3E7FD6E51B33CE191E63D8_ABDB0FA2_1BEF4.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/EA139C68BC3E7FD6E51B33CE191E63D8/ABDB0FA2/1BEF4" vheight="" vwidth="500" orisrc="/__local/E/A1/39/C68BC3E7FD6E51B33CE191E63D8_ABDB0FA2_1BEF4.jpeg" class="img_vsb_content"> 
+ <img src="/__local/0/AA/06/75E0AEF7218970F240DD0B02ABA_C388E083_1E6E6.jpeg" width="500" alt="1E6E6" vsbhref="vurl" vurl="/_vsl/0AA0675E0AEF7218970F240DD0B02ABA/C388E083/1E6E6" vheight="" vwidth="500" orisrc="/__local/0/AA/06/75E0AEF7218970F240DD0B02ABA_C388E083_1E6E6.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>“新生导师引航计划”</strong></p>
+<p style="text-indent: 2em;">落实学校党委部署，为每个大一新生“一对一”配置成长导师。包括学校领导、知名教授、中青年教师骨干、中层干部、优秀管理干部、专职辅导员等在内的各支育人力量上岗担任新生成长导师，实现为每名本科新生（含港澳台学生、国际学生）人均配置1名成长导师的目标，为新生的学业和生活提供全方位精准辅导，促进师生间建立亦师亦友的新型师友关系，助力新生在大学“系好第一粒扣子”，顺利开启“精彩第一年”。</p>
+<p style="text-align: center">
+ <img src="/__local/3/B4/DE/A6D4F6249462D2DFDE60DCD7985_74C29F6F_1B8A7.jpeg" width="500" alt="1B8A7" vsbhref="vurl" vurl="/_vsl/3B4DEA6D4F6249462D2DFDE60DCD7985/74C29F6F/1B8A7" vheight="" vwidth="500" orisrc="/__local/3/B4/DE/A6D4F6249462D2DFDE60DCD7985_74C29F6F_1B8A7.jpeg" class="img_vsb_content"> 
+ <img src="/__local/9/38/C6/7570B4C33BA6EA8ED9288C397C2_35884B1D_22929.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/938C67570B4C33BA6EA8ED9288C397C2/35884B1D/22929" vheight="" vwidth="500" orisrc="/__local/9/38/C6/7570B4C33BA6EA8ED9288C397C2_35884B1D_22929.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>校企合作育人项目</strong></p>
+<p style="text-indent: 2em;">2019年起，与国家电网有限公司结对，共同讲好“国企公开课”，组织人大师生以聆听讲座、一线调研、企业参访、师生座谈等多种方式与“校外辅导员”开展深度交流，帮助学生了解国资国企最新发展成果及中国特色现代国有企业制度最鲜活最生动的实践案例，引领学生在学思践悟中强化使命担当。</p>
+<p style="text-align: center">
+ <img src="/__local/1/29/7D/DD55256715F9A4C0F0A951747F1_14FE085F_20555.jpeg" width="500" alt="20555" vsbhref="vurl" vurl="/_vsl/1297DDD55256715F9A4C0F0A951747F1/14FE085F/20555" vheight="" vwidth="500" orisrc="/__local/1/29/7D/DD55256715F9A4C0F0A951747F1_14FE085F_20555.jpeg" class="img_vsb_content"> 
+ <img src="/__local/4/D8/B2/07B6C12262CD0511044097C3179_5462B519_18B2E.jpeg" width="500" alt="18B2E" vsbhref="vurl" vurl="/_vsl/4D8B207B6C12262CD0511044097C3179/5462B519/18B2E" vheight="" vwidth="500" orisrc="/__local/4/D8/B2/07B6C12262CD0511044097C3179_5462B519_18B2E.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>“厚重人才成长支持计划”</strong></p>
+<p style="text-indent: 2em;">2016年以来，先后立项50余个“厚重人才成长支持计划”项目，以第二课堂为主要载体，支持学生成长发展为具有家国情怀与民族复兴的理想担当、哲学功底与面向未来的视野、人文素养与建设性的思维、共享观念与跨文化沟通的能力、坚强意志与健全的人格的厚重人才。</p>
+<p style="text-align: center">
+ <img src="/__local/E/6B/4A/3F48021830BAA3C616D04A89434_484178BA_2338B.jpeg" width="500" alt="2338B" vsbhref="vurl" vurl="/_vsl/E6B4A3F48021830BAA3C616D04A89434/484178BA/2338B" vheight="" vwidth="500" orisrc="/__local/E/6B/4A/3F48021830BAA3C616D04A89434_484178BA_2338B.jpeg" class="img_vsb_content"> 
+ <img src="/__local/4/AD/D7/9A6D48CE2C3E87C93AF1E431850_597F2481_18DA8.jpeg" width="500" alt="18DA8" vsbhref="vurl" vurl="/_vsl/4ADD79A6D48CE2C3E87C93AF1E431850/597F2481/18DA8" vheight="" vwidth="500" orisrc="/__local/4/AD/D7/9A6D48CE2C3E87C93AF1E431850_597F2481_18DA8.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>“石榴花开”多民族优秀学生培养计划</strong></p>
+<p style="text-indent: 2em;">通过讲座培训、实践调研等多种培养方式，为来自各民族的人大师生提供加强交流、促进成长的平台，用实际行动践行习近平总书记提出的各民族大团结“石榴籽”精神，全面促进各民族学生的成长成才，有力提升思政工作的精准度和有效性。</p>
+<p style="text-align: center">
+ <img src="/__local/7/DC/07/CEC9A69EB57A812A47F95E8018B_65659F21_1A91E.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/7DC07CEC9A69EB57A812A47F95E8018B/65659F21/1A91E" vheight="" vwidth="500" orisrc="/__local/7/DC/07/CEC9A69EB57A812A47F95E8018B_65659F21_1A91E.jpeg" class="img_vsb_content"> 
+ <img src="/__local/7/DA/5E/607812AD95205875C87897813D2_95377A7F_1BD10.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/7DA5E607812AD95205875C87897813D2/95377A7F/1BD10" vheight="" vwidth="500" orisrc="/__local/7/DA/5E/607812AD95205875C87897813D2_95377A7F_1BD10.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>“蒲公英计划”</strong></p>
+<p style="text-indent: 2em;">选拔培养优秀学生兼职辅导员，提升学生兼职辅导员的综合素养和工作能力，进一步提升朋辈在思想引领和教育互助方面的积极作用，培养了大批优秀学生辅导员骨干。</p>
+<p style="text-align: center">
+ <img src="/__local/C/4A/E8/11262523E8FD51C8B2D599AB7E5_CDABE416_129CD.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/C4AE811262523E8FD51C8B2D599AB7E5/CDABE416/129CD" vheight="" vwidth="500" orisrc="/__local/C/4A/E8/11262523E8FD51C8B2D599AB7E5_CDABE416_129CD.jpeg" class="img_vsb_content"> 
+ <img src="/__local/C/36/A8/22FB9A4FDE187020F70BFDF8E06_60B333B0_1F3CA.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/C36A822FB9A4FDE187020F70BFDF8E06/60B333B0/1F3CA" vheight="" vwidth="500" orisrc="/__local/C/36/A8/22FB9A4FDE187020F70BFDF8E06_60B333B0_1F3CA.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><strong>三、多措并举优化管理服务&nbsp;<span style="text-indent: 2em;">助力学生成长成才</span></strong></p>
+<p style="text-indent: 2em; text-align: center;"><strong>构建精细化管理育人和发展型资助育人体系</strong></p>
+<p style="text-indent: 2em;">紧扣育人导向，构建精细化管理育人和发展型资助育人体系，努力构筑有温度、有法度、有深度、有高度的资助育人体系，合理拓展学生奖助项目、提升奖助标准、扩大奖助覆盖面，强化学生奖励在价值引领、学业促进、素质提升、能力发展等方面的功能，充分发挥了奖励资助体系奖优促学、帮困助学的功能。 2021年，创新开设“安全教育课”，统筹校内外各项资源，强化学生安全意识，维护校园安全稳定。</p>
+<p style="text-align: center">
+ <img src="/__local/C/AB/C3/F13F7D4A02D1B8E0A5145D9BFCB_C9863F97_1D6C8.jpeg" width="500" alt="1D6C8" vsbhref="vurl" vurl="/_vsl/CABC3F13F7D4A02D1B8E0A5145D9BFCB/C9863F97/1D6C8" vheight="" vwidth="500" orisrc="/__local/C/AB/C3/F13F7D4A02D1B8E0A5145D9BFCB_C9863F97_1D6C8.jpeg" class="img_vsb_content"> 
+ <img src="/__local/F/EF/75/E3FB816C435AFB4FDC7C24C03F3_3FB47F06_185D1.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/FEF75E3FB816C435AFB4FDC7C24C03F3/3FB47F06/185D1" vheight="" vwidth="500" orisrc="/__local/F/EF/75/E3FB816C435AFB4FDC7C24C03F3_3FB47F06_185D1.jpeg" class="img_vsb_content"> 
+ <img src="/__local/4/05/8E/F098378C3DC495585AFFA5B55E3_516398CE_1B450.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/4058EF098378C3DC495585AFFA5B55E3/516398CE/1B450" vheight="" vwidth="500" orisrc="/__local/4/05/8E/F098378C3DC495585AFFA5B55E3_516398CE_1B450.jpeg" class="img_vsb_content"> 
+ <img src="/__local/2/FB/CC/63A7FC9D35EE210961479A69BCC_12AC2790_1F7F0.png" width="500" vsbhref="vurl" vurl="/_vsl/2FBCC63A7FC9D35EE210961479A69BCC/12AC2790/1F7F0" vheight="" vwidth="500" orisrc="/__local/2/E0/7E/5FE7CF0BF93C1778A7D9EDB5150_56F3DC15_12A52B.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>关注心理成长，提供有温度的心理支持</strong></p>
+<p style="text-indent: 2em;">加强心理中心队伍建设，通过多种途径吸引高素质心理工作者与学生工作者加入。推进专业心理培训和心理督导的国内外合作，加强一对一心理咨询及团体辅导课，开展朋辈心理咨询，为学生提供高水平心理健康教育与服务。建设完善以心理健康通识课、提升课、专题课“三课”为基础的心理知识普及机制，开展形式多样、内容丰富的心理关爱活动，为学生心理健康保驾护航。</p>
+<p style="text-align: center">
+ <img src="/__local/A/0B/2F/59D621FD4940E61A51F676E3AAC_2EF06CF0_D576.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/A0B2F59D621FD4940E61A51F676E3AAC/2EF06CF0/D576" vheight="" vwidth="500" orisrc="/__local/A/0B/2F/59D621FD4940E61A51F676E3AAC_2EF06CF0_D576.jpeg" class="img_vsb_content"> 
+ <img src="/__local/D/26/EB/72585EEFF7C223EEFD13FAEB4E9_32EFECEC_1D2F2.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/D26EB72585EEFF7C223EEFD13FAEB4E9/32EFECEC/1D2F2" vheight="" vwidth="500" orisrc="/__local/D/26/EB/72585EEFF7C223EEFD13FAEB4E9_32EFECEC_1D2F2.jpeg" class="img_vsb_content"> 
+ <img src="/__local/8/DF/16/4BC72B8174CD943FF2185717B83_14F8CC43_21C31.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/8DF164BC72B8174CD943FF2185717B83/14F8CC43/21C31" vheight="" vwidth="500" orisrc="/__local/8/DF/16/4BC72B8174CD943FF2185717B83_14F8CC43_21C31.jpeg" class="img_vsb_content"> 
+ <img src="/__local/A/19/4A/59D2EEBA81543BFDB4006436E8C_A7EBD9D3_1AE2A.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/A194A59D2EEBA81543BFDB4006436E8C/A7EBD9D3/1AE2A" vheight="" vwidth="500" orisrc="/__local/A/19/4A/59D2EEBA81543BFDB4006436E8C_A7EBD9D3_1AE2A.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>加强学业辅导，实施“励学人大”专项计划</strong></p>
+<p style="text-indent: 2em;">聚焦学生在各学习阶段的具体问题，以定制化服务为特色，提供学生专属的学业辅导，通过一对一学业咨询、团体辅导课等形式多样、内容丰富的咨询服务，切实帮助学生分析解答具体问题，聚合校园内外、各个方面、多种渠道的学业资源，为同学提供多层次、多样化、专业化的学业辅导。</p>
+<p style="text-align: center">
+ <img src="/__local/0/10/70/1E4DFDA723FE5485C30B1ACE615_D2CAED21_19CB3.jpeg" width="500" alt="19CB3" vsbhref="vurl" vurl="/_vsl/010701E4DFDA723FE5485C30B1ACE615/D2CAED21/19CB3" vheight="" vwidth="500" orisrc="/__local/0/10/70/1E4DFDA723FE5485C30B1ACE615_D2CAED21_19CB3.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">“励学相伴”朋辈学业咨询师培训会</p>
+<p style="text-align: center">
+ <img src="/__local/E/61/B6/926B60D5FC0F3D31060E619C986_C791804A_B030.jpeg" width="500" alt="B030" vsbhref="vurl" vurl="/_vsl/E61B6926B60D5FC0F3D31060E619C986/C791804A/B030" vheight="" vwidth="500" orisrc="/__local/E/61/B6/926B60D5FC0F3D31060E619C986_C791804A_B030.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">“励学相伴”一对一朋辈学业咨询</p>
+<p style="text-align: center">
+ <img src="/__local/8/0F/65/0488FEABAF46E3F63BC6E3D1D82_228C6A28_B6280.png" width="500" alt="B6280" vsbhref="vurl" vurl="/_vsl/80F650488FEABAF46E3F63BC6E3D1D82/228C6A28/B6280" vheight="" vwidth="500" orisrc="/__local/8/0F/65/0488FEABAF46E3F63BC6E3D1D82_228C6A28_B6280.png" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><strong>四、整合资源加强队伍建设&nbsp;<span style="text-indent: 2em;">打造学工质量工程</span></strong></p>
+<p style="text-indent: 2em; text-align: center;"><strong>选齐配强人员</strong></p>
+<p style="text-indent: 2em; text-align: center;"><strong>夯实学生思想政治工作重要基础</strong></p>
+<p style="text-indent: 2em;">加强辅导员队伍建设，充实力量，选强配齐工作队伍，规范选聘流程，严格选聘要求，目前学校专职辅导员与学生人数比例已1:200,并源头上保证了专职辅导员队伍的素质和水平，为开展思政工作筑牢坚实保障。聘请包括荣誉一级教授郭湛、二级教授易丹辉等在内的一批退休的知名教授担任“荣誉辅导员”，为青年学子导航理想人生，为青年教师和辅导员树立榜样和标杆，进一步巩固“全员育人”的工作格局。</p>
+<p style="text-align: center">
+ <img src="/__local/F/80/FB/F546DBD9A4DAB887F5414CDEAC1_AF3AFCF2_1FAF0.jpeg" width="500" alt="1FAF0" vsbhref="vurl" vurl="/_vsl/F80FBF546DBD9A4DAB887F5414CDEAC1/AF3AFCF2/1FAF0" vheight="" vwidth="500" orisrc="/__local/F/80/FB/F546DBD9A4DAB887F5414CDEAC1_AF3AFCF2_1FAF0.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>加强能力建设</strong></p>
+<p style="text-indent: 2em; text-align: center;"><strong>全面提升辅导员队伍的能力素质</strong></p>
+<p style="text-indent: 2em;">完善培养培训制度，围绕现实工作中的具体问题，邀请知名理论专家、优秀辅导员代表、学生工作专业领域的资深骨干等群体，对辅导员开展实务培训研讨；打造辅导员“样板工作室”，展示优秀辅导员工作室工作成果及具体举措，充分发挥先进榜样的示范带动作用。</p>
+<p style="text-align: center">
+ <img src="/__local/D/F9/67/527ED5B31E2272E9B474BEF596B_A5E2E264_1BF62.jpeg" width="500" alt="1BF62" vsbhref="vurl" vurl="/_vsl/DF967527ED5B31E2272E9B474BEF596B/A5E2E264/1BF62" vheight="" vwidth="500" orisrc="/__local/D/F9/67/527ED5B31E2272E9B474BEF596B_A5E2E264_1BF62.jpeg" class="img_vsb_content"> 
+ <img src="/__local/E/93/A9/184E509059774422243A8A34B5A_AB616163_186F7.jpeg" width="500" alt="186F7" vsbhref="vurl" vurl="/_vsl/E93A9184E509059774422243A8A34B5A/AB616163/186F7" vheight="" vwidth="500" orisrc="/__local/E/93/A9/184E509059774422243A8A34B5A_AB616163_186F7.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>做好评奖评优</strong></p>
+<p style="text-indent: 2em; text-align: center;"><strong>搭建展示平台提升辅导成效</strong></p>
+<p style="text-indent: 2em;">修订完善系列管理办法，实施学生工作重点任务清单制，落实评奖评优相关细则，加强辅导员工作规范化程度。举办学工系统表彰会，评选优秀思政工作团队、优秀辅导员及精品思政项目等荣誉，发挥榜样示范作用，推动学校辅导员队伍工作成效整体提升。</p>
+<p style="text-align: center">
+ <img src="/__local/7/62/02/451D4330484B200238D8A393867_87B63F63_18BAD.jpeg" width="500" alt="18BAD" vsbhref="vurl" vurl="/_vsl/76202451D4330484B200238D8A393867/87B63F63/18BAD" vheight="" vwidth="500" orisrc="/__local/7/62/02/451D4330484B200238D8A393867_87B63F63_18BAD.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>结语</strong></p>
+<p style="text-indent: 2em;">习近平总书记在全国高校思想政治工作会议上的重要讲话，为我们在新形势下加强和改进高校思想政治教育，奋进新时代、走好新征程做出了重要指示。五年来，高校思想政治工作取得了历史性成就。展望未来，我们将以全国高校思想政治工作会议召开五周年为契机，在现有的良好基础上，进一步优化完善“三全育人”工作机制，遵循教育规律，传承红色基因，弘扬优良传统，努力完成好立德树人根本任务，培养中国特色社会主义优秀建设者和可靠接班人！</p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4751.htm">形势与政策专题研讨课 | 坚持党对人才工作的全面领导</a></p>
+        <p>下一条：<a href="4749.htm">立德楼“殊相融通”主题画展师生参观活动顺利举办</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

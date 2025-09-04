@@ -1,0 +1,424 @@
+http://xsc.ruc.edu.cn/info/1022/5196.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>人大“先锋闯将”计划等项目成员开展“三山五园”科技创新参访活动-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,人大,先锋,闯将,计划,项目,成员,开展,三山,科技,创新,参访,活动" />
+<META Name="description" Content="近日，“先锋闯将”优秀学生培养计划创新型企业参访交流项目第二期活动顺利举行。 “先锋闯将”优秀学生培养计划、“红船领航”先锋营等100名项目成员赴海淀区城市大脑、中关村国家自主创新示范区、颐和园光科技馆等地开展调研。海淀城市大脑展示体验中心近年来，为了提升城市治理水平、精准科学破解城市治理难题，海淀区整合区域内各政务资源，开发“城市大脑”综合系统，将“人、车、地、事、物”的时空动态以可视化形式呈现..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5196,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>人大“先锋闯将”计划等项目成员开展“三山五园”科技创新参访活动</h3>
+            <i>发布日期：2023-10-31　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;">近日，“先锋闯将”优秀学生培养计划创新型企业参访交流项目第二期活动顺利举行。 “先锋闯将”优秀学生培养计划、“红船领航”先锋营等100名项目成员赴海淀区城市大脑、中关村国家自主创新示范区、颐和园光科技馆等地开展调研。</p>
+<p style="text-align: center"><img src="/__local/0/27/94/A9FC4672D793C2393958C74DB2B_4B0E6504_229A4.jpg" width="500" vsbhref="vurl" vurl="/_vsl/02794A9FC4672D793C2393958C74DB2B/4B0E6504/229A4" vheight="" vwidth="500" orisrc="/__local/0/27/94/A9FC4672D793C2393958C74DB2B_4B0E6504_229A4.jpg" class="img_vsb_content"></p>
+<p>海淀城市大脑展示体验中心<br></p>
+<p style="text-indent: 2em;">近年来，为了提升城市治理水平、精准科学破解城市治理难题，海淀区整合区域内各政务资源，开发“城市大脑”综合系统，将“人、车、地、事、物”的时空动态以可视化形式呈现。同学们在城市管理、公共安全、生态环保、城市交通等场景中体验了人工智能、大数据、区块链等新一代信息技术在城市治理中的具体应用，切身感受到新型智慧城市治理体系和治理能力现代化的广阔发展前景。</p>
+<p style="text-align: center"><img src="/__local/3/F3/93/171E4AC04CC6CFA9DB142747FA5_9B358DD9_1C020.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3F393171E4AC04CC6CFA9DB142747FA5/9B358DD9/1C020" vheight="" vwidth="500" orisrc="/__local/3/F3/93/171E4AC04CC6CFA9DB142747FA5_9B358DD9_1C020.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/5C/92/A0EEFFF42423CB4A9540A0FFF5A_2666CFD0_15B8B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/15C92A0EEFFF42423CB4A9540A0FFF5A/2666CFD0/15B8B" vheight="" vwidth="500" orisrc="/__local/1/5C/92/A0EEFFF42423CB4A9540A0FFF5A_2666CFD0_15B8B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/F6/53/971B3ABC073DF0ABD9648554CC2_E61D02C4_13603.jpg" width="500" vsbhref="vurl" vurl="/_vsl/EF653971B3ABC073DF0ABD9648554CC2/E61D02C4/13603" vheight="" vwidth="500" orisrc="/__local/E/F6/53/971B3ABC073DF0ABD9648554CC2_E61D02C4_13603.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/6F/08/0765457B2BC5EA870B4610B774C_15207599_1033B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/06F080765457B2BC5EA870B4610B774C/15207599/1033B" vheight="" vwidth="500" orisrc="/__local/0/6F/08/0765457B2BC5EA870B4610B774C_15207599_1033B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/ED/91/7DB0704CED392C8D2BF511DBC1B_4467D02E_10A54.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9ED917DB0704CED392C8D2BF511DBC1B/4467D02E/10A54" vheight="" vwidth="500" orisrc="/__local/9/ED/91/7DB0704CED392C8D2BF511DBC1B_4467D02E_10A54.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/69/B6/B54883C69992D893153AC3365B9_2DA9AC81_1F580.jpg" width="500" vsbhref="vurl" vurl="/_vsl/069B6B54883C69992D893153AC3365B9/2DA9AC81/1F580" vheight="" vwidth="500" orisrc="/__local/0/69/B6/B54883C69992D893153AC3365B9_2DA9AC81_1F580.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/C1/AA/590AE6A818C121E1830BBCD22A2_F64630A7_1D123.jpg" width="500" vsbhref="vurl" vurl="/_vsl/4C1AA590AE6A818C121E1830BBCD22A2/F64630A7/1D123" vheight="" vwidth="500" orisrc="/__local/4/C1/AA/590AE6A818C121E1830BBCD22A2_F64630A7_1D123.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/07/AF/01CDB4D819B2F20381E2AF38ABE_98884467_20B4B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/107AF01CDB4D819B2F20381E2AF38ABE/98884467/20B4B" vheight="" vwidth="500" orisrc="/__local/1/07/AF/01CDB4D819B2F20381E2AF38ABE_98884467_20B4B.jpg" class="img_vsb_content"></p>
+<p>中关村国家自主创新示范区展示中心</p>
+<p style="text-indent: 2em;">中关村是我国第一个国家级高新技术产业开发区、第一个国家自主创新示范区。同学们走进“中关村十年创新成果展”，在前沿信息科技、航空航天、新材料、绿色双碳、元宇宙、高端制造等八个板块的主题展览中进行沉浸式参观互动，了解中关村十年以来的发展变革与巨大成就，体悟到中关村不负使命嘱托、自立自强，在科技尖端开拓创新的责任担当。</p>
+<p style="text-align: center"><img src="/__local/6/F6/3B/B0FEDDF8C6F880A50AB9DB08109_49EF34A9_20B83.jpg" width="500" vsbhref="vurl" vurl="/_vsl/6F63BB0FEDDF8C6F880A50AB9DB08109/49EF34A9/20B83" vheight="" vwidth="500" orisrc="/__local/6/F6/3B/B0FEDDF8C6F880A50AB9DB08109_49EF34A9_20B83.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/69/0C/974253A3E3473FBFC2D1F76ABEE_0972E8AF_1CF75.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0690C974253A3E3473FBFC2D1F76ABEE/0972E8AF/1CF75" vheight="" vwidth="500" orisrc="/__local/0/69/0C/974253A3E3473FBFC2D1F76ABEE_0972E8AF_1CF75.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/9B/9D/5EE31D77D263D1E3E3946C520F5_2FB69F45_1821F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/39B9D5EE31D77D263D1E3E3946C520F5/2FB69F45/1821F" vheight="" vwidth="500" orisrc="/__local/3/9B/9D/5EE31D77D263D1E3E3946C520F5_2FB69F45_1821F.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/0C/82/9E774507D748679634F11E31544_2E9C682E_19694.jpg" width="500" vsbhref="vurl" vurl="/_vsl/00C829E774507D748679634F11E31544/2E9C682E/19694" vheight="" vwidth="500" orisrc="/__local/0/0C/82/9E774507D748679634F11E31544_2E9C682E_19694.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/7F/69/267E559EBBFAA3C21DEB8B462AB_60C271BA_14C0D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F7F69267E559EBBFAA3C21DEB8B462AB/60C271BA/14C0D" vheight="" vwidth="500" orisrc="/__local/F/7F/69/267E559EBBFAA3C21DEB8B462AB_60C271BA_14C0D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/3D/21/DBD6A065350085FAFDE6F6C809B_2247F9DA_D7C7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/53D21DBD6A065350085FAFDE6F6C809B/2247F9DA/D7C7" vheight="" vwidth="500" orisrc="/__local/5/3D/21/DBD6A065350085FAFDE6F6C809B_2247F9DA_D7C7.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/63/17/3B5027CBD8325FCCABDAD687CA1_196DDD4E_1240F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/263173B5027CBD8325FCCABDAD687CA1/196DDD4E/1240F" vheight="" vwidth="500" orisrc="/__local/2/63/17/3B5027CBD8325FCCABDAD687CA1_196DDD4E_1240F.jpg" class="img_vsb_content"></p>
+<p>颐和园光科技馆</p>
+<p style="text-indent: 2em;">颐和园光科技馆以光为主题，集知识性、艺术性、科技性和文化性于一体，代表了中国光科技在全球的领先水平。同学们先后参观 “光之简史”“光与空间”“光与城市”等展出，实地学习光科技在未来智慧城市的应用，现场聆听地下空间地上化新理念，亲身体验立体视听系统，在声、光、影、电融合之中，感受科技创新带来的美学新体验。</p>
+<p style="text-align: center"><img src="/__local/4/1C/17/7F26C7B34F3C8ABDC95D7602425_6A365056_14DE9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/41C177F26C7B34F3C8ABDC95D7602425/6A365056/14DE9" vheight="" vwidth="500" orisrc="/__local/4/1C/17/7F26C7B34F3C8ABDC95D7602425_6A365056_14DE9.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/6/78/D3/83DD41B9CC0E79E89B51BE1166E_1398A322_15EAF.jpg" width="500" vsbhref="vurl" vurl="/_vsl/678D383DD41B9CC0E79E89B51BE1166E/1398A322/15EAF" vheight="" vwidth="500" orisrc="/__local/6/78/D3/83DD41B9CC0E79E89B51BE1166E_1398A322_15EAF.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/88/67/419A4B27968B4615E2A91C915B9_11E55EC4_CD9B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/28867419A4B27968B4615E2A91C915B9/11E55EC4/CD9B" vheight="" vwidth="500" orisrc="/__local/2/88/67/419A4B27968B4615E2A91C915B9_11E55EC4_CD9B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/55/38/A66ACCDD9321B2D83504711EF55_55F71C6E_EFEA.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F5538A66ACCDD9321B2D83504711EF55/55F71C6E/EFEA" vheight="" vwidth="500" orisrc="/__local/F/55/38/A66ACCDD9321B2D83504711EF55_55F71C6E_EFEA.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/99/CE/C1F1DC8412EF7C6C54A1BB0F653_21D133C2_12600.jpg" width="500" vsbhref="vurl" vurl="/_vsl/499CEC1F1DC8412EF7C6C54A1BB0F653/21D133C2/12600" vheight="" vwidth="500" orisrc="/__local/4/99/CE/C1F1DC8412EF7C6C54A1BB0F653_21D133C2_12600.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/CD/3C/C64CD07827C431D1164F965D050_727628F3_19EBB.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8CD3CC64CD07827C431D1164F965D050/727628F3/19EBB" vheight="" vwidth="500" orisrc="/__local/8/CD/3C/C64CD07827C431D1164F965D050_727628F3_19EBB.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/E6/55/8FF6C97E6232ABCDBE28324D9CD_9FB57255_140B4.jpg" width="500" vsbhref="vurl" vurl="/_vsl/5E6558FF6C97E6232ABCDBE28324D9CD/9FB57255/140B4" vheight="" vwidth="500" orisrc="/__local/5/E6/55/8FF6C97E6232ABCDBE28324D9CD_9FB57255_140B4.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/BE/EE/350C35BCB7FB749864DBA72C418_EAD04978_145CE.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9BEEE350C35BCB7FB749864DBA72C418/EAD04978/145CE" vheight="" vwidth="500" orisrc="/__local/9/BE/EE/350C35BCB7FB749864DBA72C418_EAD04978_145CE.jpg" class="img_vsb_content"></p>
+<p>活动感想</p>
+<p>谭静彤</p>
+<p>统计学院本科生</p>
+<p style="text-indent: 2em;">从城市大脑到中关村国家自主创新示范区，再到光科技馆，我从海淀的缩影里窥见了中国科技实力的腾飞。在城市大脑展示区，我看见政府、研究院、公司与产业紧密联合，编织出细密而智慧的神经网络，仅仅敲动鼠标，一整个城区内的丝丝缕缕都能握于掌中。移步创新示范区，手术机器人助推精密化医疗，TD20无人机为抗震救灾保驾护航，京东方的半导体使得曾经价格高昂的液晶电视飞入寻常百姓家……中关村十年来始终步履不停，领跑中国的科技创新之路。踏入光科技馆，展品体现出的浪漫情怀与实用价值更触动到大家的心灵，十万根光纤组成的萤火虫巢穴，宜居的控光客厅，和将地上阳光导入地下的奇妙设计无一不令人拍手叫绝。大到无人车、量子计算机，小到一根细细的光纤，这些诞生于人类智慧的创新成果都为现代社会增色添彩，我们每个人的生活都也与如此多的高精尖领域紧密相连。科学技术是第一生产力，人才是第一资源。作为青年学子，我们应当努力钻研专业知识，探索前沿领域，为建设科技强国贡献自己的力量。</p>
+<p>李鑫</p>
+<p>农业与农村发展学院本科生</p>
+<p style="text-indent: 2em;">旷古的星星火光轻轻跃动，沿续至今，成为照拂人间的万家灯火；宇宙大爆炸的余烬点点飘散，时序交替，于无际空间中不息地吟唱量子态的颂歌。密集繁复的神经元错综而有序地联结，触一点可及全局，牵一发而动全身，城市大脑的运作纷繁又无止歇。智慧治理的足迹遍布我们生活的每一个角落，从生物医疗到空天动力，到元宇宙开发，再到智慧基建设施，智能家居，AI科技、光科技等众多高精尖技术正从理论的高塔走向每个人的寻常生活。中国不断借助科技思考民生，以“中国式硬核”“中国式浪漫”描画科技蓝图，推出科技盛宴。作为“红船领航”先锋营的学员，更应惟精惟勤，精于所学，让青春在国家科技创新领域绽放光彩！</p>
+<p>张一冰</p>
+<p>商学院本科生</p>
+<p style="text-indent: 2em;">这是一场高科技的盛宴：几年之间，城市大脑系统从无到有，多个领域不同系统数据的接入和互通，数字孪生的高精度、高效率、高自动化让我大开眼界；中关村自主创新示范区展示出来的各个领域的前沿尖端企业产品，无论是航空航天、生物医疗、人工智能，还是芯片、新材料与氢能都让我惊叹不已。我看到的科技又不只是冰冷的技术，还充满着人文关怀和艺术气息，我们用科技解决问题、改善生活，光科技馆里的光影世界更是充满了浪漫的想象力和审美追求。未来已经来临，吾辈青年更该深入学习与奋斗，莫待韶华老、勇做弄潮儿！</p>
+<p>徐彤菲</p>
+<p>法学院本科生</p>
+<p style="text-indent: 2em;">走进城市大脑展示体验中心，我发现：当技术与人文关怀交融，机械的数据便有了温度；当科技赋能城市治理，共建共治共享的前进步伐便能更加清晰、笃定。迈入中关村自主创新示范区，遍览量子技术、自动驾驶、元宇宙等展厅，我如漫步于浩瀚穹宇，感受着中国科技的无穷伟力，震撼与自豪之情油然而生。畅游光科技体验馆，我既在旖旎瑰丽的光之艺术中放松了身心，也在了解环保光源等设施后有了对协调科技发展与环境保护的新见解。本次“三山五园”科技创新之旅让我深切地感受到科技为生活带来的增色与便利。科技创新打开的不仅是生产生活的新局面，更是时代前进的新机遇。处在百年未有之大变局，我辈青年应为科技创新添砖加瓦、为建设社会主义现代化强国提供不竭动力！</p>
+<p>刘涤心</p>
+<p>外国语学院本科生</p>
+<p style="text-indent: 2em;">此次“三山五园”科技创新之旅，通过声、光、色、电最新科技成果的呈现，让我沉浸式地感受了近年来我国科技的蓬勃发展，也激发了我的科技兴趣和民族自豪感。惊叹之余，我更感受到了智能科技时代吾辈青年所肩负的使命与重任。科技之于我们，不应该仅仅是冰冷的字眼或生活的辅助，而更应该是我们推动世界发展向前的不可或缺的工具，正如光科技馆文字所示，我们应投入时代洪流中，以青年的力量赋予科技以温度，从而“予四时以嬗替，赠世界以华彩，授生命以繁荣”。而唯有如此，我们才能以数字之声向世界讲好中国故事，把中国式现代化的美好图景一步步变为现实。愿你我于这河清海晏的太平盛世中，能够以青年学子的身份，汇科技之火，照亮未来发展之光！</p>
+<p><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5195.htm">携手同行！“先锋闯将”优秀学生培养计划（第2期）辅导员招募启动！</a></p>
+        <p>下一条：<a href="5153.htm">关心天下事，走好脚下路！人大“宝藏课”上新了！</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

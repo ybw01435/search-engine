@@ -1,0 +1,403 @@
+http://xsc.ruc.edu.cn/info/1022/2363.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>“让新生入学第一天就有家的温暖”——2012年我校学生社区迎新工作纪实-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,“让新生入学第一天就有家的温暖”——2012年我校学生社区迎新工作纪实" />
+<META Name="description" Content="9月10日是我校2012级新生报到的日子，在学生工作部的指导下，公寓辅导员和公寓学生自我管理委员会全体成员共同开展了一系列社区迎新活动，为新生入学提供贴心周到的便利和服务，收到师生、家长的广泛好评。筹备有序..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',2363,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>“让新生入学第一天就有家的温暖”——2012年我校学生社区迎新工作纪实</h3>
+            <i>发布日期：2012-09-19　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">9月10日是我校2012级新生报到的日子，在学生工作部的指导下，公寓辅导员和公寓学生自我管理委员会全体成员共同开展了一系列社区迎新活动，为新生入学提供贴心周到的便利和服务，收到师生、家长的广泛好评。</p>
+<p><strong>筹备有序，设计精细</strong></p>
+<p>为确保迎新工作平稳有序，学生工作部成立社区迎新工作组，下设人员统筹组、文字材料组、宣传报道组和后勤保障组分项管理相关事务。各组从8月25日即陆续开始工作，密切配合，协同一致，建立了高效有序的工作模式。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/D/4C/DE/E774DB11EC9028188F7C417C329_6C9969B6_127B2.jpg?e=.jpg" style="width: 500px;"></p>
+<p>9月9日和9月10日从早上7点到晚上7点，社区迎新工作组在品园、知行和东风三大社区设置了六个社区迎新咨询服务站，向新生发放“新生入住大礼包”。“大礼包”中有《2012年新生入住指南》、校历、新生安全提示、公寓辅导员简介折页、自管会简介折页等各项资料。</p>
+<p>结合知行社区新生住宿规模大的实际情况，社区迎新工作组特别注意加强知行社区的工作力度。在展棚四周悬挂了“公寓辅导员欢迎新生入住”，“人大自管会期待你的加入”等横幅，并设置辅导员、自管会宣传展板。辅导员和自管会同学分别统一着装，以饱满的精神状态细致开展工作。</p>
+<p>除了固定站点，工作组还特别设立了骑行小分队穿梭于各个服务站点之间，补给宣传材料，及时应对突发情况。</p>
+<p><strong>贴心关怀，无微不至</strong></p>
+<p>两天时间里，辅导员和自管会同学分四班轮流工作，累计上岗120多人次。他们耐心细致地为每一位新生发放“大礼包”，并提供咨询服务，得到了新生和家长的肯定。一位新生感慨地说：“我觉得他们的服务非常周到，不但帮助我找到宿舍并安顿下来，还为我们提供饮用水。我觉得心里暖暖的。非常感谢他们。”</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/4/51/DA/E35D97FCD77AD1E30864BAF628C_45015CD1_1456C.jpg?e=.jpg" style="width: 500px;"></p>
+<p>当看到一些新生行李非常多时，辅导员和自管会同学还积极热心地帮助新生搬运行李，得到了家长和同学们的高度评价。当一名自管会同学帮一位家长把行李搬到东风五楼的六层宿舍后，家长十分感激，他看着同学身上绿色的工作服，竖起了大拇指：“公寓学生自我管理委员会，这个组织干得好！”</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/9/9E/C3/1B0161FA3BA57AF16963403FF1F_119E5482_131B0.jpg?e=.jpg" style="width: 500px;"></p>
+<p>在知行五楼服务点，一名新生忘带录取通知书，她心急如焚地向自管会同学询问公用电话亭的位置，这时，正在值班的郑柏楠同学立刻主动把自己的手机借给了该同学，帮助这名同学及时联系到了父母。郑柏楠说：“能够为学弟学妹们排忧解难是一件特别开心、特别有意义的事！”</p>
+<p>考虑到新生和家长长途跋涉，每个咨询服务站都配备了饮水机、一次性纸杯和椅子，方便新生和家长喝水、休息。公寓辅导员和自管会的同学们通过细心周到的服务让新生和家长们感受到人大学生社区文化的关怀和善意。</p>
+<p><strong>特色活动，趣味无限</strong></p>
+<p>迎新活动中，每个服务点还特别准备了白色横幅，让新同学在上面写下自己初来人大的心情和对人大的印象。不少同学难掩自己来到人大的激动之情，在白布上留下了“人大我来了！”、“加油人大！”等激情的话语，还有一些同学在感言中表达了对人大的赞美之情，如“小且精致”、“庄重大气”……。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/6/B1/E1/B9649D0F5CE96317BB2693FCC23_5FC94E90_CD42.jpg?e=.jpg" style="width: 500px;"> </p>
+<p>9月10日上午9点到下午3点，校园内还有一道亮丽的“绿色风景线”——自管会宣传小车队。他们统一着装，骑着自行车在全校范围内巡回，明德广场、照相处、交费处、宿舍、食堂等地方都有他们的身影。引导新生及家长，为其答疑，发放新生安全提示和宣传资料等——他们就像人大小使者，哪里需要就往哪里去，送去学校的问候和温情。</p>
+<p>新生生日会也是每年迎新日的特色亮点活动。10名过生日同学齐聚品园四楼自管会工作室，自管会的同学们为他们准备了精美的生日蛋糕、生日礼包，还和他们一起玩破冰游戏。特别令人惊喜的是，他们还邀请到我校常务副校长冯惠玲教授一起与同学们庆生。几位新生表示，从来没想到学校会如此关心、爱护学生，一入学就感受到这样特别的照顾，觉得非常温暖和感动。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/F/9D/C4/89BE0F1D3729CBB529CEE2882D3_A4A5DE29_14402.jpg?e=.jpg" style="width: 500px;"></p>
+<p><strong>爱心传递，社区特色</strong></p>
+<p>我校开展社区迎新工作的传统可以追溯至2006年。多年来，学生工作部指导公寓辅导员和自管会积极创新工作思路，细化工作方案，不断使社区迎新成为一项有规范、有特色、有创新的迎新日重点工作。</p>
+<p>学生工作部副部长文书锋老师介绍到，本次社区迎新工作有以下特点：一是加强工作人员指导，对全体辅导员和自管会进行系统培训；二是加强公寓辅导员和自管会同学的协作力度，形成工作合力；三是分工明确，设立四个专项工作组，完善工作流程；四是统一着装，提高公寓辅导员和自管会的对外形象宣传力度；五是多角度，全覆盖。六个迎新服务站覆盖本科生和研究生全部新生公寓，还设立流动服务站——骑行小分队。</p>
+<p>本年度社区迎新系列活动的成功举办，为新生入学、入住提供了方便，也为新生适应宿舍生活、建立良好宿舍关系、形成健康文明的生活习惯和提高同学对社区和公寓的归属感奠定了基础。同时，我校公寓辅导员和自管会同学的精心准备和认真付出得到了新生、家长和学校领导、老师的一致好评。</p>
+<p>9月10日下午，冯惠玲常务副校长和马俊杰副书记分别来到品园社区和知行社区的迎新咨询服务站，看望公寓辅导员和自管会同学，详细了解社区迎新工作情况，查看社区迎新各项材料的发放和问题咨询情况。他们对同学们的努力和贡献表示赞许和感激，希望他们继续努力，为同学打造更温馨的环境，营造更浓厚的家的氛围。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/E/3B/D7/65E69471487C746488CC388A140_1442B786_F1D5.jpg?e=.jpg" style="width: 500px;"></p>
+<p class="vsbcontent_end">迎新工作人员统筹组组长黄蓓说，看到师弟师妹们平安顺利入住，这是我们所有公寓辅导员最大的心愿，“希望他们与我们一起，为建设和谐社区一起加油！”自管会会长肖佳茜同学表示，自管会是一个非常年轻而有活力的学生组织，从新生入校第一天起，自管会愿意与全体新同学一起成长、一同进步。</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="2365.htm">牛维麟常务副书记、刘向兵副校长亲切慰问体育文化节表演参训新生</a></p>
+        <p>下一条：<a href="2360.htm">程天权书记为2012级本科新生作入学教育报告</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

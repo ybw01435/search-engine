@@ -1,0 +1,392 @@
+http://xsc.ruc.edu.cn/info/1022/2230.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>优秀是这样炼成的——记“北京市优秀示范班集体”信息资源管理学院09级本科档案班-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,优秀是这样炼成的——记“北京市优秀示范班集体”信息资源管理学院09级本科档案班" />
+<META Name="description" Content="2012年12月15日下午，北京大学廖凯原楼，当中国人民大学09级本科档案班团支书刘涛箭步走上领奖台，将“北京市优秀示范班集体”的奖状高高举过头顶时，本科四年的时光如走马灯般在他的眼前闪过：全班一起学习的课堂、..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',2230,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>优秀是这样炼成的——记“北京市优秀示范班集体”信息资源管理学院09级本科档案班</h3>
+            <i>发布日期：2013-03-11　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">2012年12月15日下午，北京大学廖凯原楼，当中国人民大学09级本科档案班团支书刘涛箭步走上领奖台，将“北京市优秀示范班集体”的奖状高高举过头顶时，本科四年的时光如走马灯般在他的眼前闪过：全班一起学习的课堂、一起游走过的胡同、一起支教过的讲台、一起打扫过的机房、一起参观过的大小档案馆，还有赛前一周频频通宵准备材料的刷夜场景以及班里同学满怀期待的眼神。这次获奖是这个大四班级最后一次作为一个集体获得荣誉，也是这个温馨团结的班级最完美的句号。这张薄薄的奖状浓缩了这个普通的班级四年来的成长历程。</p>
+<p>“兰台09”：一个名字，一种信仰</p>
+<p>或许是受专业性质的影响，“记录”成了09档案班最大的特色。09档案班有着属于自己的报纸、公共主页以及微博，这些记录班级成长档案的媒介都有一个共同的名字——兰台09。“兰台”本是汉代中央档案典籍库，用以收藏档案及图书的地方，后来演变为档案保管机构和档案工作的代名词。09档案班的同学将自己称为“兰台人”，用笔、用相机、用心记录着这个班级走向优秀的过程。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/A/3C/D9/40F8C2725E39005F3678D6CDA98_2C2E78C7_27A85.jpg?e=.jpg" style="width: 600px;"></p>
+<p>翻阅《兰台简报》，我们看到了一个充满朝气、温馨和睦的集体，他们在学习科研中你争我赶，在生活感情上互帮互助，在社会活动中乐于奉献。一个优秀的班级首先要打造良好的学习氛围，让同学们在课堂内外尽情地展现自己。“老师们常说，我们班的学风特别好。毋庸置疑，我们的确是一个积极学习和创新的班集体，我们从未停止思考，我们坚持学无止境。”韩同学在简报中曾写道。班上同学不仅注重课堂学习，也积极参与各类科研项目：11人参与全国省级档案馆网站测评项目、12人参与中国档案报国际档案网站专栏项目、17人参与国家社科重大项目《中国档案事业史知识库》、8人参与《中国档案》国际快讯专栏项目。这些成绩的取得充分展现了班级同学求真务实、脚踏实地的精神。认真严谨的兰台09人绝非两耳不闻窗外事的“学霸”，他们爱知识，也爱同学老师。周同学说：“如果真的像很多人都说的那样，人生最美好的时光就是在大学里的这四年，那么，我最美好的时光就是在人大以及09档案班度过的。”对于这个集体所给予的关爱，小曾是最有感触的。2009年秋，刚刚步入大学的小曾作为“甲流疑似病例”被隔离了起来，每日三餐如何解决成了一个难题。此时，刚刚相识、还不太熟悉的班级同学们主动承担起了这份重任，他们不顾被传染的危险，每天轮流早起20分钟为他送早饭、少睡20分钟为他送午饭、晚回20分钟为他送晚饭，这一个个20分钟像滴滴答答的甘霖滋润了小曾的心田：“我不是会表达感情的人，老师和同学们对我的关爱和照顾都铭记在我心间，有你们让我永不孤独。”这样一群爱心满满的同学，在如家人般相亲相爱的同时，也将爱的行动延伸到更远的地方。在班干部的组织下，每年四月的第二个星期六是09档案班的“志愿服务日”，他们的服务基地是北京市的“太阳村”，这里是服刑人员未成年子女聚集地，这些孩子在这里接受收养和教育。每一个“志愿服务日”同学们都为太阳村带去惊喜：2010年，同学们在力所能及的范围内为太阳村进行物资捐助，包括书籍，衣物，煤炭等，为太阳村村民的生活提供了更可靠的物质保证；2011年，同学们集体在北京太阳村的公益农场进行田间劳作，在爱心菜园种下了一颗颗爱心；2012年则是对可爱的孩子们进行启蒙引导和支教，包括绘画启蒙、陶笛初级演奏、数学物理等学科的教学等；在即将到来的这一个志愿日，09档案班的每一位成员都将为太阳村的孩子们写一封信，表达他们掩藏在文字背后真挚的关爱。</p>
+<p>兰台09，在这个共同的名字下，档案班的同学们将一种关于求知求是、爱己爱人的信仰记录在笔端、铭记在心间。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/E/6B/1A/9F33C18EC3EAB0A2EE243E1134B_068A2610_261ED.jpg?e=.jpg" style="width: 600px;"></p>
+<p>班主任：是师，如父！</p>
+<p>每一个班级都像一个柔嫩的绵羊群，如果说班干部是领头羊，那么班主任则是牧羊人。拥有一个认真负责的班主任是一个班级的幸运，09档案班无疑是幸运的。</p>
+<p>“王老师：蓦然回首，一年的大学时光已悄然流逝，09档案班从初始的青涩到如今的成熟，一路上都有您的关怀相伴。在陌生的环境里，在复杂的社会中，因为您的指导与支持，我们渐渐战胜胆怯，战胜困难。您对于我们，是师，如父！我们尊敬您，更加感谢您！”这是09档案班同学给班主任王丹老师的元旦贺卡祝词，简简单单几行字，凝练准确地传达了学生对班主任老师真挚的感激之情。在笔者走访的过程中，大家纷纷表示王老师对这个班级尽心尽力，班级荣誉的获得离不开班主任的关心和指导。2009年9月，从五湖四海汇聚到一起的22名新同学，面对这座国际化大都市和这所蜚声中外的高等学府，无不感到新奇而陌生。作为老北京人的王老师便给同学们开设了北京民俗文化的讲座，并组织同学们一起“游走胡同”。他带同学们参观位于张自忠路的人大老校区，穿梭于南锣鼓巷、帽儿胡同、烟袋斜街，品味老北京豆汁和各种地道京味儿美食。只有了解你所在地方和学校的历史，才能真正喜欢、融入这里，带着愉快的心情学习生活。在熟悉环境之后，王老师就给大家提出了争创优秀班级的要求，那时候的同学们还不知道怎样才算是优秀的班级，王老师却早已在心中为这个班级树立了奋斗目标。四年的时间，班主任关注班上同学的全面发展、强调班级制度、班级文化的建设，无论是少数民族学生、外国留学生还是家庭困难学生，都能得到来自王老师的真切、有效的帮助。王老师还积极推行“班干部不得连任制度”，以保证尽可能多的同学得到领导力的锻炼和服务意识的培养。</p>
+<p>“我在班级建设上的经验就是：从入校抓起，打造班级精神，树立品牌共识。”在接受访问时王老师说道，“这种班级精神主要是指团队意识、责任心和积极乐观的态度。”</p>
+<p>“班助”：不走弯路的秘密</p>
+<p>“班助”是一个极具人大特色的名词，是班主任助理（班级辅导员）一职的简称，又被亲切的称为小班主任。从2008年开始，学校选拔一批优秀的研究生兼任班级辅导员，辅助配合班主任从事班级的管理和服务工作。实际上，他们更多的是以师兄师姐的身份在学习生活上引导、帮助新入学的学弟学妹尽快实现角色转变，适应新的环境。09档案班除了拥有学校分配的班助师兄外，还拥有一位志愿服务的师姐做班助。“是他们的经验之谈让我们不那么迷茫，少走了许多弯路”。同学在提到这两位班助时无不显露出感激和敬重的神色。</p>
+<p>在同学们眼中，班助温师兄像一个聪明的大哥哥，同样是学习档案专业的他能够在学习上指导同学们选课、选书；而班助国师姐则是一位成熟的大姐姐，在生活上、情感上关心占班级人数大头的女同学们。虽然后来他们都毕业了，却仍然像知心朋友一样时常在网络上与大家沟通交流，并时常回学校看望大家，始终陪伴着09档案班的同学们一起成长。已经毕业的温同学说：“和他们在一起是一个互相学习的过程。见他们第一眼我就仿佛看到四年前的自己，所以希望用自己大学的经历帮助他们更好地度过四年。”国同学提到09档案班时饱含深情地回忆道：“这是一个十分团结的集体。我曾经所在的班级也是北京市优秀班集体，没想到师弟师妹能拿到比我们更好的成绩。他们那种大胆创新和全面超越的精神让我很受启发。”</p>
+<p>如果说班助是09档案班获得这次荣誉的秘密武器，那么学生处及院系负责本届北京市优秀示范班集体推选活动的老师和其他兼职辅导员也是他们强大的后援团。从校内一轮又一轮地选拔到推荐参评，从指导制作展示材料到全程陪同参赛，各位老师为他们这次参选提供了强大的保障和支持。在获奖后，现任班长张同学表示：“获得这样的荣誉，不但是我们全班同学的努力，还要感谢所有帮助过我们的老师和师兄师姐。有他们的认真负责才有我们四年的成长变化。”</p>
+<p class="vsbcontent_end">据学生处老师介绍，09档案班的载誉而归是学校一贯重视班集体建设的结果，是一件水到渠成的事情，他们的事迹只是我校众多优秀班集体的一个缩影。近年来，学校整体推进“三班建设”工作，从班干部、班主任（班级辅导员）、班集体各个层面活跃了学生工作的神经末梢，覆盖了全体同学，为培养厚重人才打下了坚实的基础，一大批优秀的班集体在人大校园不断涌现。北京高校“我的班级我的家”优秀班集体创建活动启动至今已三届，我校已有1个班级获得北京市“十佳优秀示范班集体”荣誉称号、2个班级获得北京市“优秀示范班集体”荣誉称号、学校连续两年获得北京高校“我的班级我的家”优秀班集体创建活动优秀组织奖。获奖并不是最终目的，学校将以此为契机，进一步拓宽思路，探索学生工作的新方法和新途径，为班集体的培育营造良好的环境，让全体的人大学子都能够在人大校园里全面、健康的成长成才。</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="2232.htm">人大学子获“中国嘉德徐邦达艺术教育奖学金”</a></p>
+        <p>下一条：<a href="2227.htm">第二期“学雷锋 做好事 明明德 见行动”美丽心愿活动举行</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

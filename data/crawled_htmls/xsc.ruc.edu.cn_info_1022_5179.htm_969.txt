@@ -1,0 +1,415 @@
+http://xsc.ruc.edu.cn/info/1022/5179.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>《广西日报》整版报道中国人民大学“大国边疆”实践活动-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,广西,日报,整版,版报,报道,道中,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,大国,边疆,实践,活动" />
+<META Name="description" Content="中国人民大学“大国边疆”师生实践团在友谊关界碑处合影。 彭椿庭/摄中国人民大学“大国边疆”师生实践团走进崇左市大新县大新中学，与边疆县域中学建立思想政治一体化建设联盟。图为活动当中同学们在热烈交流。彭椿庭/摄“用脚步丈量祖国大地，用眼睛发现中国精神，用耳朵倾听人民呼声，用内心感应时代脉搏。”这是习近平总书记在中国人民大学考察调研时对青年一代提出的殷切期望。1月18日至1月24日，地处祖国南部边陲的广西，..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5179,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>《广西日报》整版报道中国人民大学“大国边疆”实践活动</h3>
+            <i>发布日期：2024-02-01　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center"><img src="/__local/0/8C/56/971EB8F5691CAE199C2513BCD0C_889F88AB_2C694.jpg" width="500" vsbhref="vurl" vurl="/_vsl/08C56971EB8F5691CAE199C2513BCD0C/889F88AB/2C694" vheight="" vwidth="500" orisrc="/__local/0/8C/56/971EB8F5691CAE199C2513BCD0C_889F88AB_2C694.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;"><span style="font-size: 12px;">中国人民大学“大国边疆”师生实践团在友谊关界碑处合影。 彭椿庭/摄</span></p>
+<p style="text-align: center"><img src="/__local/F/3C/DD/524D0A674D27CA4988908297238_307DFAB1_1692C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F3CDD524D0A674D27CA4988908297238/307DFAB1/1692C" vheight="" vwidth="500" orisrc="/__local/F/3C/DD/524D0A674D27CA4988908297238_307DFAB1_1692C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;"><span style="font-size: 12px;">中国人民大学“大国边疆”师生实践团走进崇左市大新县大新中学，与边疆县域中学建立思想政治一体化建设联盟。图为活动当中同学们在热烈交流。彭椿庭/摄</span></p>
+<p><span style="text-indent: 2em;">“用脚步丈量祖国大地，用眼睛发现中国精神，用耳朵倾听人民呼声，用内心感应时代脉搏。”这是习近平总书记在中国人民大学考察调研时对青年一代提出的殷切期望。</span></p>
+<p style="text-indent: 2em;">1月18日至1月24日，地处祖国南部边陲的广西，迎来了中国人民大学“大国边疆”师生实践团。在学校党委书记张东刚的率领下，他们深入南宁、百色、防城港、崇左等地，走访陆海第一线，致敬国门第一连，参观壮族第一馆，调研临界第一校，在建设壮美广西的火热实践中领略中国式现代化的独特魅力。</p>
+<p style="text-indent: 2em;">行走边疆，读懂中国。自2023年起，中国人民大学全力打造“大国边疆”育人工程，组织师生实践团以“铸牢中华民族共同体意识，推动边疆民族地区高质量发展”为主题，赴全国9个陆地边疆省（自治区）、45个陆地边境市，沿2.2万公里陆地边境线开展综合社会调研，上了一堂堂丰富多彩的“大思政课”。</p>
+<p><strong>卫国戍边 犁剑和鸣</strong></p>
+<p style="text-indent: 2em;">G219国道北始新疆喀纳斯，穿越万里河山，抵达广西东兴。这是中国最长的一条国道。</p>
+<p style="text-indent: 2em;">在中越界河北仑河入海口，群山绵绵与沧海茫茫交相辉映，“大清国一号界碑”矗立在海陆交界的竹山港旧码头。界碑不远处，是广西沿边公路219国道的起点。这条国道不仅是边境线上的国防路、致富路，更是“青山、绿水、山村、人家、界碑”的中越边境山水长廊。</p>
+<p style="text-indent: 2em;">行走边疆，探访一个个边防哨所，是“大国边疆”师生实践团的固定行程和显著特色，也是同学们感触最深的地方。一个个哨所、一个个连队、一个个故事背后，都是砥砺血性胆气、锻造优良作风的鲜活教材。</p>
+<p style="text-indent: 2em;">“行走在边境线上的博物馆、中小学、城市村庄，看见界碑、国旗、国徽，爱国主义变得特别具体。”新闻学院本科生王睿歆说，“站在国界线上，我第一次对‘边疆’有了实感。面对祖国南大门，有种回家的幸福和安稳。边疆很小，小到一块界碑的两面就是异国和家乡。边疆很大，大到千千万万的人守护一生。”</p>
+<p style="text-indent: 2em;">在“国门第一连”，同学们和连队官兵高声齐唱《强军战歌》。马克思主义学院硕士研究生郑槐泠说：“我们在军训中学会了唱这首歌，站在国门哨所前与部队官兵一起唱，更加热血沸腾。在激昂的歌声中向远方眺望，山川壮丽，国泰民安，内心无比感动。边疆繁荣稳定离不开这些经受住了生与死、苦与乐、得与失考验的同龄人！”</p>
+<p style="text-indent: 2em;">扼守友谊关要塞的金鸡山边防连是中央军委授予的“卫国戍边模范连”，在镇南关南炮台遗址，实践团的党员师生与连队官兵一起面向党旗庄严宣誓，重温入党誓词，回望初心使命。</p>
+<p style="text-indent: 2em;">在崇左市大新县德天国防民兵哨所，“大石山，路难行，三步就要停一停”，民兵代表为实践团师生讲述了战士们46年来在边境线上坚守岗位、为国护边的感人事迹。</p>
+<p style="text-indent: 2em;">作为一名退役大学生士兵，艺术学院本科生王汝灏退伍后第一次回到部队。看到熟悉的“豆腐块”、荣誉室，他感触颇深，“有机会我还会义无反顾地选择卫国戍边，用青春守卫边疆的稳定。”</p>
+<p><strong>开放发展 兴边富民</strong></p>
+<p style="text-indent: 2em;">广西发展的潜力在开放，后劲也在开放。</p>
+<p style="text-indent: 2em;">在习近平总书记曾两次亲临视察的南南铝集团，同学们了解到，曾经因为宽幅铝合金板材无法自主生产，给我国重大工程建设带来严重制约。南南铝集团勇于创新创造，先后破解了航天用铝合金超宽幅板材等关键技术难题，实现高端铝材“上天下海入地”。</p>
+<p style="text-indent: 2em;">经济学院博士研究生孙选聪感慨地说：“科技赋能发展，创新决定未来，关键核心技术是要不来、买不来、讨不来的。我们必将以科技创新的主动赢得国家发展的主动，把发展的命运牢牢掌握在自己手中。”</p>
+<p style="text-indent: 2em;">在凭祥市跨境电商直播基地，小语种直播推动跨境电商软硬件内外融合，校企合作打造跨境直播产教融合实训基地，实践团成员深入考察了跨境电商物流供应链条、销售流程质量控制以及中越青年文化交流等情况，深切感受到RCEP投射下个人与时代命运的瑰丽前景。</p>
+<p style="text-indent: 2em;">在百色市雷屯和大汉村，村民们建设法治广场、创新和谐亭、感恩池，讨论村规民约和发展模式，乡村振兴示范村迸发出勃勃生机。</p>
+<p style="text-indent: 2em;">在大新县堪圩乡明仕村，实践团师生考察绿色经济兴边富民的生动实践，“95后村官”梁海燕的治村理念颇受师生称道。年轻的村干部带领明仕村积极推行“支部+协会+企业+集体经济”的产业发展模式，吸收优秀人才入党，以高质量党建推动乡村经济高质量发展。现在明仕村有85家高品质的“农家乐”餐厅，村民们守住了好风景、吃上了旅游饭、走上了致富路。</p>
+<p style="text-indent: 2em;">深入田间地头，行走边疆热土，同学们看到了火热的边疆治理史，感受到了新时代广西解放思想、创新求变，向海图强、开放发展的新故事新气象。</p>
+<p style="text-indent: 2em;">新闻学院本科生王睿歆说，如果没有深入行走广西，很多年轻人对广西的认知可能停留在桂林山水和小砂糖橘上。然而标签之外，是真实立体又独特的广西。</p>
+<p style="text-indent: 2em;">商学院本科生赵熙萌表示， 一代代村干部绵绵用力、久久为功，带着热情、伴随热爱、开创一番热血事业，是青年学子学习的榜样。</p>
+<p style="text-indent: 2em;">“边疆与祖国一同发展，青年与时代共同进步。这是在新疆调研时一位援疆干部讲的话，在广西我又深刻感受到了这一点。”艺术学院本科生王汝灏说，“广西守好祖国‘南大门’，维护国家安全，同时又立足自身优势向海图强，与祖国共进步共发展，打破了贫穷、荒凉、落后的固有印象，展现出富裕、繁荣、进步的崭新形象。”</p>
+<p style="text-indent: 2em;">既走了新疆又走了广西的商学院本科生赵熙萌此行聚焦于广西高质量发展的生动实践。“乡村振兴是高质量发展的压舱石，民族团结一家亲是携手奋进的巨大底气，科技创新是产业高质量发展的强大内核，人才是发展的根基。”她看到，广西大力实施人才优惠政策，推动青年就业创业与成果转化，努力打造青年成长监督城、青年生态宜居城、青年平安健康城、青年乐享品质城。赵熙萌表示，在团队中她负责高质量发展案例库建设，梳理各市高质量发展的共性和个性做法，这将有助于扎扎实实地把论文写在祖国大地上。</p>
+<p style="text-indent: 2em;">什么是高质量发展的深刻内涵？什么是开放开发的无限活力？在防城港市，见证4个千亿级支柱产业积蓄发展动能；在龙邦口岸，参观中国陆地边境规模最大的边民互市贸易区；在汉邦村，了解基层民族团结实践；在边防旅，聆听“镇南关”更名“友谊关”的历史佳话，应用经济学院博士研究生李响看到了充满活力的广西，认识了新时代的广西、新时代的边疆。</p>
+<p style="text-align: left; text-indent: 2em;"><span style="font-size: 12px;"><span style="font-size: 14px;"></span></span></p>
+<p><strong>投身报国 贡献青春</strong></p>
+<p style="text-indent: 2em;">“大国边疆”之行，促使许多同学对个人人生追求和社会价值取向发出灵魂拷问。</p>
+<p style="text-indent: 2em;">走进百色，财政金融学院金融专业硕士研究生李逸飞看到集中连片的桑蚕养殖，看到外出务工的年轻人返回家乡，却也看到边境地区的产业项目少、规模小，迫切需要市场资金和产业人才的眷顾。</p>
+<p style="text-indent: 2em;">他在调研手记中写道：“我在想，在大城市伏案内卷的我们是否常常忘记了远方，是否还有许多边境欠发达地区或能成为新的价值增长点？作为新时代新青年，我们能否努力为人才匮乏、产业贫瘠的地区寻求破局之道？为人民谋幸福、为民族谋复兴是共产党人必修的初心使命第一课。”</p>
+<p style="text-indent: 2em;">调研结束，同学们在朋友圈，在聊天中，不约而同地向更多的同学发出青春的号召：到基层去，去体验更真实的人民生活。</p>
+<p style="text-indent: 2em;">“我真切感受到，无尽的远方，无数的人们，都与我有关。”王睿歆在调研笔记里写道，“产业兴旺是人民生活的核心支柱，边疆政策是托底边民生活的坚实保障，党员干部的接续奋斗是乡村振兴的加速引擎，勤劳淳朴的边疆同胞对美好生活的期待向往是高质量发展的初心使命。把青春留在山河，让走过的土地因为我们变得更好。”作为项目摄像组成员之一，王睿歆在后期还要完成一系列短视频的创作，让更多人看见广西，了解边疆，理解中国。</p>
+<p style="text-indent: 2em;">而金融学研究生李逸飞则表示，作为青年学子，要将专业特长融入民族复兴和国家发展大计，积极响应金融服务实体经济的号召，努力为成熟产业和市场资金铺设道路、搭建桥梁，创造穿越崇山峻岭、直抵大国边疆的通途，将人生走出“旷野”而非禁锢于“轨道”，将青春书写在广袤土地上，将爱与奉献播撒在人民心间。</p>
+<p style="text-indent: 2em;">带着学生走过新疆、走过广西，学生处老师张杪莹表示，祖国边陲的每一处边疆，都在国家发展全局中具有重要战略地位。人大师生以“先锋闯将”的精神面貌行走在边疆大地上，每一处界碑、每一个口岸、每一座抵边村都呼唤着师生们的家国情怀。在未来，中国人民大学会更加积极主动地讲好边疆故事，引导带领青年学子共同为边疆建设贡献青春力量。</p>
+<p style="text-align: left; text-indent: 2em;"><span style="font-size: 12px;"><br></span><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5178.htm">《中国青年报》头版报道“大国边疆”广西实践</a></p>
+        <p>下一条：<a href="5181.htm">“大国边疆”进行时 | 广西百色：山河百色壮红城，十万青山铸忠魂</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

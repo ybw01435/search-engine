@@ -1,0 +1,455 @@
+http://xsc.ruc.edu.cn/info/1021/1647.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>关于开展读史读经典项目读史实践活动认证和招投标的通知-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,关于开展读史读经典项目读史实践活动认证和招投标的通知" />
+<META Name="description" Content="近日，我校启动中国人民大学“读史读经典”项目，通过课内、课外有效衔接的系列教育活动，引导同学们“回归经典”、“接近名著”，着力培养同学们良好的阅读习惯及阅读兴趣，提升自主学习、合作学习和探究式学习能力..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',1647,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>关于开展读史读经典项目读史实践活动认证和招投标的通知</h3>
+            <i>发布日期：2014-04-02　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<div><p class="vsbcontent_start">近日，我校启动中国人民大学“读史读经典”项目，通过课内、课外有效衔接的系列教育活动，引导同学们“回归经典”、“接近名著”，着力培养同学们良好的阅读习惯及阅读兴趣，提升自主学习、合作学习和探究式学习能力，为未来学业发展和事业进步打下坚实的知识基础和文化基础。</p>
+<p>为了激发同学们的阅读兴趣，“读史读经典”项目设置“读史实践”环节，吸引同学们积极参与各类读史实践活动，分享阅读成果，提升阅读水平。</p>
+<p>为营造浓厚的校园文化氛围，鼓励相关部处、党群组织、各学院和各级学生组织开展多种形式的、兴趣导向的讨论类、竞技类、体验类等学生所喜闻乐见的主题活动，“读史读经典”项目面向全校开展认证和招标。</p>
+<p>详情如下：</p>
+<p><strong>一、“读史实践”项目认证</strong></p>
+<p><strong>无经费支持，规模不限。</strong></p>
+<p>有意申请认证者，须至少在活动开始前5个工作日向“读史实践”认证中心提出认证申请。每年一月不受理认证。</p>
+<p>贴合读史主题，积极向上，且能够按规定提交参与学生信息的读史实践活动方可通过认证。</p>
+<p>通过认证者，该活动可纳入读史实践环节的“读史实践活动积分”考核范畴。未通过认证者，该活动不可纳入“读史实践活动积分”考核范畴，不可计入2013级全日制本科生的读史实践成绩。</p>
+<p>详情见附件一：《“读史读经典”项目读史实践认证管理办法》。</p>
+<p><strong>二、“读史实践”项目招标</strong></p>
+<p>重点资助面向全校、规模较大、覆盖面广、具有一定影响力，且能做好组织管理，按规定提交参与学生信息的读史实践活动，给予一定的经费支持。</p>
+<p>招标面向全校各单位定期进行，一般于学期初进行，2-3周内公布中标结果。本学期招标于即日开始，4月10日下午17:00截止。</p>
+<p>中标的读史实践活动，自动纳入2013级全日制本科生读史实践环节的“读史实践活动积分”考核。未中标的读史实践活动，仍可申请参与“读史实践”项目认证，依照附件一：《“读史读经典”项目读史实践认证管理办法》执行。</p>
+<p>详情见附件二：《“读史读经典”项目读史实践招标指南》。</p>
+<p><strong>三、参与对象</strong></p>
+<p>读史实践的认证/招标面向学校相关部处、党群组织、各学院党团委开展。</p>
+<p>各级学生组织、社团开展的读史实践活动，有意参与读史实践认证和招标的，应由学生组织或社团的指导单位负责，由指导单位按照规定的认证/招标流程，填写认证申请表或标书，并由指导单位的工作人员签章同意。校级学生组织参与认证/招标由校团委或下属各职能部门负责。</p>
+<p>各单位可自行参与认证和招标，也可联合参与认证和投标活动。</p>
+<p><strong>四、活动基本要求</strong></p>
+<p>1、主题明确，积极向上，贴合历史主题。</p>
+<p>2、项目设计合理，具有可操作性。</p>
+<p>3、 3、3、333.33组织者具有相关资质，具有一定的组织能力。</p>
+<p>4、 3、3、333.33 44符合学校相关规章制度的要求。</p>
+<p><strong>五、申报材料</strong></p>
+<p>1、认证申请表/标书（附实施方案），须签章，一式两份，由审核单位及申请单位留存备查。</p>
+<p>2、因通过认证或中标的读史实践活动，将纳入“读史实践活动积分”考勤，请务必在认证申请表/标书中注明可行的考勤方案，作为2013级本科生读史实践活动积分的认定依据。无考勤方案，原则上不予通过认证或不予中标。</p>
+<p>3、因在竞赛评比类活动获奖或在展示表演活动中担任主要角色者可获得读史实践奖励积分，请务必在认证申请表/标书中按照类别注明预设奖励方案，由学生工作部审核后确定。</p>
+<p><strong>六、活动开展</strong></p>
+<p>1、通过认证或中标的读史实践活动，组织单位依据申请认证或投标时提交的策划开展活动。期间，须与学生工作部相关项目负责人保持联络。</p>
+<p>2、期间应注意记录活动进程，以文字和照片、视频等方式对活动进行记录。</p>
+<p>3、组织单位要通过刷卡器或其他方式做好参与活动的2013级本科学生的信息统计，作为学生“读史实践积分”的认定依据。</p>
+<p>4、活动结束后一周内，组织单位应向学生工作部思想教育科（学生事务楼629室）提交签到表（见附件三：《读史实践参与学生信息统计表》，加盖单位公章，一式两份）,并将电子版统计表及活动总结、活动照片、视频等影像资料发送至<a href="mailto:rucdsdjd@163.com">rucdsdjd@163.com</a>。如为竞赛类或表演类活动，涉及学生读史实践“奖励积分”，请填写《读史实践学生奖励信息统计表》（加盖单位公章，一式两份）随上述材料一并提交。</p>
+<p><strong>七、认证/招标机构</strong></p>
+<p>读史实践的招标认证工作由学生工作部负责，对申报认证/投标资料进行审核，并给出审核意见。</p>
+<p><strong>八、活动评优</strong></p>
+<p>通过认证及中标的读史实践活动均可参与活动评优。</p>
+<p>活动评优每年进行一次，依据项目完成程度、活动效果及学生反馈等指标进行。</p>
+<p>项目将评选出“中国人民大学读史读经典精品活动”。</p>
+<p>联系人：邓晖 陈庆花 电话：62512521</p>
+<p>“读史读经典”项目公邮：<a href="mailto:rucdsdjd@163.com">rucdsdjd@163.com</a></p>
+<p>附件：</p>
+<p><a href="/__local/1/5E/B8/1F05229C89C2334065C64701BC2_8B01DFAF_25A800.doc?e=.doc">1、《“读史读经典”项目读史实践活动认证管理办法》</a></p>
+<p><a href="/__local/9/E5/D2/B1B21EDDF94FBAA7D3A3BD34032_5DCAF14F_23D200.doc?e=.doc">2、《“读史读经典”项目读史实践活动招标指南》</a></p>
+<p><a href="/__local/8/2C/E1/97AF1F6A7310577B0D1AB8DCCF7_6C710BD0_5800.xls?e=.xls">3、《读史实践参与学生信息统计表》</a></p>
+<p><a href="/__local/8/44/8F/16D9E56E1317F3D9BFB8AC55806_FB62843E_5C00.xls?e=.xls"> 4、《读史实践参与学生奖励信息统计表》</a></p>
+<p>党委学生工作部</p>
+<p class="vsbcontent_end">2014年4月2日</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

@@ -1,0 +1,408 @@
+http://xsc.ruc.edu.cn/info/1022/4470.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>当国歌响起的时候 | 国旗护卫队：守护国旗，绽放青春-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,当国,国歌,响起,时候,国旗,护卫队,护卫,卫队,守护,护国,绽放,放青,青春" />
+<META Name="description" Content="升国旗主题教育活动：让五星红旗飘扬在人大学子心中为加强2020级新生的理想信念教育，在校园内营造浓厚的爱国主义氛围，激发同学们的爱国之情与报国之志，国旗护卫队于工作日每周一和重要纪念日清晨举行“当国歌响起的时候”升国旗活动。升国旗主题教育活动是一项重要的爱国主义教育活动，有助于培养同学们的爱国主义精神，激励人大学子不忘初心，砥砺前行。中国人民大学国旗护卫队的职责和义务就是保护国旗、护卫国旗，庄严的..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4470,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>当国歌响起的时候 | 国旗护卫队：守护国旗，绽放青春</h3>
+            <i>发布日期：2020-11-19　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start" style="text-align: center;"><strong>升国旗主题教育活动：让五星红旗飘扬在人大学子心中</strong></p>
+ <p>为加强2020级新生的理想信念教育，在校园内营造浓厚的爱国主义氛围，激发同学们的爱国之情与报国之志，国旗护卫队于工作日每周一和重要纪念日清晨举行“当国歌响起的时候”升国旗活动。升国旗主题教育活动是一项重要的爱国主义教育活动，有助于培养同学们的爱国主义精神，激励人大学子不忘初心，砥砺前行。中国人民大学国旗护卫队的职责和义务就是保护国旗、护卫国旗，庄严的升国旗活动也体现着国旗护卫队成员的使命与担当。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/3/08/AB/D58431FFE89FCB35F4470BA0C8A_4D691F68_E3AF.jpg" vsbhref="vurl" vurl="/_vsl/308ABD58431FFE89FCB35F4470BA0C8A/4D691F68/E3AF" vheight="" vwidth="500" orisrc="/__local/3/08/AB/D58431FFE89FCB35F4470BA0C8A_4D691F68_E3AF.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/E/3B/24/C9571B41AD71C30CB928F888941_1F8CB643_2C43B.jpg" vsbhref="vurl" vurl="/_vsl/E3B24C9571B41AD71C30CB928F888941/1F8CB643/2C43B" vheight="" vwidth="500" orisrc="/__local/E/3B/24/C9571B41AD71C30CB928F888941_1F8CB643_2C43B.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><strong>招新与训练：传承责任和使命</strong></p>
+ <p>2020年10月中旬以来，国旗护卫队有序展开招新工作，不断为组织补充新鲜血液。2020年10月17日上午，中国人民大学国旗护卫队在八百人大教室举办了招新大会暨“迷彩照亮青春，戎装点亮梦想”分享会。本次大会邀请中国人民大学国旗护卫队第四任队长倪宵汉、“全国模范退役军人”周晓辉、“北京市优秀在校退役大学生士兵”邓远豪、优秀退役大学生代表陈睿琪向在场的同学分享他们的精彩故事。同学们纷纷表示，听了师兄师姐的分享后对军营、对国旗护卫队有了更多的了解，一定会继续弘扬爱国主义精神，继续关注国防、支持国防。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/E/66/A1/79251A0A0EF0E77FD7A959E8D65_A3CCC30A_13F32.jpg" vsbhref="vurl" vurl="/_vsl/E66A179251A0A0EF0E77FD7A959E8D65/A3CCC30A/13F32" vheight="" vwidth="500" orisrc="/__local/E/66/A1/79251A0A0EF0E77FD7A959E8D65_A3CCC30A_13F32.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/8/C7/AF/3ACF6B5A4E884A3D7A75E49746B_46B35A0A_165D6.jpg" vsbhref="vurl" vurl="/_vsl/8C7AF3ACF6B5A4E884A3D7A75E49746B/46B35A0A/165D6" vheight="" vwidth="500" orisrc="/__local/8/C7/AF/3ACF6B5A4E884A3D7A75E49746B_46B35A0A_165D6.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/A/1B/5F/E823173E4136B8704B5C4E62756_F072278C_E4D6.jpg" vsbhref="vurl" vurl="/_vsl/A1B5FE823173E4136B8704B5C4E62756/F072278C/E4D6" vheight="" vwidth="500" orisrc="/__local/A/1B/5F/E823173E4136B8704B5C4E62756_F072278C_E4D6.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/E/48/3F/4E7B71850A30F3F1AF6A25CF041_745A9F45_A321.jpg" vsbhref="vurl" vurl="/_vsl/E483F4E7B71850A30F3F1AF6A25CF041/745A9F45/A321" vheight="" vwidth="500" orisrc="/__local/E/48/3F/4E7B71850A30F3F1AF6A25CF041_745A9F45_A321.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/0/20/86/538FDBC5AB097DB10FB80AFBBF1_8B8042E7_C8DD.jpg" vsbhref="vurl" vurl="/_vsl/02086538FDBC5AB097DB10FB80AFBBF1/8B8042E7/C8DD" vheight="" vwidth="500" orisrc="/__local/0/20/86/538FDBC5AB097DB10FB80AFBBF1_8B8042E7_C8DD.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/B/9D/43/4AE39F44DA1556CAE5C23B5A3B2_C2A7DBD7_D61C.jpg" vsbhref="vurl" vurl="/_vsl/B9D434AE39F44DA1556CAE5C23B5A3B2/C2A7DBD7/D61C" vheight="" vwidth="500" orisrc="/__local/B/9D/43/4AE39F44DA1556CAE5C23B5A3B2_C2A7DBD7_D61C.jpg" class="img_vsb_content"></p>
+ <p>招新大会举办后，很多同学踊跃报名加入国旗护卫队。初步考核和面试后，共有33名同学顺利加入国旗护卫队，成为2020级新队员。新队员于2020年10月25日完成了入队后的第一次训练。他们的加入，进一步壮大了国护的队伍，充实了国护的力量。</p>
+ <p>2020年秋季学期开学以来，国旗护卫队逐渐恢复了原来的训练计划，有序开展一系列训练活动。日常的训练和考核渐成常态化机制，队员们态度端正，热情饱满，昂扬向上，在较短时间内便能快速进入训练状态，并取得了良好的训练成效。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/A/F4/3C/7D3F626ADF4F0F627E8F828616A_E5C40842_F551.jpg" vsbhref="vurl" vurl="/_vsl/AF43C7D3F626ADF4F0F627E8F828616A/E5C40842/F551" vheight="" vwidth="500" orisrc="/__local/A/F4/3C/7D3F626ADF4F0F627E8F828616A_E5C40842_F551.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/8/CB/E3/E5E2560CADFD8F3573AC34B0898_4B7706C3_FC37.jpg" vsbhref="vurl" vurl="/_vsl/8CBE3E5E2560CADFD8F3573AC34B0898/4B7706C3/FC37" vheight="" vwidth="500" orisrc="/__local/8/CB/E3/E5E2560CADFD8F3573AC34B0898_4B7706C3_FC37.jpg" class="img_vsb_content"></p>
+ <p>2020年10月末，国旗护卫队正式承担“红船领航”新生党员先进性熔铸计划军事训练工作。为了进一步提升训练的效果，2019级预备队员踊跃报名参与。经过教官们的考核，共选拔9名队员兼任“红船领航”计划队列教官。2020年11月7日，9名教官与2020级“红船领航”学员展开了本学期第一次军事训练活动。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/9/28/4B/32F0407706A6702C54E6E546F5C_16B02D7D_166FC.jpg" vsbhref="vurl" vurl="/_vsl/9284B32F0407706A6702C54E6E546F5C/16B02D7D/166FC" vheight="" vwidth="500" orisrc="/__local/9/28/4B/32F0407706A6702C54E6E546F5C_16B02D7D_166FC.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/5/9B/B9/B89B491AA64905D0BBF11D33C2C_C81EE97E_D564.jpg" vsbhref="vurl" vurl="/_vsl/59BB9B89B491AA64905D0BBF11D33C2C/C81EE97E/D564" vheight="" vwidth="500" orisrc="/__local/5/9B/B9/B89B491AA64905D0BBF11D33C2C_C81EE97E_D564.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><strong>承担学校重大活动升旗任务：着一身戎装，护国旗飘扬</strong></p>
+ <p>国旗护卫队自2007年成立以来，顺利完成了多次升旗任务。每年的开学典礼上都会出现一抹亮丽的橄榄绿，那便是国旗护卫队。升旗仪式是开学典礼的第一项内容。随着国旗徐徐升起，开学典礼也拉开帷幕。2020年9月25日上午，中国人民大学2020-2021学年开学典礼在田径场举行。国旗护卫队英姿飒爽，正步铿锵，顺利完成了升旗任务，展现出了国旗护卫队的优良作风和一流水平。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/4/DC/45/E50A0379DD0CE43FBBDE30746F3_16BBB2F2_DC3D.jpg" vsbhref="vurl" vurl="/_vsl/4DC45E50A0379DD0CE43FBBDE30746F3/16BBB2F2/DC3D" vheight="" vwidth="500" orisrc="/__local/4/DC/45/E50A0379DD0CE43FBBDE30746F3_16BBB2F2_DC3D.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/6/83/BB/E25C559A77F087B43BFDEA3FFE1_6CF74EB4_11456.jpg" vsbhref="vurl" vurl="/_vsl/683BBE25C559A77F087B43BFDEA3FFE1/6CF74EB4/11456" vheight="" vwidth="500" orisrc="/__local/6/83/BB/E25C559A77F087B43BFDEA3FFE1_6CF74EB4_11456.jpg" class="img_vsb_content"></p>
+ <p>2020年10月23日，中国人民大学第九届体育文化节开幕式暨2020年新生田径运动会在田径场举行。伴随着激昂的进行曲，庄严挺拔、英姿焕发的国旗护卫队率先入场。国歌响起，在全体同学的注目下，五星红旗缓缓升起。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/A/25/3F/4CB56A10AC6CB1BE61F665878C9_EF9E589E_229D4.jpg" vsbhref="vurl" vurl="/_vsl/A253F4CB56A10AC6CB1BE61F665878C9/EF9E589E/229D4" vheight="" vwidth="500" orisrc="/__local/A/25/3F/4CB56A10AC6CB1BE61F665878C9_EF9E589E_229D4.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/E/30/E7/4B0A6E641382BEB379D6EC08A2D_4A0D91DF_11610.jpg" vsbhref="vurl" vurl="/_vsl/E30E74B0A6E641382BEB379D6EC08A2D/4A0D91DF/11610" vheight="" vwidth="500" orisrc="/__local/E/30/E7/4B0A6E641382BEB379D6EC08A2D_4A0D91DF_11610.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_end">本学期开学以来，中国人民大学国旗护卫队不忘初心砥砺奋进，用戎装点亮梦想，用汗水照亮青春，圆满完成各项工作和任务，收获了成长。未来，国旗护卫队全体队员将更加努力，一如既往地发扬国旗护卫队的光荣传统，携手并进，护卫国旗！</p>
+ <p style="text-align: center;"><img width="500" src="/__local/7/17/7A/3CE5493DAA76736F77E7B7E0CFC_4881FEBC_15809.jpg" vsbhref="vurl" vurl="/_vsl/7177A3CE5493DAA76736F77E7B7E0CFC/4881FEBC/15809" vheight="" vwidth="500" orisrc="/__local/7/17/7A/3CE5493DAA76736F77E7B7E0CFC_4881FEBC_15809.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/8/97/A6/6DC665DB8B4E398EDE49AF3433A_40DE73AA_111C5.jpg" vsbhref="vurl" vurl="/_vsl/897A66DC665DB8B4E398EDE49AF3433A/40DE73AA/111C5" vheight="" vwidth="500" orisrc="/__local/8/97/A6/6DC665DB8B4E398EDE49AF3433A_40DE73AA_111C5.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/2/E6/1D/DDD22FCC8D172AB59EC25EA453E_5ADE37ED_2234C.jpg" vsbhref="vurl" vurl="/_vsl/2E61DDDD22FCC8D172AB59EC25EA453E/5ADE37ED/2234C" vheight="" vwidth="500" orisrc="/__local/2/E6/1D/DDD22FCC8D172AB59EC25EA453E_5ADE37ED_2234C.jpg" class="img_vsb_content"></p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4472.htm">我校组织师生收看2020年全国科学道德和学风建设宣讲教育报告会</a></p>
+        <p>下一条：<a href="4469.htm">暖从心来｜2020年秋冬心理健康季温暖进行时</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

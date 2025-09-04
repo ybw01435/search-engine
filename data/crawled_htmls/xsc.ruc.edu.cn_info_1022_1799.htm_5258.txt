@@ -1,0 +1,421 @@
+http://xsc.ruc.edu.cn/info/1022/1799.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学第二期“求是思源”优秀学生培养计划团队赴云南支教调研活动取得圆满成功-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学第二期“求是思源”优秀学生培养计划团队赴云南支教调研活动取得圆满成功" />
+<META Name="description" Content="2014年7月31日至8月18日，中国人民大学第二期“求是思源”优秀学生培养计划团队师生34人奔赴祖国西南边陲，在云南省临沧市耿马县、昆明市等地开展了为期19天的，以“关爱与社会责任”为主题的支教和调研活动。此次活..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1799,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学第二期“求是思源”优秀学生培养计划团队赴云南支教调研活动取得圆满成功</h3>
+            <i>发布日期：2014-08-23　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">2014年7月31日至8月18日，中国人民大学第二期“求是思源”优秀学生培养计划团队师生34人奔赴祖国西南边陲，在云南省临沧市耿马县、昆明市等地开展了为期19天的，以“关爱与社会责任”为主题的支教和调研活动。此次活动得到了中国光华科技基金会永庚公益项目，云南省临沧市耿马傣族佤族自治县人民政府、县教育局、县团委、耿马一中，以及中国人民大学云南校友会的鼎力支持，取得了圆满成功。同学们长途跋涉挺进边疆、深入村寨，在与当地中小学生、当地民众、基层干部，以及校友导师的交流互动过程中，真实触摸了云南这片红土地，了解到西部发展的现状和问题，更感受到前辈人大人身上的奋斗与担纲精神，深刻体会了助人自助与社会责任，获得了触动心灵的成长。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/0/29/E9/7C4B7C10841C1FE70C4DEE11CDA_41C707A1_B437.jpg?e=.jpg" style="width: 500px;"></p>
+<p>“求是思源”团队与“SMILE”微笑成长夏令营的小营员们合影留念</p>
+<p>支教是此次活动的一个重要环节，8月3日至8日期间，第二期“求是思源”团队在耿马一中举办了“SMILE”微笑成长夏令营，为150余名当地中小学生送上了精心准备的“SMILE”课程。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/F/D8/BE/40929B59A97F30828DF926E852D_7897FB22_5FE3.jpg?e=.jpg" style="width: 500px;"> </p>
+<p>文化素质培养课堂</p>
+<p>“SMILE”课程包括学习能力提升（Study Improvement）、个人心理成长（Mental Development）、创新思维塑造（Innovative Thinking）、文化素质培养（Literacy Education）、英语口语锻炼（English Speaking）五大模块，旨在提升学生综合素质。为了不负当地学生的期望，真正帮助他们提升学习兴趣、开阔视野，快乐成长。“求是思源”项目团队的每一位同学在暑期精心准备，进行了一个多月的备课与试讲，群策群力，设计了“记忆力训练”、“思维逻辑训练”、“自我认知与情绪管理”、“头脑风暴”、“高空坠蛋比赛”、“环保时装设计”、“汉字发展与书法”、“英语电影配音”、“Chit–Chat英语角”等丰富多彩的教学内容，力求让每堂课都充满知识与趣味。为了让课程更贴近学生，每天课程结束后，“求是思源”团队还通过留言条收集学生的听课意见反馈，召开总结分享会，探讨每一个有助于提升支教效果的细节。课程还制作了教学评估问卷请小营员们填写，系统评价教学的成果。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/9/D7/19/297D8668AA1920A7A046A7CE1C1_DA572832_9BA8.jpg?e=.jpg" style="width: 500px;"></p>
+<p>创新思维塑造课上的“环保时装”展示</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/7/D0/22/B27CAFF9A25E0D2155A25D03E5B_A224260D_4A19.jpg?e=.jpg" style="width: 500px;"> </p>
+<p>创新思维塑造课上的“高空坠蛋”比赛</p>
+<p>辛勤的汗水收获了丰硕的果实，随着夏令营课程的陆续展开，小营员们都由最初的羞涩变得热情大方起来，积极踊跃回答问题，小组讨论十分热烈。每天课后收到的留言条里也写满了各种真挚的话语：“老师，您教我的学习方法可能会影响我的一生，谢谢您！”；“微笑成长夏令营的课程和自己想象中完全不同，在这里我体会到了学习和生活的乐趣”；“老师们耐心听取学生的意见令人十分感动”；“老师你们真棒，希望未来我也能和你们一样考进人大。”热情好客的少数民族学生们还纷纷邀请团队的小老师们去家里做客，感受不一样的民族文化。</p>
+<p>在8日下午举行的闭营仪式上，看到小学班的孩子们用标准的英语，自信地面向整个礼堂做自我介绍，看到初中班的孩子以幽默诙谐的形式展示出自己亲手设计并制作的创新产品，自信大方地以朗诵、歌曲、话剧、武术、舞蹈等表演等形式秀出自己一周学习的成果，在场的老师和家长们都感到非常惊喜。耿马县张金明副县长表示，第二期“求是思源”团队带来的“SMILE微笑成长夏令营”非常成功，效果令人惊讶。大学生们不仅给西部边疆的孩子们带来了很多新鲜的知识，开阔了孩子们的视野，还给他们带来了很多的触动，转变了他们的学习观念，提升了他们的学习兴趣，这对他们未来的成长发展有着不可估量的影响。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/C/CC/1C/30ADB922CEFCA683D6613FA1493_7F2B5A1D_76BE.jpg?e=.jpg" style="width: 500px;"></p>
+<p>第二期“求是思源”团队同学们在闭营式上合唱队歌《星之所向》</p>
+<p>负责授课的“求是思源”团队同学们看着孩子们的成长和变化，也收获着由衷的喜悦与感动。教授C班文化课的潘颖豪同学表示，短短五天，跟班上的小营员们结下了深厚的友谊，看到他们因自己的付出而慢慢出现的改变，看到他们写来的心里话，心中都是满满的感动和幸福。这对自己来说也是一次难得的成长和蜕变，不仅是沟通表达能力、领导力和团队协作能力在其中得到了锻炼，更重要的是通过这次支教，对祖国西部的教育状况有了更直观的了解，“责任”这个词语在心中有了更生动的诠释。</p>
+<p>随着“SMILE微笑成长夏令营”的落幕，“求是思源”团队各小组的调研活动自8月9日开始紧锣密鼓地开展起来。同学们分为六个小组，结合耿马当地特色，就少数民族非物质文化遗产传承、云南茶业发展情况、糖业发展情况、少数民族家庭教育观、少数民族妇女受教育情况、少数民族新农村建设等选题在当地开展了深入的调研。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/2/A0/FA/7416FDAE4D12B4D3FB2A8E3B8D4_C8442E8A_A95E.jpg?e=.jpg" style="width: 500px;"></p>
+<p>同学们与耿马县各界优秀青年代表座谈交流</p>
+<p>在耿马县政府的热情安排和耿马县教育局、民族宗教事务局、文广局、团县委、糖厂、茶厂等单位的大力支持下，第二期“求是思源”团队采访了县教育局虞清发局长，与耿马县各界优秀青年代表座谈交流、联谊，参观了耿马民族博物馆，并先后走访了孟定镇、勐撒镇等地，在四方井新农村、芒团村、清水河口岸，勐撒茶园、茶厂，华侨管理区糖厂、酒精厂等地进行了调研。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/F/0B/AA/38BC5CA9300E394E0C9507E772A_0AFB6687_9F80.jpg?e=.jpg" style="width: 500px;"></p>
+<p>同学们参观耿马民族博物馆</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/E/56/C3/5212D9CDF33FF53A6E81D36BE64_4A779A89_AE19.jpg?e=.jpg" style="width: 500px;"></p>
+<p>同学们在耿马华侨农场调研</p>
+<p>在这一过程中，同学们深入基层第一线，通过亲自体验芒团村的手工造纸技术、参观中缅边贸口岸、调研糖茶产业生产流水线、走访农户、与相关负责人座谈交流，系统了解了云贵高原地区因地制宜的发展策略，经济与环境双重发展的路径，以及当地发展中面临的困难和问题，也感受到了少数民族地区多元包容的文化特点，收获了大量的一手资料，对祖国的西部建设有了更直观的认识。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/B/02/5E/CCBE421065AE464EE2FFF8FD0F4_2DE567A2_BD17.jpg?e=.jpg" style="width: 500px;"></p>
+<p>同学们进茶山访茶农</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/6/E6/48/C7706E906AF6E5DF96D84D4529B_8F2F2B8E_9F72.jpg?e=.jpg" style="width: 500px;"></p>
+<p>同学们的调研足迹直达中缅边境的孟定清水河口岸</p>
+<p>耿马之行结束后，8月14日至16日，第二期“求是思源”团队师生在人民大学云南校友会的悉心安排下，在昆明市与云南校友会会长、龙润集团董事长焦家良校友，云南神州天宇置业有限公司总经理陈益民校友，昆明红俊投资有限公司董事长罗林校友，昆明市心理咨询师协会秘书长郝万胜校友等四位校友导师见面，进行了深入的座谈交流，并参观了龙润集团、昆明斗南花卉市场等校友所在企业。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/9/30/5A/709F84DEF0DA93949E27F8B7B8D_94FE2839_903A.jpg?e=.jpg" style="width: 500px;"></p>
+<p>同学们参观龙润集团，与校友导师焦家良董事长座谈交流</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/B/C6/92/1941D296954A762AE9A8B9CE057_C1B62513_9472.jpg?e=.jpg" style="width: 500px;"></p>
+<p>同学们与校友导师陈益民校友、罗林校友、郝万胜校友座谈交流后合影留念</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/C/D5/AE/6A5977D952E8843D8A4411B9A29_933BF5A7_9F12.jpg?e=.jpg" style="width: 500px;"></p>
+<p>同学们参观昆明斗南国际花卉拍卖交易中心</p>
+<p>同学们还参加了云南校友会的校友日主题大会，与在云南奋斗的校友前辈们进行了交流，聆听了校友导师、云南校友会焦家良会长以“人大人的担当精神”为主题的发言。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/2/9B/85/1E58F58F38597C518209946E7F4_CAF30645_993E.jpg?e=.jpg" style="width: 500px;"></p>
+<p>在校友日活动现场，同学们与云南校友会焦家良会长、胡晓辉秘书长合影留念</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/2/C7/F1/FC227C2170030285AF231309823_C4375E99_69ED.jpg?e=.jpg" style="width: 500px;"></p>
+<p>焦家良会长的发言让同学们深受触动</p>
+<p>校友们精彩的奋斗故事和丰富的人生经验给了同学们带来了极大的教益，校友们扎根边疆、奋斗不息的精神更让同学们深受感染。同学们纷纷表示为有这样的校友导师感到无比骄傲，自己作为人大人，一定要向校友前辈们学习，传承人大人的担当精神、奋斗精神，在这个大变革的时代努力拼搏，成为国家和民族需要的人。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/2/ED/5A/759AD7D8FD4C69F8A79828AB387_7E61AA17_9619.jpg?e=.jpg" style="width: 500px;"> </p>
+<p>同学们在校友日主题大会现场唱响中国人民大学之歌</p>
+<p class="vsbcontent_end">“虽然此次支教和调研的过程比较辛苦，从北京到云南最南端的耿马，路上又是火车又是汽车仅来回就花掉了六天时间，但相比我们的收获，这一切都值得了。看到孩子们通过夏令营的课程，开始追求自己的梦想，我收获了欣慰和感动。在支教、调研和与校友导师交流的过程中，我感受到这片红土地的淳朴和期待，体会了什么是实践出真知，也认识了什么是社会责任。”“求是思源”二期班长，2013级统计学院本科生杨昆同学如是说。来自环境学院的邓思梦同学还表示，“求是思源”的暑期活动不仅使我收获了成长，也收获了与来自不同学院、来自全国各地小伙伴们的友谊，这令我十分珍惜，十分感动。“求是思源”团队为期半个多月的暑期活动虽然结束了，但是助人自助、饮水思源的种子已经在每个学员的心中生根发芽。“聚是一团火，散是满天星”，思源人永远牢记这样的信念，将继续把爱的火种播撒向祖国各地。奉献、成长，我们在路上。</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1800.htm">中国人民大学2013级本科生军训开营式顺利举行</a></p>
+        <p>下一条：<a href="1798.htm">人民大学代表参加亚太学生事务协会第14次年会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

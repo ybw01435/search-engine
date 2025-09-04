@@ -1,0 +1,392 @@
+http://xsc.ruc.edu.cn/info/1022/2636.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>成长发展服务体系系列新闻之一：法学院“诊所咨询式”学生发展辅导室建设初显成效-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,成长发展服务体系系列新闻之一：法学院“诊所咨询式”学生发展辅导室建设初显成效" />
+<META Name="description" Content="为进一步提高我校学生工作专业化水平，我校以“加强基层，服务多数”和“专业督导，精致服务”为指导思想，从硬件建设（即精致化服务平台体系）和软件建设（即专业化队伍督导体系）两方面，打造学生成长与发展辅导服..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',2636,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>成长发展服务体系系列新闻之一：法学院“诊所咨询式”学生发展辅导室建设初显成效</h3>
+            <i>发布日期：2011-11-09　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">为进一步提高我校学生工作专业化水平，我校以“加强基层，服务多数”和“专业督导，精致服务”为指导思想，从硬件建设（即精致化服务平台体系）和软件建设（即专业化队伍督导体系）两方面，打造学生成长与发展辅导服务体系。首期项目建设以精致化服务平台建设、精致化活动项目设计和专业化培训督导为主，从学校、院系、公寓三个层次探索建设标准化辅导室，包括法学院、信息学院、信管学院、新闻学院等4个学院和品六、品一、品二、知五、东六5栋学生公寓楼以及学校心理咨询室的沙盘游戏室和音乐放松室。自建成以来，“三室”各有侧重，互为补充，为我校学生提供更有深度、更加专业和精致化的课外学习咨询、人生规划、发展成长和心理健康辅导与咨询。</p>
+<p><strong> 法学院“诊所咨询式”学生发展辅导室建设初显成效</strong></p>
+<p>为满足法学院不同类别学生的多样化需求，2011年3月以来，法学院依托“以精致化服务为导向，以学生发展为核心”的校级支持平台，建设我校首个学院学生发展辅导室，采用诊所咨询式工作模式，面向全院学生提供富有针对性的专业化、精细化、个性化指导，助力学院人才培养，服务学生成长成才，推动学生工作实现从注重单一化到注重学生个性化成长需求的转变。</p>
+<p>法学院共建设明法605和103两个学生发展辅导室，备置了沙发、书柜、工作台等家具以及实用书籍、装饰品，并配备了一支由17位学院领导、专业教师、心理专家组成的专业辅导队伍。其中，605辅导室舒适温馨、清新淡雅，主要用于开展诊所式咨询服务；而103辅导室现代活泼、布局灵活，主要用于开展团队辅导和互动拓展。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/B/84/04/0D40D9D8F21A4BDEE0A89D310F1_76A0E33B_16CA1.jpg?e=.jpg" style="width: 500px;"> </p>
+<p><strong>（图为法学院605学生发展辅导室）</strong></p>
+<p class="vsbcontent_img"><img alt="" src="/__local/0/A0/20/D5C22ABA77FC78CF257AECB6839_18FF91E6_217A7.jpg?e=.jpg" style="width: 500px;"> </p>
+<p><strong> （图为法学院103学生发展辅导室）</strong></p>
+<p>自成立以来，法学院立足学生个性化成长需求，依托发展辅导室，重点围绕学业辅导、职业发展辅导、心理辅导、团队辅导四方面开展了一系列精致化发展辅导项目，成效初显。</p>
+<p><strong> 学业辅导，指导学生踏实治学、勤于实践。</strong>学习与实践是学生发展的关键环节。法学院学业辅导项目包括专业课程学习、课外实践指导、科研及竞赛辅导和咨询、学生国际化辅导和咨询。为此，法学院专门成立一个包括院领导和优秀教授老师在内的学生工作委员会，由具有丰富工作经验和工作热情的专业课教师作为辅导老师，开展诊所式咨询服务，针对学生个性需求，制定详细学习计划，指导调研实践工作，解答科研竞赛问题，传授海外留学经验，提供帮助和辅导。10月18日，法学院外籍教师Alonzo Emery教授在成长辅导室为参加第三届CHNIASOTA模拟谈判比赛的同学进行谈判基础知识和技巧的培训。近日，第五届“中国人民大学法学院学术论文大赛”也即将启动，届时将在发展辅导室依据参赛学生学术论文的写作情况，有针对性地开展论文指导工作，切实帮助同学们提高论文写作水准和科研能力。</p>
+<p><strong> 职业发展辅导，引导学生树立科学职业观。</strong>为了让学生们更好更全面地了解了专业特点，结合自身做好职业规划，法学院学生发展辅导室提供形式多样的职业发展辅导。自9月25日起，法学院于每周日晚18：30在明法103学生发展辅导室开设《法律职业规划与就业能力提升》课程。课程为针对法学院2011级研究生的职业规划培训，由法学院党委副书记郑小敏和特聘的中央民族大学教师，教育部、中国心理学会职业生涯规划培训专家周其洪共同开设。课程采取“以学生为主”的参与式和体验式的教学方式，通过小组活动、讨论、角色扮演、游戏、案例分析、头脑风暴，让学生提升法律职业能力和法律职业素养。法学院还依托明法605辅导室开办“简历诊所”，邀请就业指导专家为投递简历的同学提供简历诊断指导。2011年3月与10月，法学院开展了第1期和第2期简历诊所活动，共收到求诊简历100余份，由法学院党委副书记郑小敏担任“主治医生”，分批分时间段同“应诊”同学进行了面对面、一对一的交流,指出简历的不足之处并提出改进方案，同时解答同学们的求职疑惑。经过会诊，同学们对于简历制作和求职步骤有了更深刻的了解。此外，法学院学生发展辅导室还特邀请著名职业生涯规划专家周其洪老师，每周三在明法605学生发展辅导室为法学院学生提供“一对一”的法律职业规划辅导，以帮助学生理性地依据自身发展需要去规划自己的职业生涯，找到一盏人生明灯。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/6/27/CE/674ECE437403D3902F77C2F787C_2FFBB0D4_29C04.jpg?e=.jpg" style="width: 500px;"> </p>
+<p><strong>（图为“简历诊所”活动中郑小敏老师做简历分析）</strong></p>
+<p><strong> 心理辅导，帮助学生释放压力。</strong>为了让毕业生顺利渡过毕业“敏感期”，5月份，法学院学生发展辅导室开展“毕业心情”活动，接受毕业生预约，邀请有关专家老师提供针对性辅导。同时，还针对心理疾患严重的同学开展危机干预，了解学生思想动态、情绪状况和受压情况。2011年5月，2名学生曾经突发心理危机，向发展辅导室寻求咨询及帮助，法学院邀请校医院原副院长、心理健康医师陈闽军等专家前往学生发展辅导室坐诊，与学生单独谈话，及时进行了心理减压疏导和干预。10月份，法学院开展学生发展辅导专题活动——和赵颖老师“谈谈心”，接受学生预约，由我校心理咨询师赵颖老师为学生提供适应、发展、学习、压力、人际关系、情绪、情感、人格等方面的咨询服务，帮助学生排解心理的疑惑、困扰，提高学生的心理素质，促进学生开发自己的潜力。</p>
+<p><strong> 团队辅导，满足不同辅导需求。</strong>学生发展辅导室为学生团队成长、熔炼活动提供了温馨舒适的环境和良好的设备支持。明法103辅导室主要用于班级和社团开展团队熔炼和互动拓展活动。秋季开学以来，许多新生班级和学生社团在此召开主题班会、例会，开展团队熔炼、心理减压、群体疏导活动，促进团队内部建设和社团发展。譬如，10月15日，工商管理-法学实验班“对话精英”主题班会在学生发展辅导室举办，邀请来自国企、银行、事务所、法院的师兄师姐与实验班同学们分享学习成长心得。今年5月底至6月初，香港城市大学法学院学生来法学院交流学习，法学院组织香港学生同法学院学生代表在学生发展辅导室开展了两次交流熔炼活动，分享校园文化生活，探讨两地法学教育体制和法科学生学习、就业现状，并开展两地文化猜谜游戏、歌舞表演等活动，在热闹、轻松、活泼的环境中增进沟通，促进交流。</p>
+<p class="vsbcontent_end">本学期，法学院学生发展辅导室将更加关注2011级新生的心理情感需求，邀请胡邓老师等心理学专家开展“心灵SPA”等系列活动，为新生提供更贴心的专家面谈和情感疏导服务。同时，法学院已在学院网站上开辟了学生发展辅导专栏，对学生发展辅导室工作运行的具体流程和各项活动进行通告，加大宣传力度，让更多学生更深入地参与其中，为法学院学生提供更贴心、更细致的服务和帮助。</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="2569.htm">我校举行“中国扶贫基金会•恒大集团贫困大学生助学基金”颁发仪式</a></p>
+        <p>下一条：<a href="2633.htm">中国人民大学穆斯林同学欢度2011年古尔邦节</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

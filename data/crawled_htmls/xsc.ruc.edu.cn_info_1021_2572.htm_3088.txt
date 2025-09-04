@@ -1,0 +1,496 @@
+http://xsc.ruc.edu.cn/info/1021/2572.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学2010级新生入学教育方案-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,中国人民大学2010级新生入学教育方案" />
+<META Name="description" Content="中国人民大学2010级新生入学教育方案 新生入学教育是每个学生大学生涯中重要的第一课，旨在帮助新生尽快适应大学学习生活，建立校园和集体归属感，认识专业特点及发展方向，学会规划大学生涯，是加强和改进大学生思..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',2572,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>中国人民大学2010级新生入学教育方案</h3>
+            <i>发布日期：2010-09-03　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<div> </div><div><p class="vsbcontent_start"><b>中国人民大学</b><b>2010</b><b>级新生入学教育方案</b></p>
+</div><div> </div><div><p>新生入学教育是每个学生大学生涯中重要的第一课，旨在帮助新生尽快适应大学学习生活，建立校园和集体归属感，认识专业特点及发展方向，学会规划大学生涯，是加强和改进大学生思想政治教育的一项关键性基础工作。为进一步推进新生入学教育工作的开展，增强教育实效，特制定本方案：</p>
+</div><div> </div><div><p><b>一、</b><b>指导思想与工作目标</b></p>
+</div><div><p>中国人民大学2010级新生入学教育将继续秉承“以学生为本”的工作理念，结合当前强化校园安全管理，加强学生安全教育的要求，深入贯彻落实中央16号文件等有关文件精神，以科学发展观为指导，尊重学生成长成才规律，充分依托和支持基层开展教育活动，着力提升工作的科学化、专业化、精细化水平，进而实现以下工作目标：</p>
+</div><div><p>1、 加强新生归属感建设。开展校史校情、院史院情教育，增强新生对学校、学院和专业的认同感和归属感，提升新生的自信心和自豪感。</p>
+</div><div><p>2、 做好新生学业指导。帮助新生适应从高中到大学学习方式的转变，增强自主学习能力，掌握图书馆使用及专业学习研究的基本方法，认识专业发展趋势，明确学习意义，端正学习态度，培养良好的学习习惯，激发学习热情，塑造明德博学，求是笃行的优良学风。</p>
+</div><div><p>3、 做好新生心理成长辅导。帮助新生调试好从高中尖子生到普通大学生，从家庭到宿舍的心理落差，学会正确认识自我，积极应对挫折，树立乐观上进的心态，尽快适应大学集体生活，建立良好的人际关系。</p>
+</div><div><p>4、 做好新生大学生涯规划指导。帮助新生及时解决大学学习生活和成长过程中遇到的各种迷茫与困惑，了解大学生活的组成部分，认识大学生成长成才的普遍规律，学会合理规划大学学习生活，充分利用大学时光促进自身综合素质提高。</p>
+</div><div><p>5、 加强新生思想道德建设。结合新生特点，有针对性地开展理想信念教育、法制纪律教育、诚信教育和文明礼仪教育，从入学开始引导新生树立正确的“三观”，形成遵纪守法，诚信为学的自觉，主动抵制不文明行为。</p>
+</div><div><p>6、 加强新生安全教育。重点帮助新生认识地震等自然灾害以及火灾、交通事故、溺水等安全事故的诱发因素和应急措施，认识盗窃、诈骗、抢劫等犯罪行为常采用的方法途径及应对方法。一方面强化新生安全意识，另一方面提升新生在面临危险时的紧急应对与自救能力。</p>
+</div><div><p>7、 加强新生“三班”建设。增强班集体、党团支部等基层组织的凝聚力和战斗力，营造团结、互助、温暖、上进的集体氛围，开展丰富的集体活动，为入学教育各项工作的深入开展奠定基础，同时强化新生的集体主义精神和团队合作意识。</p>
+</div><div><p>8、 加强对家庭经济困难和来自灾区的新生等特殊群体的关心和帮扶。及时给予经济资助，解决经济困难。</p>
+</div><div><p>9、 增进与新生家长的沟通和交流，帮助新生家长了解大学学习发展特点，配合学校做好新生的思想工作。</p>
+</div><div><p><b> </b></p>
+</div><div><p><b>二、</b><b>工作思路</b></p>
+</div><div><p>2010级新生入学教育将采取“分阶段循序推进，校院班三级开展，新老生网络互动”的思路组织，并大力推广工作坊、专题网等新颖而活泼的教育形式。</p>
+</div><div><p><b>1</b><b>、分阶段循序推进：</b>教育活动持续一个学期，在9-12月期间进行，每月为一个阶段，划分为“适应”、“融入”、“体验”、“规划”四个阶段依次开展。</p>
+</div><div><p><b>2</b><b>、校院班三级开展：</b>充分依托基层，引导学生自我教育，学校开展少量集中教育活动，重点由各学院结合专业和学生特点开展有针对性的教育活动，同时鼓励新生以班级和党团支部为单位，结合自身的困惑和需求，组织开展专题工作坊。</p>
+</div><div><p><b>3</b><b>、新老生网络互动：</b>继续开设“入学教育专题网”，编制并提供2009及2010年《毕业十星的大学故事》电子书下载，推广“名师荐书”、“师兄师姐经验谈”等特色专题，将该网站与校内网、博客等新生喜爱和关注的网络平台联动，构建新生入学困惑解答平台，聘用毕业十星获奖及提名者以及在校生志愿者担任入学教育特约辅导员，通过网络平台为新生答疑解惑。</p>
+</div><div> </div><div><p><b>三、</b><b>具体活动安排</b></p>
+</div><div><p><b>9</b><b>月：主题是“适应”，重点在于帮助新生了解和适应大学学习生活，增强归属感。具体内容如下：</b></p>
+</div><div><p>1、开展新生班主任辅导员培训。</p>
+</div><div><p>2、各学院在新生入学伊始按学校统一时间安排组织新生及家长参观校史展，开展院史院情教育，召开新生班会，举办新生家长见面会。全面增进新生及家长对学校、学院、专业历史沿革和当前发展状况的了解，增强新生的学校和学院归属感。通过开展新生班级建设，组建班干部队伍，以班级为单位组织“破冰”团队拓展训练、入学工作坊等活动强化班级凝聚力。通过增进与家长的沟通和交流，争取教育过程中家长的配合与支持。日程安排详见《2010级新生入学教育及相关工作日程安排》。</p>
+</div><div><p>3、学校举行“大学精神与大学生活”讲座、校史校情报告、大学学习生活导航讲座、图书馆使用培训等专题讲座。日程安排详见《2010级新生入学教育及相关工作日程安排》。</p>
+</div><div><p>4、针对经济困难新生提供绿色通道系列服务，经济心理双重帮扶，确保经济困难新生顺利入学并适应大学生活。</p>
+</div><div><p>5、开通入学教育专题网，为新生答疑解惑，并提供入学指南，2009《星路历程——毕业十星的大学故事》和2010年毕业十星参评学生经验材料的电子书供新生下载。</p>
+</div><div><p>6、开展入学适应团体工作坊。</p>
+</div><div> </div><div><p><b>10</b><b>月：主题是“融入”，重点在于帮助新生尽快融入新环境、新角色。具体内容如下：</b></p>
+</div><div><p>1、开展新生班干部培训，重点培训专题成长工作坊的应用。</p>
+</div><div><p>2、开展名师荐书和读书沙龙等系列活动，在新生中塑造良好的学习理念和风气。</p>
+</div><div><p>3、结合专业特点为新生提供学业指导，可采取名师点拨、师兄师姐谈经验等多种形式。</p>
+</div><div><p>4、针对新生中普遍存在的问题组织成长工作坊。</p>
+</div><div><p>5、针对经济困难新生提供资助服务，并依托自强社开展经济困难学生能力拓展活动。</p>
+</div><div> </div><div><p><b>11</b><b>月：主题是“体验”，重点在于帮助新生解决进入大学后发现的种种困惑。具体内容如下：</b></p>
+</div><div><p>1、依托入学教育专题网开展网络互动答疑活动，并结合新生中普遍存在的问题开展讲座。</p>
+</div><div><p>2、鼓励新生班干部根据培训所授的方法，在班级开展以大学学习生活交流与释疑等为主题的专题工作坊，并提交相关材料。</p>
+</div><div><p>3、组织大学生涯规划讲座。</p>
+</div><div> </div><div><p><b>12</b><b>月：主题是“规划”，重点在于帮助新生认识大学成才发展，学会规划大学生涯。具体内容如下：</b></p>
+</div><div><p>1、依托入学教育专题网在新生中组织“我理想中的大学”征文活动，明确个人定位，对大学生活、专业发展、职业生涯等方面进行规划。</p>
+</div><div><p>2、依托学院和班级开展入学规划工作坊。</p>
+</div><div><p>3、在期末考即将来临之际，依托学院和班级开展诚信主题班会，加强学风建设。</p>
+</div><div> </div><div><p><b>四、 </b><b>组织分工与宣传总结</b></p>
+</div><div><p><b>1</b><b>、2010级新生入学教育组织分工安排</b></p>
+</div><div><p>为确保2010级新生入学教育各项工作贴近新生需求，科学高效开展，2010年新生入学教育的组织工作采取学校统一部署，学院为主体开展，充分发挥新生班集体自我教育作用的模式实施。由党委学生工作部牵头，联合各学院分党委具体落实。</p>
+</div><div><p>学生工作部在学校党委领导下设计入学教育总体方案，下发2010级新生入学教育通知及相关工作日程安排，并负责指导各学院分党委开展入学教育活动。相关工作负责人及联系方式详见下表：</p>
+</div><div> </div><table cellspacing="0" cellpadding="0" width="600" border="1"><tr><td valign="top" width="313"><div><p><b>工作内容</b></p>
+</div></td><td valign="top" width="136"><div><p><b>负责科室</b></p>
+</div></td><td valign="top" width="69"><div><p><b>负责人</b></p>
+</div></td><td valign="top" width="83"><div><p><b>联系电话</b></p>
+</div></td></tr><tr><td valign="top" width="313"><div><p>2010级新生入学教育通知及相关工作日程安排</p>
+</div></td><td width="136" rowspan="5"><div><p>思想教育科</p>
+</div></td><td valign="top" width="69"><div><p>邓晖</p>
+</div></td><td valign="top" width="83"><div><p>62512521</p>
+</div></td></tr><tr><td valign="top" width="313"><div><p>开学典礼、程天权书记“大学精神与大学生活”专题报告、校史校情报告、大学学习生活导航四场全校性大型教育活动组织。</p>
+</div></td><td valign="top" width="69"><div><p>金添</p>
+</div></td><td valign="top" width="83"><div><p>62512772</p>
+</div></td></tr><tr><td valign="top" width="313"><div><p>入学教育专题网建设维护</p>
+</div></td><td valign="top" width="69"><div><p>布超</p>
+</div></td><td valign="top" width="83"><div><p>82503025</p>
+</div></td></tr><tr><td valign="top" width="313"><div><p>编发“毕业十星的大学故事”等教育材料</p>
+</div></td><td valign="top" width="69"><div><p>布超</p>
+</div></td><td valign="top" width="83"><div><p>82503025</p>
+</div></td></tr><tr><td valign="top" width="313"><div><p>新生思想行为普查</p>
+</div></td><td valign="top" width="69"><div><p>金添</p>
+</div></td><td valign="top" width="83"><div><p>62512772</p>
+</div></td></tr><tr><td valign="top" width="313"><div><p>新生班主任和班干部培训</p>
+</div></td><td width="136"><div><p>学生事务科</p>
+</div></td><td valign="top" width="69"><div><p>任宪伟</p>
+</div></td><td valign="top" width="83"><div><p>62512596</p>
+</div></td></tr><tr><td valign="top" width="313"><div><p>新生心理普查</p>
+</div></td><td width="136" rowspan="3"><div><p>心理健康教育与咨询中心</p>
+</div></td><td valign="top" width="69"><div><p>侯瑞鹤</p>
+</div></td><td valign="top" width="83"><div><p>62512153</p>
+</div></td></tr><tr><td valign="top" width="313"><div><p>新生心理成长辅导与咨询</p>
+</div></td><td valign="top" width="69"><div><p>周莉</p>
+</div></td><td valign="top" width="83"><div><p>62512153</p>
+</div></td></tr><tr><td valign="top" width="313"><div><p>新生班级成长工作坊指导</p>
+</div></td><td valign="top" width="69"><div><p>周莉</p>
+</div></td><td valign="top" width="83"><div><p>62512153</p>
+</div></td></tr><tr><td valign="top" width="313"><div><p>经济困难新生的励志引导和帮扶</p>
+</div></td><td valign="top" width="136"><div><p>学生资助中心</p>
+</div></td><td valign="top" width="69"><div><p>胡树刚</p>
+</div></td><td valign="top" width="83"><div><p>62514807</p>
+</div></td></tr></table>
+<div><p>各学院分党委结合学校入学教育总体方案设计符合学院特点和专业特色的入学教育方案，负责落实本学院方案，组织新生参与学校集中组织的开学典礼、专题讲座等活动，组织新生参与思想行为及心理普查，指导各新生班级开展成长工作坊等自我教育活动。</p>
+</div><div><p>2、<b>2010级新生入学教育宣传总结工作安排</b></p>
+</div><div><p>学生工作部通过校报学生工作专题栏目、《学生思想政治教育工作简报》、《学生工作动态》、入学教育专题网等渠道将各学院入学教育工作的成绩和经验上报上级和学校领导，并为各学院提供宣传交流平台。</p>
+</div><div><p>各学院分党委要及时将教育活动新闻稿、对教育活动中的成功做法、有效经验和取得的成效的总结材料报送学生工作部rucxuegongbu@163.com。（联系人：布超，联系电话：82503025）</p>
+</div><div><p class="vsbcontent_end">同时，各学院要于2010年12月底前将学院2010级新生入学教育工作的全面总结报至学生工作部rucxuegongbu@163.com。</p>
+</div><div> </div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

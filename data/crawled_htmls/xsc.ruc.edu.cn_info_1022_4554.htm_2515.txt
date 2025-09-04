@@ -1,0 +1,452 @@
+http://xsc.ruc.edu.cn/info/1022/4554.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>防疫长城你我共筑 | 有条不紊的现场背后那些暖人的画面-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,防疫,长城,你我,有条不紊,有条,现场,背后,那些,画面" />
+<META Name="description" Content="3月6日、7日，经过精细筹划和周密安排，中国人民大学集中开展返京学生第一次核酸检测和新冠疫苗第一针接种工作，为全校师生构筑健康防疫的坚实屏障。周末两天，一万六千余名学生在明德广场接受了核酸检测。截止今日，九千余名学生已在世纪馆接种了第一针新冠疫苗。全校学生工作系统迅速行动起来，根据学校总体部署安排，实行全体总动员、全员同参与。作为学生群体的组织保障服务的生力军，大家坚守工作岗位、把握好分工细节，密..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4554,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>防疫长城你我共筑 | 有条不紊的现场背后那些暖人的画面</h3>
+            <i>发布日期：2021-03-08　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">3月6日、7日，经过精细筹划和周密安排，中国人民大学集中开展返京学生第一次核酸检测和新冠疫苗第一针接种工作，为全校师生构筑健康防疫的坚实屏障。周末两天，一万六千余名学生在明德广场接受了核酸检测。截止今日，九千余名学生已在世纪馆接种了第一针新冠疫苗。</p>
+ <p>全校学生工作系统迅速行动起来，根据学校总体部署安排，实行全体总动员、全员同参与。作为学生群体的组织保障服务的生力军，大家坚守工作岗位、把握好分工细节，密切关注同学们的身体状况，为核酸检测和疫苗接种有条不紊、顺利进行做出了学工团队应有的积极贡献，赢得了学校领导和广大师生的高度评价和赞许。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/7/62/44/8E3C6B82F6D4245A85CE6840208_F1AD2918_1CA14.png" vsbhref="vurl" vurl="/_vsl/762448E3C6B82F6D4245A85CE6840208/F1AD2918/1CA14" vheight="" vwidth="500" orisrc="/__local/3/01/30/1AC1B750C2AFF8821569D0221D4_BEEBEE9D_11BC4D.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">经济学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/6/BC/C2/0E8D56236921A4A14362300824A_726C4290_2798D.jpg" vsbhref="vurl" vurl="/_vsl/6BCC20E8D56236921A4A14362300824A/726C4290/2798D" vheight="" vwidth="500" orisrc="/__local/6/BC/C2/0E8D56236921A4A14362300824A_726C4290_2798D.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">明德书院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/1/6D/DC/8858F397E48EAD2F7C2307BE3E9_610029BB_23280.jpg" vsbhref="vurl" vurl="/_vsl/16DDC8858F397E48EAD2F7C2307BE3E9/610029BB/23280" vheight="" vwidth="500" orisrc="/__local/1/6D/DC/8858F397E48EAD2F7C2307BE3E9_610029BB_23280.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">明理书院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/C/F6/DD/5476169A25EEA0BBB1A90C1B059_2B69585E_2DED2.jpg" vsbhref="vurl" vurl="/_vsl/CF6DD5476169A25EEA0BBB1A90C1B059/2B69585E/2DED2" vheight="" vwidth="500" orisrc="/__local/C/F6/DD/5476169A25EEA0BBB1A90C1B059_2B69585E_2DED2.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">文学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/D/71/97/D76A9DCDC29520964861519801E_BF7B730D_1FC1D.jpg" vsbhref="vurl" vurl="/_vsl/D7197D76A9DCDC29520964861519801E/BF7B730D/1FC1D" vheight="" vwidth="500" orisrc="/__local/D/71/97/D76A9DCDC29520964861519801E_BF7B730D_1FC1D.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">历史学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/2/FF/79/9A301CC8E1023F265110378442C_CD11DC4C_1F0A2.png" vsbhref="vurl" vurl="/_vsl/2FF799A301CC8E1023F265110378442C/CD11DC4C/1F0A2" vheight="" vwidth="500" orisrc="/__local/9/A9/6C/E01A0F05AB80F8001035CD410CD_3CE8F9A5_11DC03.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">哲学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/A/46/58/FCD5BF70281E96F9BD42264583D_0194F103_1BB25.png" vsbhref="vurl" vurl="/_vsl/A4658FCD5BF70281E96F9BD42264583D/0194F103/1BB25" vheight="" vwidth="500" orisrc="/__local/C/FA/DF/F70DA7CB1DBBE7E6F045C03FE33_403FD1A8_1215AF.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">国学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/F/84/AD/DA2558B1697271F48A9C7FCE320_7B4594AB_1588A.png" vsbhref="vurl" vurl="/_vsl/F84ADDA2558B1697271F48A9C7FCE320/7B4594AB/1588A" vheight="" vwidth="500" orisrc="/__local/9/69/9B/E9A43F546ACE572B8086ED4F0FF_4BEB0705_10D233.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">应用经济学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/0/0E/A9/7B5C8D14689BEE92E9B93E9ADB9_7036CD5C_1EABE.png" vsbhref="vurl" vurl="/_vsl/00EA97B5C8D14689BEE92E9B93E9ADB9/7036CD5C/1EABE" vheight="" vwidth="500" orisrc="/__local/1/AA/28/E3725706789F70C0D61C2536FCE_4146D0F5_157EEE.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">财政金融学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/5/E4/8B/2EFD2F39082DD84DCB03EDFD5BE_F76425C3_2634E.jpg" vsbhref="vurl" vurl="/_vsl/5E48B2EFD2F39082DD84DCB03EDFD5BE/F76425C3/2634E" vheight="" vwidth="500" orisrc="/__local/5/E4/8B/2EFD2F39082DD84DCB03EDFD5BE_F76425C3_2634E.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">汉青经济与金融高级研究院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/6/C1/10/7546AA7C26ED646F100DF22D865_93460F98_F3085.png" vsbhref="vurl" vurl="/_vsl/6C1107546AA7C26ED646F100DF22D865/93460F98/F3085" vheight="" vwidth="500" orisrc="/__local/6/C1/10/7546AA7C26ED646F100DF22D865_93460F98_F3085.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">统计学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/3/AB/62/DAD0F5A60906A415C62C1453FFF_AA1D945A_1D2DF.png" vsbhref="vurl" vurl="/_vsl/3AB62DAD0F5A60906A415C62C1453FFF/AA1D945A/1D2DF" vheight="" vwidth="500" orisrc="/__local/7/5D/BD/903878834DE8042CE4631F95BBD_92A31C6C_117707.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">农业与农村发展学院&nbsp;</p>
+ <p style="text-align: center;"><img width="500" src="/__local/E/46/A8/C829FE2ED4AD6B0532F2EF6FB8F_8769EEA7_30E21.png" vsbhref="vurl" vurl="/_vsl/E46A8C829FE2ED4AD6B0532F2EF6FB8F/8769EEA7/30E21" vheight="" vwidth="500" orisrc="/__local/1/50/65/643FB233A820169929962CF06B3_66210DC6_1D9827.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">法学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/2/01/1D/708BF392412D8BAFFFDC866995A_A2225493_1D477.png" vsbhref="vurl" vurl="/_vsl/2011D708BF392412D8BAFFFDC866995A/A2225493/1D477" vheight="" vwidth="500" orisrc="/__local/8/5A/62/8F154841739A0E04890C8916DD5_06D2F1DD_108035.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">马克思主义学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/C/92/F0/84B5B68DE19ED43D74EC6444A1B_99D4C64B_1B7DF.png" vsbhref="vurl" vurl="/_vsl/C92F084B5B68DE19ED43D74EC6444A1B/99D4C64B/1B7DF" vheight="" vwidth="500" orisrc="/__local/8/C0/4C/31B9278F6CA2A0A17C4D9FAA2DC_16344E1B_113C8D.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">社会与人口学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/6/99/3C/10A3C8B7FB08D7F7058ECAA918B_EDEA70EE_20D37.png" vsbhref="vurl" vurl="/_vsl/6993C10A3C8B7FB08D7F7058ECAA918B/EDEA70EE/20D37" vheight="" vwidth="500" orisrc="/__local/4/71/17/2A594C8D0CB6FBA50B1B847A7BB_B09A2E52_1431ED.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">国际关系学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/0/97/0C/9B71E2CE4A189634019A41AE098_C2C35B06_2B428.jpg" vsbhref="vurl" vurl="/_vsl/0970C9B71E2CE4A189634019A41AE098/C2C35B06/2B428" vheight="" vwidth="500" orisrc="/__local/0/97/0C/9B71E2CE4A189634019A41AE098_C2C35B06_2B428.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">新闻学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/D/E7/B0/FD929EC7A1D4B6B6D0247E2CB78_144014B6_1CF06.png" vsbhref="vurl" vurl="/_vsl/DE7B0FD929EC7A1D4B6B6D0247E2CB78/144014B6/1CF06" vheight="" vwidth="500" orisrc="/__local/1/EC/9D/6DCC85CB2B6E4067D2CEAA62E67_48FE3773_13186C.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">艺术学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/A/4B/70/32E5C630D409909C256131987CD_3F555FE4_41EF5.png" vsbhref="vurl" vurl="/_vsl/A4B7032E5C630D409909C256131987CD/3F555FE4/41EF5" vheight="" vwidth="500" orisrc="/__local/1/1A/53/7BB5D79912CDB5FBC9A83BE218F_7E214266_23C607.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">外国语学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/5/B2/CF/84C2F8ACD82DAAB566086DBD220_F33BAECC_177C8.png" vsbhref="vurl" vurl="/_vsl/5B2CF84C2F8ACD82DAAB566086DBD220/F33BAECC/177C8" vheight="" vwidth="500" orisrc="/__local/E/3B/B1/F953E7B828FE2EECBCD6F3F5CD4_9C6AA30B_167B42.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">环境学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/4/F5/6C/864E331C20FAE4CB57DB5434E2B_FC28E0EA_25A8F.jpg" vsbhref="vurl" vurl="/_vsl/4F56C864E331C20FAE4CB57DB5434E2B/FC28E0EA/25A8F" vheight="" vwidth="500" orisrc="/__local/4/F5/6C/864E331C20FAE4CB57DB5434E2B_FC28E0EA_25A8F.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">信息学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/9/81/E5/94ABFC4EE34D6019D039BE110E0_7C39A1C9_FF044.png" vsbhref="vurl" vurl="/_vsl/981E594ABFC4EE34D6019D039BE110E0/7C39A1C9/FF044" vheight="" vwidth="500" orisrc="/__local/9/81/E5/94ABFC4EE34D6019D039BE110E0_7C39A1C9_FF044.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">数学学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/E/A4/86/A41642002356506E965469BC0FD_1EB48E16_1DA3D.png" vsbhref="vurl" vurl="/_vsl/EA486A41642002356506E965469BC0FD/1EB48E16/1DA3D" vheight="" vwidth="500" orisrc="/__local/E/E1/C0/EFDADDDA38E28C158D0F3088CD2_58D5AD0A_1266C3.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">理学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/7/50/0A/B6D21AAC60EB4C8A01E34E79DFF_6A84F6B9_18A3F.png" vsbhref="vurl" vurl="/_vsl/7500AB6D21AAC60EB4C8A01E34E79DFF/6A84F6B9/18A3F" vheight="" vwidth="500" orisrc="/__local/C/60/B7/5B73A16FDB3402D5B5B189C402D_B40CB9C1_111D16.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">商学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/6/84/F0/9AB553CD69F4EBF4246D4604225_9DFB13AC_20A57.png" vsbhref="vurl" vurl="/_vsl/684F09AB553CD69F4EBF4246D4604225/9DFB13AC/20A57" vheight="" vwidth="500" orisrc="/__local/4/7C/42/006FEB8B2C1282D4D834E964DF2_1F4148F7_14EF22.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">公共管理学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/C/D5/1E/F1E0615ECCA352FBBC61738EBCA_D943C9C3_20505.png" vsbhref="vurl" vurl="/_vsl/CD51EF1E0615ECCA352FBBC61738EBCA/D943C9C3/20505" vheight="" vwidth="500" orisrc="/__local/C/50/53/195EB6CCB217C83FA5AFB62C944_75F27C5E_137850.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">劳动人事学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/A/27/22/B2D79E60DF2EF4AB4AE31AA61A9_0B88C8D0_2B49B.jpg" vsbhref="vurl" vurl="/_vsl/A2722B2D79E60DF2EF4AB4AE31AA61A9/0B88C8D0/2B49B" vheight="" vwidth="500" orisrc="/__local/A/27/22/B2D79E60DF2EF4AB4AE31AA61A9_0B88C8D0_2B49B.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">信息资源管理学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/E/B7/0F/D87173F064AB2945A04A933D996_F3D09CEF_DD28B.png" vsbhref="vurl" vurl="/_vsl/EB70FD87173F064AB2945A04A933D996/F3D09CEF/DD28B" vheight="" vwidth="500" orisrc="/__local/E/B7/0F/D87173F064AB2945A04A933D996_F3D09CEF_DD28B.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">教育学院</p>
+ <p style="text-align: center;"><img width="500" src="/__local/8/E4/B9/7E449F8F64F1F4CBB7D538BEC59_14E8B18F_EDDCF.png" vsbhref="vurl" vurl="/_vsl/8E4B97E449F8F64F1F4CBB7D538BEC59/14E8B18F/EDDCF" vheight="" vwidth="500" orisrc="/__local/8/E4/B9/7E449F8F64F1F4CBB7D538BEC59_14E8B18F_EDDCF.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">学工部</p>
+ <p style="text-align: center;"><img width="500" src="/__local/6/C2/5F/DF939A332E0FAC1CBECD9315C19_A1083378_19F24.jpg" vsbhref="vurl" vurl="/_vsl/6C25FDF939A332E0FAC1CBECD9315C19/A1083378/19F24" vheight="" vwidth="500" orisrc="/__local/6/C2/5F/DF939A332E0FAC1CBECD9315C19_A1083378_19F24.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">无私奉献的学生志愿者</p>
+ <p><strong>学生兼职辅导员 社会与人口学院2020级硕士生乐艺</strong></p>
+ <p>本周末报名参加了学校新冠疫苗接种的现场服务，我们在世纪馆门口维持秩序，组织同学们入场，虽然气温较低，寒风凌冽，但我们为同学们服务的心是火热的。</p>
+ <p><strong>学生兼职辅导员 社会与人口学院2020级硕士生张敬婷</strong></p>
+ <p>在新冠疫苗接种现场的服务工作中，我深深地感受到学校对我们学生们的关怀和爱护，从入场接种服务站为同学们提供的各类贴心物资到留观区老师们一遍又一遍的温馨提醒和爱心陪伴，让我为自己作为人大学子感到幸福和骄傲！</p>
+ <p><strong>学生兼职辅导员 历史学院2018级硕士生胡金凤</strong></p>
+ <p>参与接种新冠疫苗的志愿服务工作，让我在实际工作中读懂了“志愿工作”的含义，现场认真负责、不辞辛苦的医务工作者和老师们是我们的学习榜样，我们一起携手筑起了校园疫情防控的有力屏障！</p>
+ <p><strong>阳光公益协会公共管理学院2017级孙欣仪</strong></p>
+ <p>疫苗接种对于校园中每一个人的健康都非常重要，在作为志愿者帮助校内疫苗接种的过程中，我看到了同学们的高效率——各个班级秩序景然地迅速完成各个流程，也看到了老师们高度的责任心——全天值守在接种场地外解决各种情况，也看到了各个岗位志愿者的全心投入——每个人都在自己负责的区域保证一切有序进行，这就是“人大速度”！</p>
+ <p><strong>悦辅学社 新闻学院2019级赵美淇</strong></p>
+ <p>本周末，我很荣幸地担任了核酸检测与疫苗接种活动的一名志愿者，内心很激动！为了我们校园里安全、温暖、美好的“春天”，我们在明德广场上参与组织检测工作的老师和志愿者同学们齐心协力，圆满完成了工作任务。</p>
+ <p><strong>学生学业发展协会 统计学院2018级本科生李政萱</strong></p>
+ <p class="vsbcontent_end">作为世纪馆留观区的引导人员，我与留观的同学们一起目睹了接种现场的井然有序，更亲身体会了现场工作者的辛苦。抗疫成果的取得绝非一人之功，它离不开每一位工作者在自己岗位上的尽责与坚守，也离不开每一位同学的支持与配合。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4555.htm">初心不改，梦想成真——他，光荣入伍！</a></p>
+        <p>下一条：<a href="4547.htm">学雷锋纪念日 | 人大学子在行动</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

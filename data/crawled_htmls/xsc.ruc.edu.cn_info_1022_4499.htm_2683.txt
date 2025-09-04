@@ -1,0 +1,391 @@
+http://xsc.ruc.edu.cn/info/1022/4499.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>春风化雨润人心，立德树人展芳华 | 中国人民大学2020年十佳班主任展评会顺利举行-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,春风化雨,春风,风化,化雨,雨润,人心,立德,树人,芳华,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,2020,十佳,班主任,班主,主任,展评,顺利,举行" />
+<META Name="description" Content="2020年12月16日，由党委学生工作部组织的中国人民大学2020年十佳班主任展评会在学生活动中心东厅顺利举行。党委教师工作部副部长范志勇、党委学生工作部副部长高梅红、校团委副书记李晰等出席会议。来自相关职能部门负责人、各学院书院的优秀辅导员代表担任评委，共同对候选班主任进行评选。候选班主任所带班级的学生代表也来到现场为班主任老师加油助威。党委学生工作部学生工作辅导员宋沛源、依尔班江·木合塔尔担任主持。经学..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4499,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>春风化雨润人心，立德树人展芳华 | 中国人民大学2020年十佳班主任展评会顺利举行</h3>
+            <i>发布日期：2020-12-22　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">2020年12月16日，由党委学生工作部组织的中国人民大学2020年十佳班主任展评会在学生活动中心东厅顺利举行。党委教师工作部副部长范志勇、党委学生工作部副部长高梅红、校团委副书记李晰等出席会议。来自相关职能部门负责人、各学院书院的优秀辅导员代表担任评委，共同对候选班主任进行评选。候选班主任所带班级的学生代表也来到现场为班主任老师加油助威。党委学生工作部学生工作辅导员宋沛源、依尔班江·木合塔尔担任主持。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/F/35/7B/5029ABCDBAA571CA2C28C668B01_A36B4B35_BB08.jpg" vsbhref="vurl" vurl="/_vsl/F357B5029ABCDBAA571CA2C28C668B01/A36B4B35/BB08" vheight="" vwidth="500" orisrc="/__local/F/35/7B/5029ABCDBAA571CA2C28C668B01_A36B4B35_BB08.jpg" class="img_vsb_content"></p>
+ <p>经学院初评推荐和学校审核等环节的层层选拔，全校共有18位优秀班主任代表入围此次展评会。他们分别是来自历史学院的张亦冰老师、哲学院的孙帅老师、国学院的汤元宋老师、经济学院的程华老师、应用经济学院的谢伦裕老师、财政金融学院的冯鹏达老师、农业与农村发展学院吕亚荣老师、法学院的郭锐老师、马克思主义学院的陈崎老师、社会与人口学院的祝玉红老师、新闻学院的周俊老师、艺术学院的马躏非老师、外国语学院的周铭老师、环境学院的王克老师、信息学院的王永才老师、商学院的卢筱佳老师、公共管理学院的张书海老师、劳动人事学院的崔梦晗老师。</p>
+ <p>各位候选班主任按照抽签顺序依次上场，结合自己在班级建设中的亲身经历，全方位展示班主任工作经历，诠释自己对于班主任工作的理解。参加展评的班主任结合自己在班级思想政治工作和学生事务管理中的具体案例，用或幽默风趣或生动感人的方式逐一呈现了自己在班主任工作中的经验和感悟。班主任们声情并茂的现场展示、富有实效的工作成果，感动了在场的每一位评委和观众。此次展评充分展现了班主任老师们“为党育人、为国育才”的教育理念和“学为人师、行为世范”的精神追求，他们围绕“立德树人”这个根本任务，在班主任工作岗位上投入了大量的时间和精力，赢得了师生的一致赞许，也取得了突出的育人效果。</p>
+ <p>参评的班主任在工作实践中，充分把握学院特色和学生特点，挖掘各种育人元素，探索出了既符合思想政治工作规律又满足学生成长成才需求的各种特色做法：新闻学院班主任周俊老师讲述了自己和班级学生发挥专业所长，疫情期间参与人民日报组织的“志愿者行动计划”，为在家隔离的危重病人提供医疗救助服务，赢得良好的社会反响；财政金融学院班主任冯鹏达老师从“坚定信念、价值引领、系好人生的扣子，重点关注、个性指导、架好进步的梯子，全情投入、全心付出、挑好责任的担子”三个方面分享了他做好班主任工作的心得；信息学院班主任王永才老师以“增加班级凝聚力，引导学习气氛，鼓励又红又专”为主要工作方向，注重抓好班级思想政治建设和学风建设；应用经济学院班主任谢伦裕老师认为班主任应当做到“以身作则、以学生为先、以大局为重”，在开展实际工作中“注重思想，影响和塑造同学的三观，也要注重专业，提升学生能力”；外国语学院班主任周铭老师作为一名在班主任岗位上耕耘十余载的班主任，提出班主任老师需要充当好三个角色，即“提供着力的阶梯，值得信赖的导师和愿意对话的学者”；国学院班主任汤元宋老师在班级建设中突出国学院学生特色，打造班级“丰富多彩的文化活动”，实现学生“元气淋漓的个人成长”。参评班主任以生动感人的现场展示、卓有成果的工作实效、默默耕耘的人生态度、甘为人梯的奉献精神，深深地打动了在场的评委和观众，收获了现场师生热烈掌声。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/E/3E/44/F51F311E5F788A712C674139F8F_AECBF933_9EF49.png" vsbhref="vurl" vurl="/_vsl/E3E44F51F311E5F788A712C674139F8F/AECBF933/9EF49" vheight="" vwidth="500" orisrc="/__local/E/3E/44/F51F311E5F788A712C674139F8F_AECBF933_9EF49.png" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/2/3C/97/A9A300E118AC0BCAE1F0E6AD95F_7B1E53F1_A5404.png" vsbhref="vurl" vurl="/_vsl/23C97A9A300E118AC0BCAE1F0E6AD95F/7B1E53F1/A5404" vheight="" vwidth="500" orisrc="/__local/2/3C/97/A9A300E118AC0BCAE1F0E6AD95F_7B1E53F1_A5404.png" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/A/06/73/875D69B3B2B8725BCFD78A8DA4D_58AE9C27_A6E83.png" vsbhref="vurl" vurl="/_vsl/A0673875D69B3B2B8725BCFD78A8DA4D/58AE9C27/A6E83" vheight="" vwidth="500" orisrc="/__local/A/06/73/875D69B3B2B8725BCFD78A8DA4D_58AE9C27_A6E83.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">班主任展示风采</p>
+ <p>观摩了此次展评的学生代表，劳动人事学院本科生吴俊彦表示：看了班主任老师们的展示，我深切感受到了班主任工作的不易，对班主任老师们愈加钦佩和崇敬。他们用“但行好事、莫问前程”的无私心境，在班主任岗位上用心付出、默默奉献，为我们的健康成长成才营造了良好的环境。作为一名学生，我应当在思想上、学业上都努力奋进，用实际行动向班主任老师致敬，不负他们的良苦用心。</p>
+ <p>中国人民大学十佳班主任展评活动已经连续开展十余年，旨在充分展示我校班主任整体工作风采，表彰甘于无私奉献、工作实绩突出的优秀班主任，为进一步做好学生思想政治教育和班级管理工作汇聚智慧、凝聚力量。</p>
+ <p>今年我们遭遇了一场席卷全球的“新冠肺炎”疫情，班主任老师开展工作的压力和难度比之往年更甚，同时开展工作的大环境也出现了一些新的特点，比如社会舆论环境变得更加复杂、对班主任的应急处置能力要求更高、师生交流空间从“面对面”转移到“云上思政”、“心理防疫”成为育人重点和难点等等。在这样严峻复杂的新情况、新形势之下，学校的广大班主任老师在应对疫情大考、做好班级学生思想政治工作方面的表现都令人感动、令人钦佩。</p>
+ <p class="vsbcontent_end">“师者，所以传道授业解惑也。”班主任是学校教师队伍和管理队伍的重要组成部分，是在一线从事德育工作、开展学生思想政治教育的骨干力量，是学生日常教育、管理和服务工作的组织者、实施者。希望班主任老师们继续“用爱心、知识、智慧点亮学生心灵”，教育和帮助广大学生“扣好人生第一粒扣子”，做学生健康成长发展的指导者和引路人。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4506.htm">我校学生代表参加曾宪梓教育基金会第七期“优秀大学生奖励计划”2020年度座谈会暨颁奖大会</a></p>
+        <p>下一条：<a href="4495.htm">不忘初心，陪伴成长 | 中国人民大学2020年十佳班级辅导员展评会顺利举行</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

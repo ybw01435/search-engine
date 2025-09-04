@@ -1,0 +1,386 @@
+http://xsc.ruc.edu.cn/info/1022/1886.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>“学习达人”是这样炼成的——“达人来啦”首场学习经验分享会成功举办-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,“学习达人”是这样炼成的——“达人来啦”首场学习经验分享会成功举办" />
+<META Name="description" Content="11月9日下午，伴着冬日午后和煦的阳光，“达人来啦——学习·学术·实践系列经验分享会”的首期学习专场在国学馆326教室如期举办。为帮助同学们更好地找到大学的学习方向和动力、学会高效学习、平衡好学习与工作的关系..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1886,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>“学习达人”是这样炼成的——“达人来啦”首场学习经验分享会成功举办</h3>
+            <i>发布日期：2013-11-11　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">11月9日下午，伴着冬日午后和煦的阳光，“达人来啦——学习·学术·实践系列经验分享会”的首期学习专场在国学馆326教室如期举办。为帮助同学们更好地找到大学的学习方向和动力、学会高效学习、平衡好学习与工作的关系，本次活动特邀四位“学习达人”与大家分享他们的关于大学和学习不得不说的故事和体会。他们用亲身经历为在场同学们讲述，原来“学习达人”就是这样炼成的。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/D/93/AC/99F639F567D67F2FC64DD7F29BF_7B38E39A_130DE.jpg?e=.jpg" style="width: 500px;"></p>
+<p>此次分享会上，首先上场的是2012年“学习之星”提名奖获得者王启蛟，他于2011年以综合考评成绩全院排名第一的成绩保送人大国际关系学院读研。与很多同学一样，他在大一时也经历了一段迷茫的时期。因此，针对新生由于难以尽快融入大学生活从而无法快速调整好学习状态这一问题，他建议，应在找准定位、认清方向、积极主动融入大学生活方面进行努力。其中，王启蛟特别提到了新生很容易面临学生工作、社团活动和学习的冲突，对此，他认为新生应当有选择性地参与社团活动，果断取舍，做好平衡。</p>
+<p>接下来，2013年“自强之星”获得者刘文杰通过分享自己的成长故事告诉同学们怎样变得更加自立与自强，从而面对学校生活中的种种挑战。她的GPA3.94，年级排名第一，保送中国人民大学民商法学专业，曾获国家奖学金等各种奖学金，并通过国家司法考试等多个重量级考试。但她却评价刚进入大学的自己是一个不折不扣的“丑小鸭”。面对在场观众对这种说法的不解，刘文杰师姐就如何在精英云集的人大建立自信、完成由“丑小鸭”到“白天鹅”的华丽蜕变分享了自己的心得。“自信心主要来源于自己内心的感受，把他人对你的影响转化为自己内心的力量。”她如是说。针对校园内出现的“考证热”，刘文杰师姐认为应该理性对待，根据自己的专业、兴趣和需要进行考试。刘文杰师姐的细致讲述和真挚分享赢得了现场同学们的热烈掌声。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/B/41/1A/3D87CDCFD18483A62ED9FCCC739_5F751844_ED3D.jpg?e=.jpg" style="width: 500px;"> </p>
+<p>随后登场的是2013年“开拓之星”提名奖获得者周航，目前保送财政金融学院攻读研究生。在本科阶段，她不仅学习成绩优异、辅修双学位，而且在科研方面也表现出色，并积极投身学生工作，先后担任外国语学院学生会主席、校学生会常委。作为一个全方位发展的“达人”，她分享了自己在辅修学习时“痛并快乐着”的经历和收获，为想要辅修的同学提供了许多建议。她还向同学们讲述了自己做创新杯时的思考和经历，她认为做科研需要本着一种不在乎功利、但求有所收获的态度。针对大家普遍关心的学习和工作的平衡问题，她给出了三点建议，包括制定计划、高效学习、进行取舍。在她眼中，“开拓”代表一种不断挑战、永不满足的精神。周航师姐的一席话让同学们备受鼓舞，不时发出阵阵赞叹。</p>
+<p>最后一位上场的是2013年“挑战之星”提名奖获得者——国际关系学院2009级本科生周哲人。他不仅包揽了国家奖学金等各种奖学金，并曾任校模拟联合国协会会长，代表学校赴美国哈佛大学和英国牛津大学参加模拟联合国活动，而且通过了全国翻译资格考试，获笔译和口译资格双证书。他以一个非英语专业的学生身份向大家介绍了英语学习的态度与方法，并讲述了自己在大学英语学习中遇到的问题以及解决的办法。他认为英语学习是一个细水长流的过程，应贯彻于学习生活中的方方面面，例如看英剧、美剧，读英文原典。针对如何读懂晦涩难懂的专业书籍这个问题，他认为低年级时要敢于尝鲜，尝试着多读一些，而高年级则要多炒冷饭，在经典作品中体味专业的魅力。之后，周哲人师兄和大家分享了他代表人大赴哈佛和牛津参加模拟联合国活动的有趣经历，让在场观众受益良多。</p>
+<p>最后，四位达人还分享了自己最想给学弟学妹的建议。王启蛟师兄告诉大家：“大学四年一定要尽量过得充实而愉快，希望每个人在大学结束后，都能够拥有一段奋不顾身的爱情，一次说走就走的旅行和一个令自己骄傲自豪的成就。”周航师姐与大家分享了一句话“不忘初心，方得始终”，希望每个人无论什么时候都要记得自己最初的激情与梦想。刘文杰师姐鼓励大家不仅要追求外部的光鲜和亮眼的标签，更应追求内在的充实和成长，并提醒大家一定要注意身体，保持乐观的心态。最后，周哲人师兄送给了大家一句话“不求事事完美，但求无愧于心”。师兄师姐们的肺腑之言赢得了同学们热烈的掌声。</p>
+<p>四位达人分享结束后，现场进入观众提问互动时间。针对同学们提出的如何才能更好地锻炼表达能力、如何过一个充实的大学生活、如何应对与高中截然不同的大学课程安排、如何克服自身的惰性等问题，四位达人耐心仔细地一一为同学们答疑解惑，不时妙语连珠，现场笑声掌声不断。本场经验分享会在热烈的气氛中结束，同学们纷纷表示收获丰富，感受颇多。来自经济学院的石晓时同学表示，通过这场访谈，感觉“达人们”离自己也是很近的，觉得自己的目标更明确了，对未来更有信心 ，相信自己也能像他们那样拥有丰富多彩并且充实的生活。</p>
+<p class="vsbcontent_end">“达人来啦——‘毕业十星’学习专场经验分享会”由党委学生工作部朋辈学业发展中心主办，教育学院分团委协办，学生工作通讯社承办。今年是第二年举办该活动，在沿用去年嘉宾访谈形式的基础上，在访谈内容、观众参与等方面都有所创新。整场活动气氛活跃，很好地达到了帮助本科生特别是大一、大二低年级同学更好更快适应大学学习、了解大学学习中的挑战、掌握大学学习方法等方面的目标。同时，为保证覆盖面更广，更好地满足不能来到活动现场的同学们学习需求，本次活动全程录制视频，并在活动结束后挂在“新生入学导航网”和“乐学网”网站上供同学们观看。据悉，“达人来了”学术专场、实践专场经验分享会将分别于本月17日、23日举行，届时将有多位学术达人与实践达人与同学们分享他们在学术与实践中的故事与经验。</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1887.htm">心灵关爱，朋辈传递——“爱自己 爱他人”2013级心灵成长训练营开营</a></p>
+        <p>下一条：<a href="1924.htm">“We Are Family” 住宿辅导中心成立暨自管会组建三周年开放日活动成功举办</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

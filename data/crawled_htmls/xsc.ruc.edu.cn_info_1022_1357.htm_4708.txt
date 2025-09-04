@@ -1,0 +1,407 @@
+http://xsc.ruc.edu.cn/info/1022/1357.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>志存明德 中法同行——“明德中法”厚重人才成长支持计划纪实-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,志存明德,中法同行——“明德中法”厚重人才成长支持计划纪实" />
+<META Name="description" Content="2015年11月底，怀着憧憬与期待，20位中法学院的同学组成了一个多元化的团队，一起去探索一条具有国际化特色的厚重人才培养路径。来自金融、国民经济管理、法语（国际财经传媒）三个专业的他们有个共同的名字——“明..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1357,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>志存明德 中法同行——“明德中法”厚重人才成长支持计划纪实</h3>
+            <i>发布日期：2016-03-25　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_img"><img alt="" src="/__local/7/D5/19/76F78C145DE332CECB20B060916_CC117C36_5210.jpg?e=.jpg" style="height: 281px"></p>
+<p>2015年11月底，怀着憧憬与期待，20位中法学院的同学组成了一个多元化的团队，一起去探索一条具有国际化特色的厚重人才培养路径。来自金融、国民经济管理、法语（国际财经传媒）三个专业的他们有个共同的名字——“明德中法”厚重人才。关于“红白蓝”的故事就这样开始。</p>
+<p><strong>红——人大精神，厚重传承</strong></p>
+<p>和“明德中法”之间的故事开始于一场面试，那个晚上，6位老师耐心地询问着大家选择“明德中法”的原因，有位同学是这样回答评委老师的：“我想成为陈独秀先生眼中的新青年——自主的而非奴隶的、进步的而非保守的、进取的而非退隐的、世界的而非锁国的、实利的而非虚文的、科学的而非想象的。”之后，经历了漫长的等待，20名同学幸运地入围，幸运地遇到一群温暖的伙伴，也幸运地踏上“红白蓝”的旅程。 </p>
+<p>项目启动那天，他们跨越千里，奔赴北京。没有什么能比“与君初相识，犹如故人归”来描述同学们走进校园的感触：同样精致一方的校园，同样的 “人大红”墙，同样追求“国民表率，社会栋梁”的学生，同样和蔼可亲，治学严谨的师者。坐在“八百人大”会堂里，同学们聆听着属于“人大红”的故事，勤恳敬业的老师诉说着他与人大的情结；获得吴玉章奖学金的优秀学子分享了人大红所赋予她披襟斩棘的力量。这群来自江南人大的“人大红”从心底感受到了“以青春之自我献礼青春之人大”的情结。 </p>
+<p>也就是在那天，大家从朱信凯教授的“明德中法”厚重人才培养计划蓝图中才发觉自己是何其幸运，能参与到一项全新的人才培养实践当中。“明德中法”项目，既是学校贯彻落实中国人民大学本科人才培养路线图的一项重要举措，同时也能发挥中法学院作为跨东西方文化高端人才培养基地和高等教育体制高度融合的优势，真正去创新人才培养模式、整合资源与优势、丰富人才培养内涵。这些创新的人才培养举措是苏州校区成为中国人民大学国际化示范窗口的战略的助力。幸运之余，更有肩上的重任。对于他们，不仅要夯实基础、感悟社会，也要不断拓宽视野、勇于实践。这项长期计划就像是一块磁场，紧紧吸引着大家去追求厚重道德品质、扎实专业素养、良好国际视野。 </p>
+<p>北京与苏州，相隔千里的两方校园，“人大红”们相聚一方。与6位辅导员的相识始于“明德中法”微信群，在20名学员眼中，他们既是俏皮活泼的学霸，又是温柔耐心的师兄师姐。去北京那天，新闻组的师兄特地放下手头上的实习，亲自到北京南站接送大家；而另一位师兄在结束和导师对毕业论文的讨论后，坚持把同学们从校园一直送到地铁站里。年龄上稍长两三岁的他们，一直分享着属于人大红的故事，他们会耐心地讲述学术竞赛要注意的细节，讲述他们保研过程中的经验；在不同的院系访问的时候，他们会认真地介绍自己学院的专业；短暂的八小时，不厌其烦地陪伴在大家身边，直到坐上火车后，细心的学姐还在微信里叮嘱要好好休息。能遇见温暖朴实的他们，幸甚至哉。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/5/E8/5C/EE688ACAECA564287408153E23F_F09BB4ED_7158.jpg?e=.jpg" style="height: 334px"></p>
+<p class="vsbcontent_img"><img alt="" src="/__local/4/31/BA/452543CD9206EC4451402796C28_C315B190_782F.jpg?e=.jpg" style="height: 376px"></p>
+<p>学员们形容这次开营仪式是苏州的“人大红”和苏州街“人大红”的重逢。“同学们，你们走在这片校园里应该很熟悉吧，我们的学生们不仅要有脚踏实地做学问的功力，更要展现自己的人文关怀。”这是学生处处长宋大我老师送给20名学员的期待。 </p>
+<p>“明德中法”厚重人才培养计划其中一个重点内容就是推进两个校区之间的交流，增进彼此的了解，使教育资源优势充分交融。而对于学员们，参与到“明德中法”项目，能够真正去体会到薪火相传的人大精神。不仅要自由游走于中西两种文明，还要把“陕北公学”里传承的脚踏实地精神带到法兰西去；要怀揣着人文关怀，真正了解脚下的每一寸土地，才能自信地走出国门。在最值得奋斗的年纪里，担当起“为生民立命，为万世开太平”的希冀，用精深的学习素养、厚重的文化底蕴支撑起梦想，以青春之自我献礼青春之人大。</p>
+<p><strong>白——知行合一，积淀自我</strong></p>
+<p>明德中法”厚重人才成长计划里对学员们的期待是胸怀宽广、专业扎实、兼具国际视野与本土情怀、实践能力与公益意识的厚重人才。他们也从零开始，进行了科研培训与寒假实践。 </p>
+<p>坦白说，精深的学术涵养曾经是个很遥远的目标，还记得第一堂科研培训上，大家对论文资源搜索、论文格式都一窍不通，摘要、关键词、参考文献的撰写都是新奇的事物，一堂课里大家的笔未曾放下，课程最后林承铎老师一再叮嘱大家“做学术，容不得懈怠，最细致的环节做好方可与众不同”。此刻，学术不再是一个模糊的概念，它是融入生活里的严谨态度。几次科研训练都是穿插在中法学院的周末，那个时候的大家每天都挣扎在早八晚八的课表里、时不时的法方专业结课考试也令人充满压力，第二节科研训练课上，吕楠老师第一次介绍了社会调研的方法，大家才发觉自己之前的调研层次之浅薄，还记得他提出要学员们学习SPSS的时候大家都倒吸冷气，“只有不断用新理念推翻浅薄的自己，只有比别人付出更多才能做到卓越”这是这位年轻的社会学学者的诤告。积跬步方能致千里，理论知识的积累与掌握是进行一切科研活动的前提与基础。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/9/DB/A8/163173DB4266F36D01F6A31ADED_36BAA392_6B8D.jpg?e=.jpg" style="height: 375px"> </p>
+<p>除了平日周末的科研训练，大家又拿出寒假的一周做了许多从未尝试过的事情：两位语言导师指引法语学习方向，让大家更加适应跨文化的视角和跨语言的交流；孟庆轩老师的战略金融与规划讲座描绘了国际化的战略眼光，让大家感受到多学科间的交融碰撞出的火花；林承铎老师讲述的互联网金融法律风险带来新时代金融发展模式的思考；高屋建瓴的科研知识讲座集中了优秀师资力量，丰富多样而又内涵深刻的专题讲座正是收获知识的最好途径。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/3/95/4F/3F63944D9CA454C3FBFDCAE80C7_323059BC_15D49.jpg?e=.jpg" style="height: 375px"> </p>
+<p>人要能仰望遥远星空的浩瀚，也要能看到脚下土地的坚实。想要真正成为一名对社会建设有用的厚重人才，不仅需心怀寰宇，更要眼观四方。因此，学员们走出校门，用自己的眼睛去发现和探索，亲自体会社会的变化，感受社会的需要。 </p>
+<p>生活在飞速发展的苏州工业园区内，只见座座大厦拔地而起，盏盏灯火照彻夜空，而在参观了工业园区规划馆后，学员们看见那些大厦托举起的是腾飞的经济发展，那些灯火点亮的是永续的奋斗精神。小小一方沙盘，承载着缜密的布局规划，描绘着繁荣的城市未来。生活在网络科技发达的世界里，只知一眼便能阅遍万千美景，一键便可解决衣食住行，而在深入同程网和工业4.0生产流水线后，方才知道呈现在眼前的美景凝结着多少团队的心血，最为平凡的日常生活背后蕴藏着多少精密的研究。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/A/3D/EA/3DF9242D47AD278B6E372049C87_90D0CB44_56C2.jpg?e=.jpg" style="height: 298px"> </p>
+<p>除了苏州工业园区，有的成员还参与到媒体实习与海外志愿中去，在一家有追求的纸媒里亲自感受新闻编辑室的氛围，亲自走到新闻生产车间里去见证一期报纸的诞生。在海外不仅教授了英语，介绍了中国文化，也接触了一个全新的世界。 </p>
+<p>在“明德中法”项目里，大家收获“知行合一”的胸怀，在扎实的学术基础上不断拓宽国际视野与本土情怀，在公益与社会实践中不断追求着“实事求是”。</p>
+<p><strong>蓝——行走中法，文明使者</strong></p>
+<p>“明德中法”厚重人才支持计划里一直在强调国际视野与本土情怀的兼容，这种“全球视野”已经深深融入日常学习中。正是在中法学院的土地上,大家感受着来自法兰西文化的浪漫、东方文化的含蓄优雅,东西方文化在这里碰撞出美妙的火花。中国和法国,这两个相聚甚远的国度,以其源远流长又各具特色的文化,交相辉映成一场庞大的文化盛宴。 </p>
+<p>由于苏州校区中法学院与法国KEDGE商学院、巴黎索邦大学、蒙彼利埃三大开展了广泛的合作,紧凑的课程安排让学员们每天都充实无比，两种课堂下的洗礼给予他们更为前瞻性的视野。从最简单的音素音节开始，到一句简单的问好，再到流利的交流，学习法语这门严谨而优美的语言的过程令人着迷，法语的学习如同雕琢一块儿璞玉，让大家真正沉住内心，做些钻研。除了语言学习，他们还探讨西方的社会理论，研习严谨细致的法国各系法律，这些课程让大家更加理性地解读西方。理论与实用性紧紧结合的经济类课程，无疑提升了学员们在学术与职场上的竞争力。当中法两种文明在一起激荡出火花，不能不令人更深刻地体会到这份魅力。 </p>
+<p>在“明德中法”项目里，受益最深的莫过于定期举办的法国文化讨论会，在两位法语导师的指引下，大家尝试解剖法国的社会、文化、经济，探索法国文化的热潮。中法两方学生的结对活动，不仅让大家有机会用法语交流，也让学员们对法国留学生活有了新的憧憬。虽然彼此价值、文化背景各不相同，但大家拥有共同的活力。带着包容的心态去了解这群同龄人的心态与价值观，发掘出两种文化的细微差异，这大概就是跨文化交流的魅力。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/4/C8/E8/74C9AB20AE509474F29DE6FC8E3_529A07B3_7F26.jpg?e=.jpg" style="height: 500px"> </p>
+<p>“明德中法”项目的同学们充分利用这些资源，开始进行着他们的跨文化实践。他们中有人拿起相机去走进生活在周身的法国人，记录他们眼里的中国，用一组纪实新闻报道呈现出法国人在中国的最真实生活印记；有的同学尝试着走进在华法企，利用自己的专业知识去了解中法贸易、金融等实务；也有不少成员尝试着在中法两方导师的指导下从事学术研究，探索两种学术风格的融合。 </p>
+<p>法兰西学院华裔院士程抱一先生说过，“拥有西方式思考事物方式，保持中国式的心灵、感受和情操，去做中国和西方文化间永不疲倦的摆渡人”。做一个真正的“摆渡人”也正是“明德中法”项目的学员们奋然前行的方向，半年后，他们即将前往法兰西，之于他们，不仅要把“人大红”的传统传递到海外，更重要的是带着对国情的熟稔，凭借新闻、金融、经济专业背景，自由行走于中法之间。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/3/17/1D/E02E554A404455C38C944E4EBDA_BBFE42A2_FD47.jpg?e=.jpg" style="height: 367px"> </p>
+<p class="vsbcontent_end">“明德中法”厚重人才成长支持计划项目供稿</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1359.htm">刘伟校长看望我校在燕山大学挂职干部，并应邀为秦皇岛市委市政府作专题讲座</a></p>
+        <p>下一条：<a href="1355.htm">台湾大学金融研究中心主任黄达业教授与明德中法项目学员举行座谈交流</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

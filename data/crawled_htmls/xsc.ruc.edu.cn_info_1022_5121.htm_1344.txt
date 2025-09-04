@@ -1,0 +1,404 @@
+http://xsc.ruc.edu.cn/info/1022/5121.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>2023届毕业生纪念衫来啦！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,2023,20,23,毕业生,毕业,纪念,来啦" />
+<META Name="description" Content="“布谷声中夏令新”，毕业季也如约而至。越过万水千山，一路走来，沿途的风景化为回忆，在一次次的回眸中镶上金边。穿上这件承载着时光与希望的2023届毕业生纪念衫，再看一次59号院的日升日落。与这段青葱岁月告别，走上广阔舞台！设计理念2023届毕业生纪念衫是在充分吸收往年征集活动学生创意和建议的基础上，由我校艺术学院设计系系主任安姚舜带领团队设计完成。胸前正面图形由数字2023和英文RUCER相互交织构成，寓意2023届毕..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5121,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>2023届毕业生纪念衫来啦！</h3>
+            <i>发布日期：2023-06-08　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center">
+ <img src="/__local/5/96/83/5C16A444F59C8A02386E03FA6CB_A1F8E60B_19B3D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/596835C16A444F59C8A02386E03FA6CB/A1F8E60B/19B3D" vheight="" vwidth="500" orisrc="/__local/5/96/83/5C16A444F59C8A02386E03FA6CB_A1F8E60B_19B3D.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">“布谷声中夏令新”，毕业季也如约而至。越过万水千山，一路走来，沿途的风景化为回忆，在一次次的回眸中镶上金边。穿上这件承载着时光与希望的2023届毕业生纪念衫，再看一次59号院的日升日落。与这段青葱岁月告别，走上广阔舞台！</span></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">设计理念</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">2023届毕业生纪念衫是在充分吸收往年征集活动学生创意和建议的基础上，由我校艺术学院设计系系主任安姚舜带领团队设计完成。胸前正面图形由数字2023和英文RUCER相互交织构成，寓意2023届毕业生与“RUCer”这一身份相连相叠，旨在表达毕业生与母校血脉相依、心心相连。数字“3”上方的图形是学位帽和风筝的共形，内置人大校徽，蕴含着学校对毕业生皆能高飞远举，带着理想、朝气和干劲闯出一片天地、干出一番事业的美好祝愿；毕业生虽然即将奔赴山南海北、祖国各地，但母校始终会在风筝线的另一端给予学子们方向的指引、温暖的依靠和坚实的力量。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">纪念衫袖口处是“先锋闯将”字样。2022年4月25日，习近平总书记在中国人民大学考察调研时勉励同学们，“坚定中国特色社会主义道路自信、理论自信、制度自信、文化自信，在全面建设社会主义现代化国家新征程中勇当开路先锋，争当事业闯将”。“先锋闯将”四个字，既是人大学子鲜明而光荣的身份标识，也是学校对每一位毕业生的殷切期盼——希望每一位人大学子都可以永远听党话、跟党走，“争做堪当民族复兴重任时代新人，在实现中华民族伟大复兴的时代洪流中踔厉奋发、勇毅前进”！</span></p>
+<p style="text-align: center">
+ <img src="/__local/7/0B/92/D67F24261482317A553C123D9AA_7E121F97_4411D.png" width="500" vsbhref="vurl" vurl="/_vsl/70B92D67F24261482317A553C123D9AA/7E121F97/4411D" vheight="" vwidth="500" orisrc="/__local/7/0B/92/D67F24261482317A553C123D9AA_7E121F97_4411D.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">实物展示</span></p>
+<p style="text-align: center">
+ <img src="/__local/7/32/FE/DE1A98CE8620BD3C2848204E8F4_A5A11240_F3E7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/732FEDE1A98CE8620BD3C2848204E8F4/A5A11240/F3E7" vheight="" vwidth="500" orisrc="/__local/7/32/FE/DE1A98CE8620BD3C2848204E8F4_A5A11240_F3E7.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/E/C7/EF/36726E2741C81CA3365D627CE36_753423CD_1D7D6.jpg" width="500" vsbhref="vurl" vurl="/_vsl/EC7EF36726E2741C81CA3365D627CE36/753423CD/1D7D6" vheight="" vwidth="500" orisrc="/__local/E/C7/EF/36726E2741C81CA3365D627CE36_753423CD_1D7D6.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/8/AF/A2/D1F5E69D0BF1947074499CF58FB_8EC0D094_1E148.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8AFA2D1F5E69D0BF1947074499CF58FB/8EC0D094/1E148" vheight="" vwidth="500" orisrc="/__local/8/AF/A2/D1F5E69D0BF1947074499CF58FB_8EC0D094_1E148.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/3/E3/E8/146E419A8FF05F5D0AAABB976A1_D2A0CBD3_1110D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3E3E8146E419A8FF05F5D0AAABB976A1/D2A0CBD3/1110D" vheight="" vwidth="500" orisrc="/__local/3/E3/E8/146E419A8FF05F5D0AAABB976A1_D2A0CBD3_1110D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/2/24/4F/3C0AB3125732F874F0CF4594706_3E437F3F_125DB.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2244F3C0AB3125732F874F0CF4594706/3E437F3F/125DB" vheight="" vwidth="500" orisrc="/__local/2/24/4F/3C0AB3125732F874F0CF4594706_3E437F3F_125DB.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/B/F2/C9/513B8250FF03140072A80FAF12B_2E591F9C_19DBB.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BF2C9513B8250FF03140072A80FAF12B/2E591F9C/19DBB" vheight="" vwidth="500" orisrc="/__local/B/F2/C9/513B8250FF03140072A80FAF12B_2E591F9C_19DBB.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/8/E3/D2/30A1D5F7691B9FDA5F07D1EF48D_1BC55F34_14CE1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8E3D230A1D5F7691B9FDA5F07D1EF48D/1BC55F34/14CE1" vheight="" vwidth="500" orisrc="/__local/8/E3/D2/30A1D5F7691B9FDA5F07D1EF48D_1BC55F34_14CE1.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">“当代青年生逢其时，施展才干的舞台无比广阔，实现梦想的前景无比光明。”字字有力，是铭刻在每一位人大人心中的嘱托。“怀抱梦想又脚踏实地，敢想敢为又善作善成。”句句铿锵，是激荡在每一位人大人心中的期许。“聚是一团火，散是满天星。”愿大家归来时还是如今的少年，初心不负、眉目如初！</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">永远不要忘了，我们曾在这个园子里，思考过宇宙、探索过世界、论辩过人生，我们曾在这个园子里，以人民的名义，念着人民的大学，做着人民的大学生！</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">祝大家毕业快乐！<br /></span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">温馨提示：2023届毕业生纪念衫将于6月9日起发放至学院，敬请期待！</span></p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5125.htm">这10名人大学子，获得本年度吴玉章奖学金！</a></p>
+        <p>下一条：<a href="5120.htm">优秀辅导员工作室建设成果展示丨杜忠朝辅导员工作室</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

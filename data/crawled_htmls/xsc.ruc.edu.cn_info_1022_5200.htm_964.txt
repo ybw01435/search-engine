@@ -1,0 +1,422 @@
+http://xsc.ruc.edu.cn/info/1022/5200.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>社区是我家 | 共度在RUC的第一个元宵佳节-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,社区,我家,共度,第一个,第一,一个,元宵,佳节,RUC" />
+<META Name="description" Content="活动一：点“龙”灯皎皎星月夜，万家灯火明。万千灯火，你是否也想拥有其中一盏？在这里，你可以用彩笔、彩灯尽情挥洒你的创意，制作独属于你的元宵灯笼。同学们制作的灯笼最终将会组成一条奇妙的龙！【活动地点】立德学生成长空间入口处品园之家入口处（品三、品四之间）知行之家入口处（知四楼下）活动二：摆长“龙”举灯笼，摆长“龙”。24日晚18时开始，大家制作的灯笼将化身成为一条蜿蜒的“龙”，在知行广场“游动”、“..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5200,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>社区是我家 | 共度在RUC的第一个元宵佳节</h3>
+            <i>发布日期：2024-02-23　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center"><img src="/__local/5/06/E4/24B16CA9F76A2C2844F3FB2090E_815890ED_397ED.png" width="500" vsbhref="vurl" vurl="/_vsl/506E424B16CA9F76A2C2844F3FB2090E/815890ED/397ED" vheight="" vwidth="500" orisrc="/__local/C/36/A3/18EB12555AC5A216613149BE3D5_9FEBB321_15C3E3.png" class="img_vsb_content"></p>
+<p>活动一：点“龙”灯</p>
+<p style="text-indent: 2em;">皎皎星月夜，万家灯火明。万千灯火，你是否也想拥有其中一盏？在这里，你可以用彩笔、彩灯尽情挥洒你的创意，制作独属于你的元宵灯笼。同学们制作的灯笼最终将会组成一条奇妙的龙！</p>
+<p style="text-align: center"><img src="/__local/F/B9/EF/481E7928383F71B26967D1387BD_628A3720_6990E.png" width="500" vsbhref="vurl" vurl="/_vsl/FB9EF481E7928383F71B26967D1387BD/628A3720/6990E" vheight="" vwidth="500" orisrc="/__local/F/B9/EF/481E7928383F71B26967D1387BD_628A3720_6990E.png" class="img_vsb_content"></p>
+<p>【活动地点】</p>
+<p>立德学生成长空间入口处</p>
+<p>品园之家入口处（品三、品四之间）</p>
+<p>知行之家入口处（知四楼下）</p>
+<p><br></p>
+<p>活动二：摆长“龙”<br></p>
+<p style="text-indent: 2em;">举灯笼，摆长“龙”。24日晚18时开始，大家制作的灯笼将化身成为一条蜿蜒的“龙”，在知行广场“游动”、“转圈”，欢迎同学们来和我们一起欢欢喜喜“闹”元宵，做“龙的传人”！</p>
+<p style="text-align: center"><img src="/__local/9/F5/36/E615761F8E65943FE7DE3C0A95C_BC439C2B_1706D.png" width="500" vsbhref="vurl" vurl="/_vsl/9F536E615761F8E65943FE7DE3C0A95C/BC439C2B/1706D" vheight="" vwidth="500" orisrc="/__local/F/3A/8A/815A48671C85C821FA377F7C71B_BC406F67_12F9E3.png" class="img_vsb_content"></p>
+<p>【活动地点】</p>
+<p>知行之家入口处（知四楼下）</p>
+<p><br></p>
+<p>活动三：奏“元夕”</p>
+<p style="text-indent: 2em;">"秦筝吐绝调，玉柱扬清曲”，元夕佳夜，怎么少得了悠扬柔美的乐曲？筑轩筝社和笛萧艺术社的同学们将在知行广场演奏古风音乐，也会为现场同学提供简单的古筝教学、笛萧教学。皓腕翻转之际、气息吸吐之间，希望大家沉醉在元夕夜的欢欣氛围中。</p>
+<p style="text-align: center"><img src="/__local/2/EA/72/D23A88BC941D0D87F0592EDF566_6BC6C147_71152.png" width="500" vsbhref="vurl" vurl="/_vsl/2EA72D23A88BC941D0D87F0592EDF566/6BC6C147/71152" vheight="" vwidth="500" orisrc="/__local/2/EA/72/D23A88BC941D0D87F0592EDF566_6BC6C147_71152.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/C6/BB/927BAEC19DF42F6D34012966017_D657FFF2_3E71F.png" width="500" vsbhref="vurl" vurl="/_vsl/8C6BB927BAEC19DF42F6D34012966017/D657FFF2/3E71F" vheight="" vwidth="500" orisrc="/__local/8/C6/BB/927BAEC19DF42F6D34012966017_D657FFF2_3E71F.png" class="img_vsb_content"></p>
+<p>【活动地点】</p>
+<p>知行之家入口处（知四楼下）</p>
+<p><br></p>
+<p>活动四：写“龙”字</p>
+<p style="text-indent: 2em;">书法研习社的同学们将会在现场书写展示关于“龙”“春节”“元宵”“社区”等主题的书法作品，同时为大家阐述相关含义。我们也准备了数百张“福”字斗方供同学挥毫，快来写“龙”字，祝自己龙行龘龘！</p>
+<p style="text-align: center"><img src="/__local/6/DE/CA/CE07A30A3140AA2B1BD744DA5BC_271B429F_982D8.png" width="500" vsbhref="vurl" vurl="/_vsl/6DECACE07A30A3140AA2B1BD744DA5BC/271B429F/982D8" vheight="" vwidth="500" orisrc="/__local/6/DE/CA/CE07A30A3140AA2B1BD744DA5BC_271B429F_982D8.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/52/63/DE1BA42C6A045E8C9E7FB02F3DF_5BB69279_A3530.png" width="500" vsbhref="vurl" vurl="/_vsl/45263DE1BA42C6A045E8C9E7FB02F3DF/5BB69279/A3530" vheight="" vwidth="500" orisrc="/__local/4/52/63/DE1BA42C6A045E8C9E7FB02F3DF_5BB69279_A3530.png" class="img_vsb_content"></p>
+<p>【活动地点】</p>
+<p>立德学生成长空间入口处</p>
+<p>品园之家入口处（品三、品四之间）</p>
+<p>知行之家入口处（知四楼下）</p>
+<p><br></p>
+<p>活动五：祈“福愿”</p>
+<p style="text-indent: 2em;">新年伊始，万象更新。你是否对未来一年有所期望？欢迎同学们于元宵节当晚在祈愿木牌上留下自己对新学期的希望、对友人的祝愿或对所亲所爱之人的寄语。</p>
+<p style="text-align: center"><img src="/__local/1/31/EF/5C5DFB6AFD41842D10AE6E427CA_10806ED8_84B91.png" width="500" vsbhref="vurl" vurl="/_vsl/131EF5C5DFB6AFD41842D10AE6E427CA/10806ED8/84B91" vheight="" vwidth="500" orisrc="/__local/1/31/EF/5C5DFB6AFD41842D10AE6E427CA_10806ED8_84B91.png" class="img_vsb_content"></p>
+<p>【活动地点】</p>
+<p>立德学生成长空间入口处</p>
+<p>品园之家入口处（品三、品四之间）</p>
+<p>知行之家入口处（知四楼下）</p>
+<p><br></p>
+<p style="text-indent: 2em;">同时,我们也在各社区为大家准备了投壶友谊赛等小游戏,欢迎大家积极参与.表现优秀的同学将有精美礼品相送哦.</p>
+<p>奖品一览</p>
+<p style="text-align: center"><img src="/__local/F/C1/E2/E2EA830C3808F3560868FD0FFA9_809F8473_E3287.png" width="500" vsbhref="vurl" vurl="/_vsl/FC1E2E2EA830C3808F3560868FD0FFA9/809F8473/E3287" vheight="" vwidth="500" orisrc="/__local/F/C1/E2/E2EA830C3808F3560868FD0FFA9_809F8473_E3287.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/0A/48/707B8AC9B19DCE0A0E16949158B_C46F9776_8D60E.png" width="500" vsbhref="vurl" vurl="/_vsl/80A48707B8AC9B19DCE0A0E16949158B/C46F9776/8D60E" vheight="" vwidth="500" orisrc="/__local/8/0A/48/707B8AC9B19DCE0A0E16949158B_C46F9776_8D60E.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/41/49/33F354E40162D6D42BBD4FC7205_3B8DE5ED_8D9A0.png" width="500" vsbhref="vurl" vurl="/_vsl/D414933F354E40162D6D42BBD4FC7205/3B8DE5ED/8D9A0" vheight="" vwidth="500" orisrc="/__local/D/41/49/33F354E40162D6D42BBD4FC7205_3B8DE5ED_8D9A0.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/6/5A/BA/AF062828DC7BCFB549A0D06B268_F20593DD_2439F.png" width="500" vsbhref="vurl" vurl="/_vsl/65ABAAF062828DC7BCFB549A0D06B268/F20593DD/2439F" vheight="" vwidth="500" orisrc="/__local/F/91/41/26764D353FB02C87089BA18BEE2_F47DFE11_11BF4E.png" class="img_vsb_content"></p>
+<p><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5201.htm">新学期“红船”晨跑，领航启动！</a></p>
+        <p>下一条：<a href="5177.htm">跨越三千公里！人大师生与边防战友的新春通信</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

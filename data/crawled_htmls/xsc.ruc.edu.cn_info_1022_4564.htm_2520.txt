@@ -1,0 +1,396 @@
+http://xsc.ruc.edu.cn/info/1022/4564.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学组织召开春季学期“形势与政策”研讨实践课集体备课会-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,组织,召开,开春,春季,学期,形势,政策,研讨,实践,集体,备课" />
+<META Name="description" Content="3月23日下午，时值习近平总书记主持召开学校思想政治理论课教师座谈会并发表重要讲话两周年，中国人民大学组织召开春季学期“形势与政策”研讨实践课集体备课会，中国人民大学党委书记靳诺、党委副书记齐鹏飞出席并讲话，副校长胡百精出席并主持，党委宣传部、党委学生工作部、教务处、校团委、马克思主义学院负责人，“形势与政策”研讨实践课教师及助教共同参加此次集体备课会。会上，参会人员首先集体学习了习近平总书记在学..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4564,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学组织召开春季学期“形势与政策”研讨实践课集体备课会</h3>
+            <i>发布日期：2021-03-24　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">3月23日下午，时值习近平总书记主持召开学校思想政治理论课教师座谈会并发表重要讲话两周年，中国人民大学组织召开春季学期“形势与政策”研讨实践课集体备课会，中国人民大学党委书记靳诺、党委副书记齐鹏飞出席并讲话，副校长胡百精出席并主持，党委宣传部、党委学生工作部、教务处、校团委、马克思主义学院负责人，“形势与政策”研讨实践课教师及助教共同参加此次集体备课会。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/8/3F/1B/5CC5069A40F71D199B1884A7132_F680473C_A29C3.png" vsbhref="vurl" vurl="/_vsl/83F1B5CC5069A40F71D199B1884A7132/F680473C/A29C3" vheight="" vwidth="500" orisrc="/__local/8/3F/1B/5CC5069A40F71D199B1884A7132_F680473C_A29C3.png" class="img_vsb_content"></p>
+ <p>会上，参会人员首先集体学习了习近平总书记在学校思想政治理论课教师座谈会上的重要讲话，重温习近平总书记的重要讲话精神，从党和国家事业发展的战略高度理解思想政治理论课的重要意义，进一步明确思想政治理论课教师的使命担当与行为规范。</p>
+ <p>靳诺表示，两年来，学校以习近平总书记重要讲话精神为指引，就进一步提升思想政治理论课教学质量进行深入探索，积极研究传承陕北公学开展思想政治理论课教学的优良传统和特色经验，贴近学生学习成长需要推进“形势与政策”专题研讨课教学改革，建设“领导带头，专家领衔，辅导员参与”的协同教学团队，理论与实践结合上好“大思政课”，取得了良好效果。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/5/24/7A/F0FA76E2586BA88C529465FF641_1280CC4B_A5D71.png" vsbhref="vurl" vurl="/_vsl/5247AF0FA76E2586BA88C529465FF641/1280CC4B/A5D71" vheight="" vwidth="500" orisrc="/__local/5/24/7A/F0FA76E2586BA88C529465FF641_1280CC4B_A5D71.png" class="img_vsb_content"></p>
+ <p>靳诺指出，为进一步推动学校思想政治理论课建设再上新台阶，以实际行动向中国共产党建党一百周年献礼。各位承担“形势与政策”研讨实践课教学任务的党员干部教师要充分认识到“形势与政策”课作为思想政治理论课的重要组成部分，是“正餐”而不是“零食”，站稳政治立场，理直气壮讲好这门课；要充分认识到“形势与政策”课是一道人文社会科学各领域知识荟萃融合的“大餐”，保持本领恐慌，做好授课准备，与时俱进地讲好这门课；要充分认识到中国人民大学在讲好“形势与政策”课方面的特色优势和光荣使命，立足办学特色，积极探索创新，把“大锅饭”变成“特色餐”，结合实际地讲好这门课，把思政小课堂同社会大课堂结合起来，让思政课与现实紧密结合、与实践充分互动、与新时代同频共振。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/6/A7/1F/7870CBD031BE49C71045A975C14_0B0260F1_56F1D.png" vsbhref="vurl" vurl="/_vsl/6A71F7870CBD031BE49C71045A975C14/0B0260F1/56F1D" vheight="" vwidth="500" orisrc="/__local/6/A7/1F/7870CBD031BE49C71045A975C14_0B0260F1_56F1D.png" class="img_vsb_content"></p>
+ <p>齐鹏飞在备课会上带领大家进一步学习领会习近平总书记的重要讲话精神及相关指导意见，强调了教师对讲好思政课的重要作用，阐释了思政课教师“四有”“六要”的内涵和要求，勉励各位教师不断提高理论水平和教学能力，提升课程教学效果。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/9/F1/95/516E9FA3634E539D909B51C5143_94F42738_4FDE7.png" vsbhref="vurl" vurl="/_vsl/9F195516E9FA3634E539D909B51C5143/94F42738/4FDE7" vheight="" vwidth="500" orisrc="/__local/9/F1/95/516E9FA3634E539D909B51C5143_94F42738_4FDE7.png" class="img_vsb_content"></p>
+ <p>胡百精在主持本次研讨实践课集体备课会时表示，希望各位老师进一步领会习近平总书记的重要讲话精神，深刻理解办好思想政治理论课的具体要求和新时代建设思想政治理论课的根本遵循，认真落实各项要求，为同学们带来更好的课程教学。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/C/43/C1/C5D12655DDA11AD102BF1C70A84_99BD0229_518AD.png" vsbhref="vurl" vurl="/_vsl/C43C1C5D12655DDA11AD102BF1C70A84/99BD0229/518AD" vheight="" vwidth="500" orisrc="/__local/C/43/C1/C5D12655DDA11AD102BF1C70A84_99BD0229_518AD.png" class="img_vsb_content"></p>
+ <p>备课会上，马克思主义学院教授宋友文以“思政课如何培养理论思维”为题作专题分享，介绍了自己从事思政课教学十多年来的心得。&nbsp;</p>
+ <p style="text-align: center;"><img width="500" src="/__local/F/BA/4E/36D861B738ECABCC98ACE33E628_C3DBFD33_9E78.jpg" vsbhref="vurl" vurl="/_vsl/FBA4E36D861B738ECABCC98ACE33E628/C3DBFD33/9E78" vheight="" vwidth="500" orisrc="/__local/F/BA/4E/36D861B738ECABCC98ACE33E628_C3DBFD33_9E78.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/D/6D/17/25F601BC9E6C24189E78A5E6770_3B7B6ABB_4D9DD.png" vsbhref="vurl" vurl="/_vsl/D6D1725F601BC9E6C24189E78A5E6770/3B7B6ABB/4D9DD" vheight="" vwidth="500" orisrc="/__local/D/6D/17/25F601BC9E6C24189E78A5E6770_3B7B6ABB_4D9DD.png" class="img_vsb_content"></p>
+ <p>党委学生工作部部长罗建晖、副部长邓晖分别就“形势与政策”课研讨实践课的指导思想、基本要求和教学管理安排，详细说明了课程的设计思路和工作要求、教学安排和组织分工以及教师教学任务和注意事项。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/D/2A/1E/206F82388054854814A8FC90AFF_7759F3B1_3EE57.png" vsbhref="vurl" vurl="/_vsl/D2A1E206F82388054854814A8FC90AFF/7759F3B1/3EE57" vheight="" vwidth="500" orisrc="/__local/D/2A/1E/206F82388054854814A8FC90AFF_7759F3B1_3EE57.png" class="img_vsb_content"></p>
+ <p>研讨实践课教师代表、新闻学院党委副书记孙权分享了学院近年来在“形势与政策”课教学方面的特色探索，以及参加靳诺主讲的两次专题研讨课的心得体会，为各位老师的授课实践提供参考。</p>
+ <p class="vsbcontent_end">此次集体备课会旨在加强“形势与政策”研讨实践课教师培训，提高政治站位，促进教学协作。接下来还将结合各班教学选题组织分专题集体备课，把研讨实践课各项教学目标落细落实，确保授课质量和效果。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4574.htm">缅怀革命英烈，追忆百年党史</a></p>
+        <p>下一条：<a href="4559.htm">中国人民大学两次核酸检测圆满完成</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,484 @@
+http://xsc.ruc.edu.cn/info/1021/3102.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>关于我校在校自筹经费研究生参加“大病医疗保险”的通知-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,关于我校在校自筹经费研究生参加“大病医疗保险”的通知" />
+<META Name="description" Content="各学院：为妥善解决无医疗保障学生的基本医疗保障问题，北京市政府决定自今年起建立无医疗保障学生大病医疗保险制度。根据近日出台的《关于建立北京市城镇无医疗保障老年人和学生儿童大病医疗保险制度的实施意见》（..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',3102,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>关于我校在校自筹经费研究生参加“大病医疗保险”的通知</h3>
+            <i>发布日期：2008-04-30　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">各学院：</p>
+<p>为妥善解决无医疗保障学生的基本医疗保障问题，北京市政府决定自今年起建立无医疗保障学生大病医疗保险制度。根据近日出台的《关于建立北京市城镇无医疗保障老年人和学生儿童大病医疗保险制度的实施意见》（京政发〔2007〕11号）和《关于做好本市城镇无医疗保障老年人和学生儿童参保与缴费工作的通知》（京社保发[2007]44号）等系列文件要求，从今年9月1日起，具有北京市非农户口的目前没有享受公费医疗待遇的在校学生均应当参加大病医疗保险。为切实做好此项事关学生切身利益的好事，现将有关事项通知如下：</p>
+<p>一、参保范围和缴费标准</p>
+<p>凡具有北京市非农业户口且目前不享受公费医疗待遇的全日制学历教育的学生（我校主要指自筹经费研究生），均属于应当参保范围(后附各学院具体名单[w1] )。</p>
+<p>学生大病医疗保险缴费标准为每人每年（按学年）100元，其中学生个人缴纳50元、政府财政补助50元。</p>
+<p>二[w2] 、参保学生个人应完成的工作</p>
+<p>(一)网上登记个人信息。符合条件的申请者须于9月28日当天8：00-20:00间登录 “数字人大”栏目，在网上填写《个人参加城镇居民大病医疗保险信息登记表》（附件一），申请人应按填表说明认真、规范填写各项内容[w3] 。</p>
+<p>(二)29日上午8:00-11:00到学院（系）在学院统一打印的《个人参加城镇居民大病医疗保险信息登记表》上签字，并缴纳50元保费，同时交近期同底版彩色1寸免冠照片两张[w4] ，其中一张贴在信息登记表上（由学生本人粘贴），另一张办理医保手册用（由院系按专业集中装信封上交送学生处，照片背面须注明姓名、学院、专业、学号等)。</p>
+<p>三、学院应完成的工作</p>
+<p>（一）各学院（系）领导要高度重视此项工作，并指定专人（一般为研究生教务秘书等）负责办理，并[w5] 于27日下午15:00将负责办理者的姓名、联系方式和职工号报送学生处（电话：512521 阿勒泰[w6] ），同时，召开相关全体学生宣传动员会，把政策通知到每一位符合参保条件的学生[w7] 。</p>
+<p>（二）29日上午审核、打印所有学生的《个人参加城镇居民大病医疗保险信息登记表》，交学生本人签字确认并粘贴好照片，收取学生每人50元保费，收取户口卡不在校学生的户口卡复印件(含本人页和户主首页)，户口卡在校的由保卫处统一提供复印件(每个人的均需含本人页和户主首页)。</p>
+<p>（三）29日下午14︰00-17︰00 各学院（系）到财务处资金管理部缴纳保费，并领取财务处出具的缴款收据。</p>
+<p>（四）29日下午14︰00-17︰00 各学院（系）将每位参保学生户口卡复印件、一寸彩色登记照片和《个人参加城镇居民大病医疗保险信息登记表》报送到学生处（北区食堂508室黄文彬）。每个学生的材料要求用曲别针别在一起[w8] 。</p>
+<p>学生处咨询电话： 512521或512596</p>
+<p>学 生 处</p>
+<p>二OO七年九月二十七日</p>
+<p>附件一：</p>
+<p><b>《个人参加城镇居民大病医疗保险信息登记表》（样表）</b><b></b></p>
+<p>（在校生与入托婴幼儿专用）</p>
+<p>社会保险登记证编码：统一填写人民大学登记证号码</p>
+<p>单 位 名 称：中国人民大学学生儿童医保</p>
+<p>所 在 部 门：财政金融学院（学院） 金融学专业（专业）2006000001（学号）</p>
+<table cellspacing="0" cellpadding="0" border="1"><tr><td width="139"><p>姓 名</p>
+</td><td width="88"><p>张萌</p>
+</td><td width="128"><p>公民身份号码</p>
+</td><td width="99"><p>18位</p>
+</td><td width="114" rowspan="5"><p>贴近期一寸</p>
+<p>免冠照片</p>
+</td></tr><tr><td width="139"><p>性 别</p>
+</td><td width="88"><p>女</p>
+</td><td width="128"><p>出生日期</p>
+</td><td width="99"><p>1985.6.10</p>
+</td></tr><tr><td width="139"><p>出 生 地</p>
+</td><td width="88"><p>四川省</p>
+</td><td width="128"><p>民族</p>
+</td><td width="99"><p>汉</p>
+</td></tr><tr><td width="139"><p>户口性质</p>
+</td><td width="88"><p>城镇</p>
+</td><td width="128"><p>户籍所在地</p>
+</td><td width="99"><p>北京市</p>
+</td></tr><tr><td width="139"><p>缴费人员类别</p>
+</td><td width="88"><p>本市学生</p>
+</td><td width="128"><p>医疗参保人员类别</p>
+</td><td width="99"><p>学生</p>
+</td></tr><tr><td width="139"><p>户口所在地区县</p>
+</td><td width="429" colspan="4"><p>北京市海淀区</p>
+</td></tr><tr><td width="139"><p>户口所在街道名称</p>
+</td><td width="429" colspan="4"><p>海淀街道</p>
+</td></tr><tr><td width="139"><p>户口所在地地址</p>
+</td><td width="429" colspan="4"><p>北京海淀区中关村大街59号中国人民大学</p>
+</td></tr><tr><td width="139"><p>居住地地址</p>
+</td><td width="429" colspan="4"><p>北京海淀区中关村大街59号中国人民大学</p>
+</td></tr><tr><td width="139"><p>居住地邮政编码</p>
+</td><td width="429" colspan="4"><p>100872</p>
+</td></tr><tr><td width="139"><p>参保人电话</p>
+</td><td width="429" colspan="4"><p>手机或宿舍电话</p>
+</td></tr><tr><td width="139"><p>享受医疗财政</p>
+<p>补助标识</p>
+</td><td width="429" colspan="4"><p>不填</p>
+</td></tr><tr><td width="139"><p>本市定点医疗机构1</p>
+</td><td width="429" colspan="4"><p><b> </b></p>
+</td></tr><tr><td width="139"><p>本市定点医疗机构2</p>
+</td><td width="429" colspan="4"> 
+</td></tr><tr><td width="139"><p>本市定点医疗机构3</p>
+</td><td width="429" colspan="4"> 
+</td></tr></table><p>参 保 人签 字：____<u>学生本人亲笔签名</u>(不能用圆珠笔)<u></u></p>
+<p>参保人亲属签字：（18岁以上学生本人代签）[w9]</p>
+<p>（说明：以户口为学校集体户口为例，非集体户口与户口薄相关信息一致。）</p>
+<p>填报日期： 年 月 日</p>
+<p>[w1]参保范围：应包括延期毕业的研究生；名单上的人是否享受公费医疗，以及是否还有名单以外的符合参保条件的人，请各学院进一步的核对</p>
+<p>[w2]此项工作确实是时间紧(三天之内完成)，任务重，工作要求细，没有经验，在网管中心的大力支持下，我们设计了一套最省学生和学院人力、最为快捷的工作流程，网管中心的工程师昨天在数字人大上连夜开发了相关程序，今晚正式投入使用，投保基本流程：学生数字人大网上登记个人信息à学院网上审核并打印à学生签字并交有关材料à学院到财务处交钱à学院到学生处交材料à学生处统一投保并发放医疗手册</p>
+<p>[w3]学生网上登记个人信息时，绝大部分信息都已由网管中心统一录入或提供并固定，学生本人只需录入少部分资料，如有资料不正确且必须修改时，则请联系学院出证明到招就处学籍科修改(北区食堂609室)</p>
+<p>[w4]照片务必要同底版，照片背面务必要写清楚本人相关信息(姓名、学院、专业、学号)，以便办理保险证件时能准确对号入座</p>
+<p>[w5]各学院要搞好宣传，充分动员，力争让所有符合条件的研究生均参保</p>
+<p>[w6]我们将于今晚给各学院的责任人授权，明早各学院就可以试用了，有任何问题请与我们联系</p>
+<p>[w7]各学院要搞好宣传，充分动员，力争让所有符合条件的研究生均参保</p>
+<p>[w8]各学院请以大信封装起来，参保人数在200人以上的，按200人一袋装</p>
+<p class="vsbcontent_end">[w9]参保人亲属不必签字，由学生本人代签即可</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

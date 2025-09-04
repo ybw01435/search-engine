@@ -1,0 +1,434 @@
+http://xsc.ruc.edu.cn/info/1068/4736.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>出发！参军入伍，不负韶华-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,两学一做,出发,参军入伍,参军,入伍,不负,韶华" />
+<META Name="description" Content="9月3日，学校召开2021年参军入伍学生欢送暨役前教育座谈会，中国人民大学副校长胡百精，“全国模范退役军人”、新闻学院2017级博士生周晓辉，党委人民武装部及相关学院负责人与会共同欢送即将光荣入伍的12位同学。会上，师生一同观看习近平总书记给南开大学新入伍大学生回信视频，重温习总书记的殷殷寄语。党委人民武装部副部长邓晖介绍了我校2021年大学生参军入伍的有关情况。今年是义务兵“一年两征”政策调整后的第一年，学..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1068,'/content.jsp',4736,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1068" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1068" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/banner.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+征兵工作</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../ztzl.htm">专题专栏</a>
+
+                 -&gt; 
+                <a href="../../ztzl/zbgz.htm">征兵工作</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>出发！参军入伍，不负韶华</h3>
+            <i>发布日期：2021-09-08　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<p class="vsbcontent_start">9月3日，学校召开2021年参军入伍学生欢送暨役前教育座谈会，中国人民大学副校长胡百精，“全国模范退役军人”、新闻学院2017级博士生周晓辉，党委人民武装部及相关学院负责人与会共同欢送即将光荣入伍的12位同学。</p>
+<p class="vsbcontent_img">
+ <img src="/__local/7/64/88/07A14EFD95653AB404E47A52672_D354681A_FC14D.png" width="500" vsbhref="vurl" vurl="/_vsl/7648807A14EFD95653AB404E47A52672/D354681A/FC14D" vheight="" vwidth="500" orisrc="/__local/7/64/88/07A14EFD95653AB404E47A52672_D354681A_FC14D.png" class="img_vsb_content"></p>
+<p>会上，师生一同观看习近平总书记给南开大学新入伍大学生回信视频，重温习总书记的殷殷寄语。</p>
+<p>党委人民武装部副部长邓晖介绍了我校2021年大学生参军入伍的有关情况。今年是义务兵“一年两征”政策调整后的第一年，学校积极响应国家征兵号召，全面加强征兵宣传动员，同学们报名踊跃，此次共有12名男生顺利通过体检政审应征入伍。</p>
+<p class="vsbcontent_img">
+ <img src="/__local/E/BE/99/29A56C063C95C400A447FEEBC3D_78C2C227_78F96.png" width="500" vsbhref="vurl" vurl="/_vsl/EBE9929A56C063C95C400A447FEEBC3D/78C2C227/78F96" vheight="" vwidth="500" orisrc="/__local/E/BE/99/29A56C063C95C400A447FEEBC3D_78C2C227_78F96.png" class="img_vsb_content"></p>
+<p>胡百精副校长为参军入伍学生佩戴绶带并赠送纪念品，祝贺同学们成功通过审核、进入军营，同时预祝大家在军旅生涯中取得佳绩、载誉归来。</p>
+<p class="vsbcontent_img">
+ <img src="/__local/5/1D/D8/43E1DD5CE4535DF6C0A64EE6B3F_596FA619_C9C66.png" width="500" vsbhref="vurl" vurl="/_vsl/51DD843E1DD5CE4535DF6C0A64EE6B3F/596FA619/C9C66" vheight="" vwidth="500" orisrc="/__local/5/1D/D8/43E1DD5CE4535DF6C0A64EE6B3F_596FA619_C9C66.png" class="img_vsb_content"></p>
+<p>胡百精副校长代表学校祝贺同学们实现参军报国的理想，肯定了大家用实际行动诠释爱国精神的青春选择，并殷切寄语同学们，希望大家有担当、练本领、有血性，传承人大人携笔从戎、报效国家的光荣传统，发挥人大人艰苦奋斗、勇于担当，始终奋进在时代前列的优良作风，志存高远，将自己的理想与历史使命和时代责任积极统一，在部队书写“人大兵”的光荣篇章，在推进强军事业的征程中做出人大人的贡献。</p>
+<p class="vsbcontent_img">
+ <img src="/__local/C/8A/0F/A9DFFD5794EC65506D01B3E5F7D_00115AF6_89F9A.png" width="500" vsbhref="vurl" vurl="/_vsl/C8A0FA9DFFD5794EC65506D01B3E5F7D/00115AF6/89F9A" vheight="" vwidth="500" orisrc="/__local/C/8A/0F/A9DFFD5794EC65506D01B3E5F7D_00115AF6_89F9A.png" class="img_vsb_content"></p>
+<p>优秀退役大学生代表，全国模范退役军人周晓辉分享了自己从军时的经历和感受，祝愿各位战友拥有一段精彩的、难忘的军旅时光。</p>
+<p class="vsbcontent_img">
+ <img src="/__local/0/B2/AB/223526EE438EB5F2446EF3006FC_779219D2_877AE.png" width="500" vsbhref="vurl" vurl="/_vsl/0B2AB223526EE438EB5F2446EF3006FC/779219D2/877AE" vheight="" vwidth="500" orisrc="/__local/0/B2/AB/223526EE438EB5F2446EF3006FC_779219D2_877AE.png" class="img_vsb_content"></p>
+<p>即将参军入伍的12名同学也分享交流了自己选择参军的原因以及即将入伍的激动心情，大家纷纷表示，在军营里，一定会努力拼搏，严格要求自己，争取做到最好，不忘“人大人”的身份和“实事求是”的校训，不忘初心，不负韶华。</p>
+<p>历史学院2019级本科生尹诚濠说，“成为一名解放军战士，是我长期以来的梦想。我的家乡是四川省什邡市，在2008年汶川地震中，受灾严重。正是地震这一段经历，让我对于人民子弟兵有了最初也是最为直观深刻的认识，他们逆行深入灾区，义无反顾、奋不顾身。世上绝无超人，但有英雄。我向往成为一名逆行奔赴的战士，既是追寻个人的理想主义和英雄情怀，更是为了能够在这个时代为国家献力、为人民服务。作为一名人大学子，我不愿自己散漫慵懒、沉湎逡巡于‘小美好’、‘小确幸’。携笔从戎，我将舍弃安逸和舒适，在军营踏实接受磨砺和锻炼，虽然我未必能有撼天动地的本领，但能够实实在在为国防事业服务、履行个人义务，我相信我将能够不负期望，成为家人和学校的牵挂与骄傲。”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/B/B5/F0/B2B664272815A0110DBB9557073_32E9EB25_8139C.png" width="500" vsbhref="vurl" vurl="/_vsl/BB5F0B2B664272815A0110DBB9557073/32E9EB25/8139C" vheight="" vwidth="500" orisrc="/__local/B/B5/F0/B2B664272815A0110DBB9557073_32E9EB25_8139C.png" class="img_vsb_content"></p>
+<p>统计学院2018级本科生倪天辰说，“我的外祖父是一名光荣的退伍军人，在他的熏陶之下我从小就对人民军队有着憧憬与向往，初中毕业时我就想要报名空军飞行员，但是由于身高原因未能入选，这一直是我的遗憾。大一时我参加了学校‘红船领航’计划党员先锋营，期间我积极参与体能素质训练，令人印象深刻的是到12月的时候仍和大家一起顶着刺骨寒风在明德广场上练习擒敌拳，可以说正是这段经历磨砺了我的意志、锤炼了我的品格、坚定了我向党组织靠拢的决心，也为我决定入伍作了铺垫。2019年我曾有幸在现场见证国家勋章颁授仪式并参与到国庆70周年群众游行中，去年这场史无前例的防疫阻击战更让我感受到了我国的制度优势，使我有了想要为祖国奉献的迫切愿望。成长于‘两个一百年’奋斗目标的历史交汇期这一关键节点，我们当代青年人生逢盛世，肩负重任，为此我选择参军入伍，报效祖国，以热血青春筑梦军营。”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/D/16/D9/2BAD3A0E1CBD8E005FA04CC3F46_E0CA7C93_7EC41.png" width="500" vsbhref="vurl" vurl="/_vsl/D16D92BAD3A0E1CBD8E005FA04CC3F46/E0CA7C93/7EC41" vheight="" vwidth="500" orisrc="/__local/D/16/D9/2BAD3A0E1CBD8E005FA04CC3F46_E0CA7C93_7EC41.png" class="img_vsb_content"></p>
+<p>法学院2019级本科生赵航说，“儿时的我就有从军入伍的梦想，时常会幻想着自己手握钢枪守卫边疆的场景。小时候看到汶川大地震的新闻，更是深深的为人民解放军挺进灾区时那种勇敢无畏、无坚不摧的气势所折服，那个时候，我的心里就埋下了一颗从军报国的种子。随着年龄不断增长，我心中那份对绿色军营的向往也越来越强烈。上大学之后，在退役的师兄师姐们的感召和指导下，我终于在这个夏秋之交实现了自己的军营梦，我终于要成为一名军人了！我深知，选择了军营便要与艰苦为伴、与寂寞为伍，更可能与危险同行。我们这些‘00后’的青年，大部分生活都比较安逸，没有吃过什么苦，可是温室里的花朵是经不起烈日与风雨的，只有经过军旅生活的磨炼和摔打，才能让我们百炼成钢，具备坚韧不拔、英勇无畏的意志品质。我将把自己最火红的青春献给那片军营，在那里生根发芽，茁壮参天。”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/F/05/E0/18E7B3308F3E7DBAE51C480FFC6_D5B1E650_89D05.png" width="500" vsbhref="vurl" vurl="/_vsl/F05E018E7B3308F3E7DBAE51C480FFC6/D5B1E650/89D05" vheight="" vwidth="500" orisrc="/__local/F/05/E0/18E7B3308F3E7DBAE51C480FFC6_D5B1E650_89D05.png" class="img_vsb_content"></p>
+<p>艺术学院2018级本科生吴禹宸说，“小时候我就有一个成为军人的梦想，每当有军人迈着铿锵的步伐从我的身边经过，我的目光便凝聚在那一道道挺拔如松的身影上，心里的那道光愈发强烈明晰。我在心里对自己说，我要成为一名军人，真正的军人！初上大学军训时，成为一名军人的愿望更加强烈，为实现成为军人的梦想，我和父母进行了一次认真的谈话，直诉我心里无法沉默的梦想，并得到了父母鼎力支持。现在距离我成为一名军人的梦想只余咫尺。我将努力训练，认真学习军事知识和军事技能，忠于党、忠于国家、忠于人民，让自己成为一名优秀的中国军人。”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/3/80/43/1C62B5ABEF3AE30DB36D34F54A8_9BEFAED0_82BAB.png" width="500" vsbhref="vurl" vurl="/_vsl/380431C62B5ABEF3AE30DB36D34F54A8/9BEFAED0/82BAB" vheight="" vwidth="500" orisrc="/__local/3/80/43/1C62B5ABEF3AE30DB36D34F54A8_9BEFAED0_82BAB.png" class="img_vsb_content"></p>
+<p>外国语学院2019级本科生王思翰说，“我在革命先烈身上体会到了干劲和魄力。最令我感动的，是一个朴实而平凡的场景：八路军把乡亲们聚在一起说‘不愿意跟我们的，发一些路费和干粮；愿意留下的，一起干革命！’在战争年代，那些选择留下的一批人，他们原本可能靠务农或是一份手艺糊口，过相对平凡的一生，他们入伍的选择，使自己变得不平凡，也是千千万万个他们，使危难之际的中国得到了救赎。现在，纵使生活在和平时代，我也想选择成为‘他们’，成为国家屏障的一角，成为人民的战士，成为那个不平凡的自己！”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/4/5A/20/64A564AF2269367686E902198C7_BEAB7DF1_74857.png" width="500" vsbhref="vurl" vurl="/_vsl/45A2064A564AF2269367686E902198C7/BEAB7DF1/74857" vheight="" vwidth="500" orisrc="/__local/4/5A/20/64A564AF2269367686E902198C7_BEAB7DF1_74857.png" class="img_vsb_content"></p>
+<p>环境学院2019级本科生曾志琦说，“我很荣幸能够成为一名光荣的解放军战士。我即将离开生活两年的校园步入绿色军营，在决定参军之前，我曾经不止一次幻想过军营生活，也对军营生活充满了向往。后来也从各种渠道了解到一些军营实际的生活情况，发现军营生活可能并不如我想象的那般，更多的还是训练的艰辛和苦痛。虽然理想和现实可能存在距离，但是，既然选择了加入军队这个大家庭，我已经做好了接受现实以及吃苦的准备，在接下来的两年之中，我一定会努力适应部队生活，并且加强思想学习，在部队里争当一个好兵，用汗水书写属于自己的人生新篇章，不辜负接下来的两年韶华。”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/1/51/9C/B82B81683CED8D6E7299EEB6324_717597F8_805CD.png" width="500" vsbhref="vurl" vurl="/_vsl/1519CB82B81683CED8D6E7299EEB6324/717597F8/805CD" vheight="" vwidth="500" orisrc="/__local/1/51/9C/B82B81683CED8D6E7299EEB6324_717597F8_805CD.png" class="img_vsb_content"></p>
+<p>信息学院2018级硕士生董艳峰说，“能够从人民的大学参军入伍，加入一支人民的军队，来保卫人民的共和国，我心中非常激动和自豪。脱去常服，换上戎装，离开书山，来到沙场，告别学校，驻扎营房，生活会发生翻天覆地的变化，信仰却始终如一。这信仰便是为人民服务，为国家争光。治学为民，从军报国，山河无恙当坚决捍卫，繁荣昌盛是心之所向。这个世界从来没有绝对的和平，千万年来人类所创造的历史既是世界史，也是战争史。遥想当年，近代中国山河破碎，混战不已，我们的军队诞生在这样的环境中，在中国共产党的领导下，一步步发展壮大，扫除各路敌人，迎来了新中国的诞生。建国之后，我们的军队御外侮，救内灾，护国家，保人民，铸就了一道坚不可摧的钢铁长城。我们这代人于世纪之交出生，在人民军队守护的碧海蓝天下长大，如今风华正茂，我选择参军，报效国家。恰逢百年之大变局，我誓将不忘初心，与诸位战友一道，一手携笔一手握枪，心系民生，投身国防，谨记并践行国民表率社会栋梁这八个字，为中华民族伟大复兴而不懈奋斗。”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/A/FF/A7/31528CEBC71EA18948EBF489D8F_10A172F1_7FB32.png" width="500" vsbhref="vurl" vurl="/_vsl/AFFA731528CEBC71EA18948EBF489D8F/10A172F1/7FB32" vheight="" vwidth="500" orisrc="/__local/A/FF/A7/31528CEBC71EA18948EBF489D8F_10A172F1_7FB32.png" class="img_vsb_content"></p>
+<p>商学院2019级本科生乔次仁是一名来自西藏的藏族学生，他表示，“我一直相信人的一生过程大于结果，如果一波三折，说明不虚此行。现在，我的本科生涯刚好过了一半，我想要暂时离开相对安逸的校园，到部队的大环境中去历练一番。作为人大学子，受到党和国家的号召、学校征兵宣传的鼓舞，我向组织申请了前往艰苦地区服役。我想趁着年轻去到党和人民需要的边疆挥洒青春热血，想在军营的大熔炉里锻造自己、去遇见理想中的自己。另外，作为党组织新发展的党员，能够在中国共产党成立100周年，党和国家开启社会主义现代化建设的下一个百年征程的起点上，以一名预备党员的身份成为一名光荣的人民子弟兵，我倍感使命在肩。到部队后，我会始终牢记初心使命，时刻不忘自己的党员身份，在部队发挥先锋表率的作用，在各项训练中全力以赴力争做到最好，练就真本领，为国家新时代强军目标做出应有的贡献，为保祖国山河无恙，人民康泰平安贡献自己的一份力量。”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/5/2F/EB/70B243F71F0DA0316DBD6318F9C_C37451CB_6BF31.png" width="500" vsbhref="vurl" vurl="/_vsl/52FEB70B243F71F0DA0316DBD6318F9C/C37451CB/6BF31" vheight="" vwidth="500" orisrc="/__local/5/2F/EB/70B243F71F0DA0316DBD6318F9C_C37451CB_6BF31.png" class="img_vsb_content"></p>
+<p>公共管理学院2019级本科生姜力赫说，“现在的我内心无比喜悦，并且深感荣幸与自豪。我要感谢祖国的召唤，使我有机会为祖国贡献出一份自己的绵薄之力；感谢学校的培养，使我能更快成长为一名合格的大学生。我想两年的军营生活不仅能够锻炼我们的身体，更重要的是可以历练我们的内心。一个内心强大的人不论面对什么苦难，都能够从容面对。既然选择了这条道路，不管多难多苦我都会坚持下来，为祖国奉献两年的青春，我不为得到什么，只为能够有真正的历练与成长。”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/F/13/6A/C54E816EA459083F3208FD1FFB1_890DBB2E_7F44C.png" width="500" vsbhref="vurl" vurl="/_vsl/F136AC54E816EA459083F3208FD1FFB1/890DBB2E/7F44C" vheight="" vwidth="500" orisrc="/__local/F/13/6A/C54E816EA459083F3208FD1FFB1_890DBB2E_7F44C.png" class="img_vsb_content"></p>
+<p>劳动人事学院2020级本科生吴铮，“携笔从戎去，青春正当时。选择入伍，是让青春之花在绿色军营中得到绽放。打铁还需自身硬，在军队这个大熔炉中，我将淬炼钢铁般的意志，铸就刚毅不屈的品格。选择入伍，是让个人命运与祖国发展同频共振，紧密相连，在中国这片壮丽的土地上，我将在我的岗位上发光发热，为国防建设和祖国发展添砖加瓦，贡献自己的力量。选择入伍，让我从人民大学走向人民军队，改变的是身份，不变的是对自己‘国民表率，社会栋梁’的要求。海阔凭鱼跃，天高任鸟飞。在军队这个环境中，我希望我能不负人民大学的培养，勇于作为，大有作为。念念不忘，必有回响，我知道我距离合格的军人还有一段距离，我必将刻苦训练，顽强拼搏，早日完成从学生到军人的转变，用自己的行动实践人大人的精神特质。”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/D/EB/7C/D367E411FD249022570FE78A549_4D02E6CD_7DD96.png" width="500" vsbhref="vurl" vurl="/_vsl/DEB7CD367E411FD249022570FE78A549/4D02E6CD/7DD96" vheight="" vwidth="500" orisrc="/__local/D/EB/7C/D367E411FD249022570FE78A549_4D02E6CD_7DD96.png" class="img_vsb_content"></p>
+<p>明德书院2020级本科生吾米提是一名来自新疆的维吾尔族学生，他表示，“进入人民大学之前，我只是一个边疆小城的青年。来到人大之后，人民大学的精神感染了我，人大‘实事求是’的校训影响了我，在学校陕北公学历史传统的感召下，在参军入伍师兄师姐的影响下，我想要到军队里去磨练自己，成为一名‘国民表率，社会栋梁’。我们这一代其实是没有受过什么苦难的，从小到大都是在一种舒适的环境中成长，没有经历过真正的磨练。因此，我也更加想在军营里磨练自己，去试一试另一种不一样的生活，从体格上，人格上成长为一个更加完整的人。”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/4/9E/70/F3F0C85696400AEF54E56FF2389_0E6651C5_8446E.png" width="500" vsbhref="vurl" vurl="/_vsl/49E70F3F0C85696400AEF54E56FF2389/0E6651C5/8446E" vheight="" vwidth="500" orisrc="/__local/4/9E/70/F3F0C85696400AEF54E56FF2389_0E6651C5_8446E.png" class="img_vsb_content"></p>
+<p class="vsbcontent_end">明理书院2020级本科生黄赫堂说，“我自幼接触军营，向往军营生活，在考入中国人民大学后初心未改，两次报名入伍，终于在这个夏天有机会实现自己的梦想。怀着对未来的向往，遵从内心的召唤，我选择了绿色的军营，期盼穿上橄榄绿，从此心有所属，志有所依。我将为了祖国的利益和人民的生命财产挥洒汗水，尽自己最大努力实现当初的诺言，完成党和人民交给我们的神圣使命。未来的日子里，我将用拼搏书写青春的诗歌，用理想谱写战斗的篇章，让青春在烈火中燃烧，让生命在燃烧中闪光，不负党和国家对我们的期待！”</p>
+<p class="vsbcontent_img">
+ <img src="/__local/F/25/FC/40CA60C7147BD68A808D31B3B39_91C00FEA_7A403.png" width="500" vsbhref="vurl" vurl="/_vsl/F25FC40CA60C7147BD68A808D31B3B39/91C00FEA/7A403" vheight="" vwidth="500" orisrc="/__local/F/25/FC/40CA60C7147BD68A808D31B3B39_91C00FEA_7A403.png" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/2/E8/A9/1BCC99B715B64B7E89F80D4C3A4_5C28A42F_1E423.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/2E8A91BCC99B715B64B7E89F80D4C3A4/5C28A42F/1E423" vheight="" vwidth="500" orisrc="/__local/2/E8/A9/1BCC99B715B64B7E89F80D4C3A4_5C28A42F_1E423.jpeg" class="img_vsb_content"></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4735.htm">逐梦兵营绘芳华—她，光荣入伍！</a></p>
+        <p>下一条：<a href="4737.htm">初心不改，梦想成真——他，光荣入伍！</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

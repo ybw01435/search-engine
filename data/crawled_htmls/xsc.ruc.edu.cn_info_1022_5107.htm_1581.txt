@@ -1,0 +1,430 @@
+http://xsc.ruc.edu.cn/info/1022/5107.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>优秀辅导员工作室建设成果展示丨李佩洁辅导员工作室-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,优秀,辅导员,辅导,员工,工作室,工作,建设成,建设,设成,成果,展示,李佩" />
+<META Name="description" Content="为加强我校辅导员队伍专业化、职业化建设， 中国人民大学“辅导员工作室”项目紧密围绕高校辅导员工作职责要求和当前学生工作的重点、难点问题，不断优化创新项目的品牌建设和制度管理，支持项目负责人及其团队开展特色主题的学术研究、实践探索、研讨交流等，努力形成专业性高、实效性强的工作模式和成果，树立一批具有一定影响力和示范作用的基层辅导员先进骨干，打造具有我校特色的学生工作品牌，构建我校思政工作研修与案例..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5107,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>优秀辅导员工作室建设成果展示丨李佩洁辅导员工作室</h3>
+            <i>发布日期：2023-05-08　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;"><span style="font-size: 16px;">为加强我校辅导员队伍专业化、职业化建设， 中国人民大学“辅导员工作室”项目紧密围绕高校辅导员工作职责要求和当前学生工作的重点、难点问题，不断优化创新项目的品牌建设和制度管理，支持项目负责人及其团队开展特色主题的学术研究、实践探索、研讨交流等，努力形成专业性高、实效性强的工作模式和成果，树立一批具有一定影响力和示范作用的基层辅导员先进骨干，打造具有我校特色的学生工作品牌，构建我校思政工作研修与案例经验分享平台。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">近期，平台将陆续推出我校辅导员工作室精品项目的建设成果，推广我校第五期工作室开展学生工作专题建设的实践探索和智慧经验。</span></p>
+<p style="text-align: left; text-indent: 0em;"><strong><span style="font-size: 16px;">李佩洁 辅导员工作室</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">中国人民大学经济学院李佩洁辅导员工作室由经济学院党委副书记李佩洁主持，学院专职辅导员共同参与，于2021年正式授牌成立。工作室以“立德树人”为根本，以“经英培育工程”为载体，传承红色基因，担当历史使命，将全员、全过程与全方位育人落到实处，将思想政治引领、厚重人才培养、科研能力塑造、青年成长帮扶等贯穿培养路线始终，在学生党建思政与人才培养各方面持续发力。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">工作室以 “经英培育”学生工作的创新探索为建设主题，充分结合经济学学科特点，融通校内外优质资源，深入学生入学、培养、毕业就业各个阶段，打造系列品牌实践与文化活动，在思想政治教育、班级建设、宿舍建设、“第二课堂”教育、社会实践与志愿服务、困难学生帮扶、心理健康教育与咨询和职业规划与指导等多个方面取得突出成效。</span></p>
+<p style="text-align: center">
+ <img src="/__local/A/E2/BA/D752B8C7E37D9B17BABE1689540_2B9E0623_B422.jpg" width="500" vsbhref="vurl" vurl="/_vsl/AE2BAD752B8C7E37D9B17BABE1689540/2B9E0623/B422" vheight="" vwidth="500" orisrc="/__local/A/E2/BA/D752B8C7E37D9B17BABE1689540_2B9E0623_B422.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">Part 01 工作理念</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">中国人民大学经济学院李佩洁辅导员工作室坚持铭刻红色基因，传承经院特色的建设理念，平等热情、认真细致、耐心坦诚的服务宗旨，深入贯彻落实中国人民大学“三全育人”工作的总体要求，以培养扎根中国大地、德智体美劳全面发展的社会主义现代化强国建设人才为目标，为学院全体学生搭建良好的学习、实践和发展平台。工作室成立以来，立足学生个性化发展需求和全面发展需要，将红色实践育人、精细化专业化学生辅导、长效化多元化人才培养融入学生成长发展全过程，持续深入联系学生，不断创新工作方法，丰富活动开展形式，引导学生在扎实专业知识的同时塑造健康积极的人生态度，在青春的赛道上奋力奔跑，争取跑出当代青年的最好成绩。</span></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">Part 02 特色亮点</span></p>
+<p style="text-align: center">
+ <img src="/__local/6/37/A6/61A04ABD9C20E0C0405AC942E04_11459C3E_21BD8.jpg" width="500" vsbhref="vurl" vurl="/_vsl/637A661A04ABD9C20E0C0405AC942E04/11459C3E/21BD8" vheight="" vwidth="500" orisrc="/__local/6/37/A6/61A04ABD9C20E0C0405AC942E04_11459C3E_21BD8.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">（一） 党建引领，基层建设走新路</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">以全国高校“百个研究生样板党支部”为抓手，开展多层次全覆盖的党建引领示范工程，推动基层院系党的建设持续走向深入，以创促建，带动更多党支部争优创先，以高质量党建促整体事业高质量发展。充分发挥党支部书记“头雁”引领作用和党员先锋模范带头作用，以党建带团建，坚定全体青年理想信念，讲好红色故事，守好红色阵地，建立红色基因文化体系，凝聚起新征程上传承红色基因、赓续红色血脉、弘扬精神品格的磅礴力量。</span></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">（二）落实到人，精准关怀有温度</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">建立多维网络工作机制。横向上，编织三线对接网络，按照1:200比例为每名学生设置对应的专职辅导员。构建“辅导员-班主任-班级”“辅导员-班委-班级”“辅导员-学生个人”的三路对接线，一方面通过班长、班主任实现基于班级结构的高效管理，一方面通过辅导员和学生实现直接联系，提升学生辅导的精细化。纵向上，基于具体事务明确分工，实现对横向网络的串联和补充，做到各有分工、互相支撑，真正实现学生辅导专业化。</span></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">（三）纵向引导，生涯体系完备</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">完善学生全过程纵向引导体系，辅助生涯规划，解决学生生涯规划迷茫的问题，打造长效完备的培养体系；坚持以“经英培育工作”为载体，将全过程与全方位育人落到实处，做好“经英起航”新生入学工作、“经英领航”培养工作、“经英导航”毕业就业工作。从入学到毕业，构造长线培养体系，帮助学生有意识规划生涯。</span></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">（四）横向拓展，发展全面有深度</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">充分拓展学生发展渠道，打造学生全面培养的横向体系，克服学生德智体美劳片面发展的问题；全面培养学生，从思想政治，学生实践、科研能力塑造，心理健康等方面全面锻炼学生，规划增加劳动培养，美育教育等方面，帮助学生全面协调发展。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在全员育人理念指导下落实全员导师，设立并完善党团支部理论指导老师、形势与政策实践导师、业界导师等人才培养机制，将思想政治引领、科研能力塑造、厚重人才培养、心理健康帮扶等贯穿培养路线始终，专业导师特色塑造，深入挖掘培养深度。</span></p>
+<p style="text-align: left; text-indent: 0em;"><span style="font-size: 16px;">Part 03 建设成果</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">工作室自成立以来，结合全院学生工作需求，充分整合校内外资源，利用经济学的学科优势，不断丰富辅导员工作模式，拓展活动覆盖面，将青年关怀、实践育人、榜样引领有机结合，为学生成长发展提供有力支持，形成了系列品牌活动。</span></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">（一）党建筑基，基层治理聚力赋能。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">深入学习贯彻党的二十大精神和习近平总书记在中国人民大学考察调研时的重要讲话精神，牵头8所院校举办“学思想、强党性、重实践、建新功”首届全国高校研究生样板党支部建设论坛，推动高校基层党支部建设在新征程里勇走新路、广开新局。政治经济学博士第二党支部入选第二批全国高校“百个研究生样板党支部”，创建“个人+党小组+党支部”的联合学习矩阵，丰富主题实践活动，增强服务重大项目能力，基层党建创新成果受到《人民日报》等主要媒体报道，有效发挥了样板党支部作用，推动学院和学校研究生党建工作进一步提升。</span></p>
+<p style="text-align: center">
+ <img src="/__local/D/04/6A/4D355A38947FB688ACD1B6B745B_7AFA8B00_11515.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D046A4D355A38947FB688ACD1B6B745B/7AFA8B00/11515" vheight="" vwidth="500" orisrc="/__local/D/04/6A/4D355A38947FB688ACD1B6B745B_7AFA8B00_11515.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">（二）青年关怀，“佩琪有约”解你所忧。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">工作室面向全院学生持续开展“佩琪有约”系列谈话、夜跑活动10余期，通过面对面交流、一对一职业发展咨询等，引导学生正确认识自我，合理规划未来，培育核心竞争力。开设心理咨询室，邀请心理咨询师每周开放咨询，从专业角度助力心理健康。开展“经英导航”就业指导活动，邀请各行各业的优秀院友分享就业创业经验，促进学生能力提升和信息沟通。运营“经院小树洞”，搭建学院内部沟通桥梁，及时为需要帮助的同学们送去解答和关怀。</span></p>
+<p style="text-align: center">
+ <img src="/__local/C/B9/ED/9EA8BC9781D9891E89637EC1A88_7AF20A84_140F4.jpg" width="500" vsbhref="vurl" vurl="/_vsl/CB9ED9EA8BC9781D9891E89637EC1A88/7AF20A84/140F4" vheight="" vwidth="500" orisrc="/__local/C/B9/ED/9EA8BC9781D9891E89637EC1A88_7AF20A84_140F4.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">（三）实践育人，“千村千企”践你所思。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">聚焦乡村振兴和现代化强国建设重大课题，依托学院党建和“双一流”实践基地，组织学生开展“乡村振兴千村大调查”和“现代化强国千企大调研”，首期项目开展以来，累计43个小组调研48个村庄，用青年视角观照时代发展，形成一手访谈记录、影像资料和案例研究，项目调研团获“青年服务国家”首都大学生社会实践优秀团队；100余名师生调研58个企业，在亲身走访中深化对经济社会基本单元和宏观运行的认识。通过系列活动，引导学生将所学所获融入实地实践，将所见所闻转为图文思考，树立投身国家重大战略和到祖国最需要的地方建功立业的职业观、事业观，在实践中上好一堂沉浸式的思政课。</span></p>
+<p style="text-align: center">
+ <img src="/__local/2/01/8E/F7061728A5EDEBC8D42A7648421_0A4151C8_2448E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2018EF7061728A5EDEBC8D42A7648421/0A4151C8/2448E" vheight="" vwidth="500" orisrc="/__local/2/01/8E/F7061728A5EDEBC8D42A7648421_0A4151C8_2448E.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">（四）聚焦热点，聆听前沿广你所闻。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">扎实组织研学党的二十大精神，由学院相关领域知名学者讲授“高质量发展与中国式现代化”系列形势与政策讲座共8讲，线上线下累计学习量超10万人次。通过对党的二十大报告的学理化阐释，指引学生扎实专业基础，正确认识国际国内发展大势。</span></p>
+<p style="text-align: center">
+ <img src="/__local/A/24/62/0FF84EB5459A2DB65D123C9428C_7F3F3118_1B9DF.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A24620FF84EB5459A2DB65D123C9428C/7F3F3118/1B9DF" vheight="" vwidth="500" orisrc="/__local/A/24/62/0FF84EB5459A2DB65D123C9428C_7F3F3118_1B9DF.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">（五）冬奥思政，“对话”冠军滋养品格。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">邀请北京冬残奥会冠军杨洪琼、郑鹏进校园，近距离分享中国梦交汇冬奥梦的动人故事，鼓励学生涵养迎难而上、自信开放、胸怀大局、追求卓越的精神品格，激发参与冰雪运动、全民体育的活力与热情</span></p>
+<p style="text-align: center">
+ <img src="/__local/B/48/62/73ED61DDCE9EAB0EC1A2E16624C_0428CF12_25E45.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B486273ED61DDCE9EAB0EC1A2E16624C/0428CF12/25E45" vheight="" vwidth="500" orisrc="/__local/B/48/62/73ED61DDCE9EAB0EC1A2E16624C_0428CF12_25E45.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">（六）榜样示范，红色基因凝心铸魂。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">弘扬伟大建党精神，邀请表演艺术家刘劲结合饰演周恩来总理的经历，讲述老一辈无产阶级革命家的风采。人民教育家垂范，组织师生实地参访卫兴华教授故居，参与卫兴华口述史采集工作，深层次感悟传承经院红色基因</span></p>
+<p style="text-align: center">
+ <img src="/__local/D/E7/7C/609012C9EAFD0945F129544C9A8_8BCAACCB_1B227.jpg" width="500" vsbhref="vurl" vurl="/_vsl/DE77C609012C9EAFD0945F129544C9A8/8BCAACCB/1B227" vheight="" vwidth="500" orisrc="/__local/D/E7/7C/609012C9EAFD0945F129544C9A8_8BCAACCB_1B227.jpg" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">（七）融通内外，“经英领袖”引航未来。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">开展全球经贸治理青年人才训练营，将学术研究、综合培养与国际交流贯穿其中，组织项目团队学生赴日内瓦参访，全方位了解国际组织的组织架构和工作流程。特聘原卫生部外事司司长宋允孚先生、中国科协中国国际科技交流中心原主任吴甘美女士等专家担任校外导师，多维度拓展学生视野，培养兼具国际视野和家国情怀的新时代经济学人才。</span></p>
+<p style="text-align: center">
+ <img src="/__local/0/8A/1C/9AB7A527E76BD84276587E71EF2_558092BD_1CF02.jpg" width="500" vsbhref="vurl" vurl="/_vsl/08A1C9AB7A527E76BD84276587E71EF2/558092BD/1CF02" vheight="" vwidth="500" orisrc="/__local/0/8A/1C/9AB7A527E76BD84276587E71EF2_558092BD_1CF02.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">自辅导员工作室成立以来，基于辅导员工作室的建设、育人实践、经验梳理与深入思考，共在《思想理论教育导刊》《中国高等教育》《江淮论坛》《前线》《中国教育报》《学校党建与思想教育》《社会科学家》等相关期刊和报纸上发表文章10篇，主持教育部课题1项，北京市课题1项，校级课题2项，指导建设党建示范创建与质量创优工作2项。</span></p>
+<p style="text-align: center">
+ <img src="/__local/0/A2/3A/F6C201FAB6EC7F8142F42F5F2FB_45A4601A_E2150.png" width="500" vsbhref="vurl" vurl="/_vsl/0A23AF6C201FAB6EC7F8142F42F5F2FB/45A4601A/E2150" vheight="" vwidth="500" orisrc="/__local/0/A2/3A/F6C201FAB6EC7F8142F42F5F2FB_45A4601A_E2150.png" class="img_vsb_content"></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5108.htm">对话中轴线进行时｜吕舟：世界遗产视野中的北京中轴线</a></p>
+        <p>下一条：<a href="5106.htm">我校在北京市思想政治工作经验交流暨“双优”表彰座谈会上发言</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

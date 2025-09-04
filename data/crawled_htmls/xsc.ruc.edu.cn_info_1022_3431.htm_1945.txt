@@ -1,0 +1,416 @@
+http://xsc.ruc.edu.cn/info/1022/3431.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>“五四”新风扬人大  “志愿”践行荣辱观-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,“五四”新风扬人大,“志愿”践行荣辱观" />
+<META Name="description" Content="五月的北京春意盎然，人大校园里百花齐放，尽吐芬芳。五月一日，首都数千名大学生齐聚中国人民大学，参加第二十届北京市“五四奖章”颁奖典礼暨“青春微笑行动”启动仪式。来自首都各个行业的30名优秀青年在我校明德..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',3431,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>“五四”新风扬人大  “志愿”践行荣辱观</h3>
+            <i>发布日期：2008-05-01　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">五月的北京春意盎然，人大校园里百花齐放，尽吐芬芳。五月一日，首都数千名大学生齐聚中国人民大学，参加第二十届北京市“五四奖章”颁奖典礼暨“青春微笑行动”启动仪式。来自首都各个行业的30名优秀青年在我校明德广场接受了共青团北京市委颁发的“五四奖章”。同时，作为“青春微笑行动”启动仪式重要组成部分，北京各高校在我校社团文化长廊展示了丰富多彩的社团文化。典礼结束后，“五四奖章”获得者与我校青年志愿者一起走上街头，开展维持交通秩序、清理公交站牌等等志愿服务活动。</p>
+<p>杰出榜样的光辉事迹给同学们以无穷的鼓舞，“爱国、奋进、创新、奉献”的“五四”新风在人大校园里激扬。同学们积极响应国家和时代的号召，在踊跃学习八荣八耻理论的同时，以志愿服务、课外实践、社会调查等多种实际行动为载体，自觉践行社会主义荣辱观。</p>
+<h2><p>榜样同行力量无穷</p>
+</h2><h2> </h2><p>“现在开始颁奖！”在主持人的介绍下，30个年轻人身穿锦带，笔挺地站于台上，几十面鲜艳的红旗在他们身后飘扬。在红旗锦带的衬托下，他们显得更加英气勃发和昂扬向上。他们就是北京市第二十届“五四奖章”获得者。他们身份有别，行业不一，或为科技精英，或为企业巨子，或为白衣天使，或为人民卫士；但是，他们的爱岗敬业、奋发进取和无私奉献却是一样的。</p>
+<p>获奖者王佳一是北京人民广播电台交通广播的主持人，除了做好本职工作，她还热心公益事业。在听说生活在金融街的小学生和大学生有的还交不起学费的消息之后，她决定每年资助一名贫困大学生，还成为西城区爱心助学大使。给人们带来快乐和希望的王佳一不仅被听众称为“我们的快乐天使”，更被人们称为“爱心天使”。而王中伟则是戴尔国际英语学校董事长。6年来，戴尔学校培训了30余万英语高级人才，先后向北京市第四届行业英语电视大赛提供价值13.2万元的可视化网络课堂作为奖品，向中国雅典奥运健儿捐赠价值1亿元的课程……</p>
+<p>群星璀璨，光彩夺目；光辉事迹，不一而足。他们的先进事迹集中体现了当代北京青年热爱祖国、报效祖国的爱国情怀，贡献首都、服务人民的奉献精神，崇尚科学、不懈探索的创新勇气，顽强拼搏、无私无畏的高尚情操和锐意进取、追求卓越的精神风貌。这些获奖者在“五四精神”的感召下，以满腔的热情，在各自平凡的岗位上为首都经济社会发展做出了突出贡献，谱写了一曲曲壮丽的青春乐章，成为同学们学习的榜样。</p>
+<p>和榜样的近距离接触使同学们深受鼓舞。新闻学院04级的陈荣华同学已经在校青协爱心桥工作两年了，在谈到颁奖典礼时，他语气中透出自豪与坚定：“看到奖章获得者站在台上领奖的时候，作为一个志愿者，我也感到无比的荣幸和自豪，更加坚定了继续做好志愿活动的决心。”财金学院05级的李迎利说，他们中有的是从自己开始不熟悉的专业中获得成功，这就意味着他们需要更多的艰辛和努力，只有抱有对工作的激情和信心才能取得成功。</p>
+<p>更让我校同学感动的是，颁奖典礼刚刚结束，市委常委、教育工委书记朱善璐就和奖章获得者一起走上中关村街头，加入我校青年志愿者文明交通志愿宣传和服务的行列。</p>
+<p>国学院04级的李禺磊同学在谈到与获奖者一起劳动的感受时说道：“他们给我的感觉特别和蔼，特别亲切，完全没有名人的架子，他们加入我们的服务决不是作秀，而是‘埋头苦干’，他们希望以此来回报党和人民对他们的信任和嘉奖。”</p>
+<p>商学院05级的吕和同学也参加了志愿活动，他跟同学们讲了一个让他感动不已的小故事：当时离他最近的获奖者是房山中学的隗金枝老师，她在向志愿者们作完简单的自我介绍后就马上进入角色，仔细清除地上和公交站牌上的小广告。</p>
+<p>志愿者们纷纷感言：“五四奖章”获得者们认真负责的处事态度和吃苦耐劳的精神，在他们平凡的身躯上折射出了不平凡的光彩。作为各个领域“五四精神”的践行者，他们不愧为当代青年的楷模。</p>
+<p>与榜样同行，力量无穷；与模范同步，信心百倍。八十七年后，生生不息的“五四”精神通过榜样薪火相传。同学们积极响应“向榜样学习，做时代先锋”的号召，时刻准备着为实现“新北京、新奥运”战略构想和构建和谐社会贡献青春、智慧和力量。</p>
+<h2><p>文化展示尽显风采</p>
+</h2><h2> </h2><p><b> </b>在“五四奖章”颁奖典礼暨“青春微笑行动”启动仪式举行的同事，北京各高校也在我校社团文化长廊展示着丰富多彩的社团文化。社团文化展是“青春微笑行动”启动仪式的重要组成部分，分为传统文化展示、青春时尚展示、科技创新展示和公益实践展示四个部分。社团文化展充分展示了当代青年朝气蓬勃、昂扬向上的时代风采，阐释了新时代“五四”精神的实质内涵，表达了年轻学子们对荣辱观重大意义的深刻理解，也赢得了在场领导和观众的赞赏。[NextPage]</p>
+<p><b>传统展区：用才艺再现传统文化</b><b></b></p>
+<p>传统展示区设在诸子百家园。身穿红色旗袍，手上戴玉镯，05级统计学院的王欢同学现场进行福建安溪铁观音功夫茶表演。她是茗茶子协会的成员之一。泡一壶好的铁观音，共有二十多个步骤，而每一步都有自己独特的名字，会长小白说其中最出名的是“关公巡城”（快速而均稳地将茶汤注入闻香杯）和“韩信点兵”（点斟，如凤凰点头）。而王欢同学则觉得“悬壶高冲”（高冲水、低斟杯）名字好听，动作也最为优美。</p>
+<p>在泡茶的同时，身穿白色衣服的05财经陈靓同学在一旁古筝伴奏，演奏《秦殇曲》，更添韵味。他们还请了围观的人们现场品茗。“有什么感觉？”“挺好的。”人力资源管理研二的蒙顺德同学说，“看到同学们的表演，首先隐隐约约体会到的是一种文化，喝上去后才是一种口感。”</p>
+<p>“我国有着五千年的悠久历史，祖先们为我们创造了辉煌的文化，传统文化展示正是为了号召同学们继承我国优良的传统文化。”一位社团负责人这样说道。</p>
+<p><b>青春展区：用时尚张扬青春活力</b><b></b></p>
+<p>在世纪馆小广场处，以“更稳、更快、更炫”为口号的人大D-PLAY滑轮社正在进行平地花式表演。一套20个桩，穿着黑色会服的同学们在上面表演各种动作。基础动作有“CRAZY”“SNAKE”等，而复杂的动作则是由一系列的基础动作组合而成。围观的人们欢呼声和掌声不断，场面十分热闹。</p>
+<p>“这个社团是我们在SARS期间成立起来的，对缓解同学们的紧张情绪起到了很好的作用。”程天权书记向参观的领导介绍。</p>
+<p>旁边，随着音乐舞动的是来自中国人民大学星魂街舞社的同学们。他们组成的小方队为同学们表演了多人街舞。</p>
+<p>青春展区气氛是最热烈的，他让我们看到，我们的青年是最有活力的青年，是最富有时代气息的青年。</p>
+<p><b>科技展区：用技术体现科技创新</b><b></b></p>
+<p>在人民大学西北区绿地、一勺池边，来自北京航空航天大学、北京科技大学、北京理工大学、清华大学的各社团，分别向到场的领导和观众展示了自己的科技创新作品。</p>
+<p>一架大约一米长的黄色模型飞机在操作员的遥控下启动飞上天空，在数十米高的空中飞行了五分钟后，平稳地在西北区草坪降落，引来现场观众的阵阵掌声。负责人介绍说，这架上天作飞行表演的飞机模型由泡沫塑料制成，最高可以飞到200米左右，直到人们看不见为止。在站台上展出的模型也有近十个，都是由同学们自己制作，其中不乏获奖作品，俞彬彬同学的全变掠翼布局验证机就曾在第十四届“冯如杯”学生课外学术科技作品竞赛中获得一等奖。</p>
+<p>“科技作品充分展示了青年学生的创新能力，创新能力是国家的希望，在科技展区，我们看到了国家的未来！”一位在科技展区参观的同学如此评价。</p>
+<p><b>公益展区：用志愿活动奉献爱心</b><b></b></p>
+<p>音乐响起，在手语社负责人郝玥的带领下，来自北京联合大学的近30名志愿者在品园广场一起用手语表演《感恩的心》、《童话》等歌曲，在他们休息的时候，记者注意到在场的部分志愿者使用手语交流，郝玥介绍说，在场的志愿者有近十个在听觉、说话上有不同程度的障碍，今天的展示活动是让人们感受聋哑孩子对生活的热情，让人们明白，其实残疾人也不是封闭的，与其他人一样，心理也可以是非常健康的。</p>
+<p>同时，人大青年志愿者协会也在广场的南面进行题为“认识你的伙伴”的奥运志愿者培训项目，在领导视察过程中，尔肯江、朱善璐、程天权等领导还兴致勃勃地参与到同学当中，做起了“解人结”的游戏，朱善璐同志高度评价了这种由学生自主设计、实施自我教育的同伴教育模式。</p>
+<p>在广场西侧，展板林立，各社团纷纷展示在社团活动中取得的成果。这里观众最多，一位观众说，在这次活动中收获不小，既看到了别人的成果，同时自己也受到了教育，很希望为社会出一把力。</p>
+<h2><p>服务人民践行荣辱</p>
+</h2><p>“贴近实践”是我校思想政治教育工作的一大特色，通过社会实践锻炼学生，由此形成指导社会实践的“人大模式”。2006年3月胡锦涛总书记提出“八荣八耻”的社会荣辱观后，我校掀起学习社会主义荣辱观的热潮，纪宝成校长指出，我们要在理论上对“八荣八耻”进行深入研究，为民族、为国家作出更大的贡献。在理论学习一潮高似一潮的同时，同学们还以志愿活动、课外实践、社会调查等实际行动践行社会主义荣辱观，其中“为人民服务”成为最近同学们践行荣辱观的主旋律。</p>
+<p>明德广场上颁奖仪式热烈进行的同时，我校青年志愿者协会的志愿者们也在东门外开始了自己的“微笑行动”。一大早，志愿者们就在东门外集合，他们穿着统一的印有“微笑行动”的衣服，头戴小红帽，开始志愿活动：维持交通秩序，为行人指路，搀扶老弱病残的人上车过马路，清理公交站牌的小广告，宣传公交[NextPage]IC卡的使用，等等。</p>
+<p>8点后公路开始进入客流高峰，交通也显得越来越拥挤，志愿者们也显得繁忙起来。虽然烈日当空，汗如雨下，但志愿者们仍然坚持着自己的岗位，耐心地为行人讲解，熟练地协助引导车辆进站，用微笑面对每一个人。志愿者们以他们的热情和微笑诠释着这次“青春微笑行动”的意义和宗旨。感受到志愿者们的热情的路人都纷纷投来赞赏的目光。</p>
+<p>11点，北京市“五四奖章”的获奖者也加入到志愿服务中来，和志愿者们一起协管交通、铲除公交车站站牌上的小广告，维护乘车秩序。杰出榜样使志愿者们受到强烈感染，志愿者们做得更加卖力，活动现场气氛热烈，热火朝天。</p>
+<p>对于志愿服务活动，志愿者们有许多肺腑感言。青年志愿者协会招募培训部的麦晓萌同学说：“仅仅知道八荣八耻是什么是远远不够的，更重要的是如何在实际行动中践行荣辱观，对于我们志愿者来说，最好的践行方式就是：从身边做起，从清理公交车站站牌这样的小事做起，为人民服务。”04级国学院的李禺磊同学说：“荣辱观不能成为空谈，志愿服务人民才是对八荣八耻最好的诠释。”“青春奥运，志愿先锋”，我校青年志愿者已经成为建设新首都，迎接新奥运的生力军。</p>
+<p>此外，深入基层进行社会实践也为人大学生所重视。“三农问题”研究会、陶行知研究会、研究生支教团，经常利用节假日甚至劳动节、国庆节奔赴边区、农村，对农村问题及乡村教育进行调研和开展服务。</p>
+<p>“以奉献扬青春，与社会同进步”是我校青年志愿者协会的响亮口号。知行合一，以知识回报社会，是人大学子践行荣辱观的集中体现。通过社会实践活动，人大学子获得的不仅是知识，更重要的是使自己的灵魂在践行荣辱观的过程中得到升华。</p>
+<p class="vsbcontent_end">颁奖典礼已经结束，可榜样的力量长存；“青春微笑”已经启动，同学们将一路欢歌走向未来。我们的青年是优秀的青年，他们继承和发扬“五四”光荣传统，自觉践行社会主义荣辱观，在我国奔向现代化的过程中与祖国共奋进、同首都共发展、为人民献青春。</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="3327.htm">欢乐温馨联欢会 关心自强未来路——记我校2008年“尊重、关心、互助、自强”师生新年联欢会</a></p>
+        <p>下一条：<a href="3470.htm">我校举行2006年寒假在校学生春节团拜会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,974 @@
+http://keyan.ruc.edu.cn/Home/Hzxgg/Hkyxm4/a43f942fbe1542b6b2fff5efae84d85d.blk.htm
+<!doctype html>
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"> 
+<meta content="IE=11,10,9,edge" http-equiv="X-UA-Compatible"> 
+<meta content="IE=edge,Chrome=1" http-equiv="X-UA-Compatible"> 
+<title>
+            中国人民大学科研处
+        </title> 
+<meta name="Keywords" content="中国人民大学科研处"> 
+<meta name="Description" content="中国人民大学科研处"> 
+<link href="../../../css/swiper-4.1.6.min.css" rel="stylesheet"> 
+<link href="../../../css/global.css" rel="stylesheet"> 
+<link href="../../../css/style.css" rel="stylesheet"> 
+<link href="../../../css/share_style0_16.css" rel="stylesheet"> 
+<script src="../../../js/share.js"></script> 
+<style>
+					.Crumbs_r>ul a:nth-of-type(2){
+		     display:none;
+		}
+		
+		.Crumbs_r>ul a+a+a+a::before {
+			content: '/';
+			height: 20px;
+			line-height: 20px;
+			font-weight: 400;
+		}
+				</style><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="科研项目" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="科研项目" /><meta name="author" content="佚名" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ArticleTitle" content="【推荐】关于2016年度上海市人民政府决策咨询研究重点课题公开招标的通知" /><meta name="PubDate" content="2016-03-14 14:30:04" /><meta name="ContentSource" content="本站原创" /><meta name="Image" content="null" /><meta name="Url" content="null" /><script type='text/javascript' src='/publish/gPublic/all.js'></script><link rel='shortcut icon' href=''></head><body >
+
+    
+        <!-- 头部 -->
+
+<div class="header w">
+            <div class="header_wrapper clearfix">
+                <h1 class="header_wrapper_left">
+                    <a class="logo" href="../../index.blk.htm">
+                        <img alt="" src="../../../images/logo.png" title="中国人民大学"/>
+                    </a>
+                </h1>
+                <div class="header_wrapper_right clearfix">
+                    <div class="login">
+                        <a href="../../index.blk.htm" >
+                            登陆内网
+                        </a>
+                       
+                    <a href="http://research.ruc.edu.cn">科研系统</a>
+                    </div>
+                    <div class="search">
+                        <form action="/cms/web/search/index.jsp" id="form" method="post">
+                            <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                                <input class="search_icon" name="" type="submit" value="" >
+                                <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                            </input>
+                            
+                        </form>
+
+                    </div>
+                    <script>
+                        function submit(){
+                            $('#form').submit();
+                        }
+                        function submit1(){
+                            $('#form1').submit();
+                        }
+                    </script>
+                </div>
+                <div class="phone_header_right">
+                    <span class="phone_header_right_nav">
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                    </span>
+                    <span class="phone_header_right_btn">
+                    </span>
+                </div>
+                <div "="" class="psoogee" style="display:none;">
+                    <a href="../../index.blk.htm" style="font-size:12px; color:#9d9d9d;  ">
+                        登陆内网
+                    </a>
+                    
+                 <a href="http://research.ruc.edu.cn">科研系统</a>
+                </div>
+            </div>
+        </div>
+        <!-- 手机端浏览下搜索框 -->
+        <div class="phone_search">
+            <div class="phone_search_conment clearfix">
+                <div class="form_input">
+                    <form action="/cms/web/search/index.jsp" id="form1" method="post">
+                        <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                            <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                        </input>
+
+                    </form>
+                </div>
+                <div class="btn">
+                    <span onclick="submit1()">
+                        搜索
+                    </span>
+                </div>
+            </div>
+        </div>
+        <!-- 导航 -->
+        <div class="nav">
+            <ul class="clearfix w">
+                <li class="home">
+                    <a href="../../index.blk.htm">
+                        首页
+                    </a>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hzhjs/index.blk.htm">
+                        关于我们
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                           部门简介
+                        </a>
+                        <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                           人员分工
+                        </a>
+                        <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                           科研秘书通讯录
+                        </a>
+                        <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                           综合信息
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                        科研项目
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                           国家级
+                        </a>
+                        <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                           省部级
+                        </a>
+                        <a href="../../Hkyxm/Hqt/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../rdzs/index.blk.htm">
+                        人大指数
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../rdzs/fbhxw2/index.blk.htm">
+                           发布会新闻
+                        </a>
+                        <a href="../../rdzs/zsbg2/index.blk.htm">
+                           指数报告
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kyjx2/index.blk.htm">
+                        科研奖项
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                           高等学校科学研究优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                           国家社会科学基金项目优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                           北京市哲学社会科学优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                           北京市科学技术奖
+                        </a>
+                        <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                           吴玉章人文社会科学终身成就奖
+                        </a>
+                        <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                           中国人民大学科学研究优秀成果奖
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyjg/index.blk.htm">
+                        科研机构
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                           高端智库
+                        </a>
+                        <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                           教育部人文社会科学重点研究基地
+                        </a>
+                        <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                           北京高校高精尖创新中心
+                        </a>
+                        <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                           北京市哲学社会科学研究基地
+                        </a>
+                        <a href="../../Hkyjg/cxgd/index.blk.htm">
+                           创新高地
+                        </a>
+                        <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                           校级科研机构
+                        </a>
+                        <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                           院级科研机构
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kygjh/index.blk.htm">
+                        合作拓展
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kygjh/gnhztz/index.blk.htm">
+                           国内合作拓展
+                        </a>
+                        <a href="../../kygjh/gjhztz/index.blk.htm">
+                           国际合作拓展
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hgzzd/index.blk.htm">
+                        规章制度
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                           全国哲学社会科学工作办公室
+                        </a>
+                        <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                           全国教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                           国家自然科学基金委员会
+                        </a>
+                        <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                           教育部（社科类）
+                        </a>
+                        <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                           教育部（科技类）
+                        </a>
+                        <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                           科技部
+                        </a>
+                        <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                           北京市哲学社会科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                           北京市教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                           北京市社科联
+                        </a>
+                        <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                           北京市科委
+                        </a>
+                        <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                           中国人民大学
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                           北京市教育委员会
+                        </a>
+                        <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                           科研活动与经费管理规范
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hdqgz/index.blk.htm">
+                        党群工作
+                    </a>
+                    <div class="nav-down">
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hcyxz/index.blk.htm">
+                        常用下载
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                           科研项目
+                        </a>
+                        <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                           研究成果
+                        </a>
+                        <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                           科研机构
+                        </a>
+                        <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                           科研系统
+                        </a>
+                        <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                           科研日历
+                        </a>
+                        <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                           科研队伍
+                        </a>
+                        <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+        <!-- 手机端导航 -->
+        <div class="phone_nav">
+            <div class="fl">
+                <ul>
+                    <li>
+                        <a href="../../index.blk.htm">
+                            <em>
+                                首页
+                            </em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../../Hzhjs/index.blk.htm">
+                            <em>
+                                关于我们
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                                  部门简介
+                               </a>
+                               <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                                  人员分工
+                               </a>
+                               <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                                  科研秘书通讯录
+                               </a>
+                               <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                                  综合信息
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/index.blk.htm">
+                            <em>
+                                科研项目
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                                  国家级
+                               </a>
+                               <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                                  省部级
+                               </a>
+                               <a href="../../Hkyxm/Hqt/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                            <em>
+                                人大指数
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../rdzs/fbhxw2/index.blk.htm">
+                                  发布会新闻
+                               </a>
+                               <a href="../../rdzs/zsbg2/index.blk.htm">
+                                  指数报告
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    
+                    <li>
+                        <a href="../../kyjx2/index.blk.htm">
+                            <em>
+                                科研奖项
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                                  高等学校科学研究优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                                  国家社会科学基金项目优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                                  北京市哲学社会科学优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                                  北京市科学技术奖
+                               </a>
+                               <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                                  吴玉章人文社会科学终身成就奖
+                               </a>
+                               <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                                  中国人民大学科学研究优秀成果奖
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyjg/index.blk.htm">
+                            <em>
+                                科研机构
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                                  高端智库
+                               </a>
+                               <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                                  教育部人文社会科学重点研究基地
+                               </a>
+                               <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                                  北京高校高精尖创新中心
+                               </a>
+                               <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                                  北京市哲学社会科学研究基地
+                               </a>
+                               <a href="../../Hkyjg/cxgd/index.blk.htm">
+                                  创新高地
+                               </a>
+                               <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                                  校级科研机构
+                               </a>
+                               <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                                  院级科研机构
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../kygjh/index.blk.htm">
+                            <em>
+                                合作拓展
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kygjh/gnhztz/index.blk.htm">
+                                  国内合作拓展
+                               </a>
+                               <a href="../../kygjh/gjhztz/index.blk.htm">
+                                  国际合作拓展
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hgzzd/index.blk.htm">
+                            <em>
+                                规章制度
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                                  全国哲学社会科学工作办公室
+                               </a>
+                               <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                                  全国教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                                  国家自然科学基金委员会
+                               </a>
+                               <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                                  教育部（社科类）
+                               </a>
+                               <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                                  教育部（科技类）
+                               </a>
+                               <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                                  科技部
+                               </a>
+                               <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                                  北京市哲学社会科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                                  北京市教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                                  北京市社科联
+                               </a>
+                               <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                                  北京市科委
+                               </a>
+                               <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                                  中国人民大学
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                                  北京市教育委员会
+                               </a>
+                               <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                                  科研活动与经费管理规范
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hdqgz/index.blk.htm">
+                            <em>
+                                党群工作
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hcyxz/index.blk.htm">
+                            <em>
+                                常用下载
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                                  科研项目
+                               </a>
+                               <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                                  研究成果
+                               </a>
+                               <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                                  科研机构
+                               </a>
+                               <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                                  科研系统
+                               </a>
+                               <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                                  科研日历
+                               </a>
+                               <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                                  科研队伍
+                               </a>
+                               <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div class="masking">
+        </div>        <!-- 部门概况中间区域内容 -->
+        <div class="RUC_DepartmentProfile clearfix">
+            <div class="w ">
+                <!-- 左边区域 -->
+                <div class="RUC_DepartmentProfile_l"></div>
+                <!-- 右边区域 -->
+                <div class="RUC_DepartmentProfile_r" style="margin:0 auto;float:none;">
+                    <div class="Crumbs">
+                        <h6>
+                           科研项目
+                        </h6>
+                        <div class="Crumbs_r">
+                            <ul>
+                               <a href="../../../index.htm">首页</a>
+                               <a href="../../index.blk.htm">内网首页</a>
+                               <a href="../index.blk.htm">最新公告</a>
+                               <a href="index.blk.htm">科研项目</a>
+                              
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text_conment">
+                        <h3 class="xs_tile">
+                           【推荐】关于2016年度上海市人民政府决策咨询研究重点课题公开招标的通知
+                        </h3>
+                        <p class="xs_data">
+                            发布时间：2016.03.14 
+                        </p>
+                        <p>
+                        </p>
+                        <DIV><FONT size=4 face=楷体_GB2312>各学院：</FONT></DIV>
+<DIV><FONT size=4 face=楷体_GB2312>&nbsp;&nbsp;&nbsp; 现将《2016年度上海市人民政府决策咨询研究重点课题招标通知》及《招标指南》转发如下，请周知本单位教师、鼓励有兴趣的老师积极申报。</FONT></DIV>
+<DIV><FONT size=4>&nbsp;&nbsp;&nbsp; <FONT face=楷体_GB2312>特别提醒：今年开始实行网上填报，请注意申报教师关注填报时间节点。</FONT></FONT></DIV>
+<DIV><FONT size=4></FONT>&nbsp;</DIV>
+<DIV><FONT size=4>&nbsp;&nbsp;&nbsp;&nbsp; <STRONG>参与申报的教师请先通过<SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">上海市人民政府发展研究中心申报系统进行填报，校内签章</SPAN>程序请按照学校横向项目申请相关流程进行，请相关教师安排好时间。</STRONG></FONT></DIV>
+<DIV>&nbsp;</DIV>
+<DIV><FONT size=4><STRONG>&nbsp;&nbsp;&nbsp;&nbsp; </STRONG>联系电话：82504028&nbsp; 82504518<!--StartFragment -->
+<DIV><BR>&nbsp;</DIV></FONT></DIV>
+<DIV align=right><FONT size=4 face=楷体_GB2312>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 科研处</FONT></DIV>
+<DIV align=right><FONT size=4 face=楷体_GB2312>&nbsp; 2016年3月14日</FONT></DIV>
+<DIV align=right><FONT size=4></FONT>&nbsp;</DIV>
+<DIV align=right><FONT size=4></FONT>&nbsp;</DIV>
+<DIV>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; TEXT-ALIGN: center; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; tab-stops: 304.45pt" align=center><B><SPAN style='FONT-SIZE: 18pt; FONT-FAMILY: 华文中宋; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-bidi-font-family: 华文中宋'>关于</SPAN></B><B><SPAN lang=EN-US style="FONT-SIZE: 18pt; LINE-HEIGHT: 150%; mso-fareast-font-family: 华文中宋"><FONT face="Times New Roman">2016</FONT></SPAN></B><B><SPAN style='FONT-SIZE: 18pt; FONT-FAMILY: 华文中宋; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-bidi-font-family: 华文中宋'>年度上海市人民政府</SPAN></B><B><SPAN lang=EN-US style="FONT-SIZE: 18pt; LINE-HEIGHT: 150%; mso-bidi-font-family: 华文中宋; mso-fareast-font-family: 华文中宋; mso-hansi-font-family: 华文中宋"><?xml:namespace prefix = "o" ns = "urn:schemas-microsoft-com:office:office" /><o:p></o:p></SPAN></B></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; TEXT-ALIGN: center; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; tab-stops: 304.45pt" align=center><B><SPAN style='FONT-SIZE: 18pt; FONT-FAMILY: 华文中宋; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-bidi-font-family: 华文中宋'>决策咨询研究重点课题公开招标的通知</SPAN></B><B><SPAN lang=EN-US style="FONT-SIZE: 18pt; LINE-HEIGHT: 150%; mso-fareast-font-family: 华文中宋"><o:p></o:p></SPAN></B></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%"><SPAN lang=EN-US style="FONT-SIZE: 15pt; LINE-HEIGHT: 150%; mso-fareast-font-family: 楷体_GB2312"><o:p><FONT face="Times New Roman">&nbsp;</FONT></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">各有关单位：</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">为贯彻落实党的十八届三中、四中、五中全会精神，根据市委、市政府<SPAN lang=EN-US>2016</SPAN>年工作的部署和要求，经市政府同意，现将<SPAN lang=EN-US>2016</SPAN>年度上海市人民政府决策咨询研究重点课题面向社会发布并公开招标。具体事项通知如下：</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-bidi-font-family: 黑体; mso-hansi-font-family: "Times New Roman"'>一、招标课题目录</SPAN><SPAN lang=EN-US style="FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: 150%; mso-bidi-font-family: 黑体; mso-fareast-font-family: 黑体"><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-hansi-font-family: "Times New Roman"'>（一）综合专项</SPAN><SPAN lang=EN-US style="FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体"><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>1</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海供给侧结构性改革制度供给问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>2</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海供给侧结构性改革结构调整问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>3</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海供给侧结构性改革提高要素生产率问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>4</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海供给侧结构性改革中长期增长动力问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>5</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海供给侧改革结构性政策研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>6</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海参与“一带一路”国家战略拓展发展空间问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>7</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、长三角航运中心整体布局与“一带一路”国家战略衔接问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>8</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、长三角一体化发展的路径和举措研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>9</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海城市非核心功能疏解研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>10</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海城市未来的活力源研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>11</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海建设现代化国际大都市的“短板”问题研究 <SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>12</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海城市更新面临的难点及对策研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>13</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、“十三五”期间本市人口、土地、建筑物三控联动研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>14</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、以物联网、新硬件制造等为重点的上海智慧城市深化研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>15</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市利用<SPAN lang=EN-US>PPP</SPAN>模式实施土地二次开发制约因素研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>16</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海城市交通网络深化研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>17</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海国资国企改革深化研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>18</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、“互联网<SPAN lang=EN-US>+</SPAN>”和“<SPAN lang=EN-US>+</SPAN>互联网”与上海制造业升级转型思路与对策研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>19</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市都市农业效益提升研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>20</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海组建知识产权交易中心研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>21</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海养老保险的难点及对策研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>22</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市基本公共服务清单化、标准化问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>23</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市尚未覆盖的基本公共服务如何健全完善问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>24</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海进一步加强国际合作办学问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>25</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、大数据在本市政府决策中的应用研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>26</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市政府白皮书发布机制研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>27</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市政府重大决策程序规则研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>28</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海智库建设问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-hansi-font-family: "Times New Roman"'>（二）自贸区专项</SPAN><SPAN lang=EN-US style="FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体"><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>29</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海自贸试验区运行三周年评估研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>30</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海自贸试验区运行三周年后发展方向与制度目标模式研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>31</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海自贸试验区推进金融综合监管体制研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>32</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海自贸试验区“一级政府管理体制”改革创新研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>33</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海自贸试验区深化扩大开放研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>34</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海自贸试验区深化制度创新的重点和法律法规体系研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>35</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、提高上海企业对自贸协定利用率的问题研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-hansi-font-family: "Times New Roman"'>（三）金融专项</SPAN><SPAN lang=EN-US style="FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体"><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>36</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、“一带一路”战略与上海国际金融中心建设协同关系研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>37</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海国际金融中心法制化建设研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>38</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、证券期货交易机构一线监管与政府监管联动防范风险研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-hansi-font-family: "Times New Roman"'>（四）青年专项（课题申请人年龄限制为</SPAN><SPAN lang=EN-US style="FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体"><FONT face="Times New Roman">40</FONT></SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-hansi-font-family: "Times New Roman"'>周岁，即</SPAN><SPAN lang=EN-US style="FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体"><FONT face="Times New Roman">1976</FONT></SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-hansi-font-family: "Times New Roman"'>年</SPAN><SPAN lang=EN-US style="FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体"><FONT face="Times New Roman">1</FONT></SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-hansi-font-family: "Times New Roman"'>月</SPAN><SPAN lang=EN-US style="FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体"><FONT face="Times New Roman">1</FONT></SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-hansi-font-family: "Times New Roman"'>日及以后出生人员）</SPAN><SPAN lang=EN-US style="FONT-SIZE: 14pt; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体"><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>39</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海建设科技创新中心的创新型体制机制改革落实跟踪研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>40</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海建设科技创新中心的创新创业人才政策落实跟踪研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>41</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海建设科技创新中心的创新创业环境政策落实跟踪研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>42</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海建设科技创新中心的科技创新布局进展跟踪研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>43</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海科技创新中心建设的创新理念与创新文化研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>44</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、上海建设科技创新中心的产业选择深化研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>45</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市社会治理创新中街道体制改革跟踪研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>46</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市社会治理创新中居民区治理体系跟踪研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>47</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市社会治理创新中村级治理体系跟踪研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>48</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市社会治理创新中网格化管理跟踪研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>49</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市社会治理创新中社会力量参与社会治理跟踪研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28.5pt"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>50</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; COLOR: black; LINE-HEIGHT: 150%; mso-hansi-font-family: "Times New Roman"'>、本市社会治理创新中社区工作者政策跟踪研究<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P style="LAYOUT-GRID-MODE: char; TEXT-ALIGN: justify; MARGIN: 0cm 0cm 0pt; TEXT-JUSTIFY: inter-ideograph; LINE-HEIGHT: 150%; TEXT-INDENT: 29.4pt; mso-char-indent-count: 2.1"><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-bidi-font-family: 黑体; mso-hansi-font-family: "Times New Roman"'>二、招标范围</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: "Times New Roman",serif; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">本次招标面向全国高等院校、科研机构、社会团体、企业等单位或个人。</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P style="LAYOUT-GRID-MODE: char; TEXT-ALIGN: justify; MARGIN: 0cm 0cm 0pt; TEXT-JUSTIFY: inter-ideograph; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-char-indent-count: 2.0"><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-bidi-font-family: 黑体; mso-hansi-font-family: "Times New Roman"'>三、投标程序</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: "Times New Roman",serif; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN lang=EN-US style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">1</SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">、网上申报期限：<SPAN lang=EN-US>2016</SPAN>年<SPAN lang=EN-US>3</SPAN>月<SPAN lang=EN-US>14</SPAN>日至<SPAN lang=EN-US>4</SPAN>月<SPAN lang=EN-US>8</SPAN>日。逾期不予受理。<SPAN lang=EN-US><o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN lang=EN-US style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">2</SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">、课题指南获得：《<SPAN lang=EN-US>2016</SPAN>年度上海市人民政府决策咨询研究重点课题（公开招标）指南》可登录上海市人民政府发展研究中心网站<SPAN lang=EN-US>(</SPAN></SPAN><SPAN lang=EN-US><A href="http://www.stcsm.gov.cn/"><SPAN style="FONT-SIZE: 14pt; TEXT-DECORATION: none; FONT-FAMILY: 宋体; COLOR: windowtext; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; text-underline: none">www.fzzx.sh.gov.cn)</SPAN></A></SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">查阅和下载。</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN lang=EN-US style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">3</SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">、申报入口：登录上海市人民政府发展研究中心网站</SPAN><SPAN style='FONT-FAMILY: 宋体; mso-ascii-font-family: "Times New Roman"; mso-hansi-font-family: "Times New Roman"'><FONT size=3>，</FONT></SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">点击页面左下角“课题申报系统”图片</SPAN><SPAN style='FONT-FAMILY: 宋体; mso-ascii-font-family: "Times New Roman"; mso-hansi-font-family: "Times New Roman"'><FONT size=3>，</FONT></SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">注册用户，登录课题网上申报系统。</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN lang=EN-US style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">4</SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">、在线填写要求：申请人填表前应仔细阅读有关课题指南和填表说明，申请材料填写内容应简明扼要，突出重点和关键，其中《课题研究大纲》不得出现课题申请人及成员的姓名和单位，字数不得超过<SPAN lang=EN-US>5000</SPAN>字，图表不得超过规定的尺寸。</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN lang=EN-US style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">5</SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">、申报材料提交：网上申报材料审核通过后，须打印《申请书》和《课题研究大纲》，各一式八份，分开装订；《申请书》须由课题申请人所在单位签署审核意见并加盖公章；申请人须在<SPAN lang=EN-US>4</SPAN>月<SPAN lang=EN-US>15</SPAN>日前将申报材料送达受理部门，其中《申请书》须含原件一份（受理时间：周一至周五，<SPAN lang=EN-US>9:00-17:00</SPAN>）。逾期不予受理。</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P style="LAYOUT-GRID-MODE: char; TEXT-ALIGN: justify; MARGIN: 0cm 0cm 0pt; TEXT-JUSTIFY: inter-ideograph; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-char-indent-count: 2.0"><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-bidi-font-family: 黑体; mso-hansi-font-family: "Times New Roman"'>四、评标程序</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: "Times New Roman",serif; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN lang=EN-US style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">1</SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">、<SPAN lang=EN-US>2016</SPAN>年<SPAN lang=EN-US>4</SPAN>月下旬，由招标单位组织专家对《申请书》和《课题研究大纲》进行评审，每个课题选出<SPAN lang=EN-US>2-3</SPAN>个入围课题组。</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN lang=EN-US style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">2</SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">、招标单位组织专家对入围课题组进行面谈和比选，评出最终中标课题组。</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN lang=EN-US style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">3</SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">、招标单位将于<SPAN lang=EN-US>2016</SPAN>年<SPAN lang=EN-US>4</SPAN>月下旬或<SPAN lang=EN-US>5</SPAN>月上旬在上海市人民政府门户网站（</SPAN><SPAN lang=EN-US><A href="http://www.sh.gov.cn/"><SPAN style="FONT-SIZE: 14pt; TEXT-DECORATION: none; FONT-FAMILY: 宋体; COLOR: windowtext; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; text-underline: none">www.sh.gov.cn</SPAN></A></SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">）和上海市人民政府发展研究中心网站公布中标结果。</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P style="LAYOUT-GRID-MODE: char; TEXT-ALIGN: justify; MARGIN: 0cm 0cm 0pt; TEXT-JUSTIFY: inter-ideograph; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-char-indent-count: 2.0"><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-bidi-font-family: 黑体; mso-hansi-font-family: 宋体'>五、</SPAN><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-bidi-font-family: 黑体; mso-hansi-font-family: "Times New Roman"'>经费资助</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: "Times New Roman",serif; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">每个课题组资助人民币<SPAN lang=EN-US>5</SPAN>至<SPAN lang=EN-US>10</SPAN>万元。</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P style="LAYOUT-GRID-MODE: char; TEXT-ALIGN: justify; MARGIN: 0cm 0cm 0pt; TEXT-JUSTIFY: inter-ideograph; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-char-indent-count: 2.0"><SPAN style='FONT-SIZE: 14pt; FONT-FAMILY: 黑体; COLOR: black; LINE-HEIGHT: 150%; mso-ascii-font-family: "Times New Roman"; mso-bidi-font-family: 黑体; mso-hansi-font-family: "Times New Roman"'>六、联系方式</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: "Times New Roman",serif; COLOR: black; LINE-HEIGHT: 150%; mso-fareast-font-family: 黑体'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">办理部门：上海市人民政府发展研究中心科研处</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">地<SPAN lang=EN-US><SPAN style="mso-spacerun: yes">&nbsp;&nbsp;&nbsp; </SPAN></SPAN>址：上海市大沽路<SPAN lang=EN-US>100</SPAN>号<SPAN lang=EN-US>1810</SPAN>室（邮编：<SPAN lang=EN-US>200003</SPAN>）</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">联 系 人：倪颖越<SPAN lang=EN-US><SPAN style="mso-spacerun: yes">&nbsp; </SPAN></SPAN>江海苗 </SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">联系电话：（<SPAN lang=EN-US>021</SPAN>）<SPAN lang=EN-US>23113437</SPAN>、<SPAN lang=EN-US>23115970<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">传<SPAN lang=EN-US><SPAN style="mso-spacerun: yes">&nbsp;&nbsp;&nbsp; </SPAN></SPAN>真：（<SPAN lang=EN-US>021</SPAN>）<SPAN lang=EN-US>23115974<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">电子信箱：<SPAN lang=EN-US>fzzx01@shanghai.gov.cn<o:p></o:p></SPAN></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 28pt; mso-pagination: widow-orphan; mso-char-indent-count: 2.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">特此通知。</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 29.95pt; mso-char-indent-count: 2.14"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 仿宋_GB2312; COLOR: black; LINE-HEIGHT: 150%; mso-bidi-font-family: "Times New Roman"'><o:p>&nbsp;</o:p></SPAN></P>
+<P style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 29.95pt; mso-char-indent-count: 2.14"><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 仿宋_GB2312; COLOR: black; LINE-HEIGHT: 150%; mso-bidi-font-family: "Times New Roman"'><o:p>&nbsp;</o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; TEXT-INDENT: 224pt; mso-pagination: widow-orphan; mso-char-indent-count: 16.0"><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">上海市人民政府发展研究中心</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P>
+<P class=MsoNormal style="LAYOUT-GRID-MODE: char; MARGIN: 0cm 0cm 0pt; LINE-HEIGHT: 150%; mso-pagination: widow-orphan"><SPAN lang=EN-US style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312"><SPAN style="mso-spacerun: yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </SPAN><SPAN style="mso-spacerun: yes">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</SPAN>2016</SPAN><SPAN style="FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312">年<SPAN lang=EN-US>3</SPAN>月<SPAN lang=EN-US>11</SPAN>日</SPAN><SPAN lang=EN-US style='FONT-SIZE: 14pt; FONT-FAMILY: 宋体; LINE-HEIGHT: 150%; mso-bidi-font-family: 仿宋_GB2312; mso-hansi-font-family: "Times New Roman"'><o:p></o:p></SPAN></P><FONT size=4>&nbsp;&nbsp; 附件：</FONT><A title="" href="../../../Internal/UploadFiles_7349/201603/2016031414350466.doc"><FONT size=4>2016年度上海市人民政府决策咨询研究重点课题招标指南</FONT></A></DIV> 
+                        <p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 底部 -->
+
+        <div class="footer">
+            <div class="footer-wrapper">
+                <div class="footer_wrapper_l">
+                    <div class="comprehensive">
+                        <div class="all_management">
+                            <h6>
+                                综合管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1108
+                            </p>
+                            <span>
+                                82509386
+                            </span>
+                        </div>
+                        <div class="project">
+                            <h6>
+                                项目管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1109
+                            </p>
+                            <span>
+                                62511037
+                            </span>
+                        </div>
+                        <div class="Research">
+                            <h6>
+                                研究机构与智库管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1101
+                            </p>
+                            <span>
+                                82509381
+                            </span>
+                        </div>
+                        <div class="Achievements">
+                            <h6>
+                                成果管理办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p class="p1">
+                                明德主楼1107
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62513695
+                            </span>
+                        </div>
+                        <div class="Scientific">
+                            <h6>
+                                科研服务平台办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p>
+                                学校综合服务中心
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62515625/82501759
+                            </span>
+                        </div>
+                        <div class="cooperation">
+                            <h6>
+                                合作拓展办公室
+                            </h6>
+                            <p>
+                                明德主楼1107
+                            </p>
+                            <span>
+                                82504518
+                            </span>
+                        </div>
+                    </div>
+                    <div class="Support">
+                        <p class="text">
+                            Copyright ©2018中国人民大学科学研究处
+                            <a herf="http://www.soogee.com/">
+                                升星时代提供服务
+                            </a>
+                        </p>
+                        <div class="join">
+                            <div class="bdsharebuttonbox bdshare-button-style0-16" data-bd-bind="1598883181765">
+                                <a class="bds_more" data-cmd="more" href="http://keyan.ruc.edu.cn/#">
+                                </a>
+                                <a class="bds_tsina" data-cmd="tsina" href="http://keyan.ruc.edu.cn/#" title="分享到新浪微博">
+                                </a>
+                                <a class="bds_weixin" data-cmd="weixin" href="http://keyan.ruc.edu.cn/#" title="分享到微信">
+                                </a>
+                                <a class="bds_qzone" data-cmd="qzone" href="http://keyan.ruc.edu.cn/#" title="分享到QQ空间">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_wrapper_r">
+                    <p class="pic">
+                        <img alt="" height="100" src="../../../images/erweima.jpeg" width="100">
+                            <span>
+                                官方微信
+                            </span>
+                        </img>
+                    </p>
+                    <!-- pc隐藏友情连接 -->
+                    <div class="hide_join">
+                        <div class="form_box">
+                            <p>
+                                友情链接
+                                <span>
+                                </span>
+                            </p>
+                        </div>
+                        <ul style="display: none;">
+ 
+                            <li>
+                                <a href="http://www.nopss.gov.cn/">
+                                    全国哲学社会科学工作办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.nsfc.gov.cn/">
+                                    国家自然科学基金委员会
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://onsgep.moe.edu.cn/">
+                                    全国教育科学规划领导小组
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A13/">
+                                    教育部社会科学司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A16/">
+                                    教育部科学技术司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.sinoss.net/">
+                                    中国高校人文社会科学信息网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://shekzx.moe.edu.cn/">
+                                    教育部高校社科发展研究中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://cssrac.nju.edu.cn/index.html">
+                                    中国社会科学研究评价中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.bjsk.org.cn/">
+                                    北京市社会科学界联合会   北京市哲学社会科学规划办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.gh.bjedu.cn/">
+                                    北京教育科学规划网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.ruc.edu.cn">
+                                    中国人民大学官网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://fo.ruc.edu.cn/">
+                                    中国人民大学财务处
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://v.ruc.edu.cn/">
+                                    微人大
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        		<script src="../../../js/jquery.min.js">
+        </script>
+        <script src="../../../js/swiper-4.1.6.min.js">
+        </script>
+        <script src="../../../js/jquery.SuperSlide.2.1.1.js" type="text/javascript">
+        </script>
+        <script type="text/javascript">
+            jQuery(".slideTxtBox").slide();
+        </script>
+        <script src="../../../js/moment.js">
+        </script>
+        <script>
+            $(function(){
+        $(".text_conment table").attr('align','center');
+
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".nav_list>ul>li>a").click(function(){
+        $(this).parent().find(">ul").toggle(500);
+     })
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".text_conment img").css("height","auto")
+ })
+        </script>
+        <script>
+            window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];
+        </script>
+    <script type="text/javascript">
+    jQuery.ajax({
+        url: '/wm/api/visit/write/article',
+        type: 'get',
+        data: {
+            siteID: 'a60122d9dfa94581ac8ef87e99a1803c',
+            articleID:'a43f942fbe1542b6b2fff5efae84d85d ',
+            articleName:encodeURIComponent("【推荐】关于2016年度上海市人民政府决策咨询研究重点课题公开招标的通知")
+        }
+    })
+</script><script type='text/javascript' src='../../../g_style/g_article.js'></script><link rel='stylesheet' href='/publish/gPublic/all.css'><script src='/cms/web/writeLog.jsp?siteID=0adfa1438c26494f90483faf3432a121&channelID=cd071679418e4159932701d034537d62&contentID=a43f942fbe1542b6b2fff5efae84d85d' async='async'></script><style type="text/css">
+    .divPlayerImgResponsive{max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2{text-align:center;max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2 video{width:100%;height: auto;}
+    .article i.iconfont{font-style: normal;}
+</style>
+<script type="text/javascript">
+    //2025-07-02 21:11:50
+    if (typeof jQuery == 'undefined') {
+        var myScript= document.createElement("script");
+        myScript.type = "text/javascript";
+        myScript.src="/publish/gpowersoft/js/jquery-3.5.1.min.js";
+        document.head.appendChild(myScript);
+    }
+</script>
+<script src="/publish/gpowersoft/js/videojs-ie8.min.js"></script>
+<script src="/publish/gpowersoft/js/video.js"></script>
+<script src="/publish/gpowersoft/js/videojs-flash.min.js"></script>
+<script src="/publish/gpowersoft/js/share-video-player.js"></script>
+<link href="/publish/gpowersoft/css/video-js-default.css" rel="stylesheet" type="text/css"/><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

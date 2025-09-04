@@ -1,0 +1,462 @@
+http://xsc.ruc.edu.cn/info/1022/5148.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>当“人大红”遇上“迷彩绿”！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,人大,大红,遇上,迷彩" />
+<META Name="description" Content="骄阳烈日，淬炼钢铁军魂，砥砺前行，担当时代责任。“人大红”与“迷彩绿”交相辉映，汇聚成奋力向前的磅礴力量。今天上午，中国人民大学2023级本科生军训闭营仪式在学校田径场举行。学校党委书记张东刚，承训部队首长，学校党委副书记郑水泉，学校党委常委、组织部部长、统战部部长青格勒图等出席仪式。雄壮的国歌声中，五星红旗冉冉升起，参训学生军姿挺拔、精神抖擞。升起国旗的是今年军训团精心选拔组建的国旗班，同学们经..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5148,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>当“人大红”遇上“迷彩绿”！</h3>
+            <i>发布日期：2023-09-22　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center"><img src="/__local/2/3A/73/BCF997CF2300B77103B5BB98713_2E19A366_FB37.jpg" width="500" vsbhref="vurl" vurl="/_vsl/23A73BCF997CF2300B77103B5BB98713/2E19A366/FB37" vheight="" vwidth="500" orisrc="/__local/2/3A/73/BCF997CF2300B77103B5BB98713_2E19A366_FB37.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">骄阳烈日，淬炼钢铁军魂，砥砺前行，担当时代责任。“人大红”与“迷彩绿”交相辉映，汇聚成奋力向前的磅礴力量。</span></p>
+<p style="text-align: center"><img src="/__local/7/39/D0/9B354205817739A70FB23BD5488_3C509B12_247A6.jpg" width="500" vsbhref="vurl" vurl="/_vsl/739D09B354205817739A70FB23BD5488/3C509B12/247A6" vheight="" vwidth="500" orisrc="/__local/7/39/D0/9B354205817739A70FB23BD5488_3C509B12_247A6.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/9A/ED/3D5FEDD3622B45CC217ED816FF5_3D197B49_23A1D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/59AED3D5FEDD3622B45CC217ED816FF5/3D197B49/23A1D" vheight="" vwidth="500" orisrc="/__local/5/9A/ED/3D5FEDD3622B45CC217ED816FF5_3D197B49_23A1D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/16/1B/A2779EBDBA5247D9AB698E91719_15E3A106_2792D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9161BA2779EBDBA5247D9AB698E91719/15E3A106/2792D" vheight="" vwidth="500" orisrc="/__local/9/16/1B/A2779EBDBA5247D9AB698E91719_15E3A106_2792D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/F9/F1/7B8FE54FD582693385E4D7F876A_38819ADC_1DA27.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0F9F17B8FE54FD582693385E4D7F876A/38819ADC/1DA27" vheight="" vwidth="500" orisrc="/__local/0/F9/F1/7B8FE54FD582693385E4D7F876A_38819ADC_1DA27.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">今天上午，中国人民大学2023级本科生军训闭营仪式在学校田径场举行。</span></p>
+<p style="text-align: center"><img src="/__local/0/8D/92/5F43DE36FB7EFB264E8720567B2_BDABE3B7_12027.jpg" width="500" vsbhref="vurl" vurl="/_vsl/08D925F43DE36FB7EFB264E8720567B2/BDABE3B7/12027" vheight="" vwidth="500" orisrc="/__local/0/8D/92/5F43DE36FB7EFB264E8720567B2_BDABE3B7_12027.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">学校党委书记张东刚，承训部队首长，学校党委副书记郑水泉，学校党委常委、组织部部长、统战部部长青格勒图等出席仪式。</span></p>
+<p style="text-align: center"><img src="/__local/0/7E/D3/A8845CD693D6297395BB307D687_BF24793A_7A13B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/07ED3A8845CD693D6297395BB307D687/BF24793A/7A13B" vheight="" vwidth="500" orisrc="/__local/0/7E/D3/A8845CD693D6297395BB307D687_BF24793A_7A13B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/55/E3/9DE4319390506ED2D0C7E76AAE3_FFB5B0D0_26657.jpg" width="500" vsbhref="vurl" vurl="/_vsl/C55E39DE4319390506ED2D0C7E76AAE3/FFB5B0D0/26657" vheight="" vwidth="500" orisrc="/__local/C/55/E3/9DE4319390506ED2D0C7E76AAE3_FFB5B0D0_26657.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">雄壮的国歌声中，五星红旗冉冉升起，参训学生军姿挺拔、精神抖擞。升起国旗的是今年军训团精心选拔组建的国旗班，同学们经过艰苦训练，展现出了人大国旗班的青春风采。</span></p>
+<p style="text-align: center"><img src="/__local/E/98/5F/FF650EEE9F6CEFBA937C963738C_5C032013_8F725.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E985FFF650EEE9F6CEFBA937C963738C/5C032013/8F725" vheight="" vwidth="500" orisrc="/__local/E/98/5F/FF650EEE9F6CEFBA937C963738C_5C032013_8F725.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/5D/CB/16496C13F204CE0473F13136A8A_08A51B57_78D4B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/85DCB16496C13F204CE0473F13136A8A/08A51B57/78D4B" vheight="" vwidth="500" orisrc="/__local/8/5D/CB/16496C13F204CE0473F13136A8A_08A51B57_78D4B.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">昂首挺胸，英姿勃勃，独树一帜走新路，锚定一流建新功，争做先锋闯将，牢记青春使命。2023级2000余名参训学生分为15个方队，依次正步走过主席台接受检阅。步履铿锵，踏歌而行，目光如炬，坚若磐石。</span></p>
+<p style="text-align: center"><img src="/__local/1/A7/3A/341EF2514AF73239426BE361DDB_F42757F4_22923.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1A73A341EF2514AF73239426BE361DDB/F42757F4/22923" vheight="" vwidth="500" orisrc="/__local/1/A7/3A/341EF2514AF73239426BE361DDB_F42757F4_22923.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/DA/FF/32C3240F90D10AEFEB9B59113F3_582BE0D1_26F9B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7DAFF32C3240F90D10AEFEB9B59113F3/582BE0D1/26F9B" vheight="" vwidth="500" orisrc="/__local/7/DA/FF/32C3240F90D10AEFEB9B59113F3_582BE0D1_26F9B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/B1/72/0BF420E41697759A4E5611FB5ED_AC5CA054_27910.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2B1720BF420E41697759A4E5611FB5ED/AC5CA054/27910" vheight="" vwidth="500" orisrc="/__local/2/B1/72/0BF420E41697759A4E5611FB5ED_AC5CA054_27910.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/0E/B9/3036E6A0BC5D05769D5FD6A1DBB_B8391BAF_20FDE.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E0EB93036E6A0BC5D05769D5FD6A1DBB/B8391BAF/20FDE" vheight="" vwidth="500" orisrc="/__local/E/0E/B9/3036E6A0BC5D05769D5FD6A1DBB_B8391BAF_20FDE.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">砥砺前行 坚韧不拔</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">成果汇报中擒敌拳、应急棍术、女子匕首操、实战练兵等军事科目汇报依次闪亮登场。昂扬的斗志，矫健的身姿，口号响彻云霄，动作行云流水。</span></p>
+<p style="text-align: center"><img src="/__local/F/34/26/E7FBDDD03BCB7FE4AA270B09DAB_6E3455A4_1EBA9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F3426E7FBDDD03BCB7FE4AA270B09DAB/6E3455A4/1EBA9" vheight="" vwidth="500" orisrc="/__local/F/34/26/E7FBDDD03BCB7FE4AA270B09DAB_6E3455A4_1EBA9.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/93/BB/87BF336CD7F5A4E4592AE74E2E1_62C7A45B_2EDED.jpg" width="500" vsbhref="vurl" vurl="/_vsl/C93BB87BF336CD7F5A4E4592AE74E2E1/62C7A45B/2EDED" vheight="" vwidth="500" orisrc="/__local/C/93/BB/87BF336CD7F5A4E4592AE74E2E1_62C7A45B_2EDED.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/04/E7/5BAA22453C0BBAC44982C7D2604_7C28C1DF_1B04E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/904E75BAA22453C0BBAC44982C7D2604/7C28C1DF/1B04E" vheight="" vwidth="500" orisrc="/__local/9/04/E7/5BAA22453C0BBAC44982C7D2604_7C28C1DF_1B04E.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/7C/B6/9033F8CB26959FA91B81D867DFD_32788BAB_2834A.png" width="500" vsbhref="vurl" vurl="/_vsl/D7CB69033F8CB26959FA91B81D867DFD/32788BAB/2834A" vheight="" vwidth="500" orisrc="/__local/D/41/F8/06E2A39C019BA6780D376F257FF_730C5118_18200E.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/E8/30/372B7770C149232785BFCB22D62_BD0587B9_36DA4.jpg" width="500" vsbhref="vurl" vurl="/_vsl/AE830372B7770C149232785BFCB22D62/BD0587B9/36DA4" vheight="" vwidth="500" orisrc="/__local/A/E8/30/372B7770C149232785BFCB22D62_BD0587B9_36DA4.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/2B/55/27196BD85E767990C795C309740_8A3059EF_16576.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A2B5527196BD85E767990C795C309740/8A3059EF/16576" vheight="" vwidth="500" orisrc="/__local/A/2B/55/27196BD85E767990C795C309740_8A3059EF_16576.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/AF/C2/AA5CE810AA41364258DF5E8F714_28657123_1B3FD.jpg" width="500" vsbhref="vurl" vurl="/_vsl/DAFC2AA5CE810AA41364258DF5E8F714/28657123/1B3FD" vheight="" vwidth="500" orisrc="/__local/D/AF/C2/AA5CE810AA41364258DF5E8F714_28657123_1B3FD.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/E4/48/0EBC553CACD4B3E8EE155D5F677_5B69C352_255FC.jpg" width="500" vsbhref="vurl" vurl="/_vsl/5E4480EBC553CACD4B3E8EE155D5F677/5B69C352/255FC" vheight="" vwidth="500" orisrc="/__local/5/E4/48/0EBC553CACD4B3E8EE155D5F677_5B69C352_255FC.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/94/D6/E335847FF89AAF144F3E0A0FAFA_C3E66EC6_1BF22.jpg" width="500" vsbhref="vurl" vurl="/_vsl/C94D6E335847FF89AAF144F3E0A0FAFA/C3E66EC6/1BF22" vheight="" vwidth="500" orisrc="/__local/C/94/D6/E335847FF89AAF144F3E0A0FAFA_C3E66EC6_1BF22.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/75/1E/47D800EADEACAFEC0C5CE6D4EF4_7982069A_1F5C9.png" width="500" vsbhref="vurl" vurl="/_vsl/B751E47D800EADEACAFEC0C5CE6D4EF4/7982069A/1F5C9" vheight="" vwidth="500" orisrc="/__local/5/36/CF/48CBCD4687A7CC35BF09F9A7154_FB683B55_154F1B.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/F1/4A/70A749C6EC4562B311DF2CF2AC1_6AC0A622_1CA54.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7F14A70A749C6EC4562B311DF2CF2AC1/6AC0A622/1CA54" vheight="" vwidth="500" orisrc="/__local/7/F1/4A/70A749C6EC4562B311DF2CF2AC1_6AC0A622_1CA54.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/6B/C7/65E90555CEBB384C6019B4A46DB_6AD0650C_2792F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B6BC765E90555CEBB384C6019B4A46DB/6AD0650C/2792F" vheight="" vwidth="500" orisrc="/__local/B/6B/C7/65E90555CEBB384C6019B4A46DB_6AD0650C_2792F.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">栋梁担当 先锋风采</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">好思想，好作风 ，好本领，展现人大人优良意志品格，3连、5连、7连、9连、10连、11连和14连获得“优秀连队”称号。</span></p>
+<p style="text-align: center"><img src="/__local/7/8B/A9/FC2478E66EBA827A0BD3B51B844_D6FF450A_11A0B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/78BA9FC2478E66EBA827A0BD3B51B844/D6FF450A/11A0B" vheight="" vwidth="500" orisrc="/__local/7/8B/A9/FC2478E66EBA827A0BD3B51B844_D6FF450A_11A0B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/EF/97/F6373C86455884017A0849148B1_1AB6E5D2_21198.jpg" width="500" vsbhref="vurl" vurl="/_vsl/EEF97F6373C86455884017A0849148B1/1AB6E5D2/21198" vheight="" vwidth="500" orisrc="/__local/E/EF/97/F6373C86455884017A0849148B1_1AB6E5D2_21198.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">精神如炬 信念如磐</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">英雄部队张思德连的指战员和同学们共同度过了一段难忘的军旅生活。他们政治过硬、军事过硬、作风过硬、纪律过硬，展现了卓越的风采，得到了广大师生的由衷敬意。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">承训部队教官代表带来了“传承张思德精神，让青春与祖国同行”的成果展示，震撼全场，燃爆青春，充分彰显中国军人的精神气质。</span></p>
+<p style="text-align: center"><img src="/__local/1/EE/F2/182D26F0D6BEA6D37767DD46E8D_3927B142_34A20.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1EEF2182D26F0D6BEA6D37767DD46E8D/3927B142/34A20" vheight="" vwidth="500" orisrc="/__local/1/EE/F2/182D26F0D6BEA6D37767DD46E8D_3927B142_34A20.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/BC/B4/8C3A53A2E0E845C809A9A72197B_9F77FB94_23EB9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2BCB48C3A53A2E0E845C809A9A72197B/9F77FB94/23EB9" vheight="" vwidth="500" orisrc="/__local/2/BC/B4/8C3A53A2E0E845C809A9A72197B_9F77FB94_23EB9.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/88/42/4CE72AD7ADD5C6010A3F23F2C47_8DD6C1A9_15BCF.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A88424CE72AD7ADD5C6010A3F23F2C47/8DD6C1A9/15BCF" vheight="" vwidth="500" orisrc="/__local/A/88/42/4CE72AD7ADD5C6010A3F23F2C47_8DD6C1A9_15BCF.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">张东刚书记讲话</span></p>
+<p style="text-align: center"><img src="/__local/2/63/A3/DB2A348B23E0D784D56C6292C0A_CBCD3175_AF6A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/263A3DB2A348B23E0D784D56C6292C0A/CBCD3175/AF6A" vheight="" vwidth="500" orisrc="/__local/2/63/A3/DB2A348B23E0D784D56C6292C0A_CBCD3175_AF6A.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">张东刚向为本次军训辛勤付出的全体承训教官、带队教师致以崇高的敬意，向圆满完成军训任务、取得优异成绩的全体同学表示热烈的祝贺，向保障军训任务顺利开展的各方面工作人员表示衷心的感谢。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">张东刚表示，全体参训同学在烈日下坚持艰苦训练，在风雨中砥砺坚毅品格，在赛场上挥洒青春汗水，在舞台上彰显卓越才华，嘹亮的军歌与朗朗的书声在校园里激荡回响，“迷彩绿”与“人大红”在晴空下交相辉映，同学们把对党和人民的深情，对英雄、前辈、榜样的敬仰，转化为每一次庄严的立正，每一个铿锵的步伐，每一声雄壮的呐喊，实现了对英雄品格、人大精神的理解和认同，实现了信仰之书、人大之书的内化与转化。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">张东刚强调，军训已经结束，但同学们的大学时光刚刚开启，人生最美好的奋斗年华刚刚开启。希望大家不忘军训沙场淬炼，继续自觉保持和发扬军训所养成的优良作风与优秀传统，进一步坚定信仰、信念、信心，让听党话、跟党走的信念成为自觉追求，努力成长为堪当民族复兴重任的时代新人；进一步增强学识、见识、胆识，保持青年人的闯劲、拼劲和干劲，无惧挑战、迎难而上，以奋斗姿态激扬青春，不负时代，不负华年；进一步锤炼能力、动力、心力，积极面对学习、生活中的困难、风险和挑战，不躲、不退、不让，经受住摔打、挫折、考验，锐意进取，破浪前行；在青春的赛道上奋力奔跑，争取跑出当代青年的最好成绩！</span></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">革命传统 红色基因</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">中国人民大学在抗日烽火中诞生，在党的关怀下发展壮大，具有光荣的革命传统和鲜明的红色基因。为赓续红色血脉，传承陕公精神，从2022年开始，学校决定每年在军训中对表现最突出的连队授予“陕公连”荣誉称号。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">张东刚为获得中国人民大学2023年“陕公连”荣誉称号的——2023级本科生军训团7连授旗。</span></p>
+<p style="text-align: center"><img src="/__local/D/DC/2E/898A00A8D79CD4688D5206ED5BB_3D4F20C1_13F86.jpg" width="500" vsbhref="vurl" vurl="/_vsl/DDC2E898A00A8D79CD4688D5206ED5BB/3D4F20C1/13F86" vheight="" vwidth="500" orisrc="/__local/D/DC/2E/898A00A8D79CD4688D5206ED5BB_3D4F20C1_13F86.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/F5/5C/9B6A80B243C7FBCC0876DBD392C_D69D583E_EBA9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/4F55C9B6A80B243C7FBCC0876DBD392C/D69D583E/EBA9" vheight="" vwidth="500" orisrc="/__local/4/F5/5C/9B6A80B243C7FBCC0876DBD392C_D69D583E_EBA9.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/70/1B/746C463C97D7B389670DCA7F399_8ECF7B2F_8C3D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/5701B746C463C97D7B389670DCA7F399/8ECF7B2F/8C3D" vheight="" vwidth="500" orisrc="/__local/5/70/1B/746C463C97D7B389670DCA7F399_8ECF7B2F_8C3D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/6F/32/370400228D9D53819A0C3ECD008_A4A3543F_2B915.jpg" width="500" vsbhref="vurl" vurl="/_vsl/76F32370400228D9D53819A0C3ECD008/A4A3543F/2B915" vheight="" vwidth="500" orisrc="/__local/7/6F/32/370400228D9D53819A0C3ECD008_A4A3543F_2B915.jpg" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">军歌嘹亮 吾辈自强</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">闭营仪式在《强军战歌》的嘹亮歌声中结束。</span></p>
+<p style="text-align: center"><img src="/__local/E/45/A4/D585145E4311294E52DB14F7478_D5890BB0_1C100.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E45A4D585145E4311294E52DB14F7478/D5890BB0/1C100" vheight="" vwidth="500" orisrc="/__local/E/45/A4/D585145E4311294E52DB14F7478_D5890BB0_1C100.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/73/29/E7712C3A6AE410C738A6D0A32B4_D95D050D_228EC.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B7329E7712C3A6AE410C738A6D0A32B4/D95D050D/228EC" vheight="" vwidth="500" orisrc="/__local/B/73/29/E7712C3A6AE410C738A6D0A32B4_D95D050D_228EC.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/85/1B/1906EB0B954BE60BE817358C400_C8F98514_1CCF1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9851B1906EB0B954BE60BE817358C400/C8F98514/1CCF1" vheight="" vwidth="500" orisrc="/__local/9/85/1B/1906EB0B954BE60BE817358C400_C8F98514_1CCF1.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/55/E3/9DE4319390506ED2D0C7E76AAE3_FFB5B0D0_26657.jpg" width="500" vsbhref="vurl" vurl="/_vsl/C55E39DE4319390506ED2D0C7E76AAE3/FFB5B0D0/26657" vheight="" vwidth="500" orisrc="/__local/C/55/E3/9DE4319390506ED2D0C7E76AAE3_FFB5B0D0_26657.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">让我们一起回顾那些难忘而永恒的瞬间，向英雄学习、向前辈学习、向榜样学习！从军训开营，同学穿上象征着</span><span style="font-size: 16px; text-indent: 2em;">勇气、责任和使命的“迷彩绿”军装，开启军训生活。</span></p>
+<p style="text-align: center"><img src="/__local/A/7C/D6/561A931B82F456E96531F7A7CAC_6243C497_324A1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A7CD6561A931B82F456E96531F7A7CAC/6243C497/324A1" vheight="" vwidth="500" orisrc="/__local/A/7C/D6/561A931B82F456E96531F7A7CAC_6243C497_324A1.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在全民国防教育日前夕，在中国人民革命军事博物馆感受大国重器，回望历史长河，传承国防精神，致敬革命先烈。</span></p>
+<p style="text-align: center"><img src="/__local/8/77/21/7D9625FFD346F290E1B348C348E_582D8A8D_24943.jpg" width="500" vsbhref="vurl" vurl="/_vsl/877217D9625FFD346F290E1B348C348E/582D8A8D/24943" vheight="" vwidth="500" orisrc="/__local/8/77/21/7D9625FFD346F290E1B348C348E_582D8A8D_24943.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/76/2C/02ACF5EF6EE300CF63DCF2D343A_09D5DD2C_297B6.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D762C02ACF5EF6EE300CF63DCF2D343A/09D5DD2C/297B6" vheight="" vwidth="500" orisrc="/__local/D/76/2C/02ACF5EF6EE300CF63DCF2D343A_09D5DD2C_297B6.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/FC/4F/912E0482FB23DD5326FE9F66EF5_49C9783C_163E5.jpg" width="500" vsbhref="vurl" vurl="/_vsl/EFC4F912E0482FB23DD5326FE9F66EF5/49C9783C/163E5" vheight="" vwidth="500" orisrc="/__local/E/FC/4F/912E0482FB23DD5326FE9F66EF5_49C9783C_163E5.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/99/27/5CE56EF2F796F97C74529E214FC_88549E07_159BA.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A99275CE56EF2F796F97C74529E214FC/88549E07/159BA" vheight="" vwidth="500" orisrc="/__local/A/99/27/5CE56EF2F796F97C74529E214FC_88549E07_159BA.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/6E/18/01A2F00D4243296CC9BA98CE6CD_6D82872F_F168.jpg" width="500" vsbhref="vurl" vurl="/_vsl/56E1801A2F00D4243296CC9BA98CE6CD/6D82872F/F168" vheight="" vwidth="500" orisrc="/__local/5/6E/18/01A2F00D4243296CC9BA98CE6CD_6D82872F_F168.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/9E/C0/E82C0735C251C37CFD9CDDAEAB3_8D12DD4F_1043F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F9EC0E82C0735C251C37CFD9CDDAEAB3/8D12DD4F/1043F" vheight="" vwidth="500" orisrc="/__local/F/9E/C0/E82C0735C251C37CFD9CDDAEAB3_8D12DD4F_1043F.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/81/25/6E77728D854DC99971C37A0AE02_307B8B14_16395.jpg" width="500" vsbhref="vurl" vurl="/_vsl/181256E77728D854DC99971C37A0AE02/307B8B14/16395" vheight="" vwidth="500" orisrc="/__local/1/81/25/6E77728D854DC99971C37A0AE02_307B8B14_16395.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/DF/43/EFD014EC3F2818685DA0D2F70AE_CFA2B9BE_D8BF8.png" width="500" vsbhref="vurl" vurl="/_vsl/FDF43EFD014EC3F2818685DA0D2F70AE/CFA2B9BE/D8BF8" vheight="" vwidth="500" orisrc="/__local/F/DF/43/EFD014EC3F2818685DA0D2F70AE_CFA2B9BE_D8BF8.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/6/62/B1/A4A8299807274BCD6605D7C6054_01B1D423_1BA31.jpg" width="500" vsbhref="vurl" vurl="/_vsl/662B1A4A8299807274BCD6605D7C6054/01B1D423/1BA31" vheight="" vwidth="500" orisrc="/__local/6/62/B1/A4A8299807274BCD6605D7C6054_01B1D423_1BA31.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">战术磨合，默契配合，迎“篮”而上，风华正茂。军训团篮球比赛精彩上演，篮球赛场上，活力满满，青春赛道上，奋力奔跑。</span></p>
+<p style="text-align: center"><img src="/__local/6/81/89/6601E7BD9E0C7DBFB5BE430D1C0_A8EEEC00_21A37.jpg" width="500" vsbhref="vurl" vurl="/_vsl/681896601E7BD9E0C7DBFB5BE430D1C0/A8EEEC00/21A37" vheight="" vwidth="500" orisrc="/__local/6/81/89/6601E7BD9E0C7DBFB5BE430D1C0_A8EEEC00_21A37.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/D9/F8/D44F2BD94FA295ABC4C4BF0FE51_452D1D99_1C8E5.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1D9F8D44F2BD94FA295ABC4C4BF0FE51/452D1D99/1C8E5" vheight="" vwidth="500" orisrc="/__local/1/D9/F8/D44F2BD94FA295ABC4C4BF0FE51_452D1D99_1C8E5.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/23/4C/AFCAB0DD333FBD5446E26F02484_D5F930BF_1BC74.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8234CAFCAB0DD333FBD5446E26F02484/D5F930BF/1BC74" vheight="" vwidth="500" orisrc="/__local/8/23/4C/AFCAB0DD333FBD5446E26F02484_D5F930BF_1BC74.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">哨响清脆，身影矫健，长绳蓄力，掌声漫天。军训团拔河比赛，摩拳擦掌，蓄势待发，拧绳聚力，拼尽全力。</span></p>
+<p style="text-align: center"><img src="/__local/5/BD/01/2591B4C3024B6AA19BEC66E5E2E_0F41538F_40D7B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/5BD012591B4C3024B6AA19BEC66E5E2E/0F41538F/40D7B" vheight="" vwidth="500" orisrc="/__local/5/BD/01/2591B4C3024B6AA19BEC66E5E2E_0F41538F_40D7B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/42/77/24DC150AA7FE0EF57DAFA10513C_6A88B551_29E20.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9427724DC150AA7FE0EF57DAFA10513C/6A88B551/29E20" vheight="" vwidth="500" orisrc="/__local/9/42/77/24DC150AA7FE0EF57DAFA10513C_6A88B551_29E20.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/C4/09/BE1D947DBC5C9882A6404DB783E_2E0F08B9_22128.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1C409BE1D947DBC5C9882A6404DB783E/2E0F08B9/22128" vheight="" vwidth="500" orisrc="/__local/1/C4/09/BE1D947DBC5C9882A6404DB783E_2E0F08B9_22128.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/23/F0/C2284C0768020690D6F632741EB_79A6F5B8_1E007.jpg" width="500" vsbhref="vurl" vurl="/_vsl/823F0C2284C0768020690D6F632741EB/79A6F5B8/1E007" vheight="" vwidth="500" orisrc="/__local/8/23/F0/C2284C0768020690D6F632741EB_79A6F5B8_1E007.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/6/B3/F3/B48DDAB5E7DD05BF606095FCF48_9F382095_3146B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/6B3F3B48DDAB5E7DD05BF606095FCF48/9F382095/3146B" vheight="" vwidth="500" orisrc="/__local/6/B3/F3/B48DDAB5E7DD05BF606095FCF48_9F382095_3146B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/6/EF/95/970C8E573C2E2E50FAE030383DE_FF8C3FD3_26551.jpg" width="500" vsbhref="vurl" vurl="/_vsl/6EF95970C8E573C2E2E50FAE030383DE/FF8C3FD3/26551" vheight="" vwidth="500" orisrc="/__local/6/EF/95/970C8E573C2E2E50FAE030383DE_FF8C3FD3_26551.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">17天的训练时光精彩澎湃。学校光荣革命传统和鲜明红色基因教育的“第一课”，迈出了肩负历史使命</span><span style="text-indent: 2em; font-size: 16px;">勇</span><span style="text-indent: 2em; font-size: 16px;"></span><span style="text-indent: 2em; font-size: 16px;">担时代重任的“第一步”，展现着新一代人大人青春的活力、栋梁的担当、先锋的风采。</span></p>
+<p><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5149.htm">人大“红船领航”先锋营学员等赴中央党校（国家行政学院）参观</a></p>
+        <p>下一条：<a href="5147.htm">做好心理教育，提升育人效能！高校心理健康教育效能专家研讨会在中国人民大学举办</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

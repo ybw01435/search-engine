@@ -1,0 +1,447 @@
+http://xsc.ruc.edu.cn/info/1022/5184.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>2023，“先锋闯将”心中的十个年度瞬间！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,2023,20,23,先锋,闯将,心中,十个,年度,瞬间" />
+<META Name="description" Content="第一次看到总书记书架上摆放着与人大学子的照片胡金超优秀退伍大学生国学院本科生新年前夕，习近平总书记在新年贺词中再次寄语青年，当直播画面出现领袖书架上的照片时，我们惊喜地发现，总书记2022年考察调研中国人民大学的照片就在其中，那一刻，我深受鼓舞、倍感荣光。总书记的嘱托催人奋进，作为一名退役大学生士兵，我深感军旅精神应当时刻延续，要将橄榄绿融入人大红，将过去的坚守与担当化作成长进步的源泉和动力，在平..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5184,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>2023，“先锋闯将”心中的十个年度瞬间！</h3>
+            <i>发布日期：2023-12-31　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: left;">第一次看到总书记书架上摆放着与人大学子的照片<br></p>
+<p style="text-align: center;"><img src="/__local/A/FB/8C/8C45ACFCC3F4FA36238414198DC_9A1932C7_10EF1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/AFB8C8C45ACFCC3F4FA36238414198DC/9A1932C7/10EF1" vheight="" vwidth="500" orisrc="/__local/A/FB/8C/8C45ACFCC3F4FA36238414198DC_9A1932C7_10EF1.jpg" class="img_vsb_content"></p>
+<p>胡金超</p>
+<p>优秀退伍大学生</p>
+<p>国学院本科生</p>
+<p style="text-indent: 2em;">新年前夕，习近平总书记在新年贺词中再次寄语青年，当直播画面出现领袖书架上的照片时，我们惊喜地发现，总书记2022年考察调研中国人民大学的照片就在其中，那一刻，我深受鼓舞、倍感荣光。总书记的嘱托催人奋进，作为一名退役大学生士兵，我深感军旅精神应当时刻延续，要将橄榄绿融入人大红，将过去的坚守与担当化作成长进步的源泉和动力，在平凡的岗位和生活中继续发起冲锋。2024年即将到来，我们要将个人理想与民族复兴同频共振，为时代进步和国家富强奋发拼搏，努力成长为具有高尚品格和过硬本领的“开路先锋、事业闯将”！</p>
+<p style="text-align: center"><img src="/__local/6/0C/7A/79B6626D3850EC3F15C81922850_F5829BA0_B0AC.jpg" width="500" vsbhref="vurl" vurl="/_vsl/60C7A79B6626D3850EC3F15C81922850/F5829BA0/B0AC" vheight="" vwidth="500" orisrc="/__local/6/0C/7A/79B6626D3850EC3F15C81922850_F5829BA0_B0AC.jpg" class="img_vsb_content"></p>
+<p>第一次走进孔庙和国子监感受“北京中轴线上的大思政课”</p>
+<p style="text-align: center"><img src="/__local/1/EA/1D/BA47A2B0DC25F621CEE5775D5D9_21CDFB11_14BA7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1EA1DBA47A2B0DC25F621CEE5775D5D9/21CDFB11/14BA7" vheight="" vwidth="500" orisrc="/__local/1/EA/1D/BA47A2B0DC25F621CEE5775D5D9_21CDFB11_14BA7.jpg" class="img_vsb_content"></p>
+<p>张博裕</p>
+<p>“红船领航”先锋营辅导员</p>
+<p>法学院本科生<br></p>
+<p style="text-indent: 2em;">2023年3月18日，我第一次走进孔庙和国子监博物馆，参加“北京中轴线上的大思政课”启动仪式。启动仪式上，我被北京中轴线深深吸引，也是从那一刻开始，我与中轴线结下了不解之缘。这一年，我参与了“古都新青年·行走中轴线”的策划工作，设计了“爱而知劳”路线，进一步感受到中轴线承载的“祭天敬农”重要任务；我也带领“红船领航”的小伙伴们一起前往中轴线重要点位——人大老校区，巡礼人大足迹，感悟悠久校史，品味中轴魅力。中轴线既是承载壮美空间秩序的“金名片”，亦是体悟中华民族现代文明的“大课堂”。它是非凡的创造，是文化的自信，是历史的舞台，是文明的延伸。2024，我将继续努力，读懂北京中轴线所承载的中华优秀传统文化，汲取其中蕴藏的思想精华，以坚定的文化自信，立志成长为堪当民族复兴重任的时代新人。</p>
+<p style="text-align: center"><img src="/__local/1/73/56/C4391A40B3845C64679D604174A_D50127A8_1F00F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/17356C4391A40B3845C64679D604174A/D50127A8/1F00F" vheight="" vwidth="500" orisrc="/__local/1/73/56/C4391A40B3845C64679D604174A_D50127A8_1F00F.jpg" class="img_vsb_content"></p>
+<p>第一次参与学生深度融入的党内集中教育</p>
+<p style="text-align: center"><img src="/__local/3/81/15/B8F64CDE4563E462A455A871B8E_3BF1F3FF_86C0.jpg" width="500" vsbhref="vurl" vurl="/_vsl/38115B8F64CDE4563E462A455A871B8E/3BF1F3FF/86C0" vheight="" vwidth="500" orisrc="/__local/3/81/15/B8F64CDE4563E462A455A871B8E_3BF1F3FF_86C0.jpg" class="img_vsb_content"></p>
+<p>徐华泽</p>
+<p>“先锋闯将”优秀学生培养计划辅导员</p>
+<p>国际关系学院本科生<br></p>
+<p style="text-indent: 2em;">今年，我第一次参与学生深度融入的党内集中教育，以学生党建和思想政治工作委员会骨干团骨干的身份，参加习近平新时代中国特色社会主义思想主题教育，体会高屋建瓴、精辟深邃、内涵丰富的思想体系，深刻学习开展主题教育的重大意义和目标要求。通过读原著悟原理，在常学常新中深化理论学习；通过与延安中学等学校开展主题联学，在学思践悟中内化精神品格；通过参与“大国边疆”育人工程、“北京中轴线上的大思政课”等品牌项目，在学以致用中实化理想信念，贯彻落实习近平总书记的旗帜引航，落实重大政治引领意义、理论武装意义、实践推动意义、使命感召意义，在主题教育中感受启智润心、学思并举的思想力量。深度参与学生主题教育让我真正意识到凝心铸魂才能巩固根本，实干担当才能促进发展，要真正做到在主题教育中将学习团队打造成互相支持、互相配合、互相提高的有机整体，提高履职本领、增强责任担当，做到理论与实践相结合，情感与信仰相结合，小我与大我相结合，成为敢想敢做的“先锋闯将”。</p>
+<p style="text-align: center"><img src="/__local/4/D1/3D/91752A5758BB144A7C3F600B9D2_4F863AEA_27468.jpg" width="500" vsbhref="vurl" vurl="/_vsl/4D13D91752A5758BB144A7C3F600B9D2/4F863AEA/27468" vheight="" vwidth="500" orisrc="/__local/4/D1/3D/91752A5758BB144A7C3F600B9D2_4F863AEA_27468.jpg" class="img_vsb_content"></p>
+<p>第一次在人大“一站式社区”感受学生成长共同体</p>
+<p style="text-align: center"><img src="/__local/4/6D/A1/FBBF635C30C0E0833DFFF14DFCB_FFD0BFC7_F3A2B.png" width="500" vsbhref="vurl" vurl="/_vsl/46DA1FBBF635C30C0E0833DFFF14DFCB/FFD0BFC7/F3A2B" vheight="" vwidth="500" orisrc="/__local/4/6D/A1/FBBF635C30C0E0833DFFF14DFCB_FFD0BFC7_F3A2B.png" class="img_vsb_content"></p>
+<p>刘嘉宸</p>
+<p>“先锋闯将”优秀学生培养计划辅导员</p>
+<p>财政金融学院本科生<br></p>
+<p style="text-indent: 2em;">今年是我为学校“一站式”学生社区建设成果感到欣喜的一年。作为参与建设的一名学生骨干，从桌椅、沙发的挑选，到“一站式”学生社区空间预约系统上线，再到立德研学中心投入运行使用，我见证了“一站式”学生社区建设的高质量推进。学生成长空间开放后，当我看到同学们在研讨室展开小组讨论，在活动室举办大型聚会时，我真切感受到我们的努力有了成效。可以说，在这里，培育“成长共同体”有了新场域，同学间“趣缘社交”正打开新空间，以师生为中心的理念也就在这些暖心事业的推进中有了新体现。</p>
+<p style="text-align: center"><img src="/__local/3/59/E6/90A65FB7B6BD1DAAAA41D3DA603_F528652A_2F449.jpg" width="500" vsbhref="vurl" vurl="/_vsl/359E690A65FB7B6BD1DAAAA41D3DA603/F528652A/2F449" vheight="" vwidth="500" orisrc="/__local/3/59/E6/90A65FB7B6BD1DAAAA41D3DA603_F528652A_2F449.jpg" class="img_vsb_content"></p>
+<p>第一次行走“大国边疆”，在近5000米海拔的红其拉甫国门前重温入党誓词</p>
+<p style="text-align: center"><img src="/__local/3/DB/1B/EDCFCF19B9499ACC4F77863B3E9_AD80E30A_19794.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3DB1BEDCFCF19B9499ACC4F77863B3E9/AD80E30A/19794" vheight="" vwidth="500" orisrc="/__local/3/DB/1B/EDCFCF19B9499ACC4F77863B3E9_AD80E30A_19794.jpg" class="img_vsb_content"></p>
+<p>郑槐泠</p>
+<p>“先锋闯将”优秀学生培养计划辅导员</p>
+<p>马克思主义学院硕士研究生</p>
+<p style="text-indent: 2em;">今年暑假，我与“大国边疆”实践团老师同学们一同奔赴祖国的西极，走进“一县邻三国，两口通两亚，两路连东西”的塔什库尔干塔吉克自治县。迎着呼啸凛冽的寒风，国门巍然耸立在海拔5100米的帕米尔高原上。衬着漫天飘落的飞雪，国门上高高飘扬的五星红旗也更加鲜艳、神圣。在这里，我们和“国门卫士”一起取出党旗，重温入党誓词，把青春融入山河，用生命守护边关的满腔热血响彻在祖国的西大门！“大国边疆，祖国万岁”！缺氧、高寒、干燥、大风，时刻挑战着人体极限，看着身边不少和自己年纪相仿的“老边防”一直坚守在这里，以铁一般信仰、铁一般信念、铁一般纪律、铁一般担当，守卫国家安全、守望人民平安，我看到了八十字誓词背后的血肉与初心！祖国不会忘记，人民不会忘记！</p>
+<p style="text-align: center"><img src="/__local/4/1D/C2/88D51F21917D723321786EE98F8_45D5F162_37051.jpg" width="500" vsbhref="vurl" vurl="/_vsl/41DC288D51F21917D723321786EE98F8/45D5F162/37051" vheight="" vwidth="500" orisrc="/__local/4/1D/C2/88D51F21917D723321786EE98F8_45D5F162_37051.jpg" class="img_vsb_content"></p>
+<p>第一次在自己的新生军训见到张思德、董存瑞、黄继光、雷锋、王杰等英模部队齐聚人大</p>
+<p style="text-align: center"><img src="/__local/3/F6/78/DA7ADD7CB03C5A569A072B8D957_6C946BAE_155A7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3F678DA7ADD7CB03C5A569A072B8D957/6C946BAE/155A7" vheight="" vwidth="500" orisrc="/__local/3/F6/78/DA7ADD7CB03C5A569A072B8D957_6C946BAE_155A7.jpg" class="img_vsb_content"></p>
+<p>闫禾</p>
+<p>“红船领航”先锋营学员</p>
+<p>商学院本科生</p>
+<p style="text-indent: 2em;">在新生军训开营仪式见到张思德、董存瑞、黄继光、雷锋、王杰等英模部队齐聚人大令我十分难忘——那些熠熠生辉的英雄名字竟从教科书里来到我们身边。当听到英模部队代表对“一不怕苦、二不怕死”的战斗精神、“完成党交给的艰巨任务最光荣”的董存瑞精神等英模精神的诠释，和英模部队对人大学子的深厚寄语时，我深刻感悟到，这些历久弥坚的精神永远是我们新时代青年宝贵的精神财富。从成为人大人的那一刻开始，我们便肩负起传承红色基因的使命。在未来，我们要坚定争做堪当民族复兴重任的时代新人的理想，用实际行动践行“青春向党、不负人民”的誓言！</p>
+<p style="text-align: center"><img src="/__local/6/00/EB/3FCDCBE57387559CFCDA4703DE8_7EE05C09_DD58.jpg" width="500" vsbhref="vurl" vurl="/_vsl/600EB3FCDCBE57387559CFCDA4703DE8/7EE05C09/DD58" vheight="" vwidth="500" orisrc="/__local/6/00/EB/3FCDCBE57387559CFCDA4703DE8_7EE05C09_DD58.jpg" class="img_vsb_content"></p>
+<p>第一次带着先锋闯将的旗帜行走在中央党校、航天员训练中心、中关村科技园里</p>
+<p style="text-align: center"><img src="/__local/0/AA/F1/D00AEA246AF873653CBB112C861_E97C423A_33CBC.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0AAF1D00AEA246AF873653CBB112C861/E97C423A/33CBC" vheight="" vwidth="500" orisrc="/__local/0/AA/F1/D00AEA246AF873653CBB112C861_E97C423A_33CBC.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/30/09/664A05606CB9A86F34F973CF662_23AA1965_1E1BE.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B3009664A05606CB9A86F34F973CF662/23AA1965/1E1BE" vheight="" vwidth="500" orisrc="/__local/B/30/09/664A05606CB9A86F34F973CF662_23AA1965_1E1BE.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/67/A6/513450B84EF2AAE6D92F8407485_A152768D_22A93.jpg" width="500" vsbhref="vurl" vurl="/_vsl/867A6513450B84EF2AAE6D92F8407485/A152768D/22A93" vheight="" vwidth="500" orisrc="/__local/8/67/A6/513450B84EF2AAE6D92F8407485_A152768D_22A93.jpg" class="img_vsb_content"></p>
+<p>赵熙萌</p>
+<p>“先锋闯将”优秀学生培养计划学员</p>
+<p>商学院本科生<br></p>
+<p style="text-indent: 2em;">跟随“先锋闯将”的旗帜，我们边行边思，在中央党校为其所经历的风雨所动容，为其红色历程所感染，为其步履坚定而击节，更为其久历辉煌而赞叹；探访中国航天员训练中心，走进中关村科技园里的知名企业，我们深刻感受首都北京——这座“亘古亘今，亦新亦旧”的千年古都，正在为建设中华民族现代文明而奋进！实事求是，不尚空谈。我们从历史走来，也正在向未来走去。作为党创办的第一所新型正规大学，我们一直牢记领袖嘱托、高举思想旗帜，作为一名人大人，我们更应该赓续红色血脉，始终听党话、跟党走，踔厉奋发，勇毅前行，书写“请党放心，强国有我”青春华章！</p>
+<p style="text-align: center"><img src="/__local/0/65/C6/B40F0181CB1EA489A53F01F0630_D175BE20_13B1C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/065C6B40F0181CB1EA489A53F01F0630/D175BE20/13B1C" vheight="" vwidth="500" orisrc="/__local/0/65/C6/B40F0181CB1EA489A53F01F0630_D175BE20_13B1C.jpg" class="img_vsb_content"></p>
+<p>第一次与延安中学的弟弟妹妹们登上天安门观礼台参加升国旗仪式</p>
+<p>孙大智</p>
+<p>党思委骨干团志愿者</p>
+<p>信息资源管理学院硕士研究生<br></p>
+<p style="text-indent: 2em;">今年12月12日，作为志愿者，我第一次与延安中学的弟弟妹妹们登上天安门观礼台参加升国旗仪式，“党办的第一所”大学和中学用实际行动传承和弘扬着熠熠生辉的延安精神。我们站上天安门观礼台观看升国旗仪式，顶风冒雪昂首在祖国的“心房”，见证由无数先烈的鲜血染红的五星红旗冉冉升起；我们集体瞻仰毛主席纪念堂并敬献花篮，站在主席坐像前，一字一句重温毛主席1937年给陕北公学的题词。每每回想起这堂“行走的大思政课”，我的内心在这个寒冷的冬天感到无比火热！</p>
+<p style="text-align: center"><img src="/__local/4/92/50/0BA70FE9B1E95244C7F0F1781C0_AAD34768_19D5B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/492500BA70FE9B1E95244C7F0F1781C0/AAD34768/19D5B" vheight="" vwidth="500" orisrc="/__local/4/92/50/0BA70FE9B1E95244C7F0F1781C0_AAD34768_19D5B.jpg" class="img_vsb_content"></p>
+<p>第一次感受“毛、周、刘、朱”与“延安五老”亲属代表对延河少年们的深情寄语</p>
+<p style="text-align: center"><img src="/__local/1/5B/38/9E9282D67E699F454E0558549A6_C81E83AC_1550C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/15B389E9282D67E699F454E0558549A6/C81E83AC/1550C" vheight="" vwidth="500" orisrc="/__local/1/5B/38/9E9282D67E699F454E0558549A6_C81E83AC_1550C.jpg" class="img_vsb_content"></p>
+<p>金婧<br></p>
+<p>党思委骨干团志愿者</p>
+<p>环境学院硕士研究生</p>
+<p style="text-indent: 2em;">红色血脉赓续不辍，红色家风永不褪色。毛泽东、周恩来、刘少奇、朱德和徐特立、吴玉章、谢觉哉、董必武、林伯渠等老一辈革命家亲属代表为我们分享了感人至深的红色家风故事，这些在历史上闪光的名字走到了我们身边。现场聆听他们的故事，我深切感受到了老一辈革命家的初心与坚守、牺牲与奉献、情怀与担当。循着先辈们的坚实足迹，新时代的青年一代应当传承红色基因，讲好红色故事，以信仰之火凝聚前进力量，以奋进之姿响应时代召唤。</p>
+<p style="text-align: center"><img src="/__local/F/9F/12/A4F0FB905460D027B6EB6ACC887_9EBED09B_16EEE.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F9F12A4F0FB905460D027B6EB6ACC887/9EBED09B/16EEE" vheight="" vwidth="500" orisrc="/__local/F/9F/12/A4F0FB905460D027B6EB6ACC887_9EBED09B_16EEE.jpg" class="img_vsb_content"></p>
+<p>第一次完成从“最美大学生”到人民教师的转变</p>
+<p style="text-align: center"><img src="/__local/0/14/26/D996064A3772FB469CDC92EE2A8_055B08AB_DC18.jpg" width="500" vsbhref="vurl" vurl="/_vsl/01426D996064A3772FB469CDC92EE2A8/055B08AB/DC18" vheight="" vwidth="500" orisrc="/__local/0/14/26/D996064A3772FB469CDC92EE2A8_055B08AB_DC18.jpg" class="img_vsb_content"></p>
+<p>周晓辉<br></p>
+<p>新闻学院青年教师</p>
+<p style="text-indent: 2em;">这是我在人大的第十四年，画上博士论文的最后一个句号，学生时代至此搁笔。对我来说，这是无比重要的一年，和很多重要的人，一起做了很多重要的事。行走边疆，行走中国，山高水远，网上网下，笔耕不辍。这一年，我从学生转变为人民教师，从一个念想到一份责任，从自我的成长到共同体的事业，新的时序正整装待发。即将迈向2024，在新旧交替之际，在生命进阶之时，说一声感恩：感恩时代，感恩母校，感恩学院，感恩这样一个机遇，把曾经蓄过的力，铺展成此刻脚下的路。走远路、见微光，新的一年，愿我们心境澄明，心力茁壮，希望和更多志同道合的人一起奋力奔跑！</p>
+<p style="text-align: center"><img src="/__local/8/21/3E/4846BAD022EB5A2564AF4ACE1D0_ADF0EE7B_18E58.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8213E4846BAD022EB5A2564AF4ACE1D0/ADF0EE7B/18E58" vheight="" vwidth="500" orisrc="/__local/8/21/3E/4846BAD022EB5A2564AF4ACE1D0_ADF0EE7B_18E58.jpg" class="img_vsb_content"></p>
+<p><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5180.htm">央视报道“大国边疆”实践团广西调研活动</a></p>
+        <p>下一条：<a href="5186.htm">我们共同走过！2023年人大学生党建思政大事记</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

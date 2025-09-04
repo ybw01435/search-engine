@@ -1,0 +1,408 @@
+http://xsc.ruc.edu.cn/info/1022/1122.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学召开学习贯彻党的十九大精神师生代表座谈会-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学召开学习贯彻党的十九大精神师生代表座谈会" />
+<META Name="description" Content="11月8日，中国人民大学在明德主楼第一会议室召开学习贯彻党的十九大精神师生代表座谈会。中国人民大学党委书记靳诺出席并讲话，党委常务副书记张建明主持会议，副校长洪大用、党委副书记郑水泉出席。座谈会由党委学..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1122,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学召开学习贯彻党的十九大精神师生代表座谈会</h3>
+            <i>发布日期：2017-11-09　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">11月8日，中国人民大学在明德主楼第一会议室召开学习贯彻党的十九大精神师生代表座谈会。中国人民大学党委书记靳诺出席并讲话，党委常务副书记张建明主持会议，副校长洪大用、党委副书记郑水泉出席。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/F/7F/9F/5A37AA4DD453B98A2A44C4C1978_6E625857_24F3B.jpg?e=.jpg" style="width: 500px;"></p>
+<p>座谈会由党委学生工作部和校团委联合举办，主题为“推进思政工作创新发展，引领青年担当时代使命”，聚集了相关部处负责人及辅导员代表、学生代表共同研讨学习贯彻十九大精神的心得体会。</p>
+<p>靳诺在讲话中指出，学习贯彻党的十九大精神是在今后一段时间举国上下的重要任务，人民大学全校上下自觉学习贯彻十九大精神，第一时间组织学习，第一时间举行宣讲，第一时间部署科研攻关，第一时间成立习近平新时代中国特色社会主义思想研究中心，思路清晰、动作迅速、措施扎实。对于人民大学来说，学习贯彻十九大精神不仅仅是将之作为方法论和指导思想，更应成为学科建设的重要内容。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/A/DF/4F/E7C485EF459887355AE5C1B97AF_136F9CAF_17102.jpg?e=.jpg" style="width: 500px;"></p>
+<p>靳诺表示，十九大报告立意高远，思想深邃，特别是其厚重的历史感震撼人心、催人奋进，体现了党“不忘初心，牢记使命”的责任和担当。总书记在十九大报告指出，中国梦是历史的、现实的，也是未来的；是我们这一代的，更是青年一代的。同学们在最青春的黄金时期赶上了中华民族走向伟大复兴的国运兴盛时期，是十分幸运的。站在这样的历史节点上，一定要坚定理想信念，肩负起青年一代的责任和使命，脚踏实地练就过硬本领，做到知行合一、学以致用，“扬帆新征程，建功新时代”。</p>
+<p>靳诺对加强和改进学工系统工作提出五点要求。一是坚持党的领导，明确正确的政治方向；二是在学校“立德树人”体系里找准方位，做好组织学生、凝聚学生、管理学生、服务学生的本职工作；三是提高本领，提升工作能力水平；四是提高政治站位，牢记初心使命；五是加强沟通交流，充分发挥桥梁作用。</p>
+<p>张建明表示，本次座谈会旨在深入学习贯彻落实党的十九大精神，不断提升学校思想政治工作水平，引领青年学子深刻认识并积极担当身为新时代青年的责任和使命，奋发学习、成长成才，担起实现民族复兴“中国梦”的重任。学工部、校团委要以此为契机，继续加强和改进学生思想政治工作，特别是在加强学生党史校史的学习、广泛开展唱校歌活动等方面多下功夫。希望同学们继续努力，明确人大人的历史使命，结合学校的建设发展，为国家民族的事业发展贡献青春力量。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/F/5D/57/AB9A5743C580CD00CBB6446B928_FE7ABC92_12EB3.jpg?e=.jpg" style="width: 500px;"> </p>
+<p>洪大用向与会人员作本次座谈会主题介绍。他表示，人民大学学工系统自党的十九大召开以来，深入贯彻落实总书记提出的“学懂弄通做实”要求，开展了“学报告、见行动、创新绩”学习践行党的十九大精神主题教育活动。自十九大闭幕第二天起，就邀请名师为辅导员、学生骨干、广大同学举办多场讲座，并于上个周末成立宣讲团、研究会，开展团校培训，积极引领学生学习十九大精神，营造了良好的学习氛围。今天举行这场座谈会，是希望创造一个机会让师生们充分交流这段时间学习十九大精神的体会和收获，共同分享高校思想政治工作中的经验和心得，为下一阶段全面深入学习贯彻落实十九大精神、进一步加强和改进新形势下学生思想政治工作打下坚实基础，将人民大学学生思想政治工作做得更好、更实、更有品牌影响力，在全国高校中形成示范引领作用。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/7/AD/18/6C1E27116A5C21B27670CEB2913_2A1F030B_12282.jpg?e=.jpg" style="width: 500px;"></p>
+<p>党委学生工作部部长罗建晖表示，作为学校党委开展大学生思想政治教育的职能工作部门，学工部按照学校领导的指示，和校团委一道积极开展工作，及时组织学习座谈，并做到开幕式当天各学院组织学习全覆盖，“红船领航”计划党员先锋营也召开多场学习活动；及时推送体会加强宣传，大会期间累计编辑师生思想动态和学习心得270余篇，多篇学生心得体会在主流媒体发表；及时规划主题教育，积极邀请学校领导以及知名专家解读十九大报告精神。未来将依托“学报告、见行动、创新绩”主题教育活动继续深入开展工作，切实增强大学生思想政治工作的亲和力和实效性，亮出人大学工的品牌和特色。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/D/94/80/A35274AA3DE580F5914A18A0CBB_00F197F1_78C28.png?e=.png" style="width: 500px;"> </p>
+<p>校团委书记李鹏表示，党有号召、团有行动，校团委在学校党委领导下积极开展学习贯彻党的十九大精神相关活动。一是“学起来”，实现了会前营造氛围、会中迅速响应、会后深刻领会，取得了良好效果。二是“传起来”，以学习贯彻党的十九大精神学生宣讲团、习近平新时代中国特色社会主义思想青年研究会为抓手，利用团属组织新媒体矩阵优势，推进十九大精神学习宣传有声音、有行动、有成效。三是“做起来”，校团委书记班子各自分工带队深入各学院基层分团委，开展了学习贯彻十九大精神、推进共青团改革学习座谈调研活动。下一阶段要抓学习、重文本，抓干部、做表率，抓基层、见行动，抓落实，促改革，不断改进工作，向学校做好汇报，为同学们做好服务。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/8/42/42/A543ED0E61D14FFFAFEF81B1EA7_D41EC513_8A3C5.png?e=.png" style="width: 500px;"> </p>
+<p>辅导员代表、商学院分团委书记兼学生事务主管袁世琨分享了自己作为一名高校辅导员在党的十九大精神学习中所提炼的四点体会：一是坚定理想，不忘初心；二是持续学习，提高觉悟；三是务实真干，改进作风；四是狠抓改革、开拓创新。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/6/AC/A8/356DBDB7FA5C1953353FECDC88C_1FE0E85A_A3E59.png?e=.png" style="width: 500px;"> </p>
+<p>在学生代表发言环节，新闻学院2014级本科生李嘉贝分享了她在俄罗斯参加第十九届世界青年联欢节时观看十九大开幕式的珍贵回忆。她结合自身学习和学生工作经历，对总书记在十九大报告中对广大青年的寄语，表达了愿作一名新闻人，尽己之力促进国家的新闻传播事业发展，为国家建设贡献力量的美好理想。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/2/46/7C/564ABBF5CDB01411C6643801677_0AA4898F_8F3DE.png?e=.png" style="width: 500px;"> </p>
+<p>公共管理学院2015级本科生依里米努·吾买尔说，新疆是自己生长的热土，也应当是自己学业有成之时该发亮的地方。作为少数民族青年党员，要始终爱国爱党，有坚定的政治信念和思想觉悟。她希望毕业后能投入到家乡的建设中，做新时代杰出的有担当的青年，一起来实现属于当代青年自己的中国梦。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/1/E9/78/ADAEFB0464EA1B79694A67841B2_74D86EAD_9D415.png?e=.png" style="width: 500px;"> </p>
+<p>新闻学院2015级国防生王一分享了对十九大报告中国防和军队建设相关篇章的学习体会。他表示，要始终牢记领袖嘱托，坚决听党指挥；积极传承红色基因，勇于担当强军重任；坚定理想信念，矢志献身国防。不忘初心，牢记使命，做新时代的“四有”革命军人。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/4/C8/5D/12AB6E4BD76ACE90F2ABA767246_065399FF_AAAB6.png?e=.png" style="width: 500px;"> </p>
+<p>参军退伍学生代表、国际关系学院2017级硕士研究生崔梦倩表示，参军入伍不仅是对自己的淬炼与升华，更是作为人大学子、作为当代青年的责任与担当。青年要树立与时代同心同向的理想信念，珍惜韶华，潜心读书，敏于求知，全面发展，勇于担当时代赋予青年的责任和使命。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/E/FB/3A/733FFE793207D2B8A0B4377278E_48A053BC_98FF8.png?e=.png" style="width: 500px;"></p>
+<p>社会与人口学院2017级硕士研究生杨乔乔表示，学生骨干要发挥模范带头作用，扎实学习思想，全面深刻领会十九大精神；坚实理想信念，让赤子之心时刻保温；脚踏实地，知行合一，将十九大精神落细落小落实，内化于心、外化于行，将涓滴努力汇入时代大潮，有一分热，发一分光。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/7/23/8A/DFC6A4C64EA161994FA44441EC6_AD1BEC21_9A63F.png?e=.png" style="width: 500px;"></p>
+<p>教育学院2017级博士研究生吴秋翔结合支教和坚持从事研究生支教团服务工作的难忘经历，勉励新时代的青年学子把家国天下装在心中，把社会责任扛在肩上，深入祖国一线，把个人人生规划与国家民族的命运紧密相连，在放飞中国梦的实践中不忘初心，奋勇前进。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/C/45/2D/962AD2EDC13F4C6959B49297CB0_6B4F33C4_A52D4.png?e=.png" style="width: 500px;"></p>
+<p>马克思主义学院师资博士后杨子强表示，对十九大精神的学习，已经逐步的从“出声势”进入到“品味道”“见深度”的阶段。新时代需要“有理想、有本领、有担当”的新青年，要在初心中找理想，在时代中练本领，在斗争中显担当，始终坚守中国知识分子“修齐治平”的格局和“先忧后乐”的情怀。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/sites/default/files/0.png" style="width: 500px;"></p>
+<p class="vsbcontent_end">党委组织部、党委宣传部、研究生院、教务处、党委学生工作部、武警选培办、校团委等有关单位负责人，以及各学院辅导员代表、学生代表参加座谈会。</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1117.htm">2016-2017学年中国人民大学“十佳班主任”述评交流会成功举办</a></p>
+        <p>下一条：<a href="1125.htm">郑新业教授主讲中国人民大学学习十九大精神系列形势与政策名家讲坛讲座</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

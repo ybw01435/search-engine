@@ -1,0 +1,1019 @@
+http://keyan.ruc.edu.cn/Home/Hkyxm/Hgjj/Hgjskhjyysdlxk/d74c74727d2b4e8099ff11db94c59ec8.blk.htm
+<!doctype html>
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"> 
+<meta content="IE=11,10,9,edge" http-equiv="X-UA-Compatible"> 
+<meta content="IE=edge,Chrome=1" http-equiv="X-UA-Compatible"> 
+<title>
+            中国人民大学科研处
+        </title> 
+<meta name="Keywords" content="中国人民大学科研处"> 
+<meta name="Description" content="中国人民大学科研处"> 
+<link href="../../../../css/swiper-4.1.6.min.css" rel="stylesheet"> 
+<link href="../../../../css/global.css" rel="stylesheet"> 
+<link href="../../../../css/style.css" rel="stylesheet"> 
+<link href="../../../../css/share_style0_16.css" rel="stylesheet"> 
+<script src="../../../../js/share.js">
+        </script> 
+<style>
+					.Crumbs_r>ul a:nth-of-type(2){
+		     display:none;
+		}
+		
+		.Crumbs_r>ul a+a+a+a::before {
+			content: '/';
+			height: 20px;
+			line-height: 20px;
+			font-weight: 400;
+		}
+				</style><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="国家社科（含教育、艺术单列学科）" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="国家社科（含教育、艺术单列学科）" /><meta name="author" content="null" /><meta name="description" content="null" /><meta name="keywords" content="null" /><meta name="ArticleTitle" content="国家社会科学基金项目资金管理办法" /><meta name="PubDate" content="2021-11-26 15:37:00" /><meta name="ContentSource" content="null" /><meta name="Image" content="null" /><meta name="Url" content="null" /><script type='text/javascript' src='/publish/gPublic/all.js'></script><link rel='shortcut icon' href=''></head><body >
+
+    
+        <!-- 头部 -->
+
+<div class="header w">
+            <div class="header_wrapper clearfix">
+                <h1 class="header_wrapper_left">
+                    <a class="logo" href="../../../index.blk.htm">
+                        <img alt="" src="../../../../images/logo.png" title="中国人民大学"/>
+                    </a>
+                </h1>
+                <div class="header_wrapper_right clearfix">
+                    <div class="login">
+                        <a href="../../../index.blk.htm" >
+                            登陆内网
+                        </a>
+                       
+                    <a href="http://research.ruc.edu.cn">科研系统</a>
+                    </div>
+                    <div class="search">
+                        <form action="/cms/web/search/index.jsp" id="form" method="post">
+                            <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                                <input class="search_icon" name="" type="submit" value="" >
+                                <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                            </input>
+                            
+                        </form>
+
+                    </div>
+                    <script>
+                        function submit(){
+                            $('#form').submit();
+                        }
+                        function submit1(){
+                            $('#form1').submit();
+                        }
+                    </script>
+                </div>
+                <div class="phone_header_right">
+                    <span class="phone_header_right_nav">
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                    </span>
+                    <span class="phone_header_right_btn">
+                    </span>
+                </div>
+                <div "="" class="psoogee" style="display:none;">
+                    <a href="../../../index.blk.htm" style="font-size:12px; color:#9d9d9d;  ">
+                        登陆内网
+                    </a>
+                    
+                 <a href="http://research.ruc.edu.cn">科研系统</a>
+                </div>
+            </div>
+        </div>
+        <!-- 手机端浏览下搜索框 -->
+        <div class="phone_search">
+            <div class="phone_search_conment clearfix">
+                <div class="form_input">
+                    <form action="/cms/web/search/index.jsp" id="form1" method="post">
+                        <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                            <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                        </input>
+
+                    </form>
+                </div>
+                <div class="btn">
+                    <span onclick="submit1()">
+                        搜索
+                    </span>
+                </div>
+            </div>
+        </div>
+        <!-- 导航 -->
+        <div class="nav">
+            <ul class="clearfix w">
+                <li class="home">
+                    <a href="../../../index.blk.htm">
+                        首页
+                    </a>
+                </li>
+                <li class="li-goto">
+                    <a href="../../../Hzhjs/index.blk.htm">
+                        关于我们
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../../Hzhjs/Hbmjj/index.blk.htm">
+                           部门简介
+                        </a>
+                        <a href="../../../Hzhjs/Hryfg/index.blk.htm">
+                           人员分工
+                        </a>
+                        <a href="../../../Hzhjs/Hkymstxl/index.blk.htm">
+                           科研秘书通讯录
+                        </a>
+                        <a href="../../../Hzhjs/HNzhxx/index.blk.htm">
+                           综合信息
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="index.blk.htm">
+                        科研项目
+                    </a>
+                    <div class="nav-down">
+                        <a href="../index.blk.htm">
+                           国家级
+                        </a>
+                        <a href="../../Hsbj/index.blk.htm">
+                           省部级
+                        </a>
+                        <a href="../../Hqt/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../../rdzs/index.blk.htm">
+                        人大指数
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../../rdzs/fbhxw2/index.blk.htm">
+                           发布会新闻
+                        </a>
+                        <a href="../../../rdzs/zsbg2/index.blk.htm">
+                           指数报告
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../../kyjx2/index.blk.htm">
+                        科研奖项
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                           高等学校科学研究优秀成果奖
+                        </a>
+                        <a href="../../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                           国家社会科学基金项目优秀成果奖
+                        </a>
+                        <a href="../../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                           北京市哲学社会科学优秀成果奖
+                        </a>
+                        <a href="../../../kyjx2/bjskxjsj2/index.blk.htm">
+                           北京市科学技术奖
+                        </a>
+                        <a href="../../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                           吴玉章人文社会科学终身成就奖
+                        </a>
+                        <a href="../../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                           中国人民大学科学研究优秀成果奖
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../../Hkyjg/index.blk.htm">
+                        科研机构
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../../Hkyjg/Hgxxxzk/index.blk.htm">
+                           高端智库
+                        </a>
+                        <a href="../../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                           教育部人文社会科学重点研究基地
+                        </a>
+                        <a href="../../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                           北京高校高精尖创新中心
+                        </a>
+                        <a href="../../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                           北京市哲学社会科学研究基地
+                        </a>
+                        <a href="../../../Hkyjg/cxgd/index.blk.htm">
+                           创新高地
+                        </a>
+                        <a href="../../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                           跨学院研究机构
+                        </a>
+                        <a href="../../../Hkyjg/Hysyjjg/index.blk.htm">
+                           院属研究机构
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../../kygjh/index.blk.htm">
+                        合作拓展
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../../kygjh/gnhztz/index.blk.htm">
+                           国内合作拓展
+                        </a>
+                        <a href="../../../kygjh/gjhztz/index.blk.htm">
+                           国际合作拓展
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../../Hgzzd/index.blk.htm">
+                        规章制度
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                           全国哲学社会科学工作办公室
+                        </a>
+                        <a href="../../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                           全国教育科学规划办公室
+                        </a>
+                        <a href="../../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                           国家自然科学基金委员会
+                        </a>
+                        <a href="../../../Hgzzd/Hjybskl/index.blk.htm">
+                           教育部（社科类）
+                        </a>
+                        <a href="../../../Hgzzd/Hjybkjl/index.blk.htm">
+                           教育部（科技类）
+                        </a>
+                        <a href="../../../Hgzzd/Hkjb/index.blk.htm">
+                           科技部
+                        </a>
+                        <a href="../../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                           北京市哲学社会科学规划办公室
+                        </a>
+                        <a href="../../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                           北京市教育科学规划办公室
+                        </a>
+                        <a href="../../../Hgzzd/Hbjsskl/index.blk.htm">
+                           北京市社科联
+                        </a>
+                        <a href="../../../Hgzzd/Hbjskw/index.blk.htm">
+                           北京市科委
+                        </a>
+                        <a href="../../../Hgzzd/Hzgrmdx/index.blk.htm">
+                           中国人民大学
+                        </a>
+                        <a href="../../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                           北京市教育委员会
+                        </a>
+                        <a href="../../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                           科研活动与经费管理规范
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../../Hdqgz/index.blk.htm">
+                        党群工作
+                    </a>
+                    <div class="nav-down">
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../../Hcyxz/index.blk.htm">
+                        常用下载
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../../Hcyxz/Hkyxm3/index.blk.htm">
+                           科研项目
+                        </a>
+                        <a href="../../../Hcyxz/Hyjcg/index.blk.htm">
+                           研究成果
+                        </a>
+                        <a href="../../../Hcyxz/Hkyjg1/index.blk.htm">
+                           科研机构
+                        </a>
+                        <a href="../../../Hcyxz/Hkyxt/index.blk.htm">
+                           科研系统
+                        </a>
+                        <a href="../../../Hcyxz/Hkyrl/index.blk.htm">
+                           科研日历
+                        </a>
+                        <a href="../../../Hcyxz/Hkydw/index.blk.htm">
+                           科研队伍
+                        </a>
+                        <a href="../../../Hcyxz/Hqt1/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+        <!-- 手机端导航 -->
+        <div class="phone_nav">
+            <div class="fl">
+                <ul>
+                    <li>
+                        <a href="../../../index.blk.htm">
+                            <em>
+                                首页
+                            </em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../../../Hzhjs/index.blk.htm">
+                            <em>
+                                关于我们
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../../Hzhjs/Hbmjj/index.blk.htm">
+                                  部门简介
+                               </a>
+                               <a href="../../../Hzhjs/Hryfg/index.blk.htm">
+                                  人员分工
+                               </a>
+                               <a href="../../../Hzhjs/Hkymstxl/index.blk.htm">
+                                  科研秘书通讯录
+                               </a>
+                               <a href="../../../Hzhjs/HNzhxx/index.blk.htm">
+                                  综合信息
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../index.blk.htm">
+                            <em>
+                                科研项目
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../index.blk.htm">
+                                  国家级
+                               </a>
+                               <a href="../../Hsbj/index.blk.htm">
+                                  省部级
+                               </a>
+                               <a href="../../Hqt/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="index.blk.htm">
+                            <em>
+                                人大指数
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../../rdzs/fbhxw2/index.blk.htm">
+                                  发布会新闻
+                               </a>
+                               <a href="../../../rdzs/zsbg2/index.blk.htm">
+                                  指数报告
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    
+                    <li>
+                        <a href="../../../kyjx2/index.blk.htm">
+                            <em>
+                                科研奖项
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                                  高等学校科学研究优秀成果奖
+                               </a>
+                               <a href="../../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                                  国家社会科学基金项目优秀成果奖
+                               </a>
+                               <a href="../../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                                  北京市哲学社会科学优秀成果奖
+                               </a>
+                               <a href="../../../kyjx2/bjskxjsj2/index.blk.htm">
+                                  北京市科学技术奖
+                               </a>
+                               <a href="../../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                                  吴玉章人文社会科学终身成就奖
+                               </a>
+                               <a href="../../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                                  中国人民大学科学研究优秀成果奖
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../../Hkyjg/index.blk.htm">
+                            <em>
+                                科研机构
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../../Hkyjg/Hgxxxzk/index.blk.htm">
+                                  高端智库
+                               </a>
+                               <a href="../../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                                  教育部人文社会科学重点研究基地
+                               </a>
+                               <a href="../../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                                  北京高校高精尖创新中心
+                               </a>
+                               <a href="../../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                                  北京市哲学社会科学研究基地
+                               </a>
+                               <a href="../../../Hkyjg/cxgd/index.blk.htm">
+                                  创新高地
+                               </a>
+                               <a href="../../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                                  跨学院研究机构
+                               </a>
+                               <a href="../../../Hkyjg/Hysyjjg/index.blk.htm">
+                                  院属研究机构
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../../kygjh/index.blk.htm">
+                            <em>
+                                合作拓展
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../../kygjh/gnhztz/index.blk.htm">
+                                  国内合作拓展
+                               </a>
+                               <a href="../../../kygjh/gjhztz/index.blk.htm">
+                                  国际合作拓展
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../../Hgzzd/index.blk.htm">
+                            <em>
+                                规章制度
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                                  全国哲学社会科学工作办公室
+                               </a>
+                               <a href="../../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                                  全国教育科学规划办公室
+                               </a>
+                               <a href="../../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                                  国家自然科学基金委员会
+                               </a>
+                               <a href="../../../Hgzzd/Hjybskl/index.blk.htm">
+                                  教育部（社科类）
+                               </a>
+                               <a href="../../../Hgzzd/Hjybkjl/index.blk.htm">
+                                  教育部（科技类）
+                               </a>
+                               <a href="../../../Hgzzd/Hkjb/index.blk.htm">
+                                  科技部
+                               </a>
+                               <a href="../../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                                  北京市哲学社会科学规划办公室
+                               </a>
+                               <a href="../../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                                  北京市教育科学规划办公室
+                               </a>
+                               <a href="../../../Hgzzd/Hbjsskl/index.blk.htm">
+                                  北京市社科联
+                               </a>
+                               <a href="../../../Hgzzd/Hbjskw/index.blk.htm">
+                                  北京市科委
+                               </a>
+                               <a href="../../../Hgzzd/Hzgrmdx/index.blk.htm">
+                                  中国人民大学
+                               </a>
+                               <a href="../../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                                  北京市教育委员会
+                               </a>
+                               <a href="../../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                                  科研活动与经费管理规范
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../../Hdqgz/index.blk.htm">
+                            <em>
+                                党群工作
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../../Hcyxz/index.blk.htm">
+                            <em>
+                                常用下载
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../../Hcyxz/Hkyxm3/index.blk.htm">
+                                  科研项目
+                               </a>
+                               <a href="../../../Hcyxz/Hyjcg/index.blk.htm">
+                                  研究成果
+                               </a>
+                               <a href="../../../Hcyxz/Hkyjg1/index.blk.htm">
+                                  科研机构
+                               </a>
+                               <a href="../../../Hcyxz/Hkyxt/index.blk.htm">
+                                  科研系统
+                               </a>
+                               <a href="../../../Hcyxz/Hkyrl/index.blk.htm">
+                                  科研日历
+                               </a>
+                               <a href="../../../Hcyxz/Hkydw/index.blk.htm">
+                                  科研队伍
+                               </a>
+                               <a href="../../../Hcyxz/Hqt1/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div class="masking">
+        </div>        <!-- 部门概况中间区域内容 -->
+        <div class="RUC_DepartmentProfile clearfix">
+            <div class="w ">
+                <!-- 左边区域 -->
+                <div class="RUC_DepartmentProfile_l">
+
+
+	<div class="title">
+	 <h2>科研项目</h2>
+	</div>
+	
+	<div class="nav_list">
+		<ul>
+		
+				<li class="curent">
+					<a href="../index.blk.htm">国家级</a>
+					<ul class="ul_1" style="">
+						<li class="curent">
+						<i></i>
+						<a href="index.blk.htm">国家社科（含教育、艺术单列学科）</a>
+						</li>
+					</ul>
+					
+					<ul class="ul_1" style="">
+						<li>
+						<i></i>
+						<a href="../Hgjzk/index.blk.htm">国家自科</a>
+						</li>
+					</ul>
+					
+				
+				</li>
+		
+		
+				<li><a href="../../Hsbj/index.blk.htm">省部级</a></li>
+		
+		
+				<li><a href="../../Hqt/index.blk.htm">其他</a></li>
+		
+		</ul>
+	</div>
+
+
+				</div>
+                <script>
+                    $(function(){
+						$(".nav_list>ul>li>a").click(function(
+							$(this).parent().find(">ul").toggle();
+						))
+					})
+				</script>
+                <!-- 右边区域 -->
+                <div class="RUC_DepartmentProfile_r">
+                    <div class="Crumbs">
+                        <h6>
+                             国家社科（含教育、艺术单列学科）
+                        </h6>
+                        <div class="Crumbs_r">
+                            <ul>
+                               <a href="../../../../index.htm">首页</a>
+                               <a href="../../../index.blk.htm">内网首页</a>
+                               <a href="../../index.blk.htm">科研项目</a>
+                               <a href="../index.blk.htm">国家级</a>
+                               <a href="index.blk.htm">国家社科（含教育、艺术单列学科）</a>
+							</ul>
+                        </div>
+                    </div>
+                    <div class="text_conment">
+                        <h3 class="xs_tile" style="font-size:24px;">
+                            国家社会科学基金项目资金管理办法
+                        </h3>
+                        <p class="xs_data">
+                            发布时间：2021.11.26 
+                        </p>
+                        <p style="margin-top:0pt;margin-bottom:0pt;text-align:center;line-height:150%;font-size:22pt"><span style="font-family: 方正小标宋简体; letter-spacing: -0.1pt; font-size: 14px;"> </span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-align:center;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 黑体, SimHei;">第一章 总 则</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第一条 为规范国家社会科学基金（以下简称国家社科基金）项目资金使用和管理，提高资金使用效益，更好推动哲学社会科学繁荣发展，根据国家财政财务管理有关法律法规和《中共中央办公厅 国务院办公厅印发&lt;关于进一步完善中央财政科研项目资金管理等政策的若干意见&gt;的通知》、《国务院关于优化科研管理提升科研绩效若干措施的通知》（国发〔2018〕25号）、《国务院办公厅关于改革完善中央财政科研经费管理的若干意见》（国办发〔2021〕32号）等要求，结合国家社科基金管理特点，制定本办法。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二条 国家社科基金项目资金来源于中央财政拨款，是用于资助哲学社会科学研究，促进哲学社会科学学科发展、人才培养和队伍建设的专项资金。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三条 国家社科基金项目资金管理，应当以多出优秀成果、培养优秀人才为目标，坚持以人为本、遵循规律、强化绩效、依法规范、公正合理和安全高效的原则。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第四条 财政部根据国家哲学社会科学发展规划，结合国家社科基金资金需求、国家财力可能和绩效结果等，将项目资金列入中央财政预算，并负责宏观管理和监督。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第五条 全国哲学社会科学工作办公室（以下简称全国社科工作办）依法负责项目的立项和审批，并对项目资金进行具体管理和监督检查。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第六条 所在省区市社科工作办和在京委托管理机构配合全国社科工作办对项目资金进行具体管理和监督检查。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第七条 项目责任单位是项目资金管理的责任主体，应当建立健全“统一领导、分级管理、责任到人”的项目资金管理体制和制度，完善内部控制、绩效管理和监督约束机制，合理确定科研、财务、人事、资产、审计、监察等部门的责任和权限，加强对项目资金的管理和监督。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第八条 项目负责人是项目资金使用的直接责任人，对资金使用的合规性、合理性、真实性和相关性负责。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第九条 根据预算管理方式不同，国家社科基金项目资金管理分为预算制和包干制。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;"> </span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-align:center;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 黑体, SimHei;">第二章 项目资金开支范围</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第十条 项目资金支出是指与项目研究工作相关的、由项目资金支付的各项费用支出。项目资金由直接费用和间接费用组成。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第十一条 直接费用是指在项目实施过程中发生的与之直接相关的费用，主要包括：</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（一）业务费：指在项目实施过程中购置图书、收集资料、复印翻拍、检索文献、采集数据、翻译资料、印刷出版、会议/差旅/国际合作与交流等费用，以及其他相关支出。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（二）劳务费：指在项目实施过程中支付给参与项目研究的研究生、博士后、访问学者和项目聘用的研究人员、科研辅助人员等的劳务性费用，以及支付给临时聘请的咨询专家的费用等。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目聘用人员的劳务费开支标准，参照当地社科研究从业人员平均工资水平，根据其在项目研究中承担的工作任务确定，其由单位缴纳的社会保险补助、住房公积金等纳入劳务费科目列支。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">支付给临时聘请的咨询专家的费用，不得支付给参与本项目及所属课题研究和管理的相关人员，其管理按照国家有关规定执行。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（三）设备费：指在项目实施过程中购置设备和设备耗材、升级维护现有设备以及租用外单位设备而发生的费用。应当严格控制设备购置，鼓励共享、租赁设备以及对现有设备进行升级。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第十二条 间接费用是指项目责任单位在组织实施项目过程中发生的无法在直接费用中列支的相关费用。主要包括：项目责任单位为项目研究提供的房屋占用，日常水、电、气、暖等消耗，有关管理费用的补助支出，以及激励科研人员的绩效支出等。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-align:center;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 仿宋;"> </span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-align:center;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 黑体, SimHei;">第三章 预算制项目资金管理</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第十三条 项目负责人应当按照目标相关性、政策相符性和经济合理性原则，根据项目研究需要和资金开支范围，科学合理、实事求是地编制项目预算。直接费用只提供基本测算说明，不需要提供明细。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目负责人应当在收到立项通知之日起30日内完成预算编制。无特殊情况，逾期不提交的，视为自动放弃资助。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第十四条 项目预算经项目责任单位、所在省区市社科工作办或在京委托管理机构审核并签署意见后，提交全国社科工作办审核。未通过审核的，应当按要求调整后重新上报。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第十五条 跨单位合作的项目，确需外拨资金的，应当在项目预算中单独列示，并附外拨资金直接费用支出预算。间接费用外拨金额，由项目责任单位和合作研究单位协商确定。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第十六条 间接费用由项目责任单位统筹安排使用。项目责任单位应当建立健全间接费用的内部管理办法，公开透明、合理合规使用间接费用，处理好分摊间接成本和对科研人员激励的关系。绩效支出安排应当与科研人员在项目工作中的实际贡献挂钩。项目责任单位可将间接费用全部用于绩效支出，并向创新绩效突出的团队和个人倾斜。项目责任单位不得在间接费用以外，再以任何名义在项目资金中重复提取、列支相关费用。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第十七条 间接费用基础比例一般按照不超过项目资助总额的一定比例核定，具体如下：50万元及以下部分为40%；超过50万元至500万元的部分为30%；超过500万元的部分为20%。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目成果通过审核验收后，依据结项等级调整间接费用比例，具体如下：</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（一）结项等级为“优秀”的，50万元及以下部分可提高到不超过60%；超过50万元至500万元的部分可提高到不超过50%；超过500万元的部分可提高到不超过40%。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（二）结项等级为“良好”的，50万元及以下部分可提高到不超过50%；超过50万元至500万元的部分可提高到不超过40%；超过500万元的部分可提高到不超过30%。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（三）结项等级为“合格”，或以“免于鉴定”方式结项未分等级的，间接费用比例不再提高。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目在研期间，可按照核定的基础比例支出间接费用。项目成果通过审核验收后，依据结项等级确定间接费用比例。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第十八条 项目预算有以下情况确需调剂的，由项目负责人提出申请，经项目责任单位、所在省区市社科工作办或在京委托管理机构审核同意后，报全国社科工作办审批。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（一）由于研究内容或者研究计划作出重大调整等原因，需要增加或减少项目预算总额的；</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（二）原项目预算未列示外拨资金，需要增列的。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第十九条 项目预算有以下情况确需调剂的，由项目责任单位审批或备案。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（一）设备费预算、外拨资金如需调剂的，由项目负责人根据科研活动的实际需要提出申请，报项目责任单位审批。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（二）业务费、劳务费预算如需调剂的，由项目负责人根据科研活动实际需要自主安排，并报项目责任单位备案。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（三）项目在研期间，间接费用预算总额不得调增，项目责任单位与项目负责人协商一致后可调减用于直接费用。依据项目结项等级确定间接费用比例后，间接费用由项目责任单位商项目负责人，从项目经费中调剂安排。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目责任单位应当根据科研项目的实际需求及时办理调剂手续。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;"> </span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-align:center;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 黑体, SimHei;">第四章 包干制项目资金管理</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二十条 包干制项目无需编制项目预算。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二十一条 包干制项目负责人在承诺遵守科研伦理道德和作风学风诚信要求、经费全部用于与项目研究工作相关支出的基础上，本着科学、合理、规范、有效的原则自主决定资金使用，按照本办法第十条规定的开支范围列支，无需履行调剂程序。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">对于项目责任单位为项目研究提供的房屋占用，日常水、电、气、暖等消耗，有关管理费用的补助支出，由项目责任单位根据实际管理需要，在充分征求项目负责人意见基础上合理确定。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">对于激励科研人员的绩效支出，由项目负责人根据实际科研需要和相关薪酬标准自主确定，项目责任单位按照工资制度进行管理。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二十二条 项目责任单位应当制定项目资金包干制管理规定。管理规定应当包括资金使用范围和标准、各方责任、违规惩戒措施等内容，报全国社科工作办备案。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-align:center;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 仿宋;"> </span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-align:center;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 黑体, SimHei;">第五章 预算执行与决算</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 仿宋;"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二十三条 全国社科工作办应当根据不同类别项目特点、研究内容、资金需求等确定资助额度，在立项或预算回执获批后30日内，将经费拨付至</span>项目<span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">责任单位，切实保障科研活动需要。项目资金的支付按照国库集中支付制度有关规定执行。</span></span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">有外拨资金的，项目责任单位应当及时将资金按资助项目预算拨至合作研究单位，并加强对外拨资金的监督管理。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目负责人应当结合科研活动需要，科学合理安排项目资金支出进度。项目责任单位应当关注项目资金执行进度，有效提高资金使用效益。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二十四条 国家社科基金项目资金实行预留资金制度。预留资金在项目成果通过审核验收后支付。未通过审核验收的项目，预留资金不予支付。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二十五条 项目资金应当纳入项目责任单位财务统一管理，单独核算，专款专用。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二十六条 项目责任单位应当严格执行国家有关支出管理制度。对应当实行“公务卡”结算的支出，按照中央财政科研项目使用“公务卡”结算的有关规定执行。劳务费支出原则上应当通过银行转账方式结算。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目资金属于政府采购范围的，应当按照政府采购有关规定执行。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二十七条 项目实施过程中，项目责任单位因科研活动实际需要，邀请国内外专家学者和有关人员参加由其主办的会议等，对确需负担的城市间交通费、国际旅费，可在会议费等费用中报销。对国内差旅费中的伙食补助费、市内交通费和难以取得发票的住宿费可实行包干制。对野外考察、数据采集等科研活动中无法取得发票或财政票据的支出，在确保真实性的前提下，可按实际发生额予以报销。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二十八条 项目实施过程中，使用项目资金形成的固定资产、无形资产等属于国有资产，应当按照国家有关国有资产管理的规定执行。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第二十九条 项目责任单位要切实强化法人责任，制定内部管理办法，落实项目预算调剂、间接费用统筹使用、劳务费管理、结余资金使用等管理权限。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三十条 项目责任单位应当创新服务方式，让科研人员潜心从事科学研究。应当全面落实科研财务助理制度，确保每个项目配有相对固定的科研财务助理，为科研人员在预算编制、经费报销等方面提供专业化服务。科研财务助理所需人力成本费用（含社会保险补助、住房公积金），可由项目责任单位根据情况通过科研项目经费等渠道统筹解决。应当改进财务报销管理方式，充分利用信息化手段，建立符合科研实际需要的内部报销机制。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三十一条 项目研究完成后，项目责任单位和项目负责人应当如实编制《国家社会科学基金项目结项审批书》中的项目决算表。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">有外拨资金的项目，外拨资金决算经合作研究单位财务、审计部门审核并签署意见后，由项目负责人汇总编制项目资金决算。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三十二条 项目研究成果首次鉴定的费用由全国社科工作办另行支付。首次鉴定未通过需组织第二次鉴定的，鉴定费用从项目预留资金中扣除。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三十三条 项目在研期间，年度剩余资金可以结转下一年度继续使用。项目通过审核验收后，结余资金由项目责任单位统筹安排用于项目最终成果出版及后续研究的直接支出，优先考虑原项目团队科研需求。项目责任单位应当加强结余资金管理，健全结余资金盘活机制，加快资金使用进度。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三十四条 对于因故被终止执行或被撤销的项目，全国社科工作办视情节轻重分别作出退回结余资金、退回结余资金和绩效支出、退回已拨资金处理。项目责任单位应当在接到通知后30日内按原渠道退回全国社科工作办。所退资金由全国社科工作办按照财政预算管理的有关规定，统筹用于资助项目研究。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目责任单位发生变更的项目，原项目责任单位应当及时向新项目责任单位转拨需转拨的项目资金。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;"> </span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-align:center;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 黑体, SimHei;">第六章 绩效管理与监督检查</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三十五条 全国社科工作办应当建立项目资金绩效管理制度，对项目资金管理使用效益进行绩效评价。进一步强化绩效导向，加强分类绩效评价，健全绩效评价指标体系，强化绩效评价结果运用，将绩效评价结果作为项目调整、后续支持的重要参考。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目责任单位应当切实加强绩效管理，引导科研资源向优秀人才和团队倾斜，提高科研经费使用效益。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三十六条 项目责任单位和项目负责人应当依法依规管理使用项目资金，不得存在以下行为：</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（一）虚假编报项目预算；</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（二）未对项目资金进行单独核算；</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（三）列支与项目任务无关的支出；</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（四）未按规定执行和调剂预算、违反规定转拨项目资金；</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（五）通过虚假合同、虚假票据、虚构事项、虚报人员等弄虚作假，转移、套取、报销项目资金；</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（六）截留、挤占、挪用项目资金；</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（七）设置账外账、随意调账变动支出、随意修改记账凭证、提供虚假财务会计资料等；</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（八）在使用项目资金中以任何方式列支应由个人负担的有关费用和支付各种罚款、捐款、赞助、投资、偿还债务等；</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">（九）其他违反国家财经纪律的行为。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目负责人使用项目资金情况应当自觉接受有关部门的监督检查。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三十七条 财政部、全国社科工作办、审计署、各省区市社科工作办和在京委托管理机构、项目责任单位应当根据职责和分工，建立覆盖资金管理使用全过程的资金监督机制。加强审计监督、财会监督与日常监督的贯通协调，增强监督合力，加强信息共享，避免交叉重复。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三十八条 财政部按规定对国家社科基金项目资金管理和使用情况进行监督管理，并根据工作需要开展绩效评价。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第三十九条 审计署、全国社科工作办按规定对项目责任单位项目资金管理和使用情况进行监督检查。项目责任单位和项目负责人应当积极配合并提供有关资料。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第四十条 各省区市社科工作办和在京委托管理机构应当督促项目责任单位加强内控制度和监督制约机制建设、落实项目资金管理责任，配合财政部、全国社科工作办开展监督检查和督促整改工作。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第四十一条 项目责任单位应当按照本办法和国家相关财经法规及财务管理规定，完善内部控制和监督制约机制，动态监管资金使用并实时预警提醒，确保资金合理规范使用；加强支撑服务条件建设，提高对科研人员的服务水平，建立常态化的自查自纠机制，保证项目资金安全。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第四十二条 项目资金管理建立承诺机制。项目责任单位应当承诺依法履行项目资金管理的职责。项目负责人应当承诺提供真实的项目信息，并认真遵守项目资金管理的有关规定。项目责任单位和项目负责人对违反承诺导致的后果承担相应责任。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">对项目责任单位和科研人员在项目资金管理使用过程中出现的失信情况，应当纳入信用记录管理，对严重失信行为实行追责和惩戒。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第四十三条 项目资金管理建立信息公开机制。项目责任单位应当在单位内部公开项目预算、预算调剂、决算、项目组人员构成、设备购置、外拨资金、劳务费发放以及间接费用和结余资金使用等情况，自觉接受监督。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第四十四条 财政部、全国社科工作办及其相关工作人员在项目资金分配使用、审核管理等相关工作中，存在违反规定安排资金或其他滥用职权、玩忽职守、徇私舞弊等违法违规行为的，依法责令改正，对负有责任的领导人员和直接责任人员依法给予处分；涉嫌犯罪的，依法移送有关机关处理。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">项目责任单位及其相关工作人员、项目负责人及其团队成员在资金管理使用过程中，不按规定管理使用项目资金、不按时编报项目决算、不按规定进行会计核算，存在截留、挪用、侵占项目资金等违法违规行为的，按照《中华人民共和国预算法》及其实施条例、《中华人民共和国会计法》、《财政违法行为处罚处分条例》等国家有关规定追究相应责任。涉嫌犯罪的，依法移送有关机关处理。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;"> </span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-align:center;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 黑体, SimHei;">第七章 附 则</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第四十五条 本办法适用于国家社科基金各项目类型，以及教育学、艺术学、军事学三个单列学科。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第四十六条 本办法由财政部、全国哲学社会科学工作领导小组负责解释。</span></p> 
+<p style="margin-top:0pt;margin-bottom:0pt;text-indent:32.2pt;text-align:justify;line-height:150%;font-size:16pt"><span style="font-size: 14px; font-family: 仿宋;"><span style="letter-spacing: -0.1pt; font-size: 14px; font-family: 仿宋;">第四十七条 本办法自发布之日起施行，</span>《财政部 全国哲学社会科学规划领导小组关于印发&lt;国家社会科学基金项目资金管理办法&gt;的通知》（财教〔2016〕304号)同时废止。</span><span style="font-family: 仿宋_gb2312; font-size: 14px;"><!--国家社会科学基金项目资金管理办法--></span></p> 
+<div> 
+ <p style="margin-top:0pt;margin-bottom:0pt;font-size:9pt"><span style="font-family: 'times new roman'; font-size: 14px;"> </span></p> 
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 底部 -->
+
+        <div class="footer">
+            <div class="footer-wrapper">
+                <div class="footer_wrapper_l">
+                    <div class="comprehensive">
+                        <div class="all_management">
+                            <h6>
+                                综合管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1108
+                            </p>
+                            <span>
+                                82509386
+                            </span>
+                        </div>
+                        <div class="project">
+                            <h6>
+                                项目管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1109
+                            </p>
+                            <span>
+                                62511037
+                            </span>
+                        </div>
+                        <div class="Research">
+                            <h6>
+                                研究机构与智库管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1101
+                            </p>
+                            <span>
+                                82509381
+                            </span>
+                        </div>
+                        <div class="Achievements">
+                            <h6>
+                                成果管理办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p class="p1">
+                                明德主楼1107
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62513695
+                            </span>
+                        </div>
+                        <div class="Scientific">
+                            <h6>
+                                科研服务平台办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p>
+                                学校综合服务中心
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62515625/82501759
+                            </span>
+                        </div>
+                        <div class="cooperation">
+                            <h6>
+                                合作拓展办公室
+                            </h6>
+                            <p>
+                                明德主楼1107
+                            </p>
+                            <span>
+                                82504518
+                            </span>
+                        </div>
+                    </div>
+                    <div class="Support">
+                        <p class="text">
+                            Copyright ©2018中国人民大学科学研究处
+                            <a herf="http://www.soogee.com/">
+                                升星时代提供服务
+                            </a>
+                        </p>
+                        <div class="join">
+                            <div class="bdsharebuttonbox bdshare-button-style0-16" data-bd-bind="1598883181765">
+                                <a class="bds_more" data-cmd="more" href="http://keyan.ruc.edu.cn/#">
+                                </a>
+                                <a class="bds_tsina" data-cmd="tsina" href="http://keyan.ruc.edu.cn/#" title="分享到新浪微博">
+                                </a>
+                                <a class="bds_weixin" data-cmd="weixin" href="http://keyan.ruc.edu.cn/#" title="分享到微信">
+                                </a>
+                                <a class="bds_qzone" data-cmd="qzone" href="http://keyan.ruc.edu.cn/#" title="分享到QQ空间">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_wrapper_r">
+                    <p class="pic">
+                        <img alt="" height="100" src="../../../../images/erweima.jpeg" width="100">
+                            <span>
+                                官方微信
+                            </span>
+                        </img>
+                    </p>
+                    <!-- pc隐藏友情连接 -->
+                    <div class="hide_join">
+                        <div class="form_box">
+                            <p>
+                                友情链接
+                                <span>
+                                </span>
+                            </p>
+                        </div>
+                        <ul style="display: none;">
+ 
+                            <li>
+                                <a href="http://www.nopss.gov.cn/">
+                                    全国哲学社会科学工作办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.nsfc.gov.cn/">
+                                    国家自然科学基金委员会
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://onsgep.moe.edu.cn/">
+                                    全国教育科学规划领导小组
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A13/">
+                                    教育部社会科学司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A16/">
+                                    教育部科学技术司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.sinoss.net/">
+                                    中国高校人文社会科学信息网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://shekzx.moe.edu.cn/">
+                                    教育部高校社科发展研究中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://cssrac.nju.edu.cn/index.html">
+                                    中国社会科学研究评价中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.bjsk.org.cn/">
+                                    北京市社会科学界联合会   北京市哲学社会科学规划办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.gh.bjedu.cn/">
+                                    北京教育科学规划网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.ruc.edu.cn">
+                                    中国人民大学官网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://fo.ruc.edu.cn/">
+                                    中国人民大学财务处
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://v.ruc.edu.cn/">
+                                    微人大
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        		<script src="../../../../js/jquery.min.js">
+        </script>
+        <script src="../../../../js/swiper-4.1.6.min.js">
+        </script>
+        <script src="../../../../js/jquery.SuperSlide.2.1.1.js" type="text/javascript">
+        </script>
+        <script type="text/javascript">
+            jQuery(".slideTxtBox").slide();
+        </script>
+        <script src="../../../../js/moment.js">
+        </script>
+        <script>
+            $(function(){
+        $(".text_conment table").attr('align','center');
+
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".nav_list>ul>li>a").click(function(){
+        $(this).parent().find(">ul").toggle(500);
+     })
+    })
+        </script>
+        <script>
+            window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];
+        </script>
+        <script>
+            $(function(){
+    $(".text_conment>table").attr("width","100%");
+})
+        </script>
+    <script type="text/javascript">
+    jQuery.ajax({
+        url: '/wm/api/visit/write/article',
+        type: 'get',
+        data: {
+            siteID: 'a60122d9dfa94581ac8ef87e99a1803c',
+            articleID:'d74c74727d2b4e8099ff11db94c59ec8 ',
+            articleName:encodeURIComponent("国家社会科学基金项目资金管理办法")
+        }
+    })
+</script><script type='text/javascript' src='../../../../g_style/g_article.js'></script><link rel='stylesheet' href='/publish/gPublic/all.css'><script src='/cms/web/writeLog.jsp?siteID=0adfa1438c26494f90483faf3432a121&channelID=444520d7dfa241a7aa0a3c79cb2c9ce3&contentID=d74c74727d2b4e8099ff11db94c59ec8' async='async'></script><style type="text/css">
+    .divPlayerImgResponsive{max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2{text-align:center;max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2 video{width:100%;height: auto;}
+    .article i.iconfont{font-style: normal;}
+</style>
+<script type="text/javascript">
+    //2024-08-30 21:12:34
+    if (typeof jQuery == 'undefined') {
+        var myScript= document.createElement("script");
+        myScript.type = "text/javascript";
+        myScript.src="/publish/gpowersoft/js/jquery-3.5.1.min.js";
+        document.head.appendChild(myScript);
+    }
+</script>
+<script src="/publish/gpowersoft/js/videojs-ie8.min.js"></script>
+<script src="/publish/gpowersoft/js/video.js"></script>
+<script src="/publish/gpowersoft/js/videojs-flash.min.js"></script>
+<script src="/publish/gpowersoft/js/share-video-player.js"></script>
+<link href="/publish/gpowersoft/css/video-js-default.css" rel="stylesheet" type="text/css"/><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

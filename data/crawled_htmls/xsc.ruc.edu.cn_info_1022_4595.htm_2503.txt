@@ -1,0 +1,423 @@
+http://xsc.ruc.edu.cn/info/1022/4595.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>五四青年节 | 传承五四精神，激扬青春风采-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,五四青年节,五四,青年节,青年,年节,传承,精神,激扬,青春,春风,风采" />
+<META Name="description" Content="“青年之字典，无困难之字，青年之口头，无障碍之语，惟知跃进，惟知雄飞，惟知本其自由之精神，奇僻之思想，敏锐之直觉，活泼之生命，以创造环境，征服历史。”百年前，推动并领导五四运动的李大钊先生曾如此赞美青年。百余年后，或加紧读书学习、不断充实自我，或投身社会实践、坚持知行合一，或行走山河、领略祖国风光，当代青年以实际行动传承和践行五四精神，书写新时代人大青年以奋斗为底色的青春诗篇。历史回望•五四运..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4595,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>五四青年节 | 传承五四精神，激扬青春风采</h3>
+            <i>发布日期：2021-05-04　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">“青年之字典，无困难之字，青年之口头，无障碍之语，惟知跃进，惟知雄飞，惟知本其自由之精神，奇僻之思想，敏锐之直觉，活泼之生命，以创造环境，征服历史。”百年前，推动并领导五四运动的李大钊先生曾如此赞美青年。百余年后，或加紧读书学习、不断充实自我，或投身社会实践、坚持知行合一，或行走山河、领略祖国风光，当代青年以实际行动传承和践行五四精神，书写新时代人大青年以奋斗为底色的青春诗篇。</p>
+ <p style="text-align: center;"><strong>历史回望•五四运动和五四精神</strong></p>
+ <p>五四运动是1919年5月4日由爱国学生、工人发起的反帝反封建的爱国运动。</p>
+ <p>1919年巴黎和会上中国外交的失败直接引发了五四运动。从5月4日开始，北京十几所学校数千名学生涌上街头，高呼“外争主权、内惩国贼”等口号，举行声势浩大的抗议游行，掀起了一场以先进青年知识分子为先锋、广大人民群众参加的彻底反帝反封建的伟大爱国革命运动。这场运动从北京到上海再到20多个省区、100多个城市，从学生到工人再到社会各界，斗争如燎原之火蔓延全国。北洋政府迫于压力，最终决定暂缓在和约上签字。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/A/D7/19/E9D94A2AB3477045BFF848EBA71_645D6748_13282.jpg" vwidth="500" vheight="" vurl="/_vsl/AD719E9D94A2AB3477045BFF848EBA71/645D6748/13282" vsbhref="vurl" orisrc="/__local/A/D7/19/E9D94A2AB3477045BFF848EBA71_645D6748_13282.jpg" class="img_vsb_content"></p>
+ <p>五四运动是旧民主主义革命和新民主主义革命的分水岭，直接影响了中国共产党的诞生和发展。五四精神指五四运动中的精神，即：<strong>忧国忧民、热爱祖国、积极创新、探索科学的爱国主义精神</strong>，其核心为<strong>“爱国、进步、民主、科学”</strong>。五四精神是中华民族百折不挠、自强不息的民族精神的生动写照，是抵御外侮、赢得民族独立和人民解放的强大精神支柱。历经百年风雨，五四精神穿越时空、历久弥坚，始终在传承中融入、在继承中发展，成为中国青年的独特标识和青春力量的不竭源泉。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/4/EB/A4/D05FD590C53F8297056157D5241_6B30D222_13A5F.png" vsbhref="vurl" vurl="/_vsl/4EBA4D05FD590C53F8297056157D5241/6B30D222/13A5F" vheight="" vwidth="500" orisrc="/__local/5/64/04/DDF3BD4BBE9A2C77718D5385B89_1A50E988_129A6B.png" class="img_vsb_content"></p>
+ <p style="text-align: center;"><strong>一、潜心学习，读万卷书</strong></p>
+ <p>“一日不读书，胸臆无佳想。一月不读书，耳目失清爽。”读书学习是我们开阔视野、锻炼思辨、充实自我的极好方式，是我们成长发展的源头活水。静坐于图书馆或家中书房，又或是候机室内、高铁座上，心中有书香，何处不可读书？捧书阅读、温习功课、专注科研、学习党史，人大人利用五一期间以学习充实自我，牢记青年使命，传承五四精神，练就过硬本领。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/1/1F/88/9A8CDD1F6E20B9117B01B967044_047265DA_8951.jpg" vwidth="500" vheight="" vurl="/_vsl/11F889A8CDD1F6E20B9117B01B967044/047265DA/8951" vsbhref="vurl" orisrc="/__local/1/1F/88/9A8CDD1F6E20B9117B01B967044_047265DA_8951.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/C/BC/7B/F7897BCC65C20DB83ED0069CF81_F933AE2D_7359.jpg" vwidth="500" vheight="" vurl="/_vsl/CBC7BF7897BCC65C20DB83ED0069CF81/F933AE2D/7359" vsbhref="vurl" orisrc="/__local/C/BC/7B/F7897BCC65C20DB83ED0069CF81_F933AE2D_7359.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="476" src="/__local/6/93/E2/EE86E8A1DF78427DB002785B740_C64C76DA_697D.jpg" vwidth="476" vheight="" vurl="/_vsl/693E2EE86E8A1DF78427DB002785B740/C64C76DA/697D" vsbhref="vurl" orisrc="/__local/6/93/E2/EE86E8A1DF78427DB002785B740_C64C76DA_697D.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/4/EA/C7/E31399ABF38A56A812631737AFA_3E327BA3_BD3A.jpg" vwidth="500" vheight="" vurl="/_vsl/4EAC7E31399ABF38A56A812631737AFA/3E327BA3/BD3A" vsbhref="vurl" orisrc="/__local/4/EA/C7/E31399ABF38A56A812631737AFA_3E327BA3_BD3A.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/5/CE/49/A3D4F1E5FC5BE1D5AED349C49CA_B8DDAFB9_F4F3.jpg" vwidth="500" vheight="" vurl="/_vsl/5CE49A3D4F1E5FC5BE1D5AED349C49CA/B8DDAFB9/F4F3" vsbhref="vurl" orisrc="/__local/5/CE/49/A3D4F1E5FC5BE1D5AED349C49CA_B8DDAFB9_F4F3.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/B/83/44/77AE08F56D1CB722A61802806CF_69109258_15A84.jpg" vwidth="500" vheight="" vurl="/_vsl/B834477AE08F56D1CB722A61802806CF/69109258/15A84" vsbhref="vurl" orisrc="/__local/B/83/44/77AE08F56D1CB722A61802806CF_69109258_15A84.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/4/F6/ED/8EA2A94B2E088E4C9B568C94076_67100445_137E1.jpg" vwidth="500" vheight="" vurl="/_vsl/4F6ED8EA2A94B2E088E4C9B568C94076/67100445/137E1" vsbhref="vurl" orisrc="/__local/4/F6/ED/8EA2A94B2E088E4C9B568C94076_67100445_137E1.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">人大学子利用五一假期读书学习</p>
+ <p style="text-align: center;"><strong>二、躬身实践，行万里路</strong></p>
+ <p>读万卷书，行万里路。将书本知识应用到实践之中，在实践中观察人间百态、体悟世事人情、思考知识转化，是我们成长发展的必经之路。人大人利用假期时间，投身到各类社会实践活动中，在实践中检验已知、收获新知，承担社会责任，践行“国民表率，社会栋梁”的使命担当。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/2/98/D9/057D27B5B239163E43BBF800EBC_92D06470_1593C.jpg" vsbhref="vurl" vurl="/_vsl/298D9057D27B5B239163E43BBF800EBC/92D06470/1593C" vheight="" vwidth="500" orisrc="/__local/2/98/D9/057D27B5B239163E43BBF800EBC_92D06470_1593C.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">人大学子开展五四精神专题学习</p>
+ <p style="text-align: center;"><img width="500" src="/__local/1/16/51/42B1E44CA6359792201585F05ED_DC526EF0_22D85.jpg" vsbhref="vurl" vurl="/_vsl/1165142B1E44CA6359792201585F05ED/DC526EF0/22D85" vheight="" vwidth="500" orisrc="/__local/1/16/51/42B1E44CA6359792201585F05ED_DC526EF0_22D85.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划二连一排学员前往石景山区八角街道办事处开展经典研习调研活动</p>
+ <p style="text-align: center;"><img width="500" src="/__local/D/74/7C/47AF3258B97DCE25D7E8627E92C_426F9AA7_194E5.jpg" vsbhref="vurl" vurl="/_vsl/D747C47AF3258B97DCE25D7E8627E92C/426F9AA7/194E5" vheight="" vwidth="500" orisrc="/__local/D/74/7C/47AF3258B97DCE25D7E8627E92C_426F9AA7_194E5.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">人大学子深入桂林力源集团生产一线参访调研</p>
+ <p style="text-align: center;"><img width="500" src="/__local/3/6D/73/4EFF3FDAF95D476E6A48F2CE1EF_59F5CD4E_21D17.jpg" vsbhref="vurl" vurl="/_vsl/36D734EFF3FDAF95D476E6A48F2CE1EF/59F5CD4E/21D17" vheight="" vwidth="500" orisrc="/__local/3/6D/73/4EFF3FDAF95D476E6A48F2CE1EF_59F5CD4E_21D17.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">中国人民大学“公益领导力”青年商业领袖培育计划项目成员在五一期间开展社会实践&nbsp;</p>
+ <p style="text-align: center;"><img width="500" src="/__local/7/57/58/55BB8939EC41EDFEAA36BF70641_A56F6139_C6CB.jpg" vsbhref="vurl" vurl="/_vsl/7575855BB8939EC41EDFEAA36BF70641/A56F6139/C6CB" vheight="" vwidth="500" orisrc="/__local/7/57/58/55BB8939EC41EDFEAA36BF70641_A56F6139_C6CB.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">人大学子在南京开展党史主题调研</p>
+ <p style="text-align: center;"><strong>三、红色基地，感悟历史</strong></p>
+ <p>在红色教育基地中学习党史知识，感受革命精神。人大人利用五一假期前往各地红色教育基地，探历史遗迹，访名家故居，在铭刻党与国家记忆的红色景点中感受文化传承，感悟初心与使命。人大人在旅途中增添了对党的百年征程的理解，坚定了治学报国的信念。&nbsp;</p>
+ <p style="text-align: center;"><img width="500" src="/__local/2/DD/DB/89D5ACB3309243055DCBD390B8C_5D0F4904_13BFE.jpg" vsbhref="vurl" vurl="/_vsl/2DDDB89D5ACB3309243055DCBD390B8C/5D0F4904/13BFE" vheight="" vwidth="500" orisrc="/__local/2/DD/DB/89D5ACB3309243055DCBD390B8C_5D0F4904_13BFE.jpg" class="img_vsb_content"></p>
+ <p>人大学子在红色教育基地参观游览</p>
+ <p><strong>学习弘扬五四精神，人大人这么说：</strong></p>
+ <p><strong> 中国人民大学第22届研究生支教团姜盛新</strong> </p>
+ <p>习近平总书记曾寄语新时代青年“要继承和发扬五四精神，坚定理想信念，站稳人民立场，练就过硬本领，投身强国伟业。”今年是中国共产党成立100周年，百年来，无数青年在马克思主义旗帜的号召下，不忘初心，矢志不移，将以爱国主义为核心的五四精神发扬传承。作为一名支教团志愿者，我在教育扶贫的第一线，成为脱贫攻坚伟大成就的亲历者和见证者，这是荣幸，更是激励。我会继承发扬五四精神，并用实际行动把五四精神传递给山区的孩子们，坚持实事求是，力求知行合一，不负责任使命，为教育扶贫事业贡献自己的青春力量。</p>
+ <p><strong> 新闻学院2017级博士生周晓辉</strong> </p>
+ <p>近日我看到有人发问：这一代年轻人还有不计生死的血性吗？我想说，有。去年六月，那群戍守边关的年轻人用生命给出了答案——“我们就是祖国的界碑”“清澈的爱，只为中国”。他们的勇敢与牺牲，是这个时代青年精神、五四精神的鲜活注脚——青春不只有诗和远方，还有家国与边关。但他们并不是孤独的冲锋者，在他们的身后有越来越多前赴后继的年轻人，冲锋陷阵，勇往直前，把别样的青春献给热血边关，献给火热军营。很荣幸我自己曾经也是其中的一员，携笔从戎，枕戈待旦，在训练场上挥洒热血，在边关站岗放哨，在洪水前线冲锋，这是一种值得过的青春。又是一个五四青年节，让我们以青春之名宣誓，以青春之名奋斗，让蓬勃的青春与家国情怀同频共振。</p>
+ <p><strong>马克思主义学院2020级博士生孔维 </strong> </p>
+ <p>我认为青年学生应该积极参与社会实践，增加自身阅历，努力做到更加客观准确地认识和理解世界。在五四青年节到来之际，为更好地学习、发扬和贯彻五四精神，我与同学们参加了“红船领航”计划马克思主义经典研习，去基层社区进行调研实践。这次实践的目的在于了解基层的民主法治情况，学习处于国家治理第一线的基层组织的运作方式，并且进一步展望“十四五”期间基层民主法治建设的发展趋势、分析和讨论国家治理能力和治理体系继续完善的方法。新时代青年必须从实践出发，以问题为导向，坚持实事求是的思想路线，真正发现问题、解决问题，不断磨练自身的能力，为坚持和发展中国特色社会主义道路，为党领导人民建设社会主义伟大事业而奋斗。</p>
+ <p><strong> 财政金融学院2018级博士生翟丽芳</strong> </p>
+ <p>“明镜所以照形，古事所以知今”，我利用五一假期时间积极学习党史。习近平总书记在党史学习教育动员大会中强调，全党同志要做到学史明理、学史增信、学史崇德、学史力行，学党史、悟思想、办实事、开新局。我们青年学子谨遵总书记的教诲，时常通过集体或者个人学习党史知识，不断在党史学习中锤炼品格、提升涵养。特别是在五四青年节到来之际，尤其感受到青年人的使命和责任。国家富强、民族复兴，需要有一代又一代的青年人勇立潮头、敢于创新、不懈奋斗。青春是多么美好的词汇，然而韶华易逝，需谨记“青春须早为，岂能长少年”。生逢盛世，青年学子要珍惜时光。作为新时代的青年人，作为人大人，要继续传承发扬五四精神，要树理想、爱祖国、担责任；要学会同人民一起拼搏，同祖国一路前进，将青春的绚丽底色永远传承。</p>
+ <p><strong> 商学院2019级本科生徐浩钧 </strong></p>
+ <p>今年五一期间，我跟随商学院“公益领导力”青年商业领袖培育计划来到了广西桂林，对当地的力源集团进行为期5天的参访调研。我们深入产业链走访参观了公司总部、饲料厂、养猪场、蛋鸡场，我们了解到企业在生产过程中不断加强环保，致力于构建更加健康，更加绿色，更加可持续的发展体系，我也对生态文明建设的相关理论内涵有了更加具体的认识。通过与企业高管和员工的座谈，我们了解到企业在脱贫攻坚和乡村振兴过程中具体的做法和模式，将课堂上学到的理论知识与企业生产实践相联系，立足中国企业实践，发现中国管理智慧。今年是中国共产党成立100周年，在新的历史起点，青年更需要传承五四精神，以爱国思想为引领，坚持科学和创新，踊跃投身到中国现实的实践中去，实现自己的人生价值，成为勇担民族复兴重任的时代新人。</p>
+ <p class="vsbcontent_end">习近平总书记说：“广大青年对五四运动的最好纪念，就是在党的领导下，勇做走在时代前列的奋进者、开拓者、奉献者，以执着的信念、优良的品德、丰富的知识、过硬的本领，同全国各族人民一道，担负起历史重任，让五四精神放射出更加夺目的时代光芒。”五四运动距今已有一百零二年光阴，中国共产党也即将迎来百年华诞。百年时光倏忽而逝，百年前青年们那些振聋发聩的呼喊仍在耳边回响，那些坚定不移的信念仍能指引我们前行。作为当代青年，我们将以行动弘扬五四精神，练就过硬本领，做新时代的奋斗者！</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4596.htm">心潮澎湃！这堂思政课，我们从大历史观看百年党史</a></p>
+        <p>下一条：<a href="4587.htm">中国人民大学聘任第二期15位荣誉辅导员</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

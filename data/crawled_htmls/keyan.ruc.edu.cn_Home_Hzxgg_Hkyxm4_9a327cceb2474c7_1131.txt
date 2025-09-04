@@ -1,0 +1,919 @@
+http://keyan.ruc.edu.cn/Home/Hzxgg/Hkyxm4/9a327cceb2474c70aaaa43d0e1a00785.blk.htm
+<!doctype html>
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"> 
+<meta content="IE=11,10,9,edge" http-equiv="X-UA-Compatible"> 
+<meta content="IE=edge,Chrome=1" http-equiv="X-UA-Compatible"> 
+<title>
+            中国人民大学科研处
+        </title> 
+<meta name="Keywords" content="中国人民大学科研处"> 
+<meta name="Description" content="中国人民大学科研处"> 
+<link href="../../../css/swiper-4.1.6.min.css" rel="stylesheet"> 
+<link href="../../../css/global.css" rel="stylesheet"> 
+<link href="../../../css/style.css" rel="stylesheet"> 
+<link href="../../../css/share_style0_16.css" rel="stylesheet"> 
+<script src="../../../js/share.js"></script> 
+<style>
+					.Crumbs_r>ul a:nth-of-type(2){
+		     display:none;
+		}
+		
+		.Crumbs_r>ul a+a+a+a::before {
+			content: '/';
+			height: 20px;
+			line-height: 20px;
+			font-weight: 400;
+		}
+				</style><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="科研项目" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="科研项目" /><meta name="author" content="null" /><meta name="description" content="null" /><meta name="keywords" content="null" /><meta name="ArticleTitle" content="北京市教育国际交流协会关于开展2025年国际教育与合作研究课题立项工作的通知" /><meta name="PubDate" content="2025-06-13 23:11:00" /><meta name="ContentSource" content="null" /><meta name="Image" content="null" /><meta name="Url" content="null" /><script type='text/javascript' src='/publish/gPublic/all.js'></script><link rel='shortcut icon' href=''></head><body >
+
+    
+        <!-- 头部 -->
+
+<div class="header w">
+            <div class="header_wrapper clearfix">
+                <h1 class="header_wrapper_left">
+                    <a class="logo" href="../../index.blk.htm">
+                        <img alt="" src="../../../images/logo.png" title="中国人民大学"/>
+                    </a>
+                </h1>
+                <div class="header_wrapper_right clearfix">
+                    <div class="login">
+                        <a href="../../index.blk.htm" >
+                            登陆内网
+                        </a>
+                       
+                    <a href="http://research.ruc.edu.cn">科研系统</a>
+                    </div>
+                    <div class="search">
+                        <form action="/cms/web/search/index.jsp" id="form" method="post">
+                            <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                                <input class="search_icon" name="" type="submit" value="" >
+                                <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                            </input>
+                            
+                        </form>
+
+                    </div>
+                    <script>
+                        function submit(){
+                            $('#form').submit();
+                        }
+                        function submit1(){
+                            $('#form1').submit();
+                        }
+                    </script>
+                </div>
+                <div class="phone_header_right">
+                    <span class="phone_header_right_nav">
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                    </span>
+                    <span class="phone_header_right_btn">
+                    </span>
+                </div>
+                <div "="" class="psoogee" style="display:none;">
+                    <a href="../../index.blk.htm" style="font-size:12px; color:#9d9d9d;  ">
+                        登陆内网
+                    </a>
+                    
+                 <a href="http://research.ruc.edu.cn">科研系统</a>
+                </div>
+            </div>
+        </div>
+        <!-- 手机端浏览下搜索框 -->
+        <div class="phone_search">
+            <div class="phone_search_conment clearfix">
+                <div class="form_input">
+                    <form action="/cms/web/search/index.jsp" id="form1" method="post">
+                        <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                            <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                        </input>
+
+                    </form>
+                </div>
+                <div class="btn">
+                    <span onclick="submit1()">
+                        搜索
+                    </span>
+                </div>
+            </div>
+        </div>
+        <!-- 导航 -->
+        <div class="nav">
+            <ul class="clearfix w">
+                <li class="home">
+                    <a href="../../index.blk.htm">
+                        首页
+                    </a>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hzhjs/index.blk.htm">
+                        关于我们
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                           部门简介
+                        </a>
+                        <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                           人员分工
+                        </a>
+                        <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                           科研秘书通讯录
+                        </a>
+                        <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                           综合信息
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                        科研项目
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                           国家级
+                        </a>
+                        <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                           省部级
+                        </a>
+                        <a href="../../Hkyxm/Hqt/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../rdzs/index.blk.htm">
+                        人大指数
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../rdzs/fbhxw2/index.blk.htm">
+                           发布会新闻
+                        </a>
+                        <a href="../../rdzs/zsbg2/index.blk.htm">
+                           指数报告
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kyjx2/index.blk.htm">
+                        科研奖项
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                           高等学校科学研究优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                           国家社会科学基金项目优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                           北京市哲学社会科学优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                           北京市科学技术奖
+                        </a>
+                        <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                           吴玉章人文社会科学终身成就奖
+                        </a>
+                        <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                           中国人民大学科学研究优秀成果奖
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyjg/index.blk.htm">
+                        科研机构
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                           高端智库
+                        </a>
+                        <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                           教育部人文社会科学重点研究基地
+                        </a>
+                        <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                           北京高校高精尖创新中心
+                        </a>
+                        <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                           北京市哲学社会科学研究基地
+                        </a>
+                        <a href="../../Hkyjg/cxgd/index.blk.htm">
+                           创新高地
+                        </a>
+                        <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                           校级科研机构
+                        </a>
+                        <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                           院级科研机构
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kygjh/index.blk.htm">
+                        合作拓展
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kygjh/gnhztz/index.blk.htm">
+                           国内合作拓展
+                        </a>
+                        <a href="../../kygjh/gjhztz/index.blk.htm">
+                           国际合作拓展
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hgzzd/index.blk.htm">
+                        规章制度
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                           全国哲学社会科学工作办公室
+                        </a>
+                        <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                           全国教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                           国家自然科学基金委员会
+                        </a>
+                        <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                           教育部（社科类）
+                        </a>
+                        <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                           教育部（科技类）
+                        </a>
+                        <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                           科技部
+                        </a>
+                        <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                           北京市哲学社会科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                           北京市教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                           北京市社科联
+                        </a>
+                        <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                           北京市科委
+                        </a>
+                        <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                           中国人民大学
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                           北京市教育委员会
+                        </a>
+                        <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                           科研活动与经费管理规范
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hdqgz/index.blk.htm">
+                        党群工作
+                    </a>
+                    <div class="nav-down">
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hcyxz/index.blk.htm">
+                        常用下载
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                           科研项目
+                        </a>
+                        <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                           研究成果
+                        </a>
+                        <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                           科研机构
+                        </a>
+                        <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                           科研系统
+                        </a>
+                        <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                           科研日历
+                        </a>
+                        <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                           科研队伍
+                        </a>
+                        <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+        <!-- 手机端导航 -->
+        <div class="phone_nav">
+            <div class="fl">
+                <ul>
+                    <li>
+                        <a href="../../index.blk.htm">
+                            <em>
+                                首页
+                            </em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../../Hzhjs/index.blk.htm">
+                            <em>
+                                关于我们
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                                  部门简介
+                               </a>
+                               <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                                  人员分工
+                               </a>
+                               <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                                  科研秘书通讯录
+                               </a>
+                               <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                                  综合信息
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/index.blk.htm">
+                            <em>
+                                科研项目
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                                  国家级
+                               </a>
+                               <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                                  省部级
+                               </a>
+                               <a href="../../Hkyxm/Hqt/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                            <em>
+                                人大指数
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../rdzs/fbhxw2/index.blk.htm">
+                                  发布会新闻
+                               </a>
+                               <a href="../../rdzs/zsbg2/index.blk.htm">
+                                  指数报告
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    
+                    <li>
+                        <a href="../../kyjx2/index.blk.htm">
+                            <em>
+                                科研奖项
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                                  高等学校科学研究优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                                  国家社会科学基金项目优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                                  北京市哲学社会科学优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                                  北京市科学技术奖
+                               </a>
+                               <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                                  吴玉章人文社会科学终身成就奖
+                               </a>
+                               <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                                  中国人民大学科学研究优秀成果奖
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyjg/index.blk.htm">
+                            <em>
+                                科研机构
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                                  高端智库
+                               </a>
+                               <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                                  教育部人文社会科学重点研究基地
+                               </a>
+                               <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                                  北京高校高精尖创新中心
+                               </a>
+                               <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                                  北京市哲学社会科学研究基地
+                               </a>
+                               <a href="../../Hkyjg/cxgd/index.blk.htm">
+                                  创新高地
+                               </a>
+                               <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                                  校级科研机构
+                               </a>
+                               <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                                  院级科研机构
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../kygjh/index.blk.htm">
+                            <em>
+                                合作拓展
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kygjh/gnhztz/index.blk.htm">
+                                  国内合作拓展
+                               </a>
+                               <a href="../../kygjh/gjhztz/index.blk.htm">
+                                  国际合作拓展
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hgzzd/index.blk.htm">
+                            <em>
+                                规章制度
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                                  全国哲学社会科学工作办公室
+                               </a>
+                               <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                                  全国教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                                  国家自然科学基金委员会
+                               </a>
+                               <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                                  教育部（社科类）
+                               </a>
+                               <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                                  教育部（科技类）
+                               </a>
+                               <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                                  科技部
+                               </a>
+                               <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                                  北京市哲学社会科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                                  北京市教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                                  北京市社科联
+                               </a>
+                               <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                                  北京市科委
+                               </a>
+                               <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                                  中国人民大学
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                                  北京市教育委员会
+                               </a>
+                               <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                                  科研活动与经费管理规范
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hdqgz/index.blk.htm">
+                            <em>
+                                党群工作
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hcyxz/index.blk.htm">
+                            <em>
+                                常用下载
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                                  科研项目
+                               </a>
+                               <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                                  研究成果
+                               </a>
+                               <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                                  科研机构
+                               </a>
+                               <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                                  科研系统
+                               </a>
+                               <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                                  科研日历
+                               </a>
+                               <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                                  科研队伍
+                               </a>
+                               <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div class="masking">
+        </div>        <!-- 部门概况中间区域内容 -->
+        <div class="RUC_DepartmentProfile clearfix">
+            <div class="w ">
+                <!-- 左边区域 -->
+                <div class="RUC_DepartmentProfile_l"></div>
+                <!-- 右边区域 -->
+                <div class="RUC_DepartmentProfile_r" style="margin:0 auto;float:none;">
+                    <div class="Crumbs">
+                        <h6>
+                           科研项目
+                        </h6>
+                        <div class="Crumbs_r">
+                            <ul>
+                               <a href="../../../index.htm">首页</a>
+                               <a href="../../index.blk.htm">内网首页</a>
+                               <a href="../index.blk.htm">最新公告</a>
+                               <a href="index.blk.htm">科研项目</a>
+                              
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text_conment">
+                        <h3 class="xs_tile">
+                           北京市教育国际交流协会关于开展2025年国际教育与合作研究课题立项工作的通知
+                        </h3>
+                        <p class="xs_data">
+                            发布时间：2025.06.13 
+                        </p>
+                        <p>
+                        </p>
+                        <p style="font-size: 14px; font-family: DengXian; text-align: left; text-wrap-mode: wrap;"><span style="font-family: 仿宋; font-size: 21px;">各院、系：</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap;text-indent: 43px"><span style="font-size: 21px;font-family: 仿宋">转发的是《北京市教育国际交流协会关于开展2025年国际教育与合作研究课题立项工作的通知》（截止2025年6月20日）。</span></p> 
+<p><span style="font-family: 仿宋; font-size: 21px;"></span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap;text-indent: 43px"><span style="font-size: 21px;font-family: 仿宋">请有关院系关注申报通知，如有申报意向的教师请填写申报书并登录微人大新版科研系统，在服务大厅中选择“项目”，点击“投标及申请”，按照系统提示进行申报。<span style="font-size: 21px; font-family: 仿宋; color: #FF0000;">请务必在截止日期前完成申报，并请学院汇总后将<span style="font-family: 仿宋; font-size: 21px; text-wrap-mode: wrap;">《北京市教育国际交流协会课题申报材料汇总表》（见附件3）提交至明德主楼205或综合服务大厅科研处窗口。科研处将于6月20日统一上报。</span></span></span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap;text-indent: 43px"><span style="font-family: 仿宋; font-size: 21px;">为坚持以习近平新时代中国特色社会主义思想为指导，深如贯彻党的二十大和二十届三中全会精神，全面落实全国教育大会精神和《教育强国建设规划纲要（2024-2035年）》部署，加强国际合作与教育对外开放，准确理解新发展格局背景下教育改革发展新定位和新要求，以优秀的研究成果引领⽴德树⼈、教学改⾰、学校管理等⽅⾯的创新，推动我市教育国际化提质增效，实现内涵式发展和提升国际影响⼒，我会开展2025年国际教育与合作研究课题⽴项的申报⼯作。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">⼀、⽴项要求</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（⼀）课题研究根据当前国家对教育国际化的要求，结合本单位⼯作实际，⼒求前瞻性、创新性、实⽤性。选题范围及重点可参照附件1《北京市教育国际交流协会2025年研究课题选题指南》（以下简称《指南》）。申报单位或个⼈也可根据⼯作实际⾃主申请《指南》所列条⽬以外的研究内容。《指南》中所列条⽬⼀般不作为具体课题名称。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（⼆）申报⽂本表述要求科学、严谨、规范；⽴论根据充分；研究⽬标、研究内容清晰具体；研究⽅法、研究路线切实可⾏；具备按计划完成研究任务的相关条件。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（三）课题组成员应具有从事课题研究所必须的能⼒，承担研究内容应有具体分⼯。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（四）为推动课题研究与产业发展的深度结合，此次课题研究特设⽴新华三技术有限公司产教融合专题。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">⼆、申报要求</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（⼀）课题研究团队⼈数原则上不超过8⼈，第⼀申报⼈须为中级职称及以上在职⼈员，且真正承担课题的研究设计，参与研究过程的实质性⼯作。课题第⼀申报⼈不得作为第⼀申报⼈同时申报两项及以上的课题。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（⼆）每个申报单位原则上限报5项。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（三）申报⼈填写附件2《北京市教育国际交流协会2025年研究课题⽴项申报书》。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（四）重点课题研究时限原则上不超过2年，⼀般课题研究时限不超过1年，课题研究起始时间⼀般为2025年9⽉，或根据⽴项通知书时间做相应调整。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">三、⽴项评审</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（⼀）北京市教育国际交流协会组织有关专家进⾏课题⽴项的评审⼯作。依据专家的评审意见，协会经研究讨论确定正式⽴项。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（⼆）课题评审⼯作坚持公正的原则，注重质量，前期研究基础较好的课题优先考虑。⿎励跨单位、跨部门联合申报。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（三）本次⽴项课题的最终成果为研究报告；最终成果仅为⽂集、教材、丛书及调研报告的，将不予⽴项。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">四、课题管理</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（⼀）申请课题经评审确定⽴项后，颁布课题⽴项通知书。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（⼆）⽴项名单公布后，课题申报⼈应在三个⽉内完成⽴项课题的开题⼯作。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（三）在⽴项课题研究的中期，进⾏课题的中期检查。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（四）⽴项课题结题时，验收材料包括结题鉴定申请表、结题报告及重要附件（专著、论⽂、⽂献综述、调研报告等）材料。结题报告字数要求在6000—12000字。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（五）北京市教育国际交流协会组织专家依据评审标准进⾏结题评审，合格者颁发课题结题证书，否则不予结题。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（六）课题如变更课题负责⼈、变更课题名称等需经所在单位同意，报协会审批，且变更时间不能超过课题研究中期。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">五、课题研究其他要求</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（⼀）所报课题不得是已在其他科研规划部门⽴项的。所报课题不得属于已在其他科研规划部门⽴项课题的⼦课题。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（⼆）课题研究不得存在政治问题。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（三）与他⼈公开出版的研究成果相似度不得超过30%。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（四）与批准的课题研究内容不符，不予结题。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">（五）课题研究团队不得⽆故终⽌课题研究⼯作，逾期不能结题。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">课题申报截⽌时间为<span style="font-size: 21px; font-family: 仿宋; background-color: #FFFF00;">2025年6⽉20⽇</span>，逾期不予受理。申报材料采取电⼦版形式，请以学校为单位打包成压缩⽂件统⼀申报，⽂件名称为“单位名称+2025年BEAIE课题申报材料”。具体包括：附件2《北京市教育国际交流协会2025年研究课题⽴项申报书（WORD版、盖章PDF版各⼀份）;附件3《北京市教育国际交流协会课题申报材料汇总表》。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">评审结果预计将于2025年6⽉下旬公布。本次⽴项课题均为⾃筹经费或申报单位⽀持项⽬。</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋"><br></span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp; &nbsp; &nbsp; 科研处</span><span style="font-size: 21px;font-family: 仿宋">联系⼈：强博文&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 联系电话：82501759/<span style="font-family: 仿宋; font-size: 21px; text-wrap-mode: wrap;">82504542</span></span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="font-size: 21px;font-family: 仿宋">邮箱：qiangbw@ruc.edu.cn</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋">附件：</span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋"><a desc="textLink" href="../../../docs/2025-06/9f38e5423a1b43f69b800820fb8ff8d2.blk.pdf" target="_blank">附件1 北京市教育国际交流协会2025年研究课题选题指南</a></span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><span style="font-size: 21px;font-family: 仿宋"><a desc="textLink" href="../../../docs/2025-06/8630a3b1b3b045bf83acbc3d1ecb2e12.blk.docx" download="附件2 北京市教育国际交流协会2025年研究课题立项申报书.docx">附件2 北京市教育国际交流协会2025年研究课题立项申报书</a></span></p> 
+<p style="margin-right: 0;margin-left: 0;font-size: 16px;font-family: DengXian;text-wrap-mode: wrap"><a desc="textLink" href="../../../docs/2025-06/8cf3e4b827b64aa78839a95dd729f1bb.blk.docx" download="附件3 北京市教育国际交流协会课题申报材料汇总表.docx" style="font-family: 仿宋; font-size: 21px; text-decoration: none;"><span style="font-family: 仿宋; font-size: 21px; text-decoration: none;">附件3 北京市教育国际交流协会课题申报材料汇总表</span></a></p> 
+<p style="text-align: start; margin-right: 0px; margin-left: 0px; font-size: 16px; font-family: DengXian; text-wrap-mode: wrap;"><span style="font-family: 仿宋; font-size: 21px; text-align: right;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 科研处</span></p> 
+<p style="margin: 10px 0;font-size: 14px;font-family: DengXian;text-align: justify;text-wrap-mode: wrap;text-indent: 28px;line-height: 21px">&nbsp;</p> 
+<p><br></p> 
+                        <p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 底部 -->
+
+        <div class="footer">
+            <div class="footer-wrapper">
+                <div class="footer_wrapper_l">
+                    <div class="comprehensive">
+                        <div class="all_management">
+                            <h6>
+                                综合管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1108
+                            </p>
+                            <span>
+                                82509386
+                            </span>
+                        </div>
+                        <div class="project">
+                            <h6>
+                                项目管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1109
+                            </p>
+                            <span>
+                                62511037
+                            </span>
+                        </div>
+                        <div class="Research">
+                            <h6>
+                                研究机构与智库管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1101
+                            </p>
+                            <span>
+                                82509381
+                            </span>
+                        </div>
+                        <div class="Achievements">
+                            <h6>
+                                成果管理办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p class="p1">
+                                明德主楼1107
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62513695
+                            </span>
+                        </div>
+                        <div class="Scientific">
+                            <h6>
+                                科研服务平台办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p>
+                                学校综合服务中心
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62515625/82501759
+                            </span>
+                        </div>
+                        <div class="cooperation">
+                            <h6>
+                                合作拓展办公室
+                            </h6>
+                            <p>
+                                明德主楼1107
+                            </p>
+                            <span>
+                                82504518
+                            </span>
+                        </div>
+                    </div>
+                    <div class="Support">
+                        <p class="text">
+                            Copyright ©2018中国人民大学科学研究处
+                            <a herf="http://www.soogee.com/">
+                                升星时代提供服务
+                            </a>
+                        </p>
+                        <div class="join">
+                            <div class="bdsharebuttonbox bdshare-button-style0-16" data-bd-bind="1598883181765">
+                                <a class="bds_more" data-cmd="more" href="http://keyan.ruc.edu.cn/#">
+                                </a>
+                                <a class="bds_tsina" data-cmd="tsina" href="http://keyan.ruc.edu.cn/#" title="分享到新浪微博">
+                                </a>
+                                <a class="bds_weixin" data-cmd="weixin" href="http://keyan.ruc.edu.cn/#" title="分享到微信">
+                                </a>
+                                <a class="bds_qzone" data-cmd="qzone" href="http://keyan.ruc.edu.cn/#" title="分享到QQ空间">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_wrapper_r">
+                    <p class="pic">
+                        <img alt="" height="100" src="../../../images/erweima.jpeg" width="100">
+                            <span>
+                                官方微信
+                            </span>
+                        </img>
+                    </p>
+                    <!-- pc隐藏友情连接 -->
+                    <div class="hide_join">
+                        <div class="form_box">
+                            <p>
+                                友情链接
+                                <span>
+                                </span>
+                            </p>
+                        </div>
+                        <ul style="display: none;">
+ 
+                            <li>
+                                <a href="http://www.nopss.gov.cn/">
+                                    全国哲学社会科学工作办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.nsfc.gov.cn/">
+                                    国家自然科学基金委员会
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://onsgep.moe.edu.cn/">
+                                    全国教育科学规划领导小组
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A13/">
+                                    教育部社会科学司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A16/">
+                                    教育部科学技术司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.sinoss.net/">
+                                    中国高校人文社会科学信息网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://shekzx.moe.edu.cn/">
+                                    教育部高校社科发展研究中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://cssrac.nju.edu.cn/index.html">
+                                    中国社会科学研究评价中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.bjsk.org.cn/">
+                                    北京市社会科学界联合会   北京市哲学社会科学规划办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.gh.bjedu.cn/">
+                                    北京教育科学规划网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.ruc.edu.cn">
+                                    中国人民大学官网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://fo.ruc.edu.cn/">
+                                    中国人民大学财务处
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://v.ruc.edu.cn/">
+                                    微人大
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        		<script src="../../../js/jquery.min.js">
+        </script>
+        <script src="../../../js/swiper-4.1.6.min.js">
+        </script>
+        <script src="../../../js/jquery.SuperSlide.2.1.1.js" type="text/javascript">
+        </script>
+        <script type="text/javascript">
+            jQuery(".slideTxtBox").slide();
+        </script>
+        <script src="../../../js/moment.js">
+        </script>
+        <script>
+            $(function(){
+        $(".text_conment table").attr('align','center');
+
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".nav_list>ul>li>a").click(function(){
+        $(this).parent().find(">ul").toggle(500);
+     })
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".text_conment img").css("height","auto")
+ })
+        </script>
+        <script>
+            window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];
+        </script>
+    <script type="text/javascript">
+    jQuery.ajax({
+        url: '/wm/api/visit/write/article',
+        type: 'get',
+        data: {
+            siteID: 'a60122d9dfa94581ac8ef87e99a1803c',
+            articleID:'9a327cceb2474c70aaaa43d0e1a00785 ',
+            articleName:encodeURIComponent("北京市教育国际交流协会关于开展2025年国际教育与合作研究课题立项工作的通知")
+        }
+    })
+</script><script type='text/javascript' src='../../../g_style/g_article.js'></script><link rel='stylesheet' href='/publish/gPublic/all.css'><script src='/cms/web/writeLog.jsp?siteID=0adfa1438c26494f90483faf3432a121&channelID=cd071679418e4159932701d034537d62&contentID=9a327cceb2474c70aaaa43d0e1a00785' async='async'></script><style type="text/css">
+    .divPlayerImgResponsive{max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2{text-align:center;max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2 video{width:100%;height: auto;}
+    .article i.iconfont{font-style: normal;}
+</style>
+<script type="text/javascript">
+    //2025-07-02 21:11:50
+    if (typeof jQuery == 'undefined') {
+        var myScript= document.createElement("script");
+        myScript.type = "text/javascript";
+        myScript.src="/publish/gpowersoft/js/jquery-3.5.1.min.js";
+        document.head.appendChild(myScript);
+    }
+</script>
+<script src="/publish/gpowersoft/js/videojs-ie8.min.js"></script>
+<script src="/publish/gpowersoft/js/video.js"></script>
+<script src="/publish/gpowersoft/js/videojs-flash.min.js"></script>
+<script src="/publish/gpowersoft/js/share-video-player.js"></script>
+<link href="/publish/gpowersoft/css/video-js-default.css" rel="stylesheet" type="text/css"/><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

@@ -1,0 +1,408 @@
+http://xsc.ruc.edu.cn/info/1388/4941.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>立志民族复兴，争做强国先锋——海内外青年学子联学习近平总书记考察中国人民大学重要讲话精神-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,学工聚焦,立志,志民,民族,复兴,争做,强国,先锋,海内外,海内,内外,青年学,青年,学子,学习,习近平,总书记,书记,考察,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,重要讲话,重要,要讲,讲话,精神" />
+<META Name="description" Content=" 为深入学习习近平总书记在中国人民大学考察时的重要讲话精神，5月2日，中国人民大学“强国先锋”知行学社联合全日本学友会举行联学活动，海内外学子围绕“争做堪当民族复兴重任的时代新人”主题开展分享交流，畅谈学习体悟、共话青年担当。中国驻日本大使馆公使衔参赞胡志平，中国驻日本大使馆教育处参赞陈丽萍；中国人民大学党委副书记、副校长胡百精出席活动。 胡志平在讲话中肯定了海内外学子举行联学活动、畅谈心得体会，..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1388,'/content.jsp',4941,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1388" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1388" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/banner.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+学工聚焦</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../xjh_cxl_dxf.htm">学讲话·闯新路·当先锋</a>
+
+                 -&gt; 
+                <a href="../../xjh_cxl_dxf/xgjj.htm">学工聚焦</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>立志民族复兴，争做强国先锋——海内外青年学子联学习近平总书记考察中国人民大学重要讲话精神</h3>
+            <i>发布日期：2022-05-02　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center">
+ <img src="/__local/2/61/F5/609C2114146142C0C6787C58BBD_D1964460_F71D.jpeg" width="500" alt="F71D" vsbhref="vurl" vurl="/_vsl/261F5609C2114146142C0C6787C58BBD/D1964460/F71D" vheight="" vwidth="500" orisrc="/__local/2/61/F5/609C2114146142C0C6787C58BBD_D1964460_F71D.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">为深入学习习近平总书记在中国人民大学考察时的重要讲话精神，5月2日，中国人民大学“强国先锋”知行学社联合全日本学友会举行联学活动，海内外学子围绕“争做堪当民族复兴重任的时代新人”主题开展分享交流，畅谈学习体悟、共话青年担当。</p>
+<p style="text-align: center">
+ <img src="/__local/5/E5/EF/BD495E65C2FD7CDB093AE8366F0_7F9C3499_F068F.png" width="500" alt="F068F" vsbhref="vurl" vurl="/_vsl/5E5EFBD495E65C2FD7CDB093AE8366F0/7F9C3499/F068F" vheight="" vwidth="500" orisrc="/__local/5/E5/EF/BD495E65C2FD7CDB093AE8366F0_7F9C3499_F068F.png" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/F/9B/D3/C2D4E8EA47FFE6A0B8A9B5875F1_E5E7E934_1226D.jpeg" width="500" alt="1226D" vsbhref="vurl" vurl="/_vsl/F9BD3C2D4E8EA47FFE6A0B8A9B5875F1/E5E7E934/1226D" vheight="" vwidth="500" orisrc="/__local/F/9B/D3/C2D4E8EA47FFE6A0B8A9B5875F1_E5E7E934_1226D.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">中国驻日本大使馆公使衔参赞胡志平，中国驻日本大使馆教育处参赞陈丽萍；中国人民大学党委副书记、副校长胡百精出席活动。</p>
+<p style="text-align: center">
+ <img src="/__local/A/75/3A/BECB14818AD2244C6840F441EE5_67F95EED_F11B.jpeg" width="500" alt="F11B" vsbhref="vurl" vurl="/_vsl/A753ABECB14818AD2244C6840F441EE5/67F95EED/F11B" vheight="" vwidth="500" orisrc="/__local/A/75/3A/BECB14818AD2244C6840F441EE5_67F95EED_F11B.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">胡志平在讲话中肯定了海内外学子举行联学活动、畅谈心得体会，他表示，习近平总书记4月25日考察中国人民大学时发表的重要讲话在海外留学生群体中引发热烈反响，总书记对青年人的殷切寄语让广大留学生倍感振奋。中国人民大学是一所拥有光荣革命传统、鲜明红色基因的高等学府，在85年的办学历程中为党和国家培养了大批栋梁人才。新时代人大学子传承红色基因，用实际行动在国家建设的各个岗位上践行着“复兴栋梁、强国先锋”的铮铮誓言。广大留日学子心怀祖国发展，在讲好中国故事、促进中日友好的实践中坚定爱国报国的崇高志向。希望海内外学子珍惜学习交流机会，牢记习近平总书记谆谆教诲，让青春在为祖国、为民族、为人民、为人类的不懈奋斗中绽放绚丽之花。</p>
+<p style="text-align: center">
+ <img src="/__local/5/78/26/9E4EFA1561DC69EA89F9ADF57A9_1578AB3C_10D70.jpeg" width="500" alt="10D70" vsbhref="vurl" vurl="/_vsl/578269E4EFA1561DC69EA89F9ADF57A9/1578AB3C/10D70" vheight="" vwidth="500" orisrc="/__local/5/78/26/9E4EFA1561DC69EA89F9ADF57A9_1578AB3C_10D70.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">胡百精向与会学子致以五四青年节的问候。他表示，陕北公学“革命先锋”的传承者和留日学生“觉醒年代”的后继者汇聚一堂，展开联学研讨，是对“青春向党、不负人民”的最好践行。希望同学们一是加强理论学习，学好总书记讲话。原原本本、联系实际、创新形式、持续深入学习总书记重要讲话精神，在学懂悟透的基础上学以致用，将总书记的谆谆教诲落到为学、为事、为人中；二是把握世界大势，担起新时代青年责任。要主动承担起青年学生特别是青年学人的责任，自觉把回答中国之问、世界之问、人民之问、时代之问作为探索和学习的方向，立志把彰显中国之路、中国之治、中国之理作为努力和追求的目标，发出青年声音、给出青年方案、展现青春力量；三是体会殷切期待，争做新征程先锋闯将。保持青年人的朝气和锐气、胆气和志气，在民族复兴的征程中活跃创造、进取创新，在青春的赛道上跑出当代青年的最好成绩。</p>
+<p style="text-align: center;">
+ <img src="/__local/5/ED/92/C09A9FE831CCFF9C9F493D6B554_56606EEC_EE9F6.png" width="500" vsbhref="vurl" vurl="/_vsl/5ED92C09A9FE831CCFF9C9F493D6B554/56606EEC/EE9F6" vheight="" vwidth="500" orisrc="/__local/5/ED/92/C09A9FE831CCFF9C9F493D6B554_56606EEC_EE9F6.png" class="img_vsb_content" style="white-space: normal; text-align: center;"></p>
+<p style="text-indent: 2em;">中国人民大学“强国先锋”知行学社成员，全日本学友会代表等近百人在线上线下会场分别参加活动。全国学联2020—2021年驻会执行主席、中国人民大学财政金融学院硕士研究生杨欣雨，全日本学友会会长、东京大学电气系工学博士研究生夏杨主持活动。</p>
+<p style="text-align: center">
+ <img src="/__local/8/F4/68/3142E99309C07CA59C836366DFC_D8D4A2DB_A355D.png" width="500" alt="A355D" vsbhref="vurl" vurl="/_vsl/8F4683142E99309C07CA59C836366DFC/D8D4A2DB/A355D" vheight="" vwidth="500" orisrc="/__local/8/F4/68/3142E99309C07CA59C836366DFC_D8D4A2DB_A355D.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">中国人民大学“强国先锋”知行学社首批发起成员先后分享现场聆听习近平总书记重要讲话的心得体会。座谈会发言学生代表、哲学院本科生王海蓉，驻村扶贫代表、应用经济学院博士研究生姬晨阳，北京冬（残）奥会志愿者代表、环境学院博士研究生王玥，“延河讲师团”讲师代表、马克思主义学院博士研究生雷引杰，国庆70周年女民兵方阵代表、社会与人口学院硕士研究生闫妍，校学生会主席团成员、历史学院本科生汪元结合学习工作实践经历，表示青年一代要立足新征程，就要传承红色基因，让听党话、跟党走的信念成为自觉追求，做社会主义核心价值观的坚定信仰者、积极传播者、模范践行者，向英雄学习、向前辈学习、向榜样学习，在实现中华民族伟大复兴的时代洪流中踔厉奋发、勇毅前进。</p>
+<p style="text-align: center">
+ <img src="/__local/0/02/26/77036BF4A78FA958CC4F04B91DC_E969A17F_A2FAF.png" width="500" alt="A2FAF" vsbhref="vurl" vurl="/_vsl/0022677036BF4A78FA958CC4F04B91DC/E969A17F/A2FAF" vheight="" vwidth="500" orisrc="/__local/0/02/26/77036BF4A78FA958CC4F04B91DC_E969A17F_A2FAF.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">日本东京大学学友会会长匡峤岳、西日本地区学友会会长江湘吉、东北地区学友会会长郁泽康、九州地区学友会会长刘元昌、日本国家公派生学友会会长王春、筑波大学学友会会长彭齐家等6位留日学生代表，围绕红色基因的传承、新时代留日学子的理想抱负、推动构建人类命运共同体等进行交流分享。</p>
+<p style="text-indent: 2em;">中国驻大阪总领馆教育参赞聂瑞麟以及驻新澙、名古屋和札幌总领馆教育工作相关负责人；中国人民大学党委学生工作部副部长（主持工作）杨子强，党委研究生工作部副部长唐颖，校团委书记丁莉婷等参加活动。</p>
+<p style="text-align: center">
+ <img src="/__local/1/D8/EE/1746FC7A111EE710B1535B72790_7A693335_13E82.png" width="500" alt="13E82" vsbhref="vurl" vurl="/_vsl/1D8EE1746FC7A111EE710B1535B72790/7A693335/13E82" vheight="" vwidth="500" orisrc="/__local/C/11/FE/B67E6A5F0F0B4AE061741068146_46831A21_112FA7.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">据了解，习近平总书记考察中国人民大学后，现场参与思政课、座谈会、欢送环节的近百名学生联合发起“强国先锋”知行学社。“强国先锋”知行学社将作为校党委领导，党委学生工作部、研究生工作部、校团委联合指导的校级学生组织，立足“学讲话、闯新路、做先锋”，打造一支以“复兴栋梁、强国先锋”为目标，力争在成长上做表率、在学习上做示范、在宣传上做榜样、在工作上做骨干的新时代先锋队。5月1日，学社发起成员、座谈会发言学生代表、新闻学院博士研究生周晓辉撰写学习文章，在党中央机关刊《求是》发表。</p>
+<p><br /></p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4960.htm">五四当天，人大人重温与总书记面对面的温暖瞬间</a></p>
+        <p>下一条：<a href="4862.htm">学习进行时 | 学工研工战线热议习近平总书记来校考察重要讲话精神</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

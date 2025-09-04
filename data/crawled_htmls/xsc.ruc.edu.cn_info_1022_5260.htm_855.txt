@@ -1,0 +1,402 @@
+http://xsc.ruc.edu.cn/info/1022/5260.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>铸魂育人 | 中国人民大学扎实做好专职辅导员系列培训-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,育人,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,扎实,做好,专职,辅导员,辅导,系列,培训" />
+<META Name="description" Content="习近平总书记在全国教育大会上强调，要坚持不懈用新时代中国特色社会主义思想铸魂育人，实施新时代立德树人工程。为深入学习贯彻全国教育大会精神，提高学生工作的专业性、针对性和实效性，推动我校辅导员队伍专业化、职业化、专家化发展，本学期学校面向专职辅导员开展分层次、分类型、分专题系列培训。分层次“强基”，夯实辅导员队伍基础能力强化岗前培训，把好上岗“第一关”。在新学期学生工作部署暨新生班主任、班级辅导..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5260,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>铸魂育人 | 中国人民大学扎实做好专职辅导员系列培训</h3>
+            <i>发布日期：2025-01-13　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;">习近平总书记在全国教育大会上强调，要坚持不懈用新时代中国特色社会主义思想铸魂育人，实施新时代立德树人工程。为深入学习贯彻全国教育大会精神，提高学生工作的专业性、针对性和实效性，推动我校辅导员队伍专业化、职业化、专家化发展，本学期学校面向专职辅导员开展分层次、分类型、分专题系列培训。</p>
+<p style="text-indent: 0em;"><strong>分层次“强基”，夯实辅导员队伍基础能力</strong></p>
+<p style="text-align: center"><img src="/__local/7/C4/3E/DA89DEF2CB2C4E2695908894E1D_0057426D_1D240.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7C43EDA89DEF2CB2C4E2695908894E1D/0057426D/1D240" vheight="" vwidth="500" orisrc="/__local/7/C4/3E/DA89DEF2CB2C4E2695908894E1D_0057426D_1D240.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><strong>强化岗前培训，把好上岗“第一关”。</strong>在新学期学生工作部署暨新生班主任、班级辅导员培训会上，学校领导提出了政治忠诚、躬身实践、全心全意等三点工作要求。王易副书记、副校长多次组织召开党思委专题会议，研究我校辅导员队伍建设改革情况。围绕辅导员工作职责、教育理论与校园学生工作总体情况，学校通过系列主旨报告、榜样分享与沙龙研讨，帮助班主任和辅导员群体尽快熟悉学生总体状况，找准角色定位，保障新学期学生工作顺利开展。<strong>组织专题培训，上好入职“第一课”。</strong>紧扣《普通高等学校辅导员队伍建设规定》中明确的基本职责，通过讲座分享、案例分析等形式，对全校近年新上岗学生工作队伍进行系统培训，分专题邀请思政教师、行政管理、心理健康等队伍共同研究学生成长相关的重要课题，进一步推动新形势下“三全育人”综合改革。<strong>开展意识形态研讨分享，迈好履职“第一步”。</strong>立足学生工作面对的新挑战、新任务，聚焦国内外热点事件与校园热点话题，通过研讨交流、工作分享等形式开展每周一次的意识形态研讨分享活动，从行为回到逻辑以理解学生最真实诉求，从管理回到治理以推动真实改革。</p>
+<p style="text-indent: 0em;"><strong>分类型“赋能”，提升辅导员队伍育人本领</strong></p>
+<p style="text-align: center"><img src="/__local/A/EA/B0/17833F98BD611EC9760CEC851FE_423D5442_97ED6.png" width="500" vsbhref="vurl" vurl="/_vsl/AEAB017833F98BD611EC9760CEC851FE/423D5442/97ED6" vheight="" vwidth="500" orisrc="/__local/A/EA/B0/17833F98BD611EC9760CEC851FE_423D5442_97ED6.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><strong>以理论学习擦亮底色。</strong>加强习近平新时代中国特色社会主义思想的理论武装，认真学习党的最新理论成果及方针政策，领会好、把握好新时代高校思想政治教育的立场、观点、方法，从“为党育人、为国育才”的政治高度和思想深度厚植育人情怀。围绕如何兜住底线、安顿人心、突出重围、优化机制等四个方面，强调从经验回到数据、从行为回到逻辑、从情绪回到问题、从管理回到治理。<strong>以团体辅导积势蓄能。</strong>学校组织新上岗辅导员开展颂钵、正念团体辅导活动，帮助辅导员缓解工作压力、增强心理韧性，提升辅导员的团体辅导能力，构建更加团结和高效的辅导员团队。<strong>以榜样力量引领前行。</strong>“时代楷模”曲建武以“辅导员角色定位与辅导员工作的开展”为题作主旨报告，结合自己从教多年的工作经历，通过大量的思政教育实践案例，鼓励班主任、辅导员要用心、用情关怀呵护学生，做好思想政治教育工作，切实提升育人实效。<strong>与前辈对话笃行志坚。</strong>由学校资深辅导员代表、“骨干计划”代表成员分享其担任辅导员的思考与收获，讲述“学工人、学工情”的温暖故事，传承我校学生工作队伍的优良传统。</p>
+<p style="text-indent: 0em;"><strong>分专题“提质”，深化辅导员队伍专业素养</strong></p>
+<p style="text-align: center"><img src="/__local/6/EF/FE/5BFA2083B0A117B786AD51A986B_C949CDFB_85C91.png" width="500" vsbhref="vurl" vurl="/_vsl/6EFFE5BFA2083B0A117B786AD51A986B/C949CDFB/85C91" vheight="" vwidth="500" orisrc="/__local/6/EF/FE/5BFA2083B0A117B786AD51A986B_C949CDFB_85C91.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><strong>上好政治修炼“必修课”。</strong>始终将提高辅导员政治素养作为新时代高校辅导员队伍建设的重中之重。通过意识形态研讨分享、专题培训等方式，打好思想淬炼、政治历练、专业训练和实践锻炼的“组合拳”，不断提升辅导员队伍自身的政治敏锐性和思政引领力，推动学校思政育人工作守正创新。<strong>学好教育理论“专业课”。</strong>北京大学教育学院教授刘云杉从教育社会学视角出发，用学术语言引导辅导员思考教育本质，强调教育应给人精神之光，陶冶学生人格。中国人民大学教育学院副教授周详从法律视角总结当前学生管理工作的总体趋势，强调辅导员队伍应强化法律意识，构建良好的师生关系。<strong>上好能力提升“实践课”。</strong>清华大学学生心理发展指导中心刘凤娥副教授为我校开展心理健康教育专题培训，有效提升我校辅导员工作队伍对学生心理问题和危机的识别应对能力。北京大学学生心理健康教育与咨询中心主任刘卉副教授主讲高校突发应急事件处置策略，有力提高辅导员队伍在心理危机干预和突发事件应对方面的专业能力，切实保障学生身心健康成长。<strong>上好队伍建设“常修课”。</strong>组织公文写作等能力培训，着眼打造一支政治过硬、本领高强的高素质辅导员队伍，提升辅导员的公文写作能力，推进学生工作的规范化、专业化。</p>
+<p style="text-indent: 0em;"><strong>社会学院团委书记、专职辅导员庄溪瑞</strong></p>
+<p style="text-indent: 2em;">本学期，我参加了学工部组织的系列专职辅导员培训。这其中，有精心设计、内容丰富的“专业课”，提供学生工作的科学方法路径；有了解青年、理解青年的“三字经”，为学生工作打下阳光的基础；也有自身辅导员们亲身经历的“独门诀”，打造交流经验的平台；有针对公文能力的“百宝箱”，丰富辅导员们的个人技能；还用各类团体辅导活动，打造了一个关爱辅导员心理健康的“温馨港”。非常感谢本次专职辅导员培训提供的实践智慧、搭建的交流平台、锻炼的个人能力，下一步，我将带着这些知识、智慧、能力，以更加饱满的热情、更科学务实管用的方法，为培养更多有志于担当民族复兴重任的“复兴栋梁、强国先锋”贡献力量。</p>
+<p style="text-indent: 0em;"><strong>农业与农村发展学院团委书记、专职辅导员冯晗芮</strong></p>
+<p style="text-indent: 2em;">作为一名新入职的辅导员，本学期的培训对于我而言，是一次汲取知识、补足精神、收获情谊的宝贵经历。我在分享嘉宾的精彩讲授中，在主题研讨的思想碰撞中，感受到了辅导员工作的艺术和魅力，是高水平，更是满收获。今后，我将努力把学习培训的成果转化为武装头脑、指导实践、推动工作的新动能，将党的创新理论化作青年学生听得进、记得住、理得清、用得上的“青言青语”，做学生思想上的“引领人”、学生工作中的“实干家”、学生发展中的“探索者”。</p>
+<p style="text-indent: 0em;"><strong>数学学院团委书记、专职辅导员艾提娜</strong></p>
+<p style="text-indent: 2em;">感谢学校精心组织的培训，为新上岗的辅导员搭建了宝贵的学习平台。心理健康教育、应急处突、团体辅导、公文写作、学生近期动态分享…… 无论是何种形式与内容专题，都可谓是高水平、高质量的知识盛宴，给我许多触动与感慨。培训中，不仅在资深专家老师的讲授中学习到许多实用的工作技巧与方法，也让我对辅导员工作的理念和实践有了更深入的认识，更增强了工作的使命感和责任感。我深知辅导员工作的重要与复杂，培训虽已结束，但学习和成长之路才刚开始。在未来的工作中，我将努力把所学内化于心、外化于行，不断学习实践，提升综合能力，我将充满信心与能量，继续与学生共同成长。</p>
+<p style="text-indent: 0em;"><strong>骨干计划11期成员</strong></p>
+<p style="text-indent: 0em;"><strong>经济学院本科生原一鸣</strong></p>
+<p style="text-indent: 2em;">本学期的系列培训活动让我收货颇丰。在心理健康、应急处突策略等专题讲座中，我提高了对学生心理问题的理解，增强了危机识别和突发事件应对能力；在意识形态分享会中，我加深了对高校意识形态工作重要性的认识，进一步理解了辅导员在守牢高校意识形态安全底线中的重要角色。系列培训活动让我增进了学生工作认识，增长了学生工作本领，作为“学工系统骨干计划”的一员，我将以更加专业、自信的姿态，更加饱满的热情投入到未来的辅导员工作中去。</p>
+<p style="text-indent: 0em;"><strong>骨干计划11期成员</strong></p>
+<p style="text-indent: 0em;"><strong>劳动人事学院本科生王峥博</strong></p>
+<p style="text-indent: 2em;">在系统性的学习培训和实战化的跟班实习中，我明确了从学生到老师、从服务接收者到用心用情的服务提供者的转变方向。心理健康工作培训打开了走近学生、理解学生的百宝箱；意识形态分享阔开了扎根人大学工，面向教育和世界的视野天地；公文写作培训解开了文字背后的逻辑锁链……贴近岗位的培训，不仅丰富了我的业务知识，也锻炼了我应对复杂问题的决策能力。我期待在新的征程中，以更加专业和高效的方式，将内心中的先锋火焰升格为学生工作一线的明灯，在党团学一线为学生的全面发展成长成才贡献我的力量。</p>
+<p style="text-indent: 0em;"><strong>骨干计划11期成员</strong></p>
+<p style="text-indent: 0em;"><strong>外国语学院本科生闫宇菲</strong></p>
+<p style="text-indent: 2em;">系列培训兼具理论深度与实践价值，围绕全球热点事件与校园焦点话题，聚焦思想政治教育、心理健康教育、突发应急事件处置应对等全方位课题，通过研讨交流、讲座分享、团体辅导等形式，引导我们明确自身角色定位、融入学生工作生态、拓展专业素质培育。作为“骨干计划”成员，我将持续更新知识储备、加快迭代工作理念、探索完善能力素养，时刻保持对新知识、新问题、新本领的敏锐性和洞察力，在理论赋能与实岗锻炼中不断成长。</p>
+<p><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4794.htm">习近平在中国人民大学考察时强调 坚持党的领导传承红色基因扎根中国大地 走出一条建设中国特色世界一流大学新路</a></p>
+        <p>下一条：<a href="5259.htm">党委学生工作部（处）第一时间传达学校新时代全面深化综合改革工作会议精神</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,412 @@
+http://xsc.ruc.edu.cn/info/1336/4639.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>军训倒计时 | 嘿，这里是一份军训行前小贴士-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,学生军训,军训,倒计时,行前,小贴士" />
+<META Name="description" Content="各位亲爱的2019级同学们，军训即将开始了，大家是否做好准备了呢？军训不仅是必修的课程、应尽的义务，也是大家锻炼自我、磨砺意志品质的好机会。做好充分的行前准备能够为自己的军训开个好头，因此，我们为参训同学们准备了以下军训行前的小贴士，请同学们查收，为即将到来的军训做好物资和心理上的准备~" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1336,'/content.jsp',4639,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1336" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1336" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/banner.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+学生军训</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../ztzl.htm">专题专栏</a>
+
+                 -&gt; 
+                <a href="../../ztzl/xsjx.htm">学生军训</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>军训倒计时 | 嘿，这里是一份军训行前小贴士</h3>
+            <i>发布日期：2021-07-25　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<p class="vsbcontent_start">各位亲爱的2019级同学们，军训即将开始了，大家是否做好准备了呢？军训不仅是必修的课程、应尽的义务，也是大家锻炼自我、磨砺意志品质的好机会。做好充分的行前准备能够为自己的军训开个好头，因此，我们为参训同学们准备了以下军训行前的小贴士，请同学们查收，为即将到来的军训做好物资和心理上的准备~</p>
+<p style="text-align: center;"><strong>01</strong></p>
+<p style="text-align: center;"><strong>军训时间安排</strong></p>
+<p><strong>◾</strong>同学们需在<strong>7月26日及之前返校，</strong>以方便后续军训相关工作的进行。请同学们自行合理安排时间，按时返校。</p>
+<p><strong>◾</strong><strong>7月27日</strong>，将在学校开展训前动员讲座，当天还有领取服装物资等准备工作需要完成，具体信息和安排后续将在微人大军训公告栏等多个渠道另行通知，请同学们密切关注。</p>
+<p>◾ 军事训练与军训期间的各项活动将于<strong>7月28日至8月10日</strong>进行，希望这将是一段同学们大学生活中难得和难忘的经历。</p>
+<p style="text-align: center;"><strong>02</strong></p>
+<p style="text-align: center;"><strong>返校注意事项</strong></p>
+<p>◾ 同学们的健康和安全始终是学校最大的关注和牵挂。因此，同学们返校期间切记一定要保障好个人人身安全，平平安安返校。</p>
+<p>◾<strong>暴雨台风在眼前，保障安全要优先。</strong>近日，全国部分省市已进入汛期，河南等地遭遇极端强降雨天气，东南沿海地区也正面临台风登陆的风险。因此，请同学们出行前关注天气预报及预警信息，根据天气情况及汛情提示，及时调整外出计划，避免去暴雨中心或容易发生洪涝和地质灾害的地区。</p>
+<p>◾ 身处台风、洪水风险区域的同学应<strong>尽早确认安全稳妥的返京方案，</strong><strong>确有风险的可按规定和程序申请缓训。</strong>目前，学校已经启动了临时困难补助专项申请通道，随时为有需要的同学开放，提供临时困难资助；同时也安排学生处心理健康中心面向身处河南的人大学子打开心理绿色援助通道；学工系统密切关注雨情，随时叮嘱同学们保障个人安全……风雨同舟、守望相助、共克时艰，中国人民大学正在行动，也永远是同学们的坚强后盾。</p>
+<p><a href="https://mp.weixin.qq.com/s?__biz=MzA3ODU4MzU3OA==&mid=2652364920&idx=1&sn=47540c8f164a36e3b21b9a9f2e7f982b&scene=21#wechat_redirect">https://mp.weixin.qq.com/s/un8LvgGcY1pKv3UdBg5yyw</a><br /></p>
+<p>（点击链接查看通知）</p>
+<p>◾<strong>疫情防控不放松，安全措施要做好。</strong>目前国内多地出现本土疫情，疫情防控切记不可掉以轻心。同学们应坚持每日在“疫情防控通”平台及时、准确提交个人位置、健康状况等信息。14天内有中高风险地区或相关疫情重点地区经历的，以及有发热等症状的，请不要到校，可办理缓训手续。14天内有中高风险地区所在城市其他地区经历的，须提交72小时内核酸检测阴性证明、通信大数据行程码和健康宝绿码，可审批入校。</p>
+<p><strong>◾</strong>各学院近期也将就军训返校作出各项疫情防控安排，请同学们为了自己和他人的身体健康，严格遵守各项疫情防控管理规定，科学佩戴口罩，勤洗手、常通风，在公共场所保持一米以上社交距离。如有发烧发热等情况，应及时报告学院，并配合相关部门做好健康观察工作。在返校途中，请同学们全程佩戴口罩，做好自我防护，遵守车站、机场等场所的疫情防控管理措施；尽量不与他人交谈，尽量处在通风处并与其他乘客保持距离，途中尽量避免用手触摸公共交通工具上的物品；到学校后先洗手，不要用不洁净的手拿取食物或接触口鼻眼，等等。</p>
+<p>◾ 学校将根据疫情防控形势和上级要求，对返校政策进行动态调整，如有变化将及时通知，请同学们及时查阅微人大主页和学生处微信公众号信息。</p>
+<p style="text-align: center;"><strong>03</strong></p>
+<p style="text-align: center;"><strong>军训物资准备</strong></p>
+<p style="text-align: left;">军训期间天气炎热，同学们可提前准备便携式水壶或水杯等及时补充水分；小扇子、清凉贴、清凉喷雾、爽身粉、防晒霜等降温用品也可以根据自身需要做相应的准备。此外，也不要忘记带好军训手册、笔、驱蚊液、厚鞋垫等物品，以备军训之需。</p>
+<p style="text-align: center;"><strong>04</strong></p>
+<p style="text-align: center;"><strong>信息获取渠道</strong></p>
+<p style="text-align: left;">军训相关信息将在中国人民大学学生处官方微信公众号、中国人民大学学生处官方网站军训专栏以及微人大军训公告栏发布，请同学们持续关注。</p>
+<p style="text-align: center;">◾<strong>中国人民大学学生处官方公众号</strong> 
+ <img src="/__local/8/03/9B/B02ADF08A2E3D51C1E32CB8BA41_DBAC73A9_994F5.jpg" vsbhref="vurl" vurl="/_vsl/8039BB02ADF08A2E3D51C1E32CB8BA41/DBAC73A9/994F5" vheight="" vwidth="500" width="500" orisrc="/__local/8/03/9B/B02ADF08A2E3D51C1E32CB8BA41_DBAC73A9_994F5.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><br /></p>
+<p style="text-align: center;">◾<strong>中国人民大学学生处官方网站</strong> 
+ <img src="/__local/5/3C/5D/FA9CD80BBBA4FC5984058E36A70_8B4732DB_13823.jpg" vsbhref="vurl" vurl="/_vsl/53C5DFA9CD80BBBA4FC5984058E36A70/8B4732DB/13823" vheight="" vwidth="500" width="500" orisrc="/__local/5/3C/5D/FA9CD80BBBA4FC5984058E36A70_8B4732DB_13823.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">◾<strong>微人大军训公告栏</strong> 
+ <img src="/__local/E/C2/41/EBF75F8E2B012610826354E8C4D_D4DC39F9_5949.jpg" vsbhref="vurl" vurl="/_vsl/EC241EBF75F8E2B012610826354E8C4D/D4DC39F9/5949" vheight="" vwidth="500" width="500" orisrc="/__local/F/3B/43/91ECA7052D695F557078CD2BA98_55CB1AB7_1BC9B.jpg" class="img_vsb_content"> 
+ <img src="/__local/D/FB/FF/B49FAA4E55AA4CED2A313172D74_B2AA8C19_A3F6.jpg" vsbhref="vurl" vurl="/_vsl/DFBFFB49FAA4E55AA4CED2A313172D74/B2AA8C19/A3F6" vheight="" vwidth="500" width="500" orisrc="/__local/D/85/75/AD2424EF6C05AAB82CD6DA29F24_F3F3B39D_18B3E.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_end">最后，衷心希望各位参训同学们都能顺利返校，并能够在军训这段说长不长、说短不短的时间里不断锻炼自己，收获真挚的情谊和美好的回忆。我们期待在中关村大街59号大院里，与你一同享受迷彩青春。</p>
+<p class="vsbcontent_end"><span style="color: rgb(127, 127, 127);"><br /></span></p>
+<p class="vsbcontent_end"><span style="color: rgb(127, 127, 127);">编辑 | 2019级本科生军训团宣传联络员 莫越<br /></span></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4640.htm">关于2019级本科生军训行前有关事宜的温馨提示</a></p>
+        <p>下一条：<a href="4638.htm">九思微课 | 军训攻略知多少</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

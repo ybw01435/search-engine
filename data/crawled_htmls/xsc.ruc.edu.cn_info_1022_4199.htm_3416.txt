@@ -1,0 +1,512 @@
+http://xsc.ruc.edu.cn/info/1022/4199.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>励学相伴——朋辈学业云咨询启动-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,相伴,朋辈,学业,咨询,启动" />
+<META Name="description" Content="各位同学：​面对新型冠状病毒肺炎疫情，我们见证了中华民族战胜困难的团结一心、众志成城。严峻的疫情牵动着我们的心，延后了我们重返校园的脚步，却浇不灭我们学习的热情。为了帮助同学们在假期合理安排时间，养成良好的学习习惯，排解学业困扰，朋辈学业一对一线上咨询即将启动！这个特殊的假期，我们给你特别的温暖陪伴！01 线上咨询开放时间开学前，每日接受线上一对一咨询预约与微信公众号后台留言咨询。02 咨询内容一对..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4199,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>励学相伴——朋辈学业云咨询启动</h3>
+            <i>发布日期：2020-02-03　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p style="text-indent: 0em;"><strong>各位同学：</strong></p>
+ <p>面对新型冠状病毒肺炎疫情，我们见证了中华民族战胜困难的团结一心、众志成城。严峻的疫情牵动着我们的心，延后了我们重返校园的脚步，却浇不灭我们学习的热情。为了帮助同学们在假期合理安排时间，养成良好的学习习惯，排解学业困扰，朋辈学业一对一线上咨询即将启动！这个特殊的假期，我们给你特别的温暖陪伴！</p>
+ <p><span style="font-size: 16px;"><strong>01 线上咨询开放时间</strong></span></p>
+ <p>开学前，每日接受线上一对一咨询预约与微信公众号后台留言咨询。</p>
+ <p><strong><span style="font-size: 16px;">02 咨询内容</span></strong></p>
+ <p>一对一学业咨询服务包含新生适应、学习方法、成长规划、升学规划、学术科研、课程学习与实习实践七大主题。</p>
+ <p>为了更好地满足同学们的学习需求，党委学生工作部与外国语学院、数学学院联合主办，开展英语学习方法（听、说、读、写）、数学学习方法（微积分、概率论与数理统计）线上一对一学业咨询辅导。学业新专题，等你来解锁！</p>
+ <p><strong><span style="font-size: 16px;">03 参与方式</span></strong></p>
+ <p>在线一对一咨询和文字留言咨询相结合，大家可以根据咨询师排班表预约在线一对一咨询。没有预约上的同学也不要灰心，可以通过文字留言详细描述自己的问题，耐心等待咨询师的解答哦~</p>
+ <p><strong>（1）预约在线咨询</strong></p>
+ <p style="text-align: center;"><strong><span style="font-size: 18px;">预约流程</span></strong></p>
+ <p>进入“励学人大”微信公众号——点击“活动预约”一栏中的“咨询预约”查看每周咨询师排班推送及咨询师介绍——在“励学人大”推送中点击末尾“阅读原文”填写报名问卷——等待工作人员通知——预约成功——下载瞩目APP（建议下载电脑版APP），与咨询师通过视频或语音等方式进行交流。</p>
+ <p>注：工作人员将提前一天通过微信通知预约成功的同学，没有收到通知即代表未能预约成功。</p>
+ <p><strong>（2）文字留言咨询</strong></p>
+ <p>咨询者可以在“励学人大”微信公众号后台进行学业咨询留言，自主选择一名咨询师进行问题解答；若咨询者没有选择特定咨询师，则由后台工作人员分配。请大家按照留言模板进行提问，并详细描述问题，以便咨询师作出针对性解答哦！</p>
+ <p style="text-align: center;"><strong><span style="font-size: 18px;">留言模板</span></strong></p>
+ <p>xx咨询师您好（若有指定，则写特定咨询师姓名；若无则不填），我是xx学院xx级xx专业本科生/研究生，……（具体介绍您的咨询事项与困惑，尽可能详细描述），希望您可以……（写出您期待咨询师作出何种答复）。</p>
+ <p>问题将由朋辈学业咨询师团队进行解答，并通过“励学人大”微信公众号后台尽快回复给咨询者。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/90/C7/4DAD6CD3B3496133E2757184E76_37C39542_ADEE.jpg" vwidth="500" vheight="" vurl="/_vsl/C90C74DAD6CD3B3496133E2757184E76/37C39542/ADEE" vsbhref="vurl" orisrc="/__local/C/90/C7/4DAD6CD3B3496133E2757184E76_37C39542_ADEE.jpg" class="img_vsb_content"></p>
+ <p style="text-align: left;"><strong><span style="font-size: 16px;">04 朋辈学业咨询师团队简介</span></strong></p>
+ <p>朋辈学业咨询师团队由来自不同学院的优秀学生组成。他们经历丰富、能力出众、态度认真，顺利通过层层筛选，从众多申请者中脱颖而出，并经过了系统的岗前培训。他们之中，有追梦路上的吴玉章奖学金、国家奖学金得主；有三年学分绩3.9+的学习达人；有发表多篇核心期刊一作的学术新星；有砥砺前行实践调研的大创国家级立项负责人；有国赛美赛双丰收的建模大神；有玩转英语、数学的专项高手；有热忱奉献服务同学的学生组织骨干；有实习经历和收获丰富的职场能人……</p>
+ <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tbody>
+   <tr class="firstRow">
+    <td width="33%"><p><strong>咨询师</strong></p></td>
+    <td width="67%"><p><strong>咨询主题</strong></p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>陈爽</p></td>
+    <td width="67%"><p>升学规划、新生适应</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>高妍</p></td>
+    <td width="67%"><p>学习方法、本科规划</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>李香凝</p></td>
+    <td width="67%"><p>本科规划、课程学习、实习实践</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>梁媛</p></td>
+    <td width="67%"><p>升学规划、实习实践</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>林修能</p></td>
+    <td width="67%"><p>学习方法、课程学习、新生适应</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>林怡</p></td>
+    <td width="67%"><p>学习方法、新生适应</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>林子</p></td>
+    <td width="67%"><p>本科规划、升学规划、学术科研</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>吕俏然</p></td>
+    <td width="67%"><p>升学规划、实习实践、新生适应</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>马菲</p></td>
+    <td width="67%"><p>学习方法、本科规划、升学规划</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>宋心平</p></td>
+    <td width="67%"><p>学习方法、本科规划</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>孙艺华</p></td>
+    <td width="67%"><p>升学规划、课程学习、新生适应</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>孙悦奇</p></td>
+    <td width="67%"><p>学习方法、本科规划、升学规划</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>王钧民</p></td>
+    <td width="67%"><p>学习方法、学术科研、新生适应</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>徐政</p></td>
+    <td width="67%"><p>学习方法、本科规划、学术科研、新生适应</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>杨奇光</p></td>
+    <td width="67%"><p>升学规划、学术科研</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>张伟佳</p></td>
+    <td width="67%"><p>学习方法、升学规划、实习实践</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>张子墨</p></td>
+    <td width="67%"><p>学习方法、升学规划、新生适应</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>赵豫立</p></td>
+    <td width="67%"><p>学习方法、本科规划、升学规划</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>周楷</p></td>
+    <td width="67%"><p>本科规划、升学规划、学术科研、实习实践、新生适应</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>周琪</p></td>
+    <td width="67%"><p>学习方法、学术科研、新生适应</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>何宇天</p></td>
+    <td width="67%"><p>数学类-微积分</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>卢达</p></td>
+    <td width="67%"><p>数学类-概率论与数理统计</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>李如茵</p></td>
+    <td width="67%"><p>英语类-听力</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>郭晴</p></td>
+    <td width="67%"><p>英语类-口语</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>顾璐杰</p></td>
+    <td width="67%"><p>英语类-阅读</p></td>
+   </tr>
+   <tr>
+    <td width="33%"><p>林泽正</p></td>
+    <td width="67%"><p>英语类-写作</p></td>
+   </tr>
+  </tbody>
+ </table>
+ <p class="vsbcontent_end">我们还将每周定期总结同学们学业咨询的共性问题，汇总提炼咨询师团队的回复，以线上推送的形式进行学业困惑的解答与学习方法的辅导等，欢迎大家持续关注“励学人大”微信公众号！</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4196.htm">坚定信心，全力以赴——学工系统坚决打赢疫情防控阻击战</a></p>
+        <p>下一条：<a href="4195.htm">暖心传递｜我在家乡为你加油鼓劲！</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

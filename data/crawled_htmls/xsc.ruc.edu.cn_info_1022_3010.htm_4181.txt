@@ -1,0 +1,460 @@
+http://xsc.ruc.edu.cn/info/1022/3010.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>“骊歌唱响，青春起航”2010毕业季活动圆满结束-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,“骊歌唱响,青春起航”2010毕业季活动圆满结束" />
+<META Name="description" Content="中国人民大学“骊歌唱响，青春起航”2010毕业季 真情互动系列活动圆满结束“壮哉人大，我们永远的精神家园；浩荡弦歌，我们阔步奋进在时代。”随着雄壮豪迈的《中国人民大学校歌》在世纪馆里唱响，身着五彩毕业衫的..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',3010,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>“骊歌唱响，青春起航”2010毕业季活动圆满结束</h3>
+            <i>发布日期：2010-07-05　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<div><h2></h2></div><p class="vsbcontent_start">中国人民大学“骊歌唱响，青春起航”2010毕业季 真情互动系列活动圆满结束</p>
+<p>“壮哉人大，我们永远的精神家园；浩荡弦歌，我们阔步奋进在时代。”随着雄壮豪迈的《中国人民大学校歌》在世纪馆里唱响，身着五彩毕业衫的人大学子挥手别离母校，中国人民大学“骊歌唱响，青春起航”2010毕业季真情互动系列活动也圆满落下帷幕。</p>
+<p>在这整个“毕业季”里，不论是庄严的毕业宣誓，如火如荼的“毕业十星”评选和毕业博客大赛，真情洋溢的毕业留言与祝福，传承爱心的毕业捐赠，引导大家感悟、适应和规划未来的“心灵按摩”毕业心理主题活动，还是放飞希望和祝福的“天空之澄” 毕业主题风筝节等传统毕业品牌活动，都成为了人大2010届毕业生们心中一份难忘的集体记忆。而活跃在这些活动台前幕后的“毕业季”志愿者们，全新改版、强化服务与交流的毕业专题网，以及更加丰富而有意义的各种毕业赠礼，又为2010“毕业季”增添了一抹亮色，让2010“毕业季”的各项活动更加贴近毕业生，更加富有人情味，让毕业的每一次回顾，每一分感动，都凝结成一份永久传承的记忆，让毕业生们都能带上母校的祝福与期许，踏上新的人生征程。</p>
+<p><b>精心设计毕业赠礼 送上来自母校的祝福与期许</b></p>
+<p><b> </b></p>
+<p>每年毕业季来临之时，学校都会为毕业生们准备精美的纪念品。不论是一件毕业纪念衫，还是一本毕业誓词纪念册，其中都饱含了学校对毕业生的祝福与期许。2010年，毕业生们会欣喜的发现，毕业的礼物又有了些新的变化：</p>
+<p><b>纪宝成校长亲笔签名赠书</b></p>
+<p>今年获得“毕业十星”称号的十位同学会发现，自己获得的《大学的探索》这套书籍，是由纪宝成校长著作并亲笔签名的。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518034769035.jpg"></p>
+<p><b>图片1《大学的探索》</b></p>
+<p>获得“毕业十星”提名奖的二十名同学获得的是《务实求理》一套。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518035986761.jpg"></p>
+<p><b>图片2《务实求理》</b></p>
+<p>这些图书均由中国人民大学出版社出版并真情赠送获奖同学留念，今年纪宝成校长还是首次向“毕业十星”签名赠书。这些精心挑选的书籍并不仅仅是一份礼物，其中也饱含了母校对毕业生的一种期望。那正是纪宝成校长在毕业典礼上送给毕业生的三句话所讲：“要学会学习，要学会团结，要学会坚守诚信。在实践中始终保持学习和思考的热情，勤于学习、善于学习;平等待人，善于交流沟通，善于融入团体,学会尊重他人和合作；始终坚守道德底线，诚实为本，信用为先，说真话，干实事，讲实效。”</p>
+<p>诚信之星获得者，国学院首届毕业生刘玉叶同学在收到由纪宝成校长亲笔签名的《大学的探索》感到非常激动，她表示这份礼物对自己来说非常珍贵。在以后的学习和生活中，她一定不会辜负母校，不会辜负纪宝成校长的嘱托与期许，继续坚守诚信，并继续为宣扬中华民族传统美德做出自己的努力。</p>
+<p><b>毕业徽章与毕业誓词纪念册</b></p>
+<p>今年主动报名参加宣誓和在毕业典礼领唱校歌的同学们也会发现，除了设计精美的毕业誓词纪念册，自己还得到了一枚精致的2010届毕业徽章。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518041443675.jpg"></p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518042596726.jpg"></p>
+<p><b>图片3 2010届毕业誓词纪念册设计图</b></p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518043577299.jpg"> </p>
+<p><b>图片4 2010届毕业徽章实物图</b></p>
+<p><b> </b></p>
+<p>今年是学校首次为毕业生制作毕业徽章，希望同学们通过佩戴徽章，感受到学校对毕业生的祝福，体会到作为人大2010届毕业生的责任感和使命感。徽章图案由2010届毕业生任原设计，将中国人民大学的校徽、“2010”和“毕业”的字样巧妙结合起来，庄重大方。2010届毕业生刘月洋同学在领到徽章后表示，毕业徽章的设计十分别致用心，巧妙地将“人大”、“2010”“毕业生”三个重要元素融合进这小小的徽章，是一份很有意义的毕业纪念品。劳动人事学院陈成同学领到毕业纪念徽章后感到非常开心，他觉得徽章设计很醒目，设计很独特，很有保存价值。相信若干年后再看到这枚徽章，一定会让自己回忆起2010年毕业这个难忘而美好的时刻。</p>
+<p>毕业誓词纪念册则延续了以往的风格，人大红的封面上人大校徽分外夺目，誓词的内容体现着人大人“国民表率，社会栋梁”的坚定信念。“我是中国人民大学2010届毕业生，在毕业之际我郑重宣誓：谨遵师长教诲，弘扬人大精神，肩负社会使命，报效祖国人民。明德博学，求是笃行，忠诚勤勉，朴实友爱。争做国民表率，勇为社会栋梁，与时代共奋进，铸明日之辉煌！”所有报名宣誓和在世纪馆参加现场宣誓的同学们都能得到一本，学校希望能够让这样一本纪念册承载着2010届毕业生的庄严承诺，伴随和激励大家在新的人生征程中再创辉煌。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518045116356.jpg"> </p>
+<p><b>图片5市级优秀毕业生纪念奖牌</b></p>
+<p>今年获得市级优秀毕业生称号的同学们也会发现，除了获奖证书，学校还为自己精心设计了一块纪念奖牌。</p>
+<p><b>毕业纪念衫</b></p>
+<p>对毕业生来说，每年的毕业衫都让大家瞩目和期待。今年的毕业衫设计方案继续由同学设计并在毕业生中广泛征集意见，最终艺术学院皮理元同学的方案得到采用。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518050324720.jpg"></p>
+<p><b>图片6毕业纪念衫设计方案</b></p>
+<p>2010届毕业纪念衫的图案以剪影的形式表现了毕业生在毕业那一刻兴奋的状态和高高地将学位帽抛向空中的欢腾场面，几个箭头则代表着毕业生奔赴四面八方建功立业。服装设计了红、黄、浅蓝、深蓝、白、黑六种颜色。整体设计新颖活泼，色彩鲜艳，寓意丰富，得到了毕业生的好评。当同学们领到所在院系的毕业衫时，都迫不及待地拿出欣赏、试穿，看着毕业衫，喜悦之余，心中对母校的不舍又增加一分。</p>
+<p><b>真情留言祝福卡</b></p>
+<p>2010年学校继续印制了精美的毕业留言和祝福卡，请在校生为毕业生送祝福，请毕业生为母校、师长、师弟师妹们真情留言。所有毕业祝福卡都在毕业典礼上赠送毕业生。来自信息资源管理学院的范丽君同学在毕业典礼结束后表示：“典礼给我们留下了温暖难忘的回忆,无论是意外收到的师弟师妹的祝福卡片,还是诸位老师及前辈的谆谆告诫,都让我们一次又一次的感动,也为自己是一名人大人而感到无比骄傲和自豪,也更增添了对母校的不舍之情……祝母校越来越好,祝人大人前程似锦!”</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518063330381.jpg"></p>
+<p><b>图片7毕业祝福与留言卡</b></p>
+<p><b> </b></p>
+<p><b>招募“毕业季志愿者”，办好毕业生自己的“毕业季”</b></p>
+<p><b> </b></p>
+<p>今年的“毕业季”系列活动首次面向所有毕业生招募毕业志愿者，十余名同学应征毕业季志愿者。整个“毕业季”期间，志愿者们活跃在各个活动的现场，亲身参与到活动的策划与组织过程中，洒下辛勤的汗水，服务毕业生同学，为自己的毕业时光留下一段难忘的回忆，也在离别之际为母校贡献自己的智慧和热情。</p>
+<p><b>特色海报装点“毕业季”</b></p>
+<p>有心的同学会发现，今年的毕业季，人大校园里多了一张张设计精美的毕业活动海报，它们设计独特，花样繁多，寓意深远——这些精美的特色海报正是出自毕业季志愿者之手。设计者之一任原同学表示：“我把自己对母校四年的感怀对庆祝到海报的设计中去，我手画我心。”另一位设计者冯启娜同学则表示，自己亲身参与了去年的毕业季活动，留下了一份难忘的记忆，今年还希望为这项活动做些贡献，通过从毕业生、从学校等不同的侧面的海报设计，为毕业生留下美好的回忆，传达学校对毕业生的殷切期望和人才培养理念，因为在人大求学的经历对每个‘人大人’的影响都是十分深远的，尽管走出校园，但身上却深刻地打上了人大的烙印，因此海报中的‘爱人大，无论我在海角还是天涯’，表达了人大毕业生的共同心声。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518321641005.jpg"></p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518322592962.jpg"></p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518323653212.jpg"></p>
+<p><b>图片8毕业海报设计图</b></p>
+<p><b>默默奉献服务毕业生</b></p>
+<p>整个“毕业季”期间，志愿者们参与了毕业宣誓誓词讨论、报名，“毕业十星”评比等多项活动的策划和组织，毕业专题网的建设与更新，参与了学位授予仪式和毕业典礼的现场组织工作，用自己的辛勤付出和热情服务，为毕业季活动的圆满举行做出了巨大的贡献。</p>
+<p>毕业志愿者之一蒋书娇同学表示：“短短一个月的毕业季志愿者经历让我体会到了奉献的快乐和充实。作为一名毕业生，以志愿者的身份参与到毕业季活动中让我对母校更加眷恋。”另一位志愿者吕品则表示；“非常高兴也很庆幸参加了志愿者，这个机会让我对毕业季的活动有了更多的了解，工作虽然繁琐，但是很有意义，老师们也很细心体贴，我会珍惜这段回忆。”</p>
+<p><b> </b></p>
+<p><b>拓展完善传统特色活动 打造“毕业季”人大品牌</b></p>
+<p><b> </b></p>
+<p>今年毕业季在传统特色活动的基础上进一步丰富完善，推陈出新，取得了良好效果。</p>
+<p><b>毕业宣誓</b></p>
+<p>毕业宣誓自2007年开始成为我校毕业典礼上的一项特色活动，得到了毕业生的广泛关注和认可，越来越多的毕业生自愿报名参加毕业宣誓活动。今年主动报名参加2010年毕业宣誓活动的毕业生达千余人，其中有33个集体报名，毕业典礼上，在场的2000余名毕业生均主动参加宣誓，总计毕业典礼参加现场宣誓的逾3000人，为历年之最。而且今年毕业生不仅以班集体、党团支部、学生社团为单位报名参加宣誓，还以宿舍为单位报名宣誓，有的同学还在宣誓完毕后集体在誓词纪念册上签名纪念，留学生也参与到宣誓的行列中来。毕业宣誓已经成为毕业生离别母校前一次值得纪念的集体活动。“争做国民表率，勇为社会栋梁，与时代共奋进，铸明日之辉煌！” 铿锵有力的宣誓，也显示着人大人的对自己的坚定信心和勇挑重担的责任感。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518320069445.jpg"></p>
+<p><b>图片9毕业横幅签名宣誓照片</b></p>
+<p>毕业典礼现场宣誓仪式结束后，担任领誓人的信息资源管理学院于子洋同学表示：“毕业宣誓对我来说，是一件极其光荣而又神圣的事情。在人大学习生活了四年，尽管将在校园里面继续读研，但与毕业相遇，还是会有颇多感慨和不舍。参加毕业宣誓，而且很幸运的成为领誓，真的感到很幸福。让同学们和自己的誓言回荡在人大的上空，留下自己庄严的承诺，争做国民表率，勇为社会栋梁，与时代共奋进，铸明日之辉煌！我想没有任何言语行为比这些更能表达我对母校对未来的感情，我爱人大！”</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518072882249.jpg"></p>
+<p><b>图片10毕业宣誓</b></p>
+<p>商学院本科毕业生徐宝龙同学则表示，“宣誓的时候我哭了，读着那些誓词，大学四年的苦涩，欢乐都涌现在眼前。作为参与了所有毕业季活动的毕业生，我非常感谢学校毕业季的策划和组织，这为我四年的大学生活划上了圆满的句号。同时，作为这次活动的组织者之一，我知道这么多活动的背后有多少人的辛勤劳动，多少人对毕业生的关怀，多少人对母校的热爱。再见了，母校！三十年后，当您百年校庆的时候，我一定载誉归来。”</p>
+<p><b> </b></p>
+<p><b>“毕业十星”评选</b></p>
+<p>“毕业十星”评选今年已经是第二次举办，今年的活动依然以展示毕业生风采，凝练一届毕业生奋斗精神，选拔2010届毕业文化传承大使为宗旨，同时在毕业季志愿者们的精心策划和组织下对展示途径和评选形式进行了改进和完善。</p>
+<p>首先，引入博客这一同学们广为使用的交流途径作为候选人展示平台，要求参评的同学通过博客展示自己，与同学交流。</p>
+<p>第二，首次在校内网等同学们常使用的互动网络平台上开辟活动宣传主页。</p>
+<p>第三，实现毕业专题网在线投票。</p>
+<p>第四，在毕业专题网“毕业十星”评选栏目开通留言功能，欢迎同学留下自己的支持和感言。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518074694974.jpg"></p>
+<p><b>图片11毕业十星评选栏目截图</b></p>
+<p>整个评选过程收到了毕业生材料72份，最终评出“毕业十星”和提名奖获得者共30人，这批同学均将被学校聘为2010级新生入学教育特约辅导员，向师弟师妹们传经送宝，讲述自己的大学经历。所有参评同学的大学故事，也将汇编成册，供所有感兴趣的师生下载，将2010届毕业生宝贵的大学记忆和奋斗精神永远留存学校并在未来的人大人继续传承下去。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518075955145.jpg"></p>
+<p><b>图片12毕业典礼上十星上台领奖</b></p>
+<p><b>毕业博客大赛</b></p>
+<p>与“毕业十星”评选不同，毕业博客大赛则是集纳2010届毕业生校园文化与情感的葱郁花园，今年的毕业博客大赛以“今天我们要走了”、“青春的轨迹”、“忆哪些培养过我的地方”、“光阴的故事”等为主题，欢迎毕业生投稿参赛，展示文笔与才华，表达在毕业之际对母校的深挚情感。活动共收到来稿33篇，法学院周达峰在《毕业——启程》一文中写到：我爱人大，爱人大法学院！如果能给这份爱加个期限，我希望是永远！</p>
+<p><b>心理主题活动</b></p>
+<p>同时，为了配合毕业生走出校园、进入职场的要求，学生处还特意为毕业生安排了“感悟•适应•规划”2010届毕业生心理户外活动，以及多场毕业心理主题讲座，帮助同学们更好地应对未来的职场压力。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UploadFiles/2010-07/admin/2010070518082578796.jpg"></p>
+<p><b>图片13心理活动现场处生校园言贡献活动的策划与组织中</b></p>
+<p>整个“毕业季”系列活动以真情互动为主线，为2010届毕业生的毕业时光留下了一份难以忘怀的回忆，也为他们送上了母校的祝福与期许。在毕业留言卡上，毕业生们纷纷写下自己的毕业感言。</p>
+<p>毕业生鲁晨同学写道：“感谢母校，让我站在一个广阔的平台开始认识世界认识人生，更重要的是让我在最青春的时候认识了一群杰出的朋友。我们是优秀的，必将无愧于优秀的人大。我们爱你，永远……”</p>
+<p>还有一位毕业生通过短信平台发来自己的感受：“在听毕业生代表发言的时候,我哭了,我想那是感动的泪水,感激的泪水,感慨的泪水!虽然还要在人大读两年研究生,但我想这次的毕业必将成为我人大回忆中不可磨灭的一笔!”（15901002443）</p>
+<p class="vsbcontent_end">学生处处长张晓京老师表示，很高兴看到我们组织的这次“毕业季”真情互动系列活动能够得到同学们的喜爱。毕业生的满意，就是我们最大的愿望。在今后的活动中，希望有更多的同学关注和参与到活动中来，也为我们提出改进的意见与建议。衷心祝愿2010届毕业的同学们前程似锦，收获美丽人生。</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="3012.htm">Test_Title</a></p>
+        <p>下一条：<a href="3006.htm">我校公寓辅导员赴北京市公安局巡特警总队参加“警营生活体验”活动</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

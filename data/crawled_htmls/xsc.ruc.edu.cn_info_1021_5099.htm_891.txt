@@ -1,0 +1,473 @@
+http://xsc.ruc.edu.cn/info/1021/5099.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>@RUCers，品园社区、知行社区200平米学生活动空间上新啦！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,社区,知行,行社,200,20,平米,学生,生活,活动空间,活动,空间,上新,RUCers" />
+<META Name="description" Content="不负冬日约定，恰似春光正好，你我相约一道，共享全新空间。还记得去年初冬时预告的学生活动空间吗？酒酽春浓，草长莺飞，品园社区学生活动空间——品园之家，知行社区学生活动空间——知行之家已在4月底建设完成并投入试运行啦！等待你的是系统的社区一体化空间，是党建活动、课程讨论、咨询辅导、业务办理的不错选择。还等什么，快来看看！如果你对学生社区空间建设运营有好的建议，或使用期间遇到什么问题，欢迎通过邮箱向我..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',5099,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>@RUCers，品园社区、知行社区200平米学生活动空间上新啦！</h3>
+            <i>发布日期：2023-05-04　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;"><span style="font-size: 16px;">不负冬日约定，恰似春光正好，你我相约一道，共享全新空间。还记得去年初冬时预告的学生活动空间吗？酒酽春浓，草长莺飞，品园社区学生活动空间——品园之家，知行社区学生活动空间——知行之家已在4月底建设完成并投入试运行啦！等待你的是系统的社区一体化空间，是党建活动、课程讨论、咨询辅导、业务办理的不错选择。还等什么，快来看看！</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">如果你对学生社区空间建设运营有好的建议，或使用期间遇到什么问题，欢迎通过邮箱向我们分享和反馈，xueshengshequ@ruc.edu.cn</span></p>
+<p style="text-indent: 0em;"><span style="text-indent: 2em; font-size: 16px;">一、&nbsp;空间位置</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">品园之家位于品园三楼北侧，同学们可从品三北侧入口处进入。品园之家开放时间为每日8:30至22:00。</span></p>
+<p style="text-align: center">
+ <img src="/__local/2/82/19/A12D5C30C069F91734E8881FC26_13588DA2_59ACF.png" width="500" vsbhref="vurl" vurl="/_vsl/28219A12D5C30C069F91734E8881FC26/13588DA2/59ACF" vheight="" vwidth="500" orisrc="/__local/2/82/19/A12D5C30C069F91734E8881FC26_13588DA2_59ACF.png" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/C/90/E2/59D943F4AEAA0D4AF1BB9D9D2CA_7CBFEF70_95BD1.png" width="500" vsbhref="vurl" vurl="/_vsl/C90E259D943F4AEAA0D4AF1BB9D9D2CA/7CBFEF70/95BD1" vheight="" vwidth="500" orisrc="/__local/C/90/E2/59D943F4AEAA0D4AF1BB9D9D2CA_7CBFEF70_95BD1.png" class="img_vsb_content"></p>
+<p style="text-align: center;">品园之家</p>
+<p style="text-align: left; text-indent: 2em;"><span style="font-size: 16px;">知行之家位于知行四楼一层，非本楼同学可向知行四楼公寓管理人员出示校园卡后从正门进入。知行之家开放时间为每日8:30至22:00。</span></p>
+<p style="text-align: center">
+ <img src="/__local/3/D6/27/A72C9624EEFB2812AFFFC5EB527_AFED3639_175F3.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3D627A72C9624EEFB2812AFFFC5EB527/AFED3639/175F3" vheight="" vwidth="500" orisrc="/__local/3/D6/27/A72C9624EEFB2812AFFFC5EB527_AFED3639_175F3.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/9/D8/A1/CC8FD287F2D1A3968BCEC04F5A1_D169578B_DF83.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9D8A1CC8FD287F2D1A3968BCEC04F5A1/D169578B/DF83" vheight="" vwidth="500" orisrc="/__local/9/D8/A1/CC8FD287F2D1A3968BCEC04F5A1_D169578B_DF83.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">知行之家</p>
+<p><span style="font-size: 16px;">二、&nbsp;空间介绍</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">品园之家和知行之家均设有党建活动室、团体活动室、咨询辅导室、运营服务室四个学生活动空间。</span></p>
+<p style="text-align: center">
+ <img src="/__local/0/C3/BF/228839BF76730B4FC055DD9C033_40B04985_1C736.png" width="500" vsbhref="vurl" vurl="/_vsl/0C3BF228839BF76730B4FC055DD9C033/40B04985/1C736" vheight="" vwidth="500" orisrc="/__local/0/C3/BF/228839BF76730B4FC055DD9C033_40B04985_1C736.png" class="img_vsb_content"></p>
+<p style="text-align: center;">品园之家示意图</p>
+<p style="text-align: center">
+ <img src="/__local/7/40/74/64DD75603EBD425BF37F3753914_7000105D_1B489.png" width="500" vsbhref="vurl" vurl="/_vsl/7407464DD75603EBD425BF37F3753914/7000105D/1B489" vheight="" vwidth="500" orisrc="/__local/7/40/74/64DD75603EBD425BF37F3753914_7000105D_1B489.png" class="img_vsb_content"></p>
+<p style="text-align: center;">知行之家示意图</p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">党建活动室</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">党建活动室硬件配套齐全，党建氛围浓厚，具有教育宣誓、会议讲座、活动交流等功能，可供社区内同学们开展党建主题活动，满足校内各党支部对党建空间的需求。</span></p>
+<p style="text-align: center">
+ <img src="/__local/9/3A/4C/A97526DA53585CF6092895D8874_BC723A26_1572C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/93A4CA97526DA53585CF6092895D8874/BC723A26/1572C" vheight="" vwidth="500" orisrc="/__local/9/3A/4C/A97526DA53585CF6092895D8874_BC723A26_1572C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/1/30/41/897ABE019E12C872319A618A819_99539156_117BF.jpg" width="500" vsbhref="vurl" vurl="/_vsl/13041897ABE019E12C872319A618A819/99539156/117BF" vheight="" vwidth="500" orisrc="/__local/1/30/41/897ABE019E12C872319A618A819_99539156_117BF.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">党建活动室</p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">团体活动室</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">团体活动室配备有可移动桌椅，可满足社区内同学们的团体活动需要。无论是小组讨论、讲座交流还是团建放松，团体活动室都欢迎同学们来预约使用。</span></p>
+<p style="text-align: center">
+ <img src="/__local/D/19/B1/2013B42D167F29D61325C5812CD_1779F400_AA33.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D19B12013B42D167F29D61325C5812CD/1779F400/AA33" vheight="" vwidth="500" orisrc="/__local/D/19/B1/2013B42D167F29D61325C5812CD_1779F400_AA33.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/7/B9/11/8E5B72931CAFC85C59B60762B9D_E72A3DA9_FAD5.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7B9118E5B72931CAFC85C59B60762B9D/E72A3DA9/FAD5" vheight="" vwidth="500" orisrc="/__local/7/B9/11/8E5B72931CAFC85C59B60762B9D_E72A3DA9_FAD5.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">团体活动室</p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">咨询辅导室</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">咨询辅导室为社区内心理咨询和学业咨询空间，室内配置温馨，环境安谧。在这里，你可以向经验丰富的资深教师或更懂你的师兄师姐请教。除此之外，咨询辅导室也承担着“朋辈小屋”的功能。</span></p>
+<p style="text-align: center">
+ <img src="/__local/4/08/80/BC01210BA28B5E4D69A63B78DC4_919DBAF1_117C9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/40880BC01210BA28B5E4D69A63B78DC4/919DBAF1/117C9" vheight="" vwidth="500" orisrc="/__local/4/08/80/BC01210BA28B5E4D69A63B78DC4_919DBAF1_117C9.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/5/85/E9/69AF582AE182EF3902D256373D0_978138A0_123F1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/585E969AF582AE182EF3902D256373D0/978138A0/123F1" vheight="" vwidth="500" orisrc="/__local/5/85/E9/69AF582AE182EF3902D256373D0_978138A0_123F1.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">咨询辅导室</p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">运营服务室</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">运营服务室主要负责运营维护学生社区活动空间，未来运营服务室还将在社区内提供一系列便民业务，敬请期待！</span></p>
+<p style="text-align: center">
+ <img src="/__local/1/2E/5F/9DF372C4D935F312B6C967AA14F_5DF490D6_FCAD.jpg" width="500" vsbhref="vurl" vurl="/_vsl/12E5F9DF372C4D935F312B6C967AA14F/5DF490D6/FCAD" vheight="" vwidth="500" orisrc="/__local/1/2E/5F/9DF372C4D935F312B6C967AA14F_5DF490D6_FCAD.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/1/F7/25/C544EC5F1CB4A1818EF8B2F0174_E123B8B8_DB6F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1F725C544EC5F1CB4A1818EF8B2F0174/E123B8B8/DB6F" vheight="" vwidth="500" orisrc="/__local/1/F7/25/C544EC5F1CB4A1818EF8B2F0174_E123B8B8_DB6F.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">运营服务室</p>
+<p><span style="font-size: 16px;">三、 预约方式</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">怎么样，看完品园之家和知行之家后，你是否心动了呢？</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">试运行期间，品园和知行社区的党建活动室和团体活动室面向全校同学开放。具体预约步骤如下：</span></p>
+<ol class=" list-paddingleft-2" style="list-style-type: decimal;">
+ <li><p><span style="font-size: 16px;">&nbsp;扫描下方二维码进入预约小程序</span></p><p><br /></p><p style="text-align: center">
+   <img src="/__local/6/85/CE/FF0A20B707B1328875EDAD9B5FE_67E0D8D5_26533.png" width="427" vsbhref="vurl" vurl="/_vsl/685CEFF0A20B707B1328875EDAD9B5FE/67E0D8D5/26533" vheight="" vwidth="427" orisrc="/__local/6/85/CE/FF0A20B707B1328875EDAD9B5FE_67E0D8D5_26533.png" class="img_vsb_content"></p></li>
+ <li><p><span style="font-size: 16px;">选择预约日期、时间段及空间类型并确认</span></p><p><br /></p><p style="text-align: center">
+   <img src="/__local/C/3A/B5/4F4D99FFD2FEFF57FCEE5F00968_10C5C724_3A9E2.png" width="500" vsbhref="vurl" vurl="/_vsl/C3AB54F4D99FFD2FEFF57FCEE5F00968/10C5C724/3A9E2" vheight="" vwidth="500" orisrc="/__local/C/3A/B5/4F4D99FFD2FEFF57FCEE5F00968_10C5C724_3A9E2.png" class="img_vsb_content"></p></li>
+ <li><p><span style="font-size: 16px;">填写预约详细信息并提交</span></p><p><br /></p><p style="text-align: center"><br /></p><p style="text-align: center">
+   <img src="/__local/7/07/9F/56EB2A370012BA9C2AF126F0CFC_25BF9EC9_1ABDA.png" width="452" vsbhref="vurl" vurl="/_vsl/7079F56EB2A370012BA9C2AF126F0CFC/25BF9EC9/1ABDA" vheight="" vwidth="452" orisrc="/__local/7/07/9F/56EB2A370012BA9C2AF126F0CFC_25BF9EC9_1ABDA.png" class="img_vsb_content"></p></li>
+ <li><p><span style="font-size: 16px;">查看审批结果及预约凭证</span></p><p><br /></p><p style="text-align: center">
+   <img src="/__local/B/B2/F2/3F7DF4973F1B8C6C52E58521838_0E4EF45D_519C9.png" width="499" vsbhref="vurl" vurl="/_vsl/BB2F23F7DF4973F1B8C6C52E58521838/0E4EF45D/519C9" vheight="" vwidth="499" orisrc="/__local/B/B2/F2/3F7DF4973F1B8C6C52E58521838_0E4EF45D_519C9.png" class="img_vsb_content"></p></li>
+</ol>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">此外，咨询辅导室承担着心理咨询和学业咨询等咨询业务，具体预约方式可参见“RUC朋小辈”及“励学人大”公众号。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">（温馨提示：咨询辅导室每晚18时至22时将专门用于朋辈心理咨询）</span></p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

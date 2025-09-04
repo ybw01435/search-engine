@@ -1,0 +1,419 @@
+http://xsc.ruc.edu.cn/info/1022/1924.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>“We Are Family” 住宿辅导中心成立暨自管会组建三周年开放日活动成功举办-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,“We,Are,Family”,住宿辅导中心成立暨自管会组建三周年开放日活动成功举办" />
+<META Name="description" Content="10月30日，我校住宿辅导中心、公寓学生自我管理委员会（以下简称“自管会”）联合各学院学生会和青年安全协会成功举办“住宿辅导中心成立暨自管会组建三周年开放日”活动。党委副书记马俊杰，副校长刘向兵，校长助理..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1924,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>“We Are Family” 住宿辅导中心成立暨自管会组建三周年开放日活动成功举办</h3>
+            <i>发布日期：2013-11-07　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">10月30日，我校住宿辅导中心、公寓学生自我管理委员会（以下简称“自管会”）联合各学院学生会和青年安全协会成功举办“住宿辅导中心成立暨自管会组建三周年开放日”活动。党委副书记马俊杰，副校长刘向兵，校长助理、后勤集团总经理黎玖高以及学生工作部、保卫处等单位负责人参加活动。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/7/F9/93/2E93463E2B5B24F9B2C2A6CB39C_87BC9D10_49DE0.png?e=.png" style="width: 500px;"></p>
+<p>活动主场地设在品园六楼北侧广场，同时知行广场、紫藤园和北园五楼前分别设有分场地。活动共包括“住宿辅导形象推广展示”、“住宿生活热点调查与问题咨询”、“安全教育与现场体验”、“十佳宿舍评比候选宿舍风采展示”和“学院特色文化展示”五个板块。主场地通过集章通关的游戏形式把各个板块紧密联结，并现场派发各类奖品，吸引了近千名同学参加。</p>
+<p><strong>推广宿辅理念，塑造良好形象</strong></p>
+<p>上午11时许，开放日活动正式开始。在主会场，“we are family”的活动口号格外醒目，自管会吉祥物“加加”和“佳佳”热情地挥舞双手，其可爱的形象引来众多关注的目光。在“住宿辅导形象推广展示”板块，公寓辅导员和自管会的同学们为到场同学讲解住宿辅导工作内容，发放住宿辅导中心和自管会的宣传折页，展示公寓辅导员工作室、活动室以及“朋辈小屋”的照片，加深同学们对于住宿辅导中心以及自管会的了解。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/C/CE/9F/6304AFA9E0EFC9A6AB8B0C92877_D80A902A_17BA7.jpg?e=.jpg" style="width: 500px;"></p>
+<p>在“中国人民大学住宿辅导工作”展览前，很多师生驻足观看。展览主要展示了我校住宿辅导工作开展的历史、发展和现状，重点阐释了具有鲜明人大特色的住宿辅导工作模式，介绍了住宿辅导中心成立和人大自管会组建三周年以来的发展情况。马俊杰副书记、刘向兵副校长等认真观看展览，并对我校多年来探索住宿辅导工作模式的努力表示赞赏，对住宿辅导工作取得的成绩表示肯定。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/B/78/B7/F7780E63ED38B520E26E0AF0C11_B8A77318_164E5.jpg?e=.jpg" style="width: 500px;"></p>
+<p>马俊杰副书记还为现场同学切分了“住宿辅导中心成立暨自管会组建三周年”庆祝蛋糕。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/A/C6/7C/76B8893EF1DCBDAC157831A0784_FC51E8C5_16E10.jpg?e=.jpg" style="width: 500px;"></p>
+<p>“朋辈小屋”是我校将心理健康辅导与住宿辅导有机结合的一大尝试。在朋辈心理中心展区，马俊杰和刘向兵与同学们亲切交流，详细询问“朋辈小屋”的发展情况以及朋辈心理咨询师的选拔和资格认证过程，并预祝正在培训的学员们顺利通过考核。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/A/0A/76/399EB7FC76CE22DE5A5CF264853_6CFB3697_129DF.jpg?e=.jpg" style="width: 500px;"></p>
+<p><strong>建言住宿生活，促进自我管理</strong></p>
+<p>“住宿生活热点调查与问题咨询”板块也是自管会“社区服务日”活动的主题展区。同学们就夜间断电熄灯制度、住宿分配制度、无烟公寓建设、生活垃圾分类等热点问题进行热烈讨论。此外，很多同学自主填写了住宿生活意见建议反馈表。据统计，共计有213名同学留言，就住宿环境、公寓设施设备、日常管理和生活服务等方面提出意见和建议。自管会同学把问题全部汇总后，将反馈至相关部门。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/1/DB/DE/B73FB9EF2C7106CB1E06D5C21A0_4EDABA6E_10359.jpg?e=.jpg" style="width: 500px;"></p>
+<p><strong>逃生灭火体验，安全常记我心</strong></p>
+<p>在“安全教育与体验”板块，保卫处、校医院和青年安全协会的师生们，以及海淀区消防支队双榆树中队的消防官兵们共同推出了灭火实战、烟雾逃生、心脏复苏及抢险救援器材展示等四个活动项目。共有500余名师生参与体验活动。共有8名消防官兵和2辆消防车协同演练。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/2/03/86/646FA442DFA35C41C173F4B0F29_D68C303F_F72A.jpg?e=.jpg" style="width: 500px;"></p>
+<p>在烟雾逃生模拟帐篷活动区，工作人员通过模拟火场环境指导同学们在火灾时如何逃生。2011级商学院陈晞同学体验后说：“我觉得这个模拟活动挺有趣的，虽然在开始进去的时候有点害怕，但是我知道了如何在火灾中逃生。这种在趣味体验中学习安全知识的方式很有用！”消防官兵还现场指导同学们如何使用灭火器。戴教官说：“同学们的参与积极性很高，说明大家渴望了解救火技能。希望更多同学懂得如何正确使用灭火器。”</p>
+<p>在心脏复苏活动区，校医院两名经验丰富的医生也为师生详细讲解了紧急救援的相关知识并带领同学现场模拟心脏复苏的技能。同学们围在医生的周围认真地观看，不时提出自己的疑问。</p>
+<p><strong>十佳宿舍风采，创意就在身边</strong></p>
+<p>在 “十佳宿舍评比候选宿舍风采展示”板块，23个参选宿舍展示了自己的 DIY宿舍文化展板。活动现场，同学们可以自由在投票板上为自己最喜爱的三个宿舍投票。</p>
+<p>在短短五天时间内，参评宿舍同学开动脑筋、集思广益，将自己宿舍的特色展示在简单的DIY展板上。有的结合人大地图展示了宿舍同学经常去的地方和日常的学习情况；有的利用手绘方式展示了宿舍同学的形象和性格特征；有的将展板做成了微博页面，介绍寝室的关键词；还有的给自己取了特色的名字，以电影海报的方式展示寝室特色。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/6/B8/5C/2C1E33427FF44E0CDE5BD1B5699_352050B7_16847.jpg?e=.jpg" style="width: 500px;"></p>
+<p>东风七楼510宿舍的宿舍长董凯说：“我们宿舍是东风七楼唯一参评的大四宿舍，我感到非常自豪。这次活动给了我们一个展示的平台，特别是展现了我们宿舍同学的友谊，这也将为我们最后的大学生活留下精彩的一页。”</p>
+<p>品园六楼1023宿舍的宿舍长袁宵表示，“做展板时间很紧，我们曾想到放弃，但是最后坚持做出来的展板让我们很满意，很有成就感。这次展评使得更多的人认识到我们宿舍，认识到宿舍的团结友爱，感受到我们的风采。”</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/E/F1/7F/B21A8F77482F0EA9E8F65CDEB2B_6D3D3E6E_17483.jpg?e=.jpg" style="width: 500px;"></p>
+<p>住宿辅导中心的袁世琨老师介绍，特色展示活动是今年十佳宿舍展评活动的创新内容，主要是为了更加突出地展示各宿舍特色文化，增强十佳宿舍展评活动的影响力，吸引更多宿舍参与文明宿舍建设；同时，特色展示情况得分将计入每个参评宿舍最后的总分，这也是优化评分方式和评选指标的一项改革措施。”</p>
+<p><strong>品味学院文化，彰显生活志趣</strong></p>
+<p>“各学院特色文化展示板块”热闹非凡，各学院同学“八仙过海，各显神通”，在三米长的展台中，既展示了学院历史和文化，又推广了特色重点活动，还开展了许多有趣的游戏如猜字谜、趣味问答、有奖竞猜等。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/E/D5/AB/7AA8D33DD66DBB8F12DF2A589FF_E013D6DB_1354F.jpg?e=.jpg" style="width: 500px;"></p>
+<p>艺术学院专门放置了绘画工具，来往的同学可以使用这些工具在树叶上作画；商学院结合“风载我歌行”活动的开展，吸引来往同学动手制作风车；环境学院开展了垃圾分类小游戏，游戏者将不同类型的垃圾扔进相应的垃圾桶才能过关；新闻学院开展了“中国好舌头”的游戏，要求参与者能够以流利、标准的普通话朗读；文学院在展台前挂了一排排灯谜，让同学们在猜谜中学习中国传统文化知识。各种特色有趣的活动吸引了众多同学们积极参与，大家也在游戏中和体验中收获了轻松和快乐。</p>
+<p>劳动人事学院学生会生活部长黄会一同学说：“今年是我们院成立三十周年，活动给我们提供了一个展示的平台。我们开展了很多有趣的游戏，现场观众热情很高。”</p>
+<p>国学院学生会生活部长周尤同学说：“活动办得很热闹，消防安全的展示让我们接触到了一些平时不能接触的东西；将各学院与住宿生活结合到一起，十分有新意，也让我们意识到以后学院应该在住宿生活方面多下功夫。”</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/9/16/7A/2468D730FB90772A6BBFE397931_08218B46_153E0.jpg?e=.jpg" style="width: 500px;"></p>
+<p>这五大板块看似功能不同却又共同突出了开放日“立足公寓，服务学生”的主题。连接各个板块的是精心设计的通关卡，参与活动的同学需手持通关卡到各展棚闯关，闯关成功后工作人员将会在通关卡上盖上本环节的印章。参与者将凭通关卡上的印章数量换取奖品。</p>
+<p>最终获得头等奖的同学是来自经济学院的席轲，他说，“这次活动覆盖面很广，自管会同学准备也特别充分。在闯关的过程中印象最深刻的是在朋辈小屋展棚，虽然展棚有很多我认识的同学，但仍然需要答对七道题才能过关”，在谈及获奖的感受时，他表示自己“很意外、很惊喜”。 </p>
+<p class="vsbcontent_img"><img alt="" src="/__local/0/E1/68/D6DF49F1E193E386723CB396171_4B43FF55_12266.jpg?e=.jpg" style="width: 500px;"></p>
+<p>学生工作部部长张晓京老师表示，本着“贴近学生、互动沟通、共同参与”的宗旨，改变以往以“成立仪式”、“周年庆典”为主的工作模式，学生工作部组织开展此次开放日活动，目的就是为推广住宿辅导的工作理念，展示我校宿舍风采，普及校园安全知识，宣传各学院特色文化。</p>
+<p>2013级农业与农村发展学院的刘怡宁说：“参加这样的活动很开心，我从里面学到了很多关于消防安全和急救的知识，十佳宿舍展示投票活动让我体会到了大学宿舍生活的美好，让我们更加珍惜与室友的友谊。”</p>
+<p>2011级理学院的杨思洁在谈到对此次活动的感受时说：“这个活动加深了我对自管会以及人大住宿辅导工作的认识和了解，也让我学习到了很多消防安全知识，活动十分有意义！”</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/B/F3/9F/B540D012D58852E75E7637F2495_638BC406_17D42.jpg?e=.jpg" style="width: 500px;"></p>
+<p class="vsbcontent_end">经学校批准，住宿辅导中心已于2013年9月底正式成立，为学生工作部直属机构。自管会是2010年11月批准成立的校级学生组织，至今已经组建三周年。多年来，我校将学生社区和公寓作为育人的重要阵地，积极做好住宿学生的思想引领、行为管理、生活服务、成长辅导和文化活动开展等住宿辅导工作，全力推进学校精细化管理，建设平安文明和谐公寓，提高学生自我管理、自我教育和自我服务的能力，取得了丰硕成果。学生公寓已经成为我校学生工作的重要阵地，住宿辅导已经成为我校学生工作的新亮点。</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1885.htm">“理想人生”名家讲坛开讲  罗崇敏先生与人大学子畅谈“尊严人生”</a></p>
+        <p>下一条：<a href="1885.htm">“理想人生”名家讲坛开讲  罗崇敏先生与人大学子畅谈“尊严人生”</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

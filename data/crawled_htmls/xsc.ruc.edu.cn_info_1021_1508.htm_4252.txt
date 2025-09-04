@@ -1,0 +1,472 @@
+http://xsc.ruc.edu.cn/info/1021/1508.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>关于开展2015年寒假 “人大使者家乡行”活动的通知-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,关于开展2015年寒假,“人大使者家乡行”活动的通知" />
+<META Name="description" Content="各位同学：为贯彻“以人为本”的工作理念，为我校学生深入社会、服务家乡、增长才干提供平台，学生处将于2015年寒假举办第十四期“人大使者家乡行”活动。请各学院认真组织实施，现就相关事项通知如下：一、组织单..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',1508,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>关于开展2015年寒假 “人大使者家乡行”活动的通知</h3>
+            <i>发布日期：2014-12-02　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start"><strong>各位同学：</strong></p>
+<p>为贯彻“以人为本”的工作理念，为我校学生深入社会、服务家乡、增长才干提供平台，学生处将于2015年寒假举办第十四期“人大使者家乡行”活动。请各学院认真组织实施，现就相关事项通知如下：</p>
+<p><strong>一、组织单位</strong></p>
+<p>学生处</p>
+<p><strong>二、协办单位</strong></p>
+<p>苏州校区</p>
+<p><strong>三、参与对象 </strong></p>
+<p>全日制在校本科生、硕士研究生，家庭经济困难学生优先考虑。</p>
+<p><strong>四、活动介绍</strong></p>
+<p>“人大使者家乡行”活动是我校拓展勤工助学工作领域的品牌项目。活动主要是通过授予参与同学“人大使者”的称号，并对其进行相关技能的培训，使其以学校使者的身份回乡开展“主题性”勤工助学活动，以达到服务家乡、宣传学校、锻炼同学的目标。迄今为止，已成功举办十三期，</p>
+<p><strong>五、活动主题 </strong></p>
+<p>本期活动以<strong>“宣讲、家访、调研”</strong>为主题，涵盖以下三个子项目，参与活动的学生可以个人或团队形式任选其中一项主题：</p>
+<p>（一）宣传中国人民大学 </p>
+<p>学生经培训后，返回家乡初中、高中学校（以自己的母校为主），从以下几个方面宣传学校： </p>
+<p>1、中国人民大学校情、校史（含苏州校区情况）； </p>
+<p>2、中国人民大学校园文化、校园活动、名师； </p>
+<p>3、中国人民大学招生政策（含中法学院招生政策）；</p>
+<p>4、中国人民大学学生奖励与资助政策；</p>
+<p>5、中国人民大学国际交流与合作项目。</p>
+<p>（二）探访我校2014级家庭经济困难学生</p>
+<p>组织优秀的研究生或高年级本科生前往由我处提供的2014级家庭经济困难学生家中家访。进行家访学生需完成以下工作：</p>
+<p>1、将学校的问候、学生在学校的综合表现告诉学生家长；</p>
+<p>2、协助学生家长完成调查问卷，了解家长对学校的满意度及相关期待；</p>
+<p>3、了解学生的家庭经济情况，并做好情况记录；</p>
+<p>4、介绍学校的相关制度，其中重点介绍学校的资助政策，并听取学生家长对同学成长、学校各方面工作的意见。</p>
+<p>相关要求：</p>
+<p>1、被探访对象必须为2014级家庭经济困难学生；</p>
+<p>2、探访及被探访学生家乡应在同一省份或同一地区。</p>
+<p>（三）围绕“长江三角洲城镇化进程中的社会问题”开展调研</p>
+<p>人民大学苏州校区是我校立足苏州，面向长三角和华东地区建立的极为重要的教学科研基地，是培养国际化高端人才的实验基地。苏州校区与人大一脉相承，秉承“立学为民、治学报国”的人大精神，肩负有紧密联系区域发展实际，服务地区社会经济文化发展，繁荣哲学社会科学的使命。</p>
+<p>长三角地区是我国社会经济、文化发展的重镇，是改革开放的窗口，能为全国的经济、文化发展提供很多有益借鉴。为了让同学们更多地了解长三角地区的民情，并结合自己的专业开展社会实践，以探索中国经济、文化发展的规律，为人民大学服务区域经济发展贡献力量，家乡行活动也将面向全校，组织生源地为<strong>江苏、浙江、上海</strong>的学生返乡，针对当地乡镇、社区的居民开展社会问题调研。参与调研的学生主要完成以下工作：</p>
+<p>1、针对长三角地区城镇化进程中关心的社会问题列出调研提纲；</p>
+<p>2、针对提纲内容开展入户调研，记录访谈内容；</p>
+<p>3、完成调研报告。</p>
+<p><strong>六、活动组织及时间安排</strong></p>
+<p>（一）、活动准备阶段</p>
+<p>1、2014年12月2日，通过校园网发布通知，公布活动主题、报名信息等，同时，通知学院协助组织活动。</p>
+<p>2、2014年12月2日-2014年12月22日，学生向本院团委或学生科提交参与活动申请，各学院对本院报名同学进行筛选，推荐6-9名同学（或团队）参加活动（每个主题2-3名），<strong>并将纸质版申请表报学生处，电子版发送至rucrdszjxx@126.com邮箱</strong>。</p>
+<p>3、2015年1月7日下午14：00—17：30，学生处组织开展培训，发放相关物品；</p>
+<p>4、2015年1月12日，学生处为参与活动的所有学生购买人身意外伤害保险。</p>
+<p>（二）、勤工实践阶段</p>
+<p>受聘人大使者返乡开展活动，并于寒假返校前完成。</p>
+<p>（三）、总结宣传阶段</p>
+<p>参与同学撰写活动的总结，并于2015年3月6日前，将总结、电子版问卷结果及所需提交材料发送至<strong>rucrdszjxx@126.com</strong>邮箱。 于3月9日前，将纸版问卷交至学生处奖励与资助科（北区食堂615）。</p>
+<p><strong>七、学生需提交材料</strong></p>
+<p>1、通过个人微博实时上传活动进展，并@人大使者家乡行。定期向学生处“RUC使者家乡行”微信公共账号投稿推送精彩活动。<strong>此项工作将作为评奖的重要依据。</strong></p>
+<p>2、开展“宣讲、家访”活动的同学需要提交策划书和活动总结，字数在3000以上。活动总结要有个性化标题，内容与所开展的勤工助学活动主题相关，并在文章标题下注明“学院+年级+专业 姓名 家乡：地名”（如：财政金融学院2014级金融学专业 ××× 家乡：安徽安庆）。如果是以团队形式提交总结材料，字数要求在5000字以上，需要对活动开展内容及情况具有分析性总结；同时，开展“家访”活动的同学需要提交调查问卷结果，及必要的分析说明。</p>
+<p>3、开展长三角地区社会问题调研的同学，需要提交相应的调研提纲、访谈记录和调研报告，调研报告不少于5000字，并在调研报告标题下注明“学院+年级+专业 姓名 家乡：地名”（如：财政金融学院2014级金融学专业 ××× 家乡：安徽安庆）</p>
+<p>4、两张活动开展“大场景”照片电子版，照片像素至少为1000*700，照片清晰、光线明亮。</p>
+<p><strong>八、活动奖励及表彰</strong></p>
+<p>（一）学生处将为按要求完成任务的同学发放勤工助学酬金人民币300元；并为开展家访及长三角调研的学生报销学校至活动开展地往返交通费，学生需将路费票据报送学生处。开展长三角地区社会问题调研的同学，如不是在家庭所在地的县、区、市进行的，学校为其报销往返家庭所在地及调研地之间的交通费，并每人每天补助100元（最多补助7天，时长以交通或住宿票据显示日期测算）。</p>
+<p>（二）对活动和征文比赛中优秀同学的奖励：</p>
+<p>1、一等奖，总人数的5%，奖励人民币800元（团队形式1200元），颁发获奖证书；</p>
+<p>2、二等奖，总人数的10%，奖励人民币500元（团队形式900元），颁发获奖证书；</p>
+<p>3、三等奖，总人数的20%，奖励人民币200元（团队形式600元），颁发获奖证书。</p>
+<p><strong>九、活动成果</strong></p>
+<p>1、编印《中国人民大学2015年寒假人大使者家乡行活动总结材料汇编》（电子版）；</p>
+<p>2、优秀文章将推荐至《中国人民大学校报》、人大新闻网、《青年人大》、全国学生资助管理中心网站等媒体刊登。</p>
+<p><strong>十、注意事项</strong></p>
+<p>1、学生可以个人或团队两种形式参加活动。组团参加活动时，团队成员在2-4人，且家乡必须在同一地区；</p>
+<p>2、组团参与活动的，以小组为单位提交一份材料即可；</p>
+<p>3、凡参与活动的同学，学生处会为其配发《人大使者家乡行活动手册》（电子版），要求大家认真自学。学生处将为参与活动的同学开具介绍信，以方便各位同学开展活动；</p>
+<p>联系人：钱程 电话：62514807</p>
+<p><a href="/__local/0/2D/8E/9F64664CC9476A1CC94ED7E0CCF_FFBD6BDF_351B.docx?e=.docx"> 附件：2015年寒假“人大使者家乡行”活动申请表</a></p>
+<p>学生处</p>
+<p class="vsbcontent_end">2014年12月2日</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

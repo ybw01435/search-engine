@@ -1,0 +1,422 @@
+http://xsc.ruc.edu.cn/info/1022/3997.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>“红船领航”计划党员先锋营集结号-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,红船,领航,计划,党员,先锋营,先锋,集结号,集结" />
+<META Name="description" Content="​有这样一群人，在寒冷冬日的霜晨，披星戴月，不畏严寒；有这样一群人，在炎炎夏日的清晨，迎接第一缕阳光......“红船领航”计划党员先锋营冬、夏晨跑大一的一年，他们在军事训练中磨练意志体质，在理论学习中厚重思想积淀，在社会实践中坚定理想信念，在志愿服务中实现自身价值，在经典研习中体悟理论与实践的关系。他们，就是“红船领航”计划党员先锋营的学员们。“红船领航”计划党员先锋营在运动会开幕式上展示队列训练..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',3997,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>“红船领航”计划党员先锋营集结号</h3>
+            <i>发布日期：2019-09-20　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start" style="text-align: center;">有这样一群人，在寒冷冬日的霜晨，披星戴月，不畏严寒；</p>
+ <p style="text-align: center;">有这样一群人，在炎炎夏日的清晨，迎接第一缕阳光......</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/B9/42/4125CA59929225EBBF7CF624511_22EE7FA9_40429.png" vwidth="500" vheight="" vurl="/_vsl/2B9424125CA59929225EBBF7CF624511/22EE7FA9/40429" vsbhref="vurl" orisrc="/__local/2/B9/42/4125CA59929225EBBF7CF624511_22EE7FA9_40429.png" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营冬、夏晨跑</p>
+ <p>大一的一年，他们在军事训练中磨练意志体质，在理论学习中厚重思想积淀，在社会实践中坚定理想信念，在志愿服务中实现自身价值，在经典研习中体悟理论与实践的关系。他们，就是“红船领航”计划党员先锋营的学员们。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/3F/D5/3CC835543F6AEF32A75677C35AD_4A6F9951_24FEF.jpg" vwidth="500" vheight="" vurl="/_vsl/A3FD53CC835543F6AEF32A75677C35AD/4A6F9951/24FEF" vsbhref="vurl" orisrc="/__local/A/3F/D5/3CC835543F6AEF32A75677C35AD_4A6F9951_24FEF.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营在运动会开幕式上展示队列训练成果</p>
+ <p>“红船领航”的“领航”，是身体素质与思想境界的“双领航”。每周二、四的跑操及周六的队列训练、擒敌拳训练，强健了同学们的体魄，在不知不觉中，学员们最终达到男生五公里、女生三公里的训练标准。多年来，“红船领航”坚持用马克思主义思想武装学员头脑，开发“理想信念”、“根本宗旨”、“意志品质”、“行为习惯”、“党史党情”、“团队协作”六大教育模块，全方位锻造“厚重”人才。</p>
+ <p>在“红船领航”计划一系列的教育模块中，老师们将舞台交给学生，“军政结合，朋辈互助”模式使学员们获得学习、生活全方位的指导。各连排的辅导员们皆为往届红船学员。辅导员们通过对自身参与过程的分享可以更高效、更全面地为学员们解决困惑，也以自身行动为学员们树立榜样。一年中，同学们将在马克思主义学院的硕士、博士生经典研习辅导员的带领下，真正意义深入学习马克思主义经典著作，从自主阅读到讨论，再到相关主题社会实践，以理论启发思考，以实践检验理论，一系列环环相扣的活动让大家由浅入深逐渐理解马克思主义基本观点，各排同学将各自的优秀研习成果在马克思主义经典研习会上与大家分享，并由马克思主义理论专家现场指导点评。2012年6月19日，习近平同志在我校考察期间观摩了“红船领航”新生党员马克思主义经典研习会，并作重要讲话，对这一活动予以充分肯定。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/4/27/6D/EA46D6A79EBE2056C92C1AF9714_74A882A9_D16D.jpg" vwidth="500" vheight="" vurl="/_vsl/4276DEA46D6A79EBE2056C92C1AF9714/74A882A9/D16D" vsbhref="vurl" orisrc="/__local/4/27/6D/EA46D6A79EBE2056C92C1AF9714_74A882A9_D16D.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">2012年6月19日，习近平同志观摩“红船领航”新生党员马克思主义经典研习会，并作重要讲话</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/6/9D/77/37DAC5EC923BFB84F90302AB7DB_37B4B6C1_1478C.jpg" vwidth="500" vheight="" vurl="/_vsl/69D7737DAC5EC923BFB84F90302AB7DB/37B4B6C1/1478C" vsbhref="vurl" orisrc="/__local/6/9D/77/37DAC5EC923BFB84F90302AB7DB_37B4B6C1_1478C.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">2019年5月29日，学校党委书记靳诺为“红船领航”计划马克思主义经典研习活动获奖小组颁奖</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/B/44/80/F41CBD13805E5EA024172757470_1D0B8C26_EECA.jpg" vwidth="500" vheight="" vurl="/_vsl/B4480F41CBD13805E5EA024172757470/1D0B8C26/EECA" vsbhref="vurl" orisrc="/__local/B/44/80/F41CBD13805E5EA024172757470_1D0B8C26_EECA.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">2018年11月14日，杜鹏副校长为2018级“红船领航”计划党员先锋营授旗</p>
+ <p>“红船领航”计划的训练、学习丰富多彩。计划在完成既定学习、训练任务的同时，更整合多方资源，给予学员更多的展示机会和活动支持。每年红船营部都会组织学员代表外出实践调研，几年来，学员们已经陆续走遍井冈山、古田、瑞金、西柏坡、上海、嘉兴、延安、梁家河、抚顺、沈阳、南京等地，探寻初心使命，感受发展成就，坚定理想信念；营部组织学员们开展篮球比赛和定向越野比赛，增强体质，培养团队默契；各连排自发开展献血活动、支教活动、组织向贫困地区捐赠书籍等学雷锋志愿活动，实现社会价值；新生运动会开幕式上气势磅礴的擒敌拳表演方阵、英姿飒爽的女生队列方阵，红船人向身边老师同学展现一年训练的精彩风貌……“红船领航”的一年，是自我熔铸的一年，是自我提升的一年。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/6/A6/6E/A31B4BE88AF81797E05CC9CE53E_EB93D815_2495B.jpg" vwidth="500" vheight="" vurl="/_vsl/6A66EA31B4BE88AF81797E05CC9CE53E/EB93D815/2495B" vsbhref="vurl" orisrc="/__local/6/A6/6E/A31B4BE88AF81797E05CC9CE53E_EB93D815_2495B.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营部分学员及指导教师瞻仰嘉兴南湖红船</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/3/D7/99/2A5E6481EE07EC866D5C6445C94_2FFBF25F_1D47A.jpg" vwidth="500" vheight="" vurl="/_vsl/3D7992A5E6481EE07EC866D5C6445C94/2FFBF25F/1D47A" vsbhref="vurl" orisrc="/__local/3/D7/99/2A5E6481EE07EC866D5C6445C94_2FFBF25F_1D47A.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营部分学员及指导教师赴南湖革命纪念馆参访调研</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/4/DA/E2/30D55E865F08AC0A38B98E503B3_2AD6F5B1_1AA9A.jpg" vwidth="500" vheight="" vurl="/_vsl/4DAE230D55E865F08AC0A38B98E503B3/2AD6F5B1/1AA9A" vsbhref="vurl" orisrc="/__local/4/DA/E2/30D55E865F08AC0A38B98E503B3_2AD6F5B1_1AA9A.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营部分学员及指导教师赴井冈山参访调研</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/1/33/DE/8C0358A12C605CE3BF9E00E0D93_89C32C98_1C4BD.jpg" vwidth="500" vheight="" vurl="/_vsl/133DE8C0358A12C605CE3BF9E00E0D93/89C32C98/1C4BD" vsbhref="vurl" orisrc="/__local/1/33/DE/8C0358A12C605CE3BF9E00E0D93_89C32C98_1C4BD.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营部分学员及指导教师赴西柏坡纪念馆参访调研</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/4/78/40/543D45550225731990BEA6B8221_12C1C96E_186F5.jpg" vwidth="500" vheight="" vurl="/_vsl/47840543D45550225731990BEA6B8221/12C1C96E/186F5" vsbhref="vurl" orisrc="/__local/4/78/40/543D45550225731990BEA6B8221_12C1C96E_186F5.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营部分学员及指导教师赴延安参访调研</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/7/C9/0B/E1C476D5996835802CD6E79BAA8_55F19380_14D7E.jpg" vwidth="500" vheight="" vurl="/_vsl/7C90BE1C476D5996835802CD6E79BAA8/55F19380/14D7E" vsbhref="vurl" orisrc="/__local/7/C9/0B/E1C476D5996835802CD6E79BAA8_55F19380_14D7E.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营部分学员及指导教师赴沈阳九·一八历史博物馆参访调研</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/9/29/7F/C15D30FB565087144F52EA70F4C_CB3EC1E1_25E35.jpg" vwidth="500" vheight="" vurl="/_vsl/9297FC15D30FB565087144F52EA70F4C/CB3EC1E1/25E35" vsbhref="vurl" orisrc="/__local/9/29/7F/C15D30FB565087144F52EA70F4C_CB3EC1E1_25E35.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营部分学员及指导教师赴南京参访调研</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/17/BF/CB02957B7A98361626E8467AFEE_590A2ADF_12BCA.jpg" vwidth="500" vheight="" vurl="/_vsl/217BFCB02957B7A98361626E8467AFEE/590A2ADF/12BCA" vsbhref="vurl" orisrc="/__local/2/17/BF/CB02957B7A98361626E8467AFEE_590A2ADF_12BCA.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营定向越野合影</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/B/E8/2A/49AB6369E674A899DC5964B23E6_13C6F11D_177C9.jpg" vwidth="500" vheight="" vurl="/_vsl/BE82A49AB6369E674A899DC5964B23E6/13C6F11D/177C9" vsbhref="vurl" orisrc="/__local/B/E8/2A/49AB6369E674A899DC5964B23E6_13C6F11D_177C9.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">红船学员篮球赛</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/A1/6A/7586F874064617BD64C68F76742_25E23354_169DC.jpg" vwidth="500" vheight="" vurl="/_vsl/AA16A7586F874064617BD64C68F76742/25E23354/169DC" vsbhref="vurl" orisrc="/__local/A/A1/6A/7586F874064617BD64C68F76742_25E23354_169DC.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划“红色1+1”支教活动</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/7/C9/D9/1E604B641190524C85ED64EE5EF_7D9D9DD0_1D64E.jpg" vwidth="500" vheight="" vurl="/_vsl/7C9D91E604B641190524C85ED64EE5EF/7D9D9DD0/1D64E" vsbhref="vurl" orisrc="/__local/7/C9/D9/1E604B641190524C85ED64EE5EF_7D9D9DD0_1D64E.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营队列展示</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/9E/96/07889813FD06462CB72B090CB5B_1B56756C_1BD9C.jpg" vwidth="500" vheight="" vurl="/_vsl/C9E9607889813FD06462CB72B090CB5B/1B56756C/1BD9C" vsbhref="vurl" orisrc="/__local/C/9E/96/07889813FD06462CB72B090CB5B_1B56756C_1BD9C.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">“红船领航”计划党员先锋营擒敌拳表演</p>
+ <p style="text-align: center;">西风烈，长空燕叫霜晨月。</p>
+ <p style="text-align: center;">霜晨月，马蹄声碎，喇叭声咽。</p>
+ <p style="text-align: center;">雄关漫道真如铁，而今迈步从头越！</p>
+ <p class="vsbcontent_end" style="text-align: center;">加入红船，让我们一起逐浪沧澜！</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="3998.htm">聚焦 | 一起走进“全民国防教育日”</a></p>
+        <p>下一条：<a href="3996.htm">中国人民大学举行“九·一八”纪念日升国旗主题教育活动</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,422 @@
+http://xsc.ruc.edu.cn/info/1022/4235.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>学院疫情防控工作进行时（三）-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,学院,疫情,工作,进行,行时" />
+<META Name="description" Content="新冠肺炎疫情发生以来，全校学工系统协调联动、共克时艰，全力以赴抓好疫情防控，形成了共同战“疫”的强大合力；各学院结合工作实际和专业优势，科学防疫、精准施策，在坚决打赢疫情防控人民战争、总体战、阻击战中彰显新担当新作为。近期，学工部陆续推出“学院疫情防控工作进行时”系列报道，集中展现部分学院的特色做法。商学院“三条线路”打通学生联络网格商学院每日动态更新确认3000余名学生的信息，针对学生类别多、规..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4235,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>学院疫情防控工作进行时（三）</h3>
+            <i>发布日期：2020-03-17　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_img"><img width="500" src="/__local/6/77/CD/BAF0DA02A354419567DBA8A8EB7_1FA1BA60_A568.jpg" vsbhref="vurl" vurl="/_vsl/677CDBAF0DA02A354419567DBA8A8EB7/1FA1BA60/A568" vheight="" vwidth="500" orisrc="/__local/6/77/CD/BAF0DA02A354419567DBA8A8EB7_1FA1BA60_A568.jpg" class="img_vsb_content"></p>
+ <p>新冠肺炎疫情发生以来，全校学工系统协调联动、共克时艰，全力以赴抓好疫情防控，形成了共同战“疫”的强大合力；各学院结合工作实际和专业优势，科学防疫、精准施策，在坚决打赢疫情防控人民战争、总体战、阻击战中彰显新担当新作为。</p>
+ <p><strong>近期，学工部陆续推出“学院疫情防控工作进行时”系列报道，集中展现部分学院的特色做法。</strong></p>
+ <p style="text-align: center;"><strong>商学院</strong></p>
+ <p style="text-align: center;"><strong>“</strong><strong>三条线路”打通学生联络网格</strong></p>
+ <p>商学院每日动态更新确认3000余名学生的信息，针对学生类别多、规模大的特点，通过“专班工作小组+项目联系人”“学工队伍专职辅导员+班主任+党团班级骨干”“学术导师+成长导师”三条线路构建学生通联网格，确保沟通工作无“死角”。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/EB/30/C56C6D883E7D945E92467C3B3C9_C7373EB5_A5D8.jpg" vsbhref="vurl" vurl="/_vsl/2EB30C56C6D883E7D945E92467C3B3C9/C7373EB5/A5D8" vheight="" vwidth="500" orisrc="/__local/2/EB/30/C56C6D883E7D945E92467C3B3C9_C7373EB5_A5D8.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">商学院学生通联网格的“三条线路”</span></p>
+ <p>“专班工作小组+项目联系人”线路实现全面部署。商学院成立由院长、书记担任双组长的防疫工作领导小组和工作专班，各项目联系人参与其中。领导小组每日召开线上语音或视频工作会议，沟通防疫工作情况，讨论部署防控工作以及因疫情影响的各项工作安排。疫情期间专门建立起项目沟通机制，压实责任，反复核查班级或学生上报信息，对于延期毕业学生、留学生、在职学生等易遗漏群体，更是强调要反复联系、逐一核实。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/1B/B5/DF2F8BAE9EDB90579C8C4AF1C81_5CA3D987_9432.jpg" vsbhref="vurl" vurl="/_vsl/21BB5DF2F8BAE9EDB90579C8C4AF1C81/5CA3D987/9432" vheight="" vwidth="500" orisrc="/__local/2/1B/B5/DF2F8BAE9EDB90579C8C4AF1C81_5CA3D987_9432.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">商学院院长毛基业看望刚刚解除医学观察的学生，并为其送去口罩</span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/8/E7/E6/1922AE63AF706E819B529D02870_D1717D2D_7DB0.jpg" vsbhref="vurl" vurl="/_vsl/8E7E61922AE63AF706E819B529D02870/D1717D2D/7DB0" vheight="" vwidth="500" orisrc="/__local/8/E7/E6/1922AE63AF706E819B529D02870_D1717D2D_7DB0.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">商学院党委书记兼副院长黄江明前往宿舍看望慰问留校接受医学观察的学生</span></p>
+ <p>“学工队伍+班主任+党团班级骨干”线路确保全员覆盖。学工队伍专职辅导员与班主任、班级辅导员、党团班级骨干，以及在湖北学生每天保持联系，根据实际需要发布“今日问候或每日提示”，结合防疫形势的变化为同学们“划重点”。班主任、辅导员、党团班级骨干每日同本班同学进行交流，掌握身体状况、思想动态以及动向信息，收集同学们意见建议，帮助大家解决实际困难。定期、反复、重点强调纪律，强化学生行为管理，贯彻未经许可“京外学生不返京，京内学生不返校，校内学生不出校”的“三不”原则。</p>
+ <p>“学术导师+成长导师”线路做到全体动员。疫情发生后，商学院分别致信学术导师和新生成长导师，希望老师们加强对学生的教育引导，携手并肩打赢疫情防控阻击战。学术导师和新生成长导师切实发挥“立德树人”、“师友”的工作职责，与学生保持线上沟通联系，做好学业远程指导，努力帮助同学们度过平安充实的居家生活。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/F/8A/0E/3372AA8AC581071C59CCD0FED0F_A1B6C610_7A3B.jpg" vsbhref="vurl" vurl="/_vsl/F8A0E3372AA8AC581071C59CCD0FED0F/A1B6C610/7A3B" vheight="" vwidth="500" orisrc="/__local/F/8A/0E/3372AA8AC581071C59CCD0FED0F_A1B6C610_7A3B.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">商学院分别致信学术导师和新生成长导师</span></p>
+ <p style="text-align: center;"><strong>外国语学院</strong></p>
+ <p style="text-align: center;"><strong>多措并举确保“停课不停学”</strong></p>
+ <p>为保证疫情防控期间“停课不停教、停课不停学”，外国语学院采取了一系列富有针对性和实用性的措施，确保学生流畅、高效在家中学习。</p>
+ <p>针对语言教学特点，探索专业课远程教学方法。外国语学院自2月17日起正式开始线上教学，共有27位专业课教师开设26门课程，涉及29个课堂。同学们通过线上直播、线上讨论以及小程序打卡等方式进行语言训练与学习；任课教师通过线上答疑及提问检测学生学习成果，并及时分享学习资料。线上教学不是线下教学的简单复制，需要教师做更多准备，保持与学生的良性互动，并锻炼学生自主学习能力。</p>
+ <p class="vsbcontent_img"><img width="320" src="/__local/F/4A/CC/44A628F108C16E711C434A74DAB_AEA951E0_400A.jpg" vsbhref="vurl" vurl="/_vsl/F4ACC44A628F108C16E711C434A74DAB/AEA951E0/400A" vheight="" vwidth="320" orisrc="/__local/F/4A/CC/44A628F108C16E711C434A74DAB_AEA951E0_400A.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/E/AC/7C/67224CD13183DCF74A5AA4E326A_E0A6BF95_988C.jpg" vsbhref="vurl" vurl="/_vsl/EAC7C67224CD13183DCF74A5AA4E326A/E0A6BF95/988C" vheight="" vwidth="500" orisrc="/__local/E/AC/7C/67224CD13183DCF74A5AA4E326A_E0A6BF95_988C.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">外国语学院在线开展专业课程教学</span></p>
+ <p>着力建设在线课程，打造本科生公共英语课多样化教学模式。外国语学院为全校本科生公共英语课制定延期开学期间的线上教学工作计划，共有38位教师开设12门课程，涉及169个课堂。任课教师依托U校园平台和中国大学MOOC等线上教学资源，以微信群在线指导和答疑为辅助教学手段，提高学生的学习质量和效率。中国人民大学英语写作中心对全校本科生开放英语写作线上辅导，充分利用学院外籍教师的师资力量，为学生提供更多的学习方式和资源。</p>
+ <p>教师团队和行政团队密切配合，确保研究生教学工作平稳有序开展。外国语学院研究生英语教研室制定了公共英语课线上教学安排，涵盖900余名硕士生和近400名博士生；同时，开展30门专业课线上教学指导，其中4门课程通过直播或录播形式开展教学，教学效果良好。研究生导师对每位学生制定了专门的培养指导计划，通过电话、邮件、微信、腾讯会议等网络通讯工具，对学生的课业学习、专业研究、论文写作等进行指导。为稳步推进本学期学位论文答辩，学院采取了线上审核培养材料、使用电子版学位论文开展论文评阅、利用网络视频会议进行预答辩等形式来开展相关工作。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/9/FD/61/65A507E1F96A72F088E1912AEB1_20F69023_16236.jpg" vsbhref="vurl" vurl="/_vsl/9FD6165A507E1F96A72F088E1912AEB1/20F69023/16236" vheight="" vwidth="500" orisrc="/__local/9/FD/61/65A507E1F96A72F088E1912AEB1_20F69023_16236.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">外国语学院致信研究生导师及研究生课程教师</span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/F/8B/07/3AD723DC0D332D0B17183A95E47_37E2CABE_8E11.jpg" vsbhref="vurl" vurl="/_vsl/F8B073AD723DC0D332D0B17183A95E47/37E2CABE/8E11" vheight="" vwidth="500" orisrc="/__local/F/8B/07/3AD723DC0D332D0B17183A95E47_37E2CABE_8E11.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">外国语学院研究生在线学习</span></p>
+ <p style="text-align: center;"><strong>艺术学院</strong></p>
+ <p style="text-align: center;"><strong>探索战“疫”美育实践教学模式</strong></p>
+ <p>艺术学院秉承“为人民而艺术”的理念，探索特殊时期的美育实践教学模式与人才培养机制。</p>
+ <p>艺术学院引导全体师生坚守艺术创作的初心使命，组织动员师生、校友投入到“艺术战疫”主题创作当中，为武汉加油、向医护工作者致敬，宣传防疫知识，共克时艰。师生纷纷响应学院号召，用画笔凝聚精神力量，用作品表达初心和决心，创作出多组意义深刻、形式新颖的艺术作品。如张淳教授的系列作品《速写本上的致敬》，以速写的形式讴歌了战斗在疫情前线的勇士，一经推出得到了包括人民网、法制网、凤凰网等十余家主流媒体的报道和转载；校友都晓杰与5岁女儿共同完成的插画作品《守护》发表于《中国教育报》《北京日报》，引起强烈社会反响。在教师和校友的感召下，学生也创作了一系列饱含深情的绘画、书法、设计作品，发挥专业所长贡献“战疫”力量，在艺术创作中感受爱与责任。</p>
+ <p></p>
+ <p>&nbsp;</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/5/6C/96/25FB1BFAB6AC995BF3C2B921F81_CA67A613_E5A5.jpg" vsbhref="vurl" vurl="/_vsl/56C9625FB1BFAB6AC995BF3C2B921F81/CA67A613/E5A5" vheight="" vwidth="500" orisrc="/__local/5/6C/96/25FB1BFAB6AC995BF3C2B921F81_CA67A613_E5A5.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">艺术学院张淳教授速写作品（作者声明：作品原始素材来自网络图片）</span></p>
+ <p class="vsbcontent_img" style="text-align: center;"><img width="500" src="/__local/A/18/45/5447FB9FAA6CC22360760ABEA1D_30DFB3CE_10928.jpg" vsbhref="vurl" vurl="/_vsl/A18455447FB9FAA6CC22360760ABEA1D/30DFB3CE/10928" vheight="" vwidth="500" orisrc="/__local/A/18/45/5447FB9FAA6CC22360760ABEA1D_30DFB3CE_10928.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">艺术学院2018级研究生吴立格同学的作品《城市英雄》从7000多幅参赛作品中脱颖而出，获邀参加“蒿目时艰抗疫系列艺术作品网络展</span></p>
+ <p>除了绘画和艺术设计作品,音乐也是“艺术战疫”的重要形式，师生在创作、演奏、演唱的过程中感悟抗疫一线的奉献精神，感悟新时代青年身上的使命与责任。公益音乐作品《爱的路上》饱含了师生对医务工作者的敬意之情，该曲由艺术学院陈光曦副教授担任艺术总监，费翔担任音乐监制，学院师生一同创作并演奏，以乐传情，表达对医务工作者的感恩与祝福。刘琉副教授带领学生接力演唱《快乐防疫歌》，曲调选自巴洛克时期的作品《快乐的铁匠》，所填歌词充满科学防疫的智慧。</p>
+ <p class="vsbcontent_img"><img src="/__local/E/02/14/6B040C3C47F9A4B4A741D5F5671_CAF07BEF_307F5.png" vsbhref="vurl" vurl="/_vsl/E02146B040C3C47F9A4B4A741D5F5671/CAF07BEF/307F5" vheight="" vwidth="" orisrc="/__local/E/02/14/6B040C3C47F9A4B4A741D5F5671_CAF07BEF_307F5.png" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">艺术学院公益音乐作品《爱的路上》</span></p>
+ <p class="vsbcontent_end">面对疫情大考，各学院扛起责任、经受考验，把初心落在行动上，把使命担在肩膀上，相信困难终将被克服，胜利就在前面！</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4236.htm">最可爱的人|人大辅导员的战“疫”故事（六）</a></p>
+        <p>下一条：<a href="4232.htm">最可爱的人|人大辅导员的战“疫”故事（五）</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

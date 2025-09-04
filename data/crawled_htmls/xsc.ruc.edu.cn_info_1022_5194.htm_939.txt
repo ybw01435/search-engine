@@ -1,0 +1,435 @@
+http://xsc.ruc.edu.cn/info/1022/5194.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>遇见最美秋天！关于面向全体新生班团和宿舍集体开展行走北京中轴线活动的通知！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,遇见,最美,秋天,关于,面向,全体,新生,宿舍,集体,开展,行走,北京,中轴线,中轴,轴线,活动,通知" />
+<META Name="description" Content="各书院、学院，各新生班团集体，新生宿舍：北京中轴线是全世界现存最完整的传统都城中轴线，历经7个世纪，全长7.8公里，展现了中华民族在城市规划建设上的伟大创造与杰出才能，是承载壮美空间秩序的“金名片”，更是体悟中华民族现代文明的“大课堂”。为深入学习习近平文化思想，现面向全校新生班团、宿舍集体，开展“古都新青年·行走中轴线”活动。具体内容如下：一、活动时间2023年11月-12月二、活动对象组织全体新生班团集..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5194,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>遇见最美秋天！关于面向全体新生班团和宿舍集体开展行走北京中轴线活动的通知！</h3>
+            <i>发布日期：2023-11-04　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p>各书院、学院，各新生班团集体，新生宿舍：</p>
+<p style="text-indent: 2em;">北京中轴线是全世界现存最完整的传统都城中轴线，历经7个世纪，全长7.8公里，展现了中华民族在城市规划建设上的伟大创造与杰出才能，是承载壮美空间秩序的“金名片”，更是体悟中华民族现代文明的“大课堂”。<br></p>
+<p style="text-indent: 2em;">为深入学习习近平文化思想，现面向全校新生班团、宿舍集体，开展“古都新青年·行走中轴线”活动。具体内容如下：<br></p>
+<p style="text-align: center"><img src="/__local/3/C0/94/CE0ECCE22A1AE1F0508A5ECCBBD_199FD559_148C1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3C094CE0ECCE22A1AE1F0508A5ECCBBD/199FD559/148C1" vheight="" vwidth="500" orisrc="/__local/3/C0/94/CE0ECCE22A1AE1F0508A5ECCBBD_199FD559_148C1.jpg" class="img_vsb_content"></p>
+<p>一、活动时间</p>
+<p style="text-indent: 2em;">2023年11月-12月<br></p>
+<p>二、活动对象<br></p>
+<p style="text-indent: 2em;">组织全体新生班团集体开展一次博物馆参访活动，鼓励各新生宿舍集体开展一次“中轴walk”活动。</p>
+<p>三、活动内容<br></p>
+<p>1. 参访一座博物馆<br></p>
+<p style="text-indent: 2em;">请新生班团集体组织北京市内博物馆参访。</p>
+<p>2. 开展一次“中轴walk”</p>
+<p style="text-indent: 2em;">鼓励新生宿舍集体选取北京中轴线（含其延长线及周边地区）的一段线路开展“city walk”。可参考“中轴walk”路线如下：</p>
+<p>“正心诚意”路线<br></p>
+<p style="text-align: center"><img src="/__local/F/5F/D5/4D7DF5AA440B7AC393029EC2D8A_AF72FEB1_31F92.png" width="500" vsbhref="vurl" vurl="/_vsl/F5FD54D7DF5AA440B7AC393029EC2D8A/AF72FEB1/31F92" vheight="" vwidth="500" orisrc="/__local/D/54/12/7D85F06C5EC71C6DB89DA33E8AA_F9AF314C_28CB4E.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">天安门广场→故宫博物院→新青年编辑部旧址（陈独秀旧居）→中国共产党早期北京革命纪念馆（北大红楼）→钟楼</p>
+<p>路线简介<br></p>
+<p style="text-indent: 2em;">从昭示今日中国政通人和的天安门广场出发，去探寻今日中国“明德之政”如何从历史中走来。</p>
+<p><br></p>
+<p>“格物致知”路线</p>
+<p style="text-align: center"><img src="/__local/7/7D/0D/4DA202C1656ECBBBC401350FE4B_C0463642_2FF77.png" width="500" vsbhref="vurl" vurl="/_vsl/77D0D4DA202C1656ECBBBC401350FE4B/C0463642/2FF77" vheight="" vwidth="500" orisrc="/__local/F/9E/C9/6871652FC87F24AC5B781A2843D_B38C89B1_264B5A.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">孔庙和国子监博物馆→中国人民大学老校区→中国国家博物馆→中国铁道博物馆（正阳门馆）→国家自然博物馆</p>
+<p>路线简介</p>
+<p style="text-indent: 2em;">从古代中国最高学府出发，在“铁一号”回顾新中国第一所新型正规大学的创办，在存贮自然和文化遗产的博物馆中启智增慧。</p>
+<p><br></p>
+<p>“身心合一”路线</p>
+<p style="text-align: center"><img src="/__local/C/3C/ED/D0E872E73B8E0C9B5CE2670364B_1E5DEE06_31267.png" width="500" vsbhref="vurl" vurl="/_vsl/C3CEDD0E872E73B8E0C9B5CE2670364B/1E5DEE06/31267" vheight="" vwidth="500" orisrc="/__local/A/9E/9F/EAEE6DF2CCDE42108D38E19FA3B_2D89C65F_279453.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">奥林匹克森林公园→国家速滑馆（冰丝带）→国家游泳中心（水立方）→国家体育场（鸟巢）→奥林匹克塔</p>
+<p>路线简介</p>
+<p style="text-indent: 2em;">一条中轴线，双奥北京城。在传统中轴线延长线上，赏“奥园十八景”，体验全民健身的魅力。</p>
+<p><br></p>
+<p>“美善相乐”路线</p>
+<p style="text-align: center"><img src="/__local/1/6E/97/5C20BB70667AB4B296C689D5193_80BAF617_3352D.png" width="500" vsbhref="vurl" vurl="/_vsl/16E975C20BB70667AB4B296C689D5193/80BAF617/3352D" vheight="" vwidth="500" orisrc="/__local/2/57/19/A1C51D09721FBA4C3BD0A71343F_1AF5FC8E_283440.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">景山公园→北海公园→什刹海公园→鼓楼→齐白石旧居纪念馆→中国美术馆</p>
+<p>路线简介</p>
+<p style="text-indent: 2em;">于登高远望中，观中正和合之美；于山水园林中，见和谐共生之美；于古今同框中，悟文明传承之美。</p>
+<p><br></p>
+<p>“爱而知劳”路线</p>
+<p style="text-align: center"><img src="/__local/4/F5/33/97278C6F0B3A485408C0DC39D85_2F71EB54_32BB2.png" width="500" vsbhref="vurl" vurl="/_vsl/4F53397278C6F0B3A485408C0DC39D85/2F71EB54/32BB2" vheight="" vwidth="500" orisrc="/__local/8/EC/46/4D35F1B564DBC6A72C238D68F68_052833FD_285F1E.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">先农坛（中国古代建筑博物馆）→永定门→天坛公园→前门大街</p>
+<p>路线简介</p>
+<p style="text-indent: 2em;">从“一亩三分地”的亲耕，到孟春祈谷的祭天，中轴线南段承载着“祭天敬农”的重要任务，也展示着劳动人民的“市井烟火”。</p>
+<p>3. 分享一段文化感悟</p>
+<p style="text-indent: 2em;">鼓励各位同学认真学习习近平总书记在文化传承发展座谈会上的重要讲话，结合在“古都新青年·行走中轴线”活动的体验，撰写感悟心得、学习体会，原则上，各新生班团集体应制作一期活动推送。</p>
+<p>四、活动保障</p>
+<p>01</p>
+<p style="text-indent: 2em;">各学院（书院）应做好组织动员和安全教育，请各学院（书院）在12月15日前向学工部思教科联系人推荐1个新生班团集体的示范推送和5位同学的心得体会，相关材料发送至rucbjzzx@163.com，学校将精选展示。</p>
+<p>02</p>
+<p style="text-indent: 2em;">上述活动可纳入“形势与政策”研讨实践模块积分。</p>
+<p>03</p>
+<p style="text-indent: 2em;">同学们在参观中需体现人大学子的素质，保护文物，文明参观，杜绝不文明行为。</p>
+<p><br></p>
+<p>活动联系人：</p>
+<p>江老师 &nbsp; 18801331692</p>
+<p>李老师 &nbsp; 13601190636</p>
+<p><br></p>
+<p style="text-align: right;">党委学生工作部（处）</p>
+<p style="text-align: right;">2023年11月4日</p>
+<p style="text-indent: 2em;"><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5193.htm">这些人大人，是最可爱的人！</a></p>
+        <p>下一条：<a href="5195.htm">携手同行！“先锋闯将”优秀学生培养计划（第2期）辅导员招募启动！</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

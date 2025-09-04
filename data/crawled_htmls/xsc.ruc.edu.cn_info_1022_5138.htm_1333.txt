@@ -1,0 +1,498 @@
+http://xsc.ruc.edu.cn/info/1022/5138.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>人大！我们来啦！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,人大,我们,来啦" />
+<META Name="description" Content="暖阳高照，微风和煦，这是收获的时节，亦是全新的开始。今天，中国人民大学2023级新生正式报到啦！让我们一起走近热闹非凡、生机昂扬的现场吧！朝气蓬勃，青春洋溢，来自五湖四海的人大人留下作为人大新生的“独家记忆”。学校领导张东刚、林尚立、吴付来、郑水泉、杜鹏、朱信凯、王轶、王易、叶康涛来到新生报到现场，与新生和家长交流合影，了解关心新生报到第一天的相关情况，并看望慰问迎新工作人员与志愿者们，现场氛围轻..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5138,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>人大！我们来啦！</h3>
+            <i>发布日期：2023-09-03　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;"><span style="font-size: 16px;">暖阳高照，微风和煦，这是收获的时节，亦是全新的开始。今天，中国人民大学2023级新生正式报到啦！让我们一起走近</span><span style="font-size: 16px; text-indent: 2em;">热闹非凡、生机昂扬的现场吧！</span></p>
+<p style="text-align: center"><img src="/__local/0/E9/C1/01E5059F60D436C04D0D2E3A0CF_2704C7AE_270A7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0E9C101E5059F60D436C04D0D2E3A0CF/2704C7AE/270A7" vheight="" vwidth="500" orisrc="/__local/0/E9/C1/01E5059F60D436C04D0D2E3A0CF_2704C7AE_270A7.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/90/FF/5B19244735998C9649AA47E8725_E09A313A_43DA3.jpg" width="500" vsbhref="vurl" vurl="/_vsl/890FF5B19244735998C9649AA47E8725/E09A313A/43DA3" vheight="" vwidth="500" orisrc="/__local/8/90/FF/5B19244735998C9649AA47E8725_E09A313A_43DA3.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/3C/9A/B3C7BB7AC068D69C8DFB883343C_D2E5B71F_3DF4F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/23C9AB3C7BB7AC068D69C8DFB883343C/D2E5B71F/3DF4F" vheight="" vwidth="500" orisrc="/__local/2/3C/9A/B3C7BB7AC068D69C8DFB883343C_D2E5B71F_3DF4F.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/F2/80/501825C287745D7B52CE5379081_57E74CAC_48045.jpg" width="500" vsbhref="vurl" vurl="/_vsl/AF280501825C287745D7B52CE5379081/57E74CAC/48045" vheight="" vwidth="500" orisrc="/__local/A/F2/80/501825C287745D7B52CE5379081_57E74CAC_48045.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/A5/C6/3F697AB36321C7867D41DD38096_431E422A_39549.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BA5C63F697AB36321C7867D41DD38096/431E422A/39549" vheight="" vwidth="500" orisrc="/__local/B/A5/C6/3F697AB36321C7867D41DD38096_431E422A_39549.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">朝气蓬勃，青春洋溢，来自五湖四海的人大人留下作为人大新生的“独家记忆”。</span></p>
+<p style="text-align: center"><img src="/__local/0/69/69/2EB42E3B5DFA4327C2F77A220FD_13D7EE34_15BD1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/069692EB42E3B5DFA4327C2F77A220FD/13D7EE34/15BD1" vheight="" vwidth="500" orisrc="/__local/0/69/69/2EB42E3B5DFA4327C2F77A220FD_13D7EE34_15BD1.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/F5/09/FA694BAC7206A25303A7D7676B9_11F53E46_2A0D7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BF509FA694BAC7206A25303A7D7676B9/11F53E46/2A0D7" vheight="" vwidth="500" orisrc="/__local/B/F5/09/FA694BAC7206A25303A7D7676B9_11F53E46_2A0D7.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/03/FA/CF7C64DADA8D5942BCF4A663B09_B1649B3D_226B5.jpg" width="500" vsbhref="vurl" vurl="/_vsl/803FACF7C64DADA8D5942BCF4A663B09/B1649B3D/226B5" vheight="" vwidth="500" orisrc="/__local/8/03/FA/CF7C64DADA8D5942BCF4A663B09_B1649B3D_226B5.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/87/82/13FC6B8925368A3D0D8C410F9DC_8B62A3BA_1EDE5.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9878213FC6B8925368A3D0D8C410F9DC/8B62A3BA/1EDE5" vheight="" vwidth="500" orisrc="/__local/9/87/82/13FC6B8925368A3D0D8C410F9DC_8B62A3BA_1EDE5.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/16/FE/D1F668A3E11FF2822D77D5A6CA0_A4D28A57_2248A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/316FED1F668A3E11FF2822D77D5A6CA0/A4D28A57/2248A" vheight="" vwidth="500" orisrc="/__local/3/16/FE/D1F668A3E11FF2822D77D5A6CA0_A4D28A57_2248A.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/71/02/0FA80A9D961DB3428FE85853EED_49D6FCF8_25AB7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B71020FA80A9D961DB3428FE85853EED/49D6FCF8/25AB7" vheight="" vwidth="500" orisrc="/__local/B/71/02/0FA80A9D961DB3428FE85853EED_49D6FCF8_25AB7.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/DA/C1/4A2BDAE177DD8D56B24B5A43A81_3651695C_2D422.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8DAC14A2BDAE177DD8D56B24B5A43A81/3651695C/2D422" vheight="" vwidth="500" orisrc="/__local/8/DA/C1/4A2BDAE177DD8D56B24B5A43A81_3651695C_2D422.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/0E/D6/B39B45A7A4C605B4A388A9D37A4_9FF63B4D_433E3.jpg" width="500" vsbhref="vurl" vurl="/_vsl/50ED6B39B45A7A4C605B4A388A9D37A4/9FF63B4D/433E3" vheight="" vwidth="500" orisrc="/__local/5/0E/D6/B39B45A7A4C605B4A388A9D37A4_9FF63B4D_433E3.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/D0/22/7B4BB9980A0B0029702ABB4ABE8_141795CF_25C16.jpg" width="500" vsbhref="vurl" vurl="/_vsl/CD0227B4BB9980A0B0029702ABB4ABE8/141795CF/25C16" vheight="" vwidth="500" orisrc="/__local/C/D0/22/7B4BB9980A0B0029702ABB4ABE8_141795CF_25C16.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/6A/CB/DD53A778F64120DC9A5D1FBA54D_D3ED4104_186C9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B6ACBDD53A778F64120DC9A5D1FBA54D/D3ED4104/186C9" vheight="" vwidth="500" orisrc="/__local/B/6A/CB/DD53A778F64120DC9A5D1FBA54D_D3ED4104_186C9.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/48/50/9A4DCB32D7992CADF5E7BF205CA_06F2ACE8_24611.jpg" width="500" vsbhref="vurl" vurl="/_vsl/248509A4DCB32D7992CADF5E7BF205CA/06F2ACE8/24611" vheight="" vwidth="500" orisrc="/__local/2/48/50/9A4DCB32D7992CADF5E7BF205CA_06F2ACE8_24611.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/E4/16/7E228149BCC0D6E8C7B6241D05D_F21D5E6E_1FC42.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0E4167E228149BCC0D6E8C7B6241D05D/F21D5E6E/1FC42" vheight="" vwidth="500" orisrc="/__local/0/E4/16/7E228149BCC0D6E8C7B6241D05D_F21D5E6E_1FC42.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/4F/3E/6A9BD31C51216F46336568E2A75_0FC14706_30B73.jpg" width="500" vsbhref="vurl" vurl="/_vsl/84F3E6A9BD31C51216F46336568E2A75/0FC14706/30B73" vheight="" vwidth="500" orisrc="/__local/8/4F/3E/6A9BD31C51216F46336568E2A75_0FC14706_30B73.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/B9/91/70E3B89E632BDD03D09A78675FE_291B83DB_18071.jpg" width="500" vsbhref="vurl" vurl="/_vsl/AB99170E3B89E632BDD03D09A78675FE/291B83DB/18071" vheight="" vwidth="500" orisrc="/__local/A/B9/91/70E3B89E632BDD03D09A78675FE_291B83DB_18071.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/CF/62/96A4BF88CC5B136B1267EA8B8AD_52C45EC5_2F23C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/CCF6296A4BF88CC5B136B1267EA8B8AD/52C45EC5/2F23C" vheight="" vwidth="500" orisrc="/__local/C/CF/62/96A4BF88CC5B136B1267EA8B8AD_52C45EC5_2F23C.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">学校领导张东刚、林尚立、吴付来、郑水泉、杜鹏、朱信凯、王轶、王易、叶康涛来到新生报到现场，与新生和家长交流合影，了解关心新生报到第一天的相关情况，并看望慰问迎新工作人员与志愿者们，现场氛围轻松愉悦，时而传出欢声笑语。</span></p>
+<p style="text-align: center"><img src="/__local/7/4B/59/A1714517D7DB8978F5EB71E927A_04CD1036_2D4AB.jpg" width="500" vsbhref="vurl" vurl="/_vsl/74B59A1714517D7DB8978F5EB71E927A/04CD1036/2D4AB" vheight="" vwidth="500" orisrc="/__local/7/4B/59/A1714517D7DB8978F5EB71E927A_04CD1036_2D4AB.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/8B/F5/D2DC0F8941E214ADFF38B6D019B_20E48E6A_26C09.jpg" width="500" vsbhref="vurl" vurl="/_vsl/48BF5D2DC0F8941E214ADFF38B6D019B/20E48E6A/26C09" vheight="" vwidth="500" orisrc="/__local/4/8B/F5/D2DC0F8941E214ADFF38B6D019B_20E48E6A_26C09.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/FD/29/7DD0FE709CAC01CFFDFF5136997_AC38C22A_37E41.jpg" width="500" vsbhref="vurl" vurl="/_vsl/EFD297DD0FE709CAC01CFFDFF5136997/AC38C22A/37E41" vheight="" vwidth="500" orisrc="/__local/E/FD/29/7DD0FE709CAC01CFFDFF5136997_AC38C22A_37E41.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/95/C7/3F23B6A506426BD58DC66455F3C_BC236E98_1CEB6.jpg" width="500" vsbhref="vurl" vurl="/_vsl/395C73F23B6A506426BD58DC66455F3C/BC236E98/1CEB6" vheight="" vwidth="500" orisrc="/__local/3/95/C7/3F23B6A506426BD58DC66455F3C_BC236E98_1CEB6.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/B2/68/ED4C83F6037BEA3D2DFFD305506_600E5712_24DB5.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2B268ED4C83F6037BEA3D2DFFD305506/600E5712/24DB5" vheight="" vwidth="500" orisrc="/__local/2/B2/68/ED4C83F6037BEA3D2DFFD305506_600E5712_24DB5.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/97/2E/92272B0C22806412A3B117AE6EB_735AEDA2_2B936.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9972E92272B0C22806412A3B117AE6EB/735AEDA2/2B936" vheight="" vwidth="500" orisrc="/__local/9/97/2E/92272B0C22806412A3B117AE6EB_735AEDA2_2B936.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/C9/96/4825CC9CF25076365397CBFB63B_714BCEC0_1E678.jpg" width="500" vsbhref="vurl" vurl="/_vsl/AC9964825CC9CF25076365397CBFB63B/714BCEC0/1E678" vheight="" vwidth="500" orisrc="/__local/A/C9/96/4825CC9CF25076365397CBFB63B_714BCEC0_1E678.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">六大书院，精彩纷呈，未来的求知之旅以此为起点出发。</span></p>
+<p style="text-align: center"><img src="/__local/7/AC/82/F710FA05B86F50386B0A36D8CD0_4AF57466_28889.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7AC82F710FA05B86F50386B0A36D8CD0/4AF57466/28889" vheight="" vwidth="500" orisrc="/__local/7/AC/82/F710FA05B86F50386B0A36D8CD0_4AF57466_28889.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/25/DE/CD444CBBFC84D4A885720C928DF_73D4A476_154B2.jpg" width="500" vsbhref="vurl" vurl="/_vsl/125DECD444CBBFC84D4A885720C928DF/73D4A476/154B2" vheight="" vwidth="500" orisrc="/__local/1/25/DE/CD444CBBFC84D4A885720C928DF_73D4A476_154B2.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/1C/BC/44D894273312B965B5520F41783_750807EA_29D6D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/11CBC44D894273312B965B5520F41783/750807EA/29D6D" vheight="" vwidth="500" orisrc="/__local/1/1C/BC/44D894273312B965B5520F41783_750807EA_29D6D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/D5/F5/75EE45D3E29A9635DEB47F2DDF9_1FBC6EDD_2DC1D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/5D5F575EE45D3E29A9635DEB47F2DDF9/1FBC6EDD/2DC1D" vheight="" vwidth="500" orisrc="/__local/5/D5/F5/75EE45D3E29A9635DEB47F2DDF9_1FBC6EDD_2DC1D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/79/1C/F02545A7CE62671FB3B389ED124_9744265F_12B31.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0791CF02545A7CE62671FB3B389ED124/9744265F/12B31" vheight="" vwidth="500" orisrc="/__local/0/79/1C/F02545A7CE62671FB3B389ED124_9744265F_12B31.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/D1/E2/710C0638C25D25367A66DBBD1B6_4A841D1C_25187.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8D1E2710C0638C25D25367A66DBBD1B6/4A841D1C/25187" vheight="" vwidth="500" orisrc="/__local/8/D1/E2/710C0638C25D25367A66DBBD1B6_4A841D1C_25187.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/F2/4A/0208459664014427AE1A8EAF137_41ABB2D3_2C116.jpg" width="500" vsbhref="vurl" vurl="/_vsl/EF24A0208459664014427AE1A8EAF137/41ABB2D3/2C116" vheight="" vwidth="500" orisrc="/__local/E/F2/4A/0208459664014427AE1A8EAF137_41ABB2D3_2C116.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/82/E2/DB1F6799805F6FC4A4BBBA4EAA7_5CBB72EA_24BFD.jpg" width="500" vsbhref="vurl" vurl="/_vsl/C82E2DB1F6799805F6FC4A4BBBA4EAA7/5CBB72EA/24BFD" vheight="" vwidth="500" orisrc="/__local/C/82/E2/DB1F6799805F6FC4A4BBBA4EAA7_5CBB72EA_24BFD.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/06/83/DCDDBB7CF1616311E6220366A6A_727D65D1_20FB9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/40683DCDDBB7CF1616311E6220366A6A/727D65D1/20FB9" vheight="" vwidth="500" orisrc="/__local/4/06/83/DCDDBB7CF1616311E6220366A6A_727D65D1_20FB9.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">院衫、标语、吉祥物、签名板，各学院（书院）精心准备了各具特色的“见面礼”，为新学期第一天增添色彩。</span></p>
+<p style="text-align: center"><img src="/__local/2/E9/D7/BF391FA3780382B1E39B1A307C3_4AE06269_2204C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2E9D7BF391FA3780382B1E39B1A307C3/4AE06269/2204C" vheight="" vwidth="500" orisrc="/__local/2/E9/D7/BF391FA3780382B1E39B1A307C3_4AE06269_2204C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/C7/12/A0FA88651CFF3F6F69B6BE9B192_A92CA7E5_2327A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BC712A0FA88651CFF3F6F69B6BE9B192/A92CA7E5/2327A" vheight="" vwidth="500" orisrc="/__local/B/C7/12/A0FA88651CFF3F6F69B6BE9B192_A92CA7E5_2327A.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/3F/AC/657216FBE2C6CAB4752C9CC33E1_000407A5_26B8E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/13FAC657216FBE2C6CAB4752C9CC33E1/000407A5/26B8E" vheight="" vwidth="500" orisrc="/__local/1/3F/AC/657216FBE2C6CAB4752C9CC33E1_000407A5_26B8E.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/8E/FD/D08CB6285294952F7A0EBDF461C_9C5D0701_1A57E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/18EFDD08CB6285294952F7A0EBDF461C/9C5D0701/1A57E" vheight="" vwidth="500" orisrc="/__local/1/8E/FD/D08CB6285294952F7A0EBDF461C_9C5D0701_1A57E.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/F0/39/BF9AA7BF1D504C0419AA88CDAB8_B181A40D_2276A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1F039BF9AA7BF1D504C0419AA88CDAB8/B181A40D/2276A" vheight="" vwidth="500" orisrc="/__local/1/F0/39/BF9AA7BF1D504C0419AA88CDAB8_B181A40D_2276A.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/E0/29/2AA4E68A513F754BBA76B19C6B2_95E77F1A_1D970.jpg" width="500" vsbhref="vurl" vurl="/_vsl/DE0292AA4E68A513F754BBA76B19C6B2/95E77F1A/1D970" vheight="" vwidth="500" orisrc="/__local/D/E0/29/2AA4E68A513F754BBA76B19C6B2_95E77F1A_1D970.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/9E/E1/404996C50387531907CF732D063_6E66CA37_27A69.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D9EE1404996C50387531907CF732D063/6E66CA37/27A69" vheight="" vwidth="500" orisrc="/__local/D/9E/E1/404996C50387531907CF732D063_6E66CA37_27A69.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/33/99/54F5ABBAAB97429295E7F9A2CAA_87D77C0B_25CF4.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2339954F5ABBAAB97429295E7F9A2CAA/87D77C0B/25CF4" vheight="" vwidth="500" orisrc="/__local/2/33/99/54F5ABBAAB97429295E7F9A2CAA_87D77C0B_25CF4.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/F2/82/23702A8E0919E8B29B1D2EE37E1_E42D0237_204C0.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3F28223702A8E0919E8B29B1D2EE37E1/E42D0237/204C0" vheight="" vwidth="500" orisrc="/__local/3/F2/82/23702A8E0919E8B29B1D2EE37E1_E42D0237_204C0.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/34/7B/5BBEFE174708CF89D8D58875592_77ACC6FA_1F53A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3347B5BBEFE174708CF89D8D58875592/77ACC6FA/1F53A" vheight="" vwidth="500" orisrc="/__local/3/34/7B/5BBEFE174708CF89D8D58875592_77ACC6FA_1F53A.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/6F/03/C7DCC6805B336628F3FB6B1932C_D6FD72CF_1EF89.jpg" width="500" vsbhref="vurl" vurl="/_vsl/36F03C7DCC6805B336628F3FB6B1932C/D6FD72CF/1EF89" vheight="" vwidth="500" orisrc="/__local/3/6F/03/C7DCC6805B336628F3FB6B1932C_D6FD72CF_1EF89.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/6/A4/09/7FF17D07FBBE0C88D9782C5C036_1A189DFE_2274D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/6A4097FF17D07FBBE0C88D9782C5C036/1A189DFE/2274D" vheight="" vwidth="500" orisrc="/__local/6/A4/09/7FF17D07FBBE0C88D9782C5C036_1A189DFE_2274D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/1B/26/9258A70B1DBB44C2E7D6F1A61A7_9EA7B32F_245AC.jpg" width="500" vsbhref="vurl" vurl="/_vsl/41B269258A70B1DBB44C2E7D6F1A61A7/9EA7B32F/245AC" vheight="" vwidth="500" orisrc="/__local/4/1B/26/9258A70B1DBB44C2E7D6F1A61A7_9EA7B32F_245AC.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">一路同行，见证成长，开启新生活，家人朋友温暖陪伴。</span></p>
+<p style="text-align: center"><img src="/__local/D/61/A9/116B420C3404B4CDFD04B4E48C8_5BC4DE99_1ACEF.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D61A9116B420C3404B4CDFD04B4E48C8/5BC4DE99/1ACEF" vheight="" vwidth="500" orisrc="/__local/D/61/A9/116B420C3404B4CDFD04B4E48C8_5BC4DE99_1ACEF.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/3E/97/750BBE9AFDB47FB820BACEA53D5_9E40C767_23045.jpg" width="500" vsbhref="vurl" vurl="/_vsl/03E97750BBE9AFDB47FB820BACEA53D5/9E40C767/23045" vheight="" vwidth="500" orisrc="/__local/0/3E/97/750BBE9AFDB47FB820BACEA53D5_9E40C767_23045.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/0D/90/1AA6D7F6B2E172B31351E533552_E7BF9326_29DEA.jpg" width="500" vsbhref="vurl" vurl="/_vsl/90D901AA6D7F6B2E172B31351E533552/E7BF9326/29DEA" vheight="" vwidth="500" orisrc="/__local/9/0D/90/1AA6D7F6B2E172B31351E533552_E7BF9326_29DEA.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/63/8F/1AD8ED1F88070B406BCE0B61085_06140C24_287DD.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E638F1AD8ED1F88070B406BCE0B61085/06140C24/287DD" vheight="" vwidth="500" orisrc="/__local/E/63/8F/1AD8ED1F88070B406BCE0B61085_06140C24_287DD.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/0F/BB/40A28F178E87C6DF0DFD5ACDB49_6266D3D6_256EE.jpg" width="500" vsbhref="vurl" vurl="/_vsl/80FBB40A28F178E87C6DF0DFD5ACDB49/6266D3D6/256EE" vheight="" vwidth="500" orisrc="/__local/8/0F/BB/40A28F178E87C6DF0DFD5ACDB49_6266D3D6_256EE.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/2D/47/D6CADD2A2CB207DF907CA1D379D_0E032AF2_1DA88.jpg" width="500" vsbhref="vurl" vurl="/_vsl/42D47D6CADD2A2CB207DF907CA1D379D/0E032AF2/1DA88" vheight="" vwidth="500" orisrc="/__local/4/2D/47/D6CADD2A2CB207DF907CA1D379D_0E032AF2_1DA88.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/FB/14/DD590C9DC1B6A2D033155BAF830_FED106E9_2658D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1FB14DD590C9DC1B6A2D033155BAF830/FED106E9/2658D" vheight="" vwidth="500" orisrc="/__local/1/FB/14/DD590C9DC1B6A2D033155BAF830_FED106E9_2658D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/42/6D/8613E0C28D28386034DA52C1DCD_C1D18A66_2F03D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B426D8613E0C28D28386034DA52C1DCD/C1D18A66/2F03D" vheight="" vwidth="500" orisrc="/__local/B/42/6D/8613E0C28D28386034DA52C1DCD_C1D18A66_2F03D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/C0/C2/498E32540C99039582683F33C00_9479CAC5_21000.jpg" width="500" vsbhref="vurl" vurl="/_vsl/EC0C2498E32540C99039582683F33C00/9479CAC5/21000" vheight="" vwidth="500" orisrc="/__local/E/C0/C2/498E32540C99039582683F33C00_9479CAC5_21000.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/BA/E5/22C75D65C7FE4FA6A3B72F7BE8B_CB1CFE58_205B8.jpg" width="500" vsbhref="vurl" vurl="/_vsl/4BAE522C75D65C7FE4FA6A3B72F7BE8B/CB1CFE58/205B8" vheight="" vwidth="500" orisrc="/__local/4/BA/E5/22C75D65C7FE4FA6A3B72F7BE8B_CB1CFE58_205B8.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/63/BB/00A749FDC278CBC0DB0687396A0_BA0BE699_5AD65.jpg" width="500" vsbhref="vurl" vurl="/_vsl/363BB00A749FDC278CBC0DB0687396A0/BA0BE699/5AD65" vheight="" vwidth="500" orisrc="/__local/3/63/BB/00A749FDC278CBC0DB0687396A0_BA0BE699_5AD65.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/F7/97/B60B79B050E61FF9F684013002C_1EDBBF22_3E842.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7F797B60B79B050E61FF9F684013002C/1EDBBF22/3E842" vheight="" vwidth="500" orisrc="/__local/7/F7/97/B60B79B050E61FF9F684013002C_1EDBBF22_3E842.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/00/99/ACA2B4494233D1781B698304696_FE7FAF30_3AC16.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D0099ACA2B4494233D1781B698304696/FE7FAF30/3AC16" vheight="" vwidth="500" orisrc="/__local/D/00/99/ACA2B4494233D1781B698304696_FE7FAF30_3AC16.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/C3/72/C038415DFC7926D909F8B4156CE_11EA869B_2E3F1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0C372C038415DFC7926D909F8B4156CE/11EA869B/2E3F1" vheight="" vwidth="500" orisrc="/__local/0/C3/72/C038415DFC7926D909F8B4156CE_11EA869B_2E3F1.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/B0/A5/662ADF6EE0F037E9F703EE62A53_69D67F99_21FB2.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0B0A5662ADF6EE0F037E9F703EE62A53/69D67F99/21FB2" vheight="" vwidth="500" orisrc="/__local/0/B0/A5/662ADF6EE0F037E9F703EE62A53_69D67F99_21FB2.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">国际新生们也加入了这个温暖的大家庭，来自世界各国的笑容一起绽放在人大校园。</span></p>
+<p style="text-align: center"><img src="/__local/8/F8/90/D376617190771CB83EFD315504D_6558C671_1629F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8F890D376617190771CB83EFD315504D/6558C671/1629F" vheight="" vwidth="500" orisrc="/__local/8/F8/90/D376617190771CB83EFD315504D_6558C671_1629F.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/BD/6A/94B95528A202CE58F69EEF32F49_6BCD39F9_25D54.jpg" width="500" vsbhref="vurl" vurl="/_vsl/CBD6A94B95528A202CE58F69EEF32F49/6BCD39F9/25D54" vheight="" vwidth="500" orisrc="/__local/C/BD/6A/94B95528A202CE58F69EEF32F49_6BCD39F9_25D54.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/72/2E/918DAA6B19C40D77B9618E975A3_5F4C8485_1F1CB.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0722E918DAA6B19C40D77B9618E975A3/5F4C8485/1F1CB" vheight="" vwidth="500" orisrc="/__local/0/72/2E/918DAA6B19C40D77B9618E975A3_5F4C8485_1F1CB.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/9A/93/5AA09FE6F68219C6E08785BE14A_BD45509C_11419.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A9A935AA09FE6F68219C6E08785BE14A/BD45509C/11419" vheight="" vwidth="500" orisrc="/__local/A/9A/93/5AA09FE6F68219C6E08785BE14A_BD45509C_11419.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/E0/AD/648320F85DD6AEDE8719E75CA34_358190CF_22FDC.jpg" width="500" vsbhref="vurl" vurl="/_vsl/AE0AD648320F85DD6AEDE8719E75CA34/358190CF/22FDC" vheight="" vwidth="500" orisrc="/__local/A/E0/AD/648320F85DD6AEDE8719E75CA34_358190CF_22FDC.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">井然有序的报到现场离不开在校师生员工的辛勤工作，大家坚守岗位，履职尽责。</span></p>
+<p style="text-align: center"><img src="/__local/B/3B/70/A42BFAE9A7FEBF05FD339FB5B1D_898BE692_1ECBE.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B3B70A42BFAE9A7FEBF05FD339FB5B1D/898BE692/1ECBE" vheight="" vwidth="500" orisrc="/__local/B/3B/70/A42BFAE9A7FEBF05FD339FB5B1D_898BE692_1ECBE.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/FC/FF/FDFE2F5EEE4D6D93F2EE3B8B46F_B46DB424_2507B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0FCFFFDFE2F5EEE4D6D93F2EE3B8B46F/B46DB424/2507B" vheight="" vwidth="500" orisrc="/__local/0/FC/FF/FDFE2F5EEE4D6D93F2EE3B8B46F_B46DB424_2507B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/14/F9/3202C277D419A70E2F17879F947_EAC77A12_2F749.jpg" width="500" vsbhref="vurl" vurl="/_vsl/114F93202C277D419A70E2F17879F947/EAC77A12/2F749" vheight="" vwidth="500" orisrc="/__local/1/14/F9/3202C277D419A70E2F17879F947_EAC77A12_2F749.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/D7/CA/50BB089638F8DEF8BB82897C88B_B40C5A78_44856.jpg" width="500" vsbhref="vurl" vurl="/_vsl/ED7CA50BB089638F8DEF8BB82897C88B/B40C5A78/44856" vheight="" vwidth="500" orisrc="/__local/E/D7/CA/50BB089638F8DEF8BB82897C88B_B40C5A78_44856.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/80/B4/C529F122DBAD714F60155E33FFF_74E33A8C_4172C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/280B4C529F122DBAD714F60155E33FFF/74E33A8C/4172C" vheight="" vwidth="500" orisrc="/__local/2/80/B4/C529F122DBAD714F60155E33FFF_74E33A8C_4172C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/6D/BE/7A749ACE365F25C6FB4E3BAEB2F_C31D316B_29C17.jpg" width="500" vsbhref="vurl" vurl="/_vsl/16DBE7A749ACE365F25C6FB4E3BAEB2F/C31D316B/29C17" vheight="" vwidth="500" orisrc="/__local/1/6D/BE/7A749ACE365F25C6FB4E3BAEB2F_C31D316B_29C17.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/21/8F/0123386805CEB12DEF68C85405B_F0737A20_21328.jpg" width="500" vsbhref="vurl" vurl="/_vsl/4218F0123386805CEB12DEF68C85405B/F0737A20/21328" vheight="" vwidth="500" orisrc="/__local/4/21/8F/0123386805CEB12DEF68C85405B_F0737A20_21328.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/6A/87/10E3F791270EDE3027387B6837F_35C9B898_28AE0.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D6A8710E3F791270EDE3027387B6837F/35C9B898/28AE0" vheight="" vwidth="500" orisrc="/__local/D/6A/87/10E3F791270EDE3027387B6837F_35C9B898_28AE0.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/6/9F/13/3371766AFEC9B91FB9E437F31C5_4E79CE12_230B9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/69F133371766AFEC9B91FB9E437F31C5/4E79CE12/230B9" vheight="" vwidth="500" orisrc="/__local/6/9F/13/3371766AFEC9B91FB9E437F31C5_4E79CE12_230B9.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">校园之外，在各个交通枢纽，志愿者们早早等候，用温暖的微笑迎接抵京的新生。</span></p>
+<p style="text-align: center"><img src="/__local/3/F2/17/B79F0F62262884287A612EB5C90_9976BB63_1E0CC.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3F217B79F0F62262884287A612EB5C90/9976BB63/1E0CC" vheight="" vwidth="500" orisrc="/__local/3/F2/17/B79F0F62262884287A612EB5C90_9976BB63_1E0CC.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/FD/D2/BF73F5E7F5CDD16C0F9473207EE_F1747456_22474.jpg" width="500" vsbhref="vurl" vurl="/_vsl/DFDD2BF73F5E7F5CDD16C0F9473207EE/F1747456/22474" vheight="" vwidth="500" orisrc="/__local/D/FD/D2/BF73F5E7F5CDD16C0F9473207EE_F1747456_22474.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/1D/F1/F9EA6E6B94F6335FA03F183A996_92946C2A_24BB9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E1DF1F9EA6E6B94F6335FA03F183A996/92946C2A/24BB9" vheight="" vwidth="500" orisrc="/__local/E/1D/F1/F9EA6E6B94F6335FA03F183A996_92946C2A_24BB9.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/B6/69/8A1EF3112E66D6305EDC1882A64_A26FE40C_2082F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9B6698A1EF3112E66D6305EDC1882A64/A26FE40C/2082F" vheight="" vwidth="500" orisrc="/__local/9/B6/69/8A1EF3112E66D6305EDC1882A64_A26FE40C_2082F.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">入住新宿舍，在59号大院里拥有一方温馨的“小家”。</span></p>
+<p style="text-align: center"><img src="/__local/8/02/A5/4AB07DA6126A5C4FB7CF336970E_05E68149_263F7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/802A54AB07DA6126A5C4FB7CF336970E/05E68149/263F7" vheight="" vwidth="500" orisrc="/__local/8/02/A5/4AB07DA6126A5C4FB7CF336970E_05E68149_263F7.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/57/4B/16197528EFD231BB53194C0F1AD_2F9C93EE_2F0CA.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2574B16197528EFD231BB53194C0F1AD/2F9C93EE/2F0CA" vheight="" vwidth="500" orisrc="/__local/2/57/4B/16197528EFD231BB53194C0F1AD_2F9C93EE_2F0CA.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/4E/50/5AB57BD799D780306C2758E121A_596CCCDA_2F38C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A4E505AB57BD799D780306C2758E121A/596CCCDA/2F38C" vheight="" vwidth="500" orisrc="/__local/A/4E/50/5AB57BD799D780306C2758E121A_596CCCDA_2F38C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/E7/4D/FF10341C4723F43304A4480F440_8CD36C8D_2F116.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8E74DFF10341C4723F43304A4480F440/8CD36C8D/2F116" vheight="" vwidth="500" orisrc="/__local/8/E7/4D/FF10341C4723F43304A4480F440_8CD36C8D_2F116.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/EE/21/8865985B6019D1BADC48FAE8A4F_5EADF8FF_3D02D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/EEE218865985B6019D1BADC48FAE8A4F/5EADF8FF/3D02D" vheight="" vwidth="500" orisrc="/__local/E/EE/21/8865985B6019D1BADC48FAE8A4F_5EADF8FF_3D02D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/BA/B0/9C7EB917DF321EE2038237D0DE9_CEC06908_534C6.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1BAB09C7EB917DF321EE2038237D0DE9/CEC06908/534C6" vheight="" vwidth="500" orisrc="/__local/1/BA/B0/9C7EB917DF321EE2038237D0DE9_CEC06908_534C6.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/40/BE/F53F1A0B6B9E530ED81539E6D2E_B044EEA7_631C0.jpg" width="500" vsbhref="vurl" vurl="/_vsl/240BEF53F1A0B6B9E530ED81539E6D2E/B044EEA7/631C0" vheight="" vwidth="500" orisrc="/__local/2/40/BE/F53F1A0B6B9E530ED81539E6D2E_B044EEA7_631C0.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/BE/57/D6370F962D917FAB7F4D0199C46_556EB285_9A6B6.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0BE57D6370F962D917FAB7F4D0199C46/556EB285/9A6B6" vheight="" vwidth="500" orisrc="/__local/0/BE/57/D6370F962D917FAB7F4D0199C46_556EB285_9A6B6.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">苏州校区同时迎来了新面孔，在风光秀美的人大江南书写崭新的人生篇章。</span></p>
+<p style="text-align: center"><img src="/__local/D/CF/BB/442918B9FFF07DC27C9DA4073B5_A7509CBD_3CB0C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/DCFBB442918B9FFF07DC27C9DA4073B5/A7509CBD/3CB0C" vheight="" vwidth="500" orisrc="/__local/D/CF/BB/442918B9FFF07DC27C9DA4073B5_A7509CBD_3CB0C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/75/FD/61D61E9993378738FDCA62AB192_1AE8987E_24E4A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/875FD61D61E9993378738FDCA62AB192/1AE8987E/24E4A" vheight="" vwidth="500" orisrc="/__local/8/75/FD/61D61E9993378738FDCA62AB192_1AE8987E_24E4A.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/02/55/5DC8C977C9247275CF4385C9912_71140A1A_2A8FF.jpg" width="500" vsbhref="vurl" vurl="/_vsl/402555DC8C977C9247275CF4385C9912/71140A1A/2A8FF" vheight="" vwidth="500" orisrc="/__local/4/02/55/5DC8C977C9247275CF4385C9912_71140A1A_2A8FF.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/24/5B/85AA7B74A18C01E6BE406476753_B33865C1_291C1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D245B85AA7B74A18C01E6BE406476753/B33865C1/291C1" vheight="" vwidth="500" orisrc="/__local/D/24/5B/85AA7B74A18C01E6BE406476753_B33865C1_291C1.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">新学期，新起点，新征程。愿所有人大人独树一帜，勇走新路，成长为堪当时代重任的复兴栋梁、强国先锋。</span></p>
+<p style="text-align: center"><img src="/__local/E/0A/75/11E81D38D59E2D015D38B4168F5_8E9381A9_1B5CD.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E0A7511E81D38D59E2D015D38B4168F5/8E9381A9/1B5CD" vheight="" vwidth="500" orisrc="/__local/E/0A/75/11E81D38D59E2D015D38B4168F5_8E9381A9_1B5CD.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/8B/D2/72E0A774662C5563F40A1FCE2D5_C279A22A_67D0D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/38BD272E0A774662C5563F40A1FCE2D5/C279A22A/67D0D" vheight="" vwidth="500" orisrc="/__local/3/8B/D2/72E0A774662C5563F40A1FCE2D5_C279A22A_67D0D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;"><span style="font-size: 16px;">谱写独树一帜、勇走新路的新华章</span></p>
+<p style="text-align: center;"><span style="font-size: 16px;">——致中国人民大学全体迎新师生的感谢信</span></p>
+<p><span style="font-size: 16px;"></span></p>
+<p><span style="font-size: 16px;">亲爱的各位老师、志愿者同学：</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">今天，在各位老师、志愿者同学的共同努力和大力支持下，我们圆满完成了2023级新生迎新报到工作。八千多名来自五湖四海的“复兴栋梁、强国先锋”，跨越山川湖海相聚在人大校园，以“人大人”这个崭新的身份开启了新的生活。热情周到、便捷高效、安全有序的迎新工作背后，是各位老师、志愿者同学默默奉献的身影。你们热情的微笑、亲切的问候，温暖着每一位新生的心。在此，学校向大家致以衷心的感谢和诚挚的慰问，大家辛苦了！</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">我们看到，学校各部门提前部署、以“心”迎新，确保迎新线上线下全要素、接站入住全覆盖、课内课外全贯通；我们看到，学校和各院系（书院）精心布置迎新广场、科学安排报到专区，创新设置特色打卡活动，使新生第一时间感受学校鲜明的红色基因、热烈的迎新氛围；我们看到，各位老师和志愿者同学不言辛苦，在接机接站、校园引导、社区服务、绿色通道等关键环节用心用情提供“一站式”服务；我们看到，后勤物业部门提供放心的餐饮服务、暖心的公寓服务、舒心的入校环境，保卫部门加强交通安全管理，为新生的顺利报到保驾护航，等等。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">贴心便捷的周全服务和多姿多彩的迎新活动，生动诠释了人大人“党办的大学让党放心、人民的大学不负人民”的精神品格，集中展现了人大人“独树一帜、勇走新路”的精神追求，既为青春朝气的学子们带来家一般的温暖，也让新生接受了入校的第一次精神洗礼。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">新学期、新征程、新气象，希望大家再接再厉，继续做好新生入学教育和特色军训工作，认真做好日常教学科研管理工作，帮助广大新同学早日融入中国人民大学这个光荣的集体，在人大成为更好的自己，为坚定不移走好中国特色、世界一流大学新路注入新的动力、谱写新的华章。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">最后，向参与迎新工作的老师们、志愿者同学再次致以最衷心的感谢，祝大家开学快乐！</span></p>
+<p style="text-align: right;"><span style="text-align: justify; font-size: 16px;">党委书记 张东刚</span></p>
+<p style="text-align: right;"><span style="text-align: justify; font-size: 16px;">校&nbsp; 长 林尚立</span><br></p>
+<p style="text-align: right;"><span style="font-size: 16px;">2023年9月3日</span></p>
+<p><span style="font-size: 16px;"><br></span><br></p>
+<p><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5139.htm">五支英雄连队齐聚人大！上好国防教育第一课！</a></p>
+        <p>下一条：<a href="5136.htm">党委学生工作部（处）召开学习贯彻习近平新时代中国特色社会主义思想主题教育专题民主生活会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,391 @@
+http://xsc.ruc.edu.cn/info/1022/4454.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>铭记伟大胜利 捍卫和平正义——我校师生参观纪念中国人民志愿军抗美援朝出国作战70周年主题展览-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,铭记,伟大胜利,伟大,大胜,胜利,捍卫,和平,平正,正义,我校,师生,参观,纪念,中国人民,中国人,中国,国人,人民,志愿军,志愿,抗美援朝,美援,出国,作战,70,周年,主题,展览" />
+<META Name="description" Content="11月7日，我校组织部分学院师生代表前往中国人民革命军事博物馆，参观“铭记伟大胜利 捍卫和平正义——纪念中国人民志愿军抗美援朝出国作战70周年主题展览”，切身感受抗美援朝战争胜利的伟大意义和历史贡献，培养爱国情怀，增强民族自信。此次展览内容以时间为脉胳，设置“正义担当 决策出兵”“运动歼敌 稳定战线”“以打促谈 越战越强”“实现停战 胜利归国”“抗美援朝战争胜利的伟大意义和历史贡献”5个部分，以及“中国人..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4454,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>铭记伟大胜利 捍卫和平正义——我校师生参观纪念中国人民志愿军抗美援朝出国作战70周年主题展览</h3>
+            <i>发布日期：2020-11-09　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">11月7日，我校组织部分学院师生代表前往中国人民革命军事博物馆，参观“铭记伟大胜利 捍卫和平正义——纪念中国人民志愿军抗美援朝出国作战70周年主题展览”，切身感受抗美援朝战争胜利的伟大意义和历史贡献，培养爱国情怀，增强民族自信。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/0/AC/44/87D55D43FB80340CF3F30686C58_0CA3E0C1_18157.png" vsbhref="vurl" vurl="/_vsl/0AC4487D55D43FB80340CF3F30686C58/0CA3E0C1/18157" vheight="" vwidth="500" orisrc="/__local/0/2C/E8/A7343743CD890B7C9741DC3B94B_77E2F9C2_105EF2.png" class="img_vsb_content"></p>
+ <p>此次展览内容以时间为脉胳，设置“正义担当 决策出兵”“运动歼敌 稳定战线”“以打促谈 越战越强”“实现停战 胜利归国”“抗美援朝战争胜利的伟大意义和历史贡献”5个部分，以及“中国人民志愿军思想政治工作”“后勤保障工作”“伟大的抗美援朝运动”“最可爱的人”“不忘初心 牢记使命 永远奋斗”5个专题，全景式回顾展示抗美援朝战争的伟大历程，反映战争结束以来特别是党的十八大以来党、国家和军队建设发展的巨大成就。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/C/95/56/C9C71F51806E32E677275DE3C35_6A71748D_1A012.png" vsbhref="vurl" vurl="/_vsl/C9556C9C71F51806E32E677275DE3C35/6A71748D/1A012" vheight="" vwidth="500" orisrc="/__local/4/05/13/1B25D9CDF6CD9311BA17B4B4ECA_9B1370AB_11538C.png" class="img_vsb_content"></p>
+ <p>现场共展出照片542张、展品及文物1900余件，其中一级文物81件，首次对外展出文物824件。展览突出讲好英雄故事，结合具体战役战斗或重大事件，生动讲述黄继光、邱少云、杨根思等一大批英雄模范的光辉事迹。&nbsp;</p>
+ <p style="text-align: center;"><img width="500" src="/__local/1/88/1B/0313D51962654333534BE8E47F4_022267D0_F9745.png" vsbhref="vurl" vurl="/_vsl/1881B0313D51962654333534BE8E47F4/022267D0/F9745" vheight="" vwidth="500" orisrc="/__local/1/88/1B/0313D51962654333534BE8E47F4_022267D0_F9745.png" class="img_vsb_content"></p>
+ <p>参观结束，大家纷纷表示本次展览令人感到激动与震撼，虽然抗美援朝战争已经过去了70年，但是先辈们英勇顽强、不屈不挠的意志品质仍深深影响着每一个中华儿女。正如习近平总书记在纪念中国人民志愿军抗美援朝出国作战70周年大会上说过的那样，“伟大抗美援朝精神跨越时空、历久弥新，必须永续传承、世代发扬”。我们坚信，在对伟大抗美援朝精神的传承与弘扬下，中华儿女一定能秉持先辈们的坚强意志，不忘初心、牢记使命、不懈努力，为中华民族的伟大复兴持续奋斗！</p>
+ <p style="text-align: center;"><img width="500" src="/__local/F/58/7D/B8C8DB73A451E33B5066AD83C20_536AEE37_1BC77.png" vsbhref="vurl" vurl="/_vsl/F587DB8C8DB73A451E33B5066AD83C20/536AEE37/1BC77" vheight="" vwidth="500" orisrc="/__local/F/4A/60/B313265CEF91561F4BA2EF7492E_114490F5_151A49.png" class="img_vsb_content"></p>
+ <p>劳动人事学院2018级本科生龚睿翔表示，很感谢学校能给我们提供参观主题展览的珍贵机会。我的外公是中国人民志愿军的一员，从小在他的影响下，我对军人，对保家卫国的最可爱的人们，有着很深的敬仰之情。今天在军事博物馆全程听完了中国人民志愿军抗美援朝攻坚克难的光荣历史，听着细致入微的讲解，看着静静陈列在面前的历史展品，我的内心受到了极大的震撼——这不同于我们在课本上学到的知识点，也不同于平日里查阅的史料和观看的纪录片，而是真真切切的摆在眼前的历史。有那么一瞬间，我仿佛透过面前沉睡了70年的展品，看见了志愿军先烈们在鸭绿江，在长津湖，在上甘岭，为了那句“保和平，为祖国，就是保家乡”而前赴后继的英姿。在和同学们站在那面志愿军军旗前时，我想到了总书记说过的“伟大抗美援朝精神跨越时空、历久弥新，必须永续传承、世代发扬”，我想发自内心地对70年前在这面旗帜下浴血奋战的人们说一句，“谢谢你们！我们一定会继承你们的精神和品格，为了国家和人民不懈奋斗！</p>
+ <p>公共管理学院2019级本科生张景岳表示，参观完主题展览后我感慨良多。七十年前，中华优秀儿女组成的中国人民志愿军，肩负着人民的重托，民族的期望奔赴朝鲜战场，他们抵御了帝国主义的侵略扩张，捍卫了新中国的安全，维护了朝鲜半岛和亚洲地区的和平。谁是最可爱的人？是那些老一辈的革命家，他们经历了五次鏖战，经历了上甘岭的血夜，他们创造了威武雄壮的战争传奇，打败了武装到牙齿的对手，结束了“西方侵略者几百年来只要在东方的一个海岸上架起几尊大炮就可以霸占一个国家的时代”！看到博物馆里各个主题的展览，我感受到了当时党、军队和人民保家卫国的决心，也更加近距离地感受到了志愿军强大的精神力量，今天的我们，更要继承伟大抗美援朝精神，牢记总书记说过的“砥砺不畏强暴、反抗强权的民族风骨”“汇聚万众一心、勠力同心的民族力量”，对一切侵犯、分裂我国神圣领土的行为，给予迎头痛击，继续向世界展示蕴含在中国人民之中的磅礴力量。</p>
+ <p>统计学院2019级本科生杨子淳表示，今天我和同学们一起参观了军事博物馆纪念中国人民志愿军抗美援朝出国作战70周年主题展览。军旗，铁枪，日记，老照片，记录了志愿军的百折不挠与逆境突围，见证了最可爱的人们把信仰的种子植入灵魂，把忠诚的基因融入血脉，在壮烈燃烧中照亮中国未来之景。我为中国的强大与军人的责任感到骄傲与自豪，我感悟到军队和群众的血脉相融，也感受到了那些在中华儿女心底里孕育着的无限荣光。历史的车轮滚滚向前，时代的潮流浩浩荡荡，抗美援朝的精神之火代代续燃。在新时代，祖国的建设仍需人人投入，我还记得习近平总书记在纪念中国人民志愿军抗美援朝出国作战70周年大会上的讲话中指出，“我们要铭记抗美援朝战争的艰辛历程和伟大胜利，敢于斗争、善于斗争，知难而进、坚韧向前，把新时代中国特色社会主义伟大事业不断推向前进。”我们要扛起先辈的旗帜，继承和发扬伟大的抗美援朝精神，树立爱国报国的思想，付出自己的实践，做中国复兴之路上的无悔先锋和奋斗者。</p>
+ <p>公共管理学院2019级本科生石梦帆表示，参观完纪念中国人民志愿军抗美援朝出国作战70周年主题展览，一张张老相片仿佛把我带到了战士身边，共同见证抗美援朝战争的伟大胜利。正如习近平总书记指出的，“抗美援朝战争的胜利，是正义的胜利、和平的胜利、人民的胜利。”70年前，为了保卫和平、反抗侵略，党和政府毅然做出抗美援朝、保家卫国的历史性决策，迅速组建中国人民志愿军出国同“联合国军”作战。这一战，打出了国威，打出了军威，打出了大国地位。无数英雄儿女保家卫国，同侵略者较量，在武器装备、后勤体系均居于劣势的情况下，通过大无畏的革命英雄精神和极高超的战略战术水平，击败不可一世的“联合国军”，创造出战争史上的一个又一个奇迹，歌唱出中华儿女的一曲又一曲高歌。“天地英雄气，千秋尚凛然”，他们都是最可爱的人，都是我们应当永远景仰学习的人。非常感谢学校为我们提供了这样一次宝贵的参观机会，我一定会铭记先辈们的精神品格，将自己的青春书写在祖国大地上。</p>
+ <p class="vsbcontent_end">明德书院2020级本科生吴家怡表示，在中国人民志愿军抗美援朝出国作战70周年之际，我跟随学校来到了中国人民革命军事博物馆参观纪念中国人民志愿军抗美援朝出国作战70周年主题展览。听着讲解人员细致的解说，我们一起回到了那段波澜壮阔的岁月。70年前，面对美国悍然武装干涉朝鲜内战和侵犯中国领土主权的行为，在极为艰难的条件下，中国人民志愿军毅然决然选择“雄赳赳，气昂昂，跨过鸭绿江”。犹记得总书记曾在纪念中国人民志愿军抗美援朝出国作战70周年大会上指出，“面对来自各方面的风险挑战，面对各种阻力压力，中国人民总能逢山开路、遇水架桥，总能展现大智大勇、锐意开拓进取，‘杀出一条血路’！” 这些最可爱的人们正是这样不怕困难，不惧牺牲，团结协作，不懈奋斗，最终取得了抗美援朝战争的伟大胜利。而当下的我们，更应该继承先辈的品格，传承伟大抗美援朝精神，不忘初心，跟随革命先辈的步伐，不怕困难，以国为先，努力学习，向着“国民表率，社会栋梁”的目标奋勇前进！</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4465.htm">第三期“蒲公英计划”项目成功举办首次学员见面会</a></p>
+        <p>下一条：<a href="4438.htm">奋斗新征程｜人大学子热议党的十九届五中全会精神</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

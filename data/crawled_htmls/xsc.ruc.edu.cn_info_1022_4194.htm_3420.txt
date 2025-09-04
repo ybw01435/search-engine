@@ -1,0 +1,409 @@
+http://xsc.ruc.edu.cn/info/1022/4194.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>2019年学生工作十件大事-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,2019,学生,工作,十件,大事" />
+<META Name="description" Content="​2019年，学工系统在学校党委领导下，坚持立德树人，加强思想引领，抓住中华人民共和国成立70周年这一重要契机深入开展教育活动，深化“不忘初心、牢记使命”主题教育积极推进学生工作改革完善，各方面工作取得了长足进步。值此辞旧迎新之际，精选2019年学生工作十件大事，与君共勉，砥砺奋斗志，展望新十年！人大学子圆满完成庆祝中华人民共和国成立70周年系列重大活动任务2019年10月1日，庆祝中华人民共和国成立70周年大会在..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4194,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>2019年学生工作十件大事</h3>
+            <i>发布日期：2020-01-25　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">2019年，学工系统在学校党委领导下，坚持立德树人，加强思想引领，抓住中华人民共和国成立70周年这一重要契机深入开展教育活动，深化“不忘初心、牢记使命”主题教育积极推进学生工作改革完善，各方面工作取得了长足进步。值此辞旧迎新之际，精选2019年学生工作十件大事，与君共勉，砥砺奋斗志，展望新十年！</p>
+ <p style="text-align: center;"><span style="font-size: 16px;"><strong>人大学子圆满完成庆祝中华人民共和国成立70周年系列重大活动任务</strong></span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/D/D1/60/2E4AB7B1E9EEA537FF43FCE2109_7D123F4D_13A18.jpg" vwidth="500" vheight="" vurl="/_vsl/DD1602E4AB7B1E9EEA537FF43FCE2109/7D123F4D/13A18" vsbhref="vurl" orisrc="/__local/D/D1/60/2E4AB7B1E9EEA537FF43FCE2109_7D123F4D_13A18.jpg" class="img_vsb_content"></p>
+ <p>2019年10月1日，庆祝中华人民共和国成立70周年大会在天安门广场举行。习近平出席庆祝大会并发表重要讲话。2000余名人大师生参与群众游行、广场合唱、晚会联欢、志愿服务工作，向祖国报到、向人民报到。</p>
+ <p style="text-align: center;"><span style="font-size: 16px;"><strong>“我和我的祖国”主题教育活动全面开展</strong></span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/9/47/C4/9DF03DEA04F820F041176B79B1C_A64FF7EC_16010.jpg" vwidth="500" vheight="" vurl="/_vsl/947C49DF03DEA04F820F041176B79B1C/A64FF7EC/16010" vsbhref="vurl" orisrc="/__local/9/47/C4/9DF03DEA04F820F041176B79B1C_A64FF7EC_16010.jpg" class="img_vsb_content"></p>
+ <p>2019年，学工系统抓住中华人民共和国成立70周年这一重要教育契机，围绕“我和我的祖国”这一主题，全面开展“我与祖国共奋进”理想信念教育，“中华文明代代传”精神传承活动，“不忘初心再出发”纪念庆祝活动，“我为祖国学本领”学习学术活动，“我为祖国强体魄”体育锻炼活动，“知行合一长才干”实践调研活动，“祖国有我更美丽”奉献公益活动，“创想未来绘宏图”创新创意活动，“青春逐梦庆华诞”文化艺术活动，“祖国我想对你说”宣传展示活动等十大模块的教育活动，全面弘扬爱国主义精神，营造喜迎祖国70华诞的校园氛围。</p>
+ <p style="text-align: center;"><span style="font-size: 16px;"><strong>人大学子参加纪念五四运动100周年大会</strong></span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/3/91/C8/5E2ED6CAB9036BD9C157A20E202_D128A125_CCA9.jpg" vwidth="500" vheight="" vurl="/_vsl/391C85E2ED6CAB9036BD9C157A20E202/D128A125/CCA9" vsbhref="vurl" orisrc="/__local/3/91/C8/5E2ED6CAB9036BD9C157A20E202_D128A125_CCA9.jpg" class="img_vsb_content"></p>
+ <p>2019年4月30日，纪念五四运动100周年大会在北京人民大会堂隆重举行，习近平总书记出席大会并发表重要讲话，我校134名青年师生代表在人民大会堂现场聆听讲话，共同见证“百年五四”的重要时刻。</p>
+ <p style="text-align: center;"><span style="font-size: 16px;"><strong>召开“不忘初心、牢记使命”全面深化三全育人协同育人体系——中国人民大学人才培养工作会议</strong></span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/D/D8/C4/FD268299B8627CC9E46F6B2F401_2AA2A269_6F34.jpg" vwidth="500" vheight="" vurl="/_vsl/DD8C4FD268299B8627CC9E46F6B2F401/2AA2A269/6F34" vsbhref="vurl" orisrc="/__local/D/D8/C4/FD268299B8627CC9E46F6B2F401_2AA2A269_6F34.jpg" class="img_vsb_content"></p>
+ <p>2019年10月22日，学校召开“不忘初心、牢记使命”全面深化三全育人协同育人体系——中国人民大学人才培养工作会议，全面总结了一段时期以来学校人才培养工作，查找问题，创新思路，落实立德树人根本任务，构建全员、全程、全方位育人体系和德智体美劳高水平人才培养体系，为做好新时代人才培养工作明确方向。</p>
+ <p style="text-align: center;"><span style="font-size: 16px;"><strong>与国家电网有限公司结对共建，共筑三全育人格局</strong></span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/7/C5/8F/A30DE0C697FBEC3CD54C9754168_55E87C21_1046D.jpg" vwidth="500" vheight="" vurl="/_vsl/7C58FA30DE0C697FBEC3CD54C9754168/55E87C21/1046D" vsbhref="vurl" orisrc="/__local/7/C5/8F/A30DE0C697FBEC3CD54C9754168_55E87C21_1046D.jpg" class="img_vsb_content"></p>
+ <p>2019年，根据教育部、国资委统一安排，我校与国家电网有限公司结对共建，合力共筑全员全过程全方位育人格局。时任国家电网有限公司董事长、党组书记寇伟同志，国家电网有限公司总经理、党组副书记辛保安同志先后为人大学子授课。国网骨干，“时代楷模”、“改革先锋”张黎明，全国劳模、全国道德模范许启金应邀担任校外辅导员，同学们通过讲座、一线调研、企业参访、师生座谈等方式与校外辅导员深度交流，高校与国企合作育人效果突出，受到上级充分肯定。2019年9月23日，在全国高校辅导员优秀骨干培训班上，张黎明作为唯一一位高校校外辅导员代表，做经验分享发言。</p>
+ <p style="text-align: center;"><span style="font-size: 16px;"><strong>启动新生导师引航计划</strong></span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/5E/9D/B9748E6D0BE6EBB0CF6D6932ED2_7F4B2CD5_D59D.jpg" vwidth="500" vheight="" vurl="/_vsl/C5E9DB9748E6D0BE6EBB0CF6D6932ED2/7F4B2CD5/D59D" vsbhref="vurl" orisrc="/__local/C/5E/9D/B9748E6D0BE6EBB0CF6D6932ED2_7F4B2CD5_D59D.jpg" class="img_vsb_content"></p>
+ <p>2019年秋季学期，“新生导师引航计划”全面实施，有效动员包括学校领导、教学名师、管理干部、离退休教职工在内的一千三百多名教师干部参与其中，为每一名本科新生配备成长导师，从全面关心、深度辅导、答疑释惑、引导自主等四个方面开展新生辅导，通过“面对面”交流，促进“心贴心”互动，实现“手拉手”进步，使新生从入学起就能够得到更加直接、深入、有效的学业和生活辅导。</p>
+ <p style="text-align: center;"><span style="font-size: 16px;"><strong>我校在读博士生周晓辉获评全国模范退役军人</strong></span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/9/E8/60/D6A642A54332E9FA4107DC77B33_DF598D91_1AD82.jpg" vwidth="500" vheight="" vurl="/_vsl/9E860D6A642A54332E9FA4107DC77B33/DF598D91/1AD82" vsbhref="vurl" orisrc="/__local/9/E8/60/D6A642A54332E9FA4107DC77B33_DF598D91_1AD82.jpg" class="img_vsb_content"></p>
+ <p>2019年7月26日，全国退役军人工作会议召开，党和国家领导人习近平、李克强、王沪宁等在北京会见了会议全体代表。会议表彰了401名全国模范退役军人、91个全国退役军人工作模范单位和76名全国退役军人工作模范个人。我校新闻学院在读博士周晓辉同学荣获“全国模范退役军人”称号，是全国荣获此荣誉的唯一在校学生。</p>
+ <p style="text-align: center;"><span style="font-size: 16px;"><strong>“千人百村”实践育人项目入选教育部首批高校思想政治工作精品项目</strong></span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/F/16/12/CCB481A38C95160EED010D96BE7_0771D54F_1788A.jpg" vwidth="500" vheight="" vurl="/_vsl/F1612CCB481A38C95160EED010D96BE7/0771D54F/1788A" vsbhref="vurl" orisrc="/__local/F/16/12/CCB481A38C95160EED010D96BE7_0771D54F_1788A.jpg" class="img_vsb_content"></p>
+ <p>2019年，“千人百村”实践育人项目入选教育部首批高校思想政治工作精品项目。445名人大学子围绕“壮丽七十年，建功新时代”的主题深入全国100多个行政村开展调研，靳诺书记、刘伟校长等学校领导分赴全国各地看望实践学生。</p>
+ <p style="text-align: center;"><span style="font-size: 16px;"><strong>学生奖励资助体系进一步完善，优化“资助育人”</strong></span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/7/12/60/DC350C198F3429CB444DC6C3803_3202E527_1232A.jpg" vwidth="500" vheight="" vurl="/_vsl/71260DC350C198F3429CB444DC6C3803/3202E527/1232A" vsbhref="vurl" orisrc="/__local/7/12/60/DC350C198F3429CB444DC6C3803_3202E527_1232A.jpg" class="img_vsb_content"></p>
+ <p>2019年，在“不忘初心、牢记使命”主题教育期间，学校立行立改，通过学生奖励资助调整改革方案，将全日制研究生纳入家庭经济困难认定范围，并设立“基本助学金”与“国家助学金”相配合，实现家困生助学金全覆盖；增设“学习进步奖学金”，奖励上一学年学习成绩取得明显进步的二年级及以上全日制本科生，激励所有学生刻苦学习、奋发向上；扩大研究生获得学习优秀奖的范围和比例，扩大和稳定研究生学习学术类奖学金的覆盖面，促进研究生学术科研能力提升。</p>
+ <p style="text-align: center;"><span style="font-size: 16px;"><strong>实行学生工作清单制，加强质量管理</strong></span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/0/49/D1/549C34206E785596E888FA98DFC_0D0FA21F_12E1F.jpg" vwidth="500" vheight="" vurl="/_vsl/049D1549C34206E785596E888FA98DFC/0D0FA21F/12E1F" vsbhref="vurl" orisrc="/__local/0/49/D1/549C34206E785596E888FA98DFC_0D0FA21F_12E1F.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_end">2019年，学工系统首次对照《学院学生工作重点任务清单（试行）》对学院学生工作进行评分，加强对基层学生工作的督导和管理；召开两周一次的学工书记工作例会，加强通气指导，同时组织相关研讨，推广成功经验，多措并举提升基层学院学生工作队伍专业化职业化水平，推动学院学生工作朝着精准化、精细化和高质量方向发展。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4195.htm">暖心传递｜我在家乡为你加油鼓劲！</a></p>
+        <p>下一条：<a href="4193.htm">欢喜年夜饭 共叙人大情</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

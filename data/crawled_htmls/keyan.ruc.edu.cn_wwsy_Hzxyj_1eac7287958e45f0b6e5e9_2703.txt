@@ -1,0 +1,695 @@
+http://keyan.ruc.edu.cn/wwsy/Hzxyj/1eac7287958e45f0b6e5e9e21eff3c17.htm
+<!doctype html>
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"> 
+<meta content="IE=11,10,9,edge" http-equiv="X-UA-Compatible"> 
+<meta content="IE=edge,Chrome=1" http-equiv="X-UA-Compatible"> 
+<title>
+            中国人民大学科研处
+        </title> 
+<meta name="Keywords" content="中国人民大学科研处"> 
+<meta name="Description" content="中国人民大学科研处"> 
+<link href="../../css/swiper-4.1.6.min.css" rel="stylesheet"> 
+<link href="../../css/global.css" rel="stylesheet"> 
+<link href="../../css/style.css" rel="stylesheet"> 
+<link href="../../css/share_style0_16.css" rel="stylesheet"> 
+<script src="../../js/share.js">
+        </script> 
+<style>
+			/* .Crumbs_r>ul a:first-of-type {
+			    display: contents;
+			}
+			 */
+/* 			.Crumbs_r>ul a+a::before {
+				content: '/';
+				height: 20px;
+				line-height: 20px;
+				font-weight: 400;
+			} */
+			.Crumbs_r>ul a+a+a::before {
+				content: '/';
+				height: 20px;
+				line-height: 20px;
+				font-weight: 400;
+			}
+		</style><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="最新研究" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="最新研究" /><meta name="author" content="赵旭东" /><meta name="description" content="互惠人类学强调人群之间的往来互动，而“一带一路”倡议带动了中国乃至世界人类学的一种整体转向。互惠人类学的理念在一种超越既有孤立定点研究之上的在通道、道路以及走廊等相互联通性语境中得到了全新创造。" /><meta name="keywords" content="" /><meta name="ArticleTitle" content="赵旭东：互惠人类学再发现" /><meta name="PubDate" content="2019-05-30 08:39:14" /><meta name="ContentSource" content="" /><meta name="Image" content="null" /><meta name="Url" content="null" /><script type='text/javascript' src='/publish/gPublic/all.js'></script><link rel='shortcut icon' href=''></head><body >
+
+    
+        <!-- 头部 -->
+
+<div class="header w">
+            <div class="header_wrapper clearfix">
+                <h1 class="header_wrapper_left">
+                    <a class="logo" href="../../index.htm">
+                        <img alt="" src="../../images/logo.png" title="中国人民大学"/>
+                    </a>
+                </h1>
+                <div class="header_wrapper_right clearfix">
+                    <div class="login">
+                        <a href="../../Home/index.blk.htm" >
+                            登陆内网
+                        </a>
+                        
+            <a href="http://research.ruc.edu.cn">科研系统</a>
+                    </div>
+                    <div class="search">
+            <form action="/cms/web/search/index.jsp" id="form" method="post">
+                <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                    <input class="search_icon" name="" type="submit" value="" >
+                <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                </input>
+              
+            </form>
+
+                    </div>
+                    <script>
+                        function submit(){
+                            $('#form').submit();
+                        }
+                        function submit1(){
+                            $('#form1').submit();
+                        }
+                    </script>
+                </div>
+                <div class="phone_header_right">
+                    <span class="phone_header_right_nav">
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                    </span>
+                    <span class="phone_header_right_btn">
+                    </span>
+                </div>
+                <div "="" class="psoogee" style="display:none;">
+                    <a href="../../Home/index.blk.htm"  style="font-size:12px; color:#9d9d9d;  ">
+                        登陆内网
+                    </a>
+                   
+                 <a href="http://research.ruc.edu.cn">科研系统</a>
+                </div>
+            </div>
+        </div>
+        <!-- 手机端浏览下搜索框 -->
+        <div class="phone_search">
+            <div class="phone_search_conment clearfix">
+                <div class="form_input">
+          <form action="/cms/web/search/index.jsp" id="form1" method="post">
+              <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+              <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+              </input>
+
+          </form>
+                </div>
+                <div class="btn">
+                    <span onclick="submit1()">
+                        搜索
+                    </span>
+                </div>
+            </div>
+        </div>
+        <!-- 导航 -->
+        <div class="nav">
+            <ul class="clearfix w">
+                <li class="home">
+                    <a href="../index.htm">
+                        首页
+                    </a>
+                </li>
+                <li class="li-goto">
+                    <a href="../zhjs/index.htm">
+                        关于我们
+                    </a>
+                    <div class="nav-down">
+                        <a href="../zhjs/bmjj/index.htm">
+                           部门简介
+                        </a>
+                        <a href="../zhjs/ryfg/index.htm">
+                           人员分工
+                        </a>
+                        <a href="../zhjs/kymstxl/index.htm">
+                           科研秘书通讯录
+                        </a>
+                        <a href="../zhjs/NHNzhxx/index.htm">
+                           综合信息
+                        </a>
+                    </div>
+                </li>
+        <li class="li-goto">
+            <a href="../kyxm2/gjj/gjskhjyysdlxk/index.htm">
+                科研项目
+            </a>
+            <div class="nav-down">
+                <a href="../kyxm2/gjj/index.htm">
+                   国家级
+                </a>
+                <a href="../kyxm2/sbj/index.htm">
+                   省部级
+                </a>
+                <a href="../kyxm2/qt/index.htm">
+                   其他
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../rdzs/index.htm">
+                人大指数
+            </a>
+            <div class="nav-down">
+                <a href="../rdzs/fbhxw/index.htm">
+                   发布会新闻
+                </a>
+                <a href="../rdzs/zsbg/index.htm">
+                   指数报告
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../kyjx/index.htm">
+                科研奖项
+            </a>
+            <div class="nav-down">
+                <a href="../kyjx/gdxxkxyjyxcgj/index.htm">
+                   高等学校科学研究优秀成果奖
+                </a>
+                <a href="../kyjx/gjshkxjjxmyxcgj/index.htm">
+                   国家社会科学基金项目优秀成果奖
+                </a>
+                <a href="../kyjx/bjszxshkxyjyxcgj/index.htm">
+                   北京市哲学社会科学优秀成果奖
+                </a>
+                <a href="../kyjx/bjskxjsj/index.htm">
+                   北京市科学技术奖
+                </a>
+                <a href="../kyjx/wyzrwshkxzscjj/index.htm">
+                   吴玉章人文社会科学终身成就奖
+                </a>
+                <a href="../kyjx/zgrmdxkxyjyxcgj/index.htm">
+                   中国人民大学科学研究优秀成果奖
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../kyjg/index.htm">
+                科研机构
+            </a>
+            <div class="nav-down">
+                <a href="../kyjg/gxxxzk/index.htm">
+                   高端智库
+                </a>
+                <a href="../kyjg/jybrwskzdyjjd/index.htm">
+                   教育部人文社会科学重点研究基地
+                </a>
+                <a href="../kyjg/bjgxgjjcxzx/index.htm">
+                   北京高校高精尖创新中心
+                </a>
+                <a href="../kyjg/bjszxshkxyjjd/index.htm">
+                   北京市哲学社会科学研究基地
+                </a>
+                <a href="../kyjg/cxgd2/index.htm">
+                   创新高地
+                </a>
+                <a href="../kyjg/kxyyjjg/index.htm">
+                   跨学院研究机构
+                </a>
+                <a href="../kyjg/ysyjjg/index.htm">
+                   院属研究机构
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../dqgz/index.htm">
+                党群工作
+            </a>
+            <div class="nav-down">
+            </div>
+        </li>
+
+      </ul>
+        </div>
+        <!-- 手机端导航 -->
+        <div class="phone_nav">
+            <div class="fl">
+                <ul>
+                    <li>
+                        <a href="../index.htm">
+                            <em>
+                                首页
+                            </em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../zhjs/index.htm">
+                            <em>
+                                关于我们
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../zhjs/bmjj/index.htm">
+                                  部门简介
+                               </a>
+                               <a href="../zhjs/ryfg/index.htm">
+                                  人员分工
+                               </a>
+                               <a href="../zhjs/kymstxl/index.htm">
+                                  科研秘书通讯录
+                               </a>
+                               <a href="../zhjs/NHNzhxx/index.htm">
+                                  综合信息
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+          <li>
+              <a href="../kyxm2/gjj/gjskhjyysdlxk/index.htm">
+                  <em>
+                      科研项目
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../kyxm2/gjj/index.htm">
+                        国家级
+                     </a>
+                     <a href="../kyxm2/sbj/index.htm">
+                        省部级
+                     </a>
+                     <a href="../kyxm2/qt/index.htm">
+                        其他
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../rdzs/index.htm">
+                  <em>
+                      人大指数
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../rdzs/fbhxw/index.htm">
+                        发布会新闻
+                     </a>
+                     <a href="../rdzs/zsbg/index.htm">
+                        指数报告
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../kyjx/index.htm">
+                  <em>
+                      科研奖项
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../kyjx/gdxxkxyjyxcgj/index.htm">
+                        高等学校科学研究优秀成果奖
+                     </a>
+                     <a href="../kyjx/gjshkxjjxmyxcgj/index.htm">
+                        国家社会科学基金项目优秀成果奖
+                     </a>
+                     <a href="../kyjx/bjszxshkxyjyxcgj/index.htm">
+                        北京市哲学社会科学优秀成果奖
+                     </a>
+                     <a href="../kyjx/bjskxjsj/index.htm">
+                        北京市科学技术奖
+                     </a>
+                     <a href="../kyjx/wyzrwshkxzscjj/index.htm">
+                        吴玉章人文社会科学终身成就奖
+                     </a>
+                     <a href="../kyjx/zgrmdxkxyjyxcgj/index.htm">
+                        中国人民大学科学研究优秀成果奖
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../kyjg/index.htm">
+                  <em>
+                      科研机构
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../kyjg/gxxxzk/index.htm">
+                        高端智库
+                     </a>
+                     <a href="../kyjg/jybrwskzdyjjd/index.htm">
+                        教育部人文社会科学重点研究基地
+                     </a>
+                     <a href="../kyjg/bjgxgjjcxzx/index.htm">
+                        北京高校高精尖创新中心
+                     </a>
+                     <a href="../kyjg/bjszxshkxyjjd/index.htm">
+                        北京市哲学社会科学研究基地
+                     </a>
+                     <a href="../kyjg/cxgd2/index.htm">
+                        创新高地
+                     </a>
+                     <a href="../kyjg/kxyyjjg/index.htm">
+                        跨学院研究机构
+                     </a>
+                     <a href="../kyjg/ysyjjg/index.htm">
+                        院属研究机构
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../dqgz/index.htm">
+                  <em>
+                      党群工作
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                  </li>
+                
+              </ul>
+          </li>
+        </ul>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div class="masking">
+        </div>        <!-- 部门概况中间区域内容 -->
+        <div class="RUC_DepartmentProfile clearfix">
+            <div class="w ">
+                <!-- 左边区域 -->
+                <div class="RUC_DepartmentProfile_l">
+
+
+  <ul class="title">
+    <h2>最新研究</h2>
+  </ul>
+				</div>
+                <script>
+                    $(function(){
+						$(".nav_list>ul>li>a").click(function(
+							$(this).parent().find(">ul").toggle();
+						))
+					})
+				</script>
+                <!-- 右边区域 -->
+                <div class="RUC_DepartmentProfile_r">
+                    <div class="Crumbs">
+                        <h6>
+                             最新研究
+                        </h6>
+                        <div class="Crumbs_r">
+                            <ul>
+                               <a href="../../index.htm">首页</a>
+                               <a href="../index.htm">外网首页</a>
+                               <a href="index.htm">最新研究</a>
+							</ul>
+                        </div>
+                    </div>
+                    <div class="text_conment">
+                        <h3 class="xs_tile" style="font-size:24px;">
+                            赵旭东：互惠人类学再发现
+                        </h3>
+                        <p class="xs_data">
+                            发布时间：2019.05.30 
+                        </p>
+						<img src="../../images/2021-03/0cc5f877633043b8983bd149d492f665.jpg" width="300" alt="" style="width:300px; display:block; margin:0 auto;">
+                        <p style="text-align:center">来源：《中国社会科学》&nbsp; 2018,(7):106-117</p><p style="text-align:center">作者：赵旭东</p><p><span style="font-family: 微软雅黑, sans-serif; color: black; background: white; font-size: 16px;">作者简介：</span></p><p style="text-indent: 2em; text-align: justify;"><strong><span style="font-family: 楷体, 楷体_GB2312, SimKai; font-size: 14px;">赵旭东，中国人民大学人类学研究所所长，社会与人口学院教授，博士生导师，中国人民大学社会学理论与方法研究中心特聘研究员，中央民族大学兼职教授。1965年生人，1998年获得北京大学博士学位，师从费孝通教授。先后任教于北京大学社会学系（1998年—2005年）、中国农业大学人文与发展学院社会学系（2005年—2011年），曾任该系系主任。2002年到2004年之间，先后在英国伦敦经济学院（LSE）以及荷兰莱顿大学从事访问研究。曾兼任《中国农业大学学报》（社会科学版）常务副主编、执行主编（2007—2011年）。2010年度教育部“新世纪人才”。中国社会学会理事，北京市社会心理学会常务理事。研究兴趣主要包括：（1）乡村社会结构与纠纷解决过程的法律人类学研究；（2）中国意识与现代中国观念的成长；（3）民族地区习惯法的社会、生态与文化机制的比较研究等。先后发表中英文论文百余篇，代表性著作为《权力与公正——乡土社会的纠纷解决与权威多元》（2003年天津古籍出版社）、《否定的逻辑——反思中国乡村社会研究》（2008年民族出版社）、《文化的表达——人类学的视野》（2009年中国人民大学出版社）、《法律与文化——法律人类学研究与中国经验》（2011年北京大学出版社）、《本土异域间——人类学研究中的自我、文化与他者》（2011年北京大学出版社）、《结构与再生产：吉登斯的社会理论》（2017年中国人民大学出版社）以及《文化转型人类学》（2017年中国人民大学出版社）等。</span></strong></p><p><span style="font-family: 微软雅黑, sans-serif; color: black; background: white; font-size: 16px;">文章摘要：</span></p><p style="text-align: justify; text-indent: 2em;">互惠人类学强调人群之间的往来互动，而“一带一路”倡议带动了中国乃至世界人类学的一种整体转向。互惠人类学的理念在一种超越既有孤立定点研究之上的在通道、道路以及走廊等相互联通性语境中得到了全新创造。人类群体的集体性存在和的互惠保障了此种文明成果积累的可能。曾经的民族国家构建的前提就是地理空间上的人为的分离以及彼此界限的划分，这是一种现代分离技术的直接体现，“一带一路”从“合”而非“分”的意义上重新营造出一种人类命运共同体的想象，并试图去包容多样性的差异。文明也因此而可以在此脉络上有一种积蓄，而呼唤一种互惠人类学的出现和发挥作用，也便成为中国人类学在这方面应做的努力。</p><p style="text-align: justify; text-indent: 2em;">“一带一路”是作为一个东方国家的中国在21世纪第一个十年过后所提出来的一种世界性发展战略，它同时也是这个东方国家对于世界秩序格局总体走向的一种适时判断和把握，更可以说是对于当今现实世界所涌现出来的并且越来越具支配性的一种互联互通新时代的直接回应。它的世界关怀以及对跨越族群和民族国家边界的文化差异性的包容，间接带动了中国乃至世界人类学的一种可能的整体转向，即将一种传统意义上人类学家所熟知的互惠人类学的理念，在超越既有孤立定点研究之上的在通道、道路以及走廊等等相互联通性语境中一种新创造、新主张以及新作为。由此可以预见，它将带来一种知识生产上的新视野以及新增长点的出现和繁荣。并且，它的核心论题将会涉及人类生活的诸多方面，比如一种基于互惠观念的人类学的展开、互联网与世界经验的共享以及种种创新性人类共享领域的文化实践、基于互惠的交流所产生的区域与世界新秩序的构造以及人工智能基础上的人机互惠的新人类未来的文化与社会图景等等。而所有这些，都必然是要以对一种人类学的基于人际社会交流的互惠观念的理解为前提，换言之，互惠造就了人类文明的独特性，整合了社会之中各自分散开来的独立个体，与此同时，人类文明在未来的持续会基于一种人的互惠观念的新发展，在这一点上，中国无疑是这个发展链条中的一个不可逾越的重要节点。</p><p style="text-align: justify; text-indent: 2em;">首先，基于一种人类共识而提出来的基本假设便是，人类群体的社会性存在为由一种互惠关系的缔结而得以构建起来，与此同时，目的在于搭建交往两端相互性联系和约束的互惠观念，也成为构建起彼此交往两端之间可以共享的一种社会关系结构的基础，在此基础之上，人类发展出了自己诸多可以跨区域交流分享的文明形态。不论是政治、经济、文化、宗教以及教育等诸多人类社会生活的领域，它们无疑都属于是人类发展所不断积累起来的文明成果，但在一种前提意义上，都无法真正脱离开一种互惠的行动逻辑而去构建其自身。甚至可以说，人类互惠关系的存在和持续真正保障了此种文明成果的积累和发挥其作用成为了一种可能。</p><p style="text-align: justify; text-indent: 2em;">而单就一种社会与文化的属性而言，人类基于此种互惠关系而强化了一种彼此之间纽带性的联系。由从相互的需求而转换成彼此之间的互惠，这不仅增进了相互性的交往实践，更促进了一种物品、人力以及讯息在群际之间的流通，并在此实践之中营造和固化了相互之间的一种共同性意识的认同，由此而基于一种彼此可以共享并借此去弥补各自不足的理念而能构建起来一种人类共同存在在一起、生活在一个共同世界之中以及保持一种融洽关系的世界共同性的想象。</p><p style="text-align: justify; text-indent: 2em;">而中国自2013年以来所大力倡导的基于“一带一路”的世界性发展理念，从人类学自身的发展意义上而言，这不仅在逐渐恢复起传统意义上的人类学对超越单一地点的文化通道以及文化走廊的认知，同时也在激发起在一种新的世界格局下人类彼此分享共同经验的新举措、新主张以及新实践。在这种观念的引导之下，地球上的人类整体因此而将面对一种新的世界交往形态，即由彼此互动交流而可以铸造出来的彼此有一种基本的互惠共享的那些新主张以及在彼此交往关系上的新局面的打开。</p><p style="text-align: justify; text-indent: 2em;">毋庸置疑，曾经的影响世界发展格局的民族国家构建的历史进程，在试图通过一种民族国家之间的分立去打破一种人类彼此之间长期形成的“你中有我，我中有你”的固有的文化联系，因为民族国家构建的前提便是一种地理空间意义上的人为的分离以及彼此界限的划分，由此而可以“通过其监视的、规制的和科层的控制，民族的国家比现代时期历史上的任何时候都更能直接地持续地和广泛地干预各种事物”[1]，这可谓是一种现代分离技术的最为直接的体现，而“一带一路”的新举措则从一种“合”而非“分”的意义上去重新营造出来一种人类命运共同体存在的想象，但与此同时，在这种共同体框架中包含了多元文化的预设，是一种整体上的“合”与具体应对和实践上的“分”的辩证统一，是对多元的包容。由此，一种基于人类互惠关系的既有的人类学考察，诸如马林诺夫斯基在西太平洋诸岛屿田野民族志的发现[2]，另外还有在中国语境中的礼物关系的人类学研究[3]，都需要重新从一种人类学理论与方法构建视角上去重新加以检讨，即对于旧有的基于民族国家分野的孤立性的国别区域研究的诸多弊端作一种再反思，从曾经的对区域文化和民族发展上的强调相互区分、冲突以及对立的分析视角，走向一种彼此之间相互融合、共享以及理解的新考察维度。</p><p style="text-align: justify; text-indent: 2em;">这自然就需要人类学家自身有一种文化上的自觉，即对人类整体性存在有一种全景式的把握和关照，在这种把握之中所透露出来的乃是一种人自我存在的真实意义的文化图景与文化表达。在此意义上，人类学便是一种根基于人类相互性交往的观念、想象以及在实际物质空间之中而有的一种知识构造，它所面对的乃是人及其所构造出来的生活世界本身，基于此而去洞观一个现实的世界。而另一方面我们也必将会面临一个由互联网所激发出来的人类新的共同体存在和构建的可能，它是虚拟性的存在，却实实在在地影响着我们的生活现实本身。我们的世界真正出现了真实与虚拟相互交相辉映的一种图景，由此而让我们可以全新地感受到人类的智慧、经验乃至一般定义上的文化，都将不再是为某个人群或个人所独有或独占，而是成为彼此之间可以共同分享的文化与生活体验的共同体，而人类文明的新形态，也将会因此共同体体验的集体性累积而有了一种新的构造，与此同时，世界秩序的格局终将因此而有一种新的文化意义上的扭转或转型，即可以说文化转型成为了每一个人都要去真实面对的一种生活现实。</p><p style="text-align: justify; text-indent: 2em;">在这个意义上，人类学家参与其中或许正当其时，人类学因此需要改变自身而直面正在发生之中的种种文化转型，否则，如单单坚持一种原地踏步的固有思维，不求一种理论和方法应对上的改变，结果只可能是失去其在新世纪所可能有的种种发展机遇。而所有这些作为，如果归结到一点上去，前提即在于基于一种人类互惠关系视角的人类学发展的新建构。</p><p><br/></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 底部 -->
+
+        <div class="footer">
+            <div class="footer-wrapper">
+                <div class="footer_wrapper_l">
+                    <div class="comprehensive">
+                        <div class="all_management">
+                            <h6>
+                                综合管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1108
+                            </p>
+                            <span>
+                                82509386
+                            </span>
+                        </div>
+                        <div class="project">
+                            <h6>
+                                项目管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1109
+                            </p>
+                            <span>
+                                62511037
+                            </span>
+                        </div>
+                        <div class="Research">
+                            <h6>
+                                研究机构与智库管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1101
+                            </p>
+                            <span>
+                                82509381
+                            </span>
+                        </div>
+                        <div class="Achievements">
+                            <h6>
+                                成果管理办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p class="p1">
+                                明德主楼1107
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62513695
+                            </span>
+                        </div>
+                        <div class="Scientific">
+                            <h6>
+                                科研服务平台办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p>
+                                学校综合服务中心
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62515625/82501759
+                            </span>
+                        </div>
+                        <div class="cooperation">
+                            <h6>
+                                合作拓展办公室
+                            </h6>
+                            <p>
+                                明德主楼1107
+                            </p>
+                            <span>
+                                82504518
+                            </span>
+                        </div>
+                    </div>
+                    <div class="Support">
+                        <p class="text">
+                            Copyright ©2018中国人民大学科学研究处
+                            <a herf="http://www.soogee.com/">
+                                升星时代提供服务
+                            </a>
+                        </p>
+                        <div class="join">
+                            <div class="bdsharebuttonbox bdshare-button-style0-16" data-bd-bind="1598883181765">
+                                <a class="bds_more" data-cmd="more" href="http://keyan.ruc.edu.cn/#">
+                                </a>
+                                <a class="bds_tsina" data-cmd="tsina" href="http://keyan.ruc.edu.cn/#" title="分享到新浪微博">
+                                </a>
+                                <a class="bds_weixin" data-cmd="weixin" href="http://keyan.ruc.edu.cn/#" title="分享到微信">
+                                </a>
+                                <a class="bds_qzone" data-cmd="qzone" href="http://keyan.ruc.edu.cn/#" title="分享到QQ空间">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_wrapper_r">
+                    <p class="pic">
+                        <img alt="" height="100" src="../../images/erweima.jpeg" width="100">
+                            <span>
+                                官方微信
+                            </span>
+                        </img>
+                    </p>
+                    <!-- pc隐藏友情连接 -->
+                    <div class="hide_join">
+                        <div class="form_box">
+                            <p>
+                                友情链接
+                                <span>
+                                </span>
+                            </p>
+                        </div>
+                        <ul style="display: none;">
+ 
+                            <li>
+                                <a href="http://www.nopss.gov.cn/">
+                                    全国哲学社会科学工作办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.nsfc.gov.cn/">
+                                    国家自然科学基金委员会
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://onsgep.moe.edu.cn/">
+                                    全国教育科学规划领导小组
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A13/">
+                                    教育部社会科学司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A16/">
+                                    教育部科学技术司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.sinoss.net/">
+                                    中国高校人文社会科学信息网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://shekzx.moe.edu.cn/">
+                                    教育部高校社科发展研究中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://cssrac.nju.edu.cn/index.html">
+                                    中国社会科学研究评价中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.bjsk.org.cn/">
+                                    北京市社会科学界联合会   北京市哲学社会科学规划办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.gh.bjedu.cn/">
+                                    北京教育科学规划网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.ruc.edu.cn">
+                                    中国人民大学官网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://fo.ruc.edu.cn/">
+                                    中国人民大学财务处
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://v.ruc.edu.cn/">
+                                    微人大
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        		<script src="../../js/jquery.min.js">
+        </script>
+        <script src="../../js/swiper-4.1.6.min.js">
+        </script>
+        <script src="../../js/jquery.SuperSlide.2.1.1.js" type="text/javascript">
+        </script>
+        <script type="text/javascript">
+            jQuery(".slideTxtBox").slide();
+        </script>
+        <script src="../../js/moment.js">
+        </script>
+        <script>
+            $(function(){
+        $(".text_conment table").attr('align','center');
+
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".nav_list>ul>li>a").click(function(){
+        $(this).parent().find(">ul").toggle(500);
+     })
+    })
+        </script>
+        <script>
+            window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];
+        </script>
+        <script>
+            $(function(){
+    $(".text_conment>table").attr("width","100%");
+})
+        </script>
+    <script type="text/javascript">
+    jQuery.ajax({
+        url: '/wm/api/visit/write/article',
+        type: 'get',
+        data: {
+            siteID: 'a60122d9dfa94581ac8ef87e99a1803c',
+            articleID:'1eac7287958e45f0b6e5e9e21eff3c17 ',
+            articleName:encodeURIComponent("赵旭东：互惠人类学再发现")
+        }
+    })
+</script><script type='text/javascript' src='../../g_style/g_article.js'></script><link rel='stylesheet' href='/publish/gPublic/all.css'><script src='/cms/web/writeLog.jsp?siteID=0adfa1438c26494f90483faf3432a121&channelID=fe1f4518b86b467aa2ca6dee21f739d2&contentID=1eac7287958e45f0b6e5e9e21eff3c17' async='async'></script><style type="text/css">
+    .divPlayerImgResponsive{max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2{text-align:center;max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2 video{width:100%;height: auto;}
+    .article i.iconfont{font-style: normal;}
+</style>
+<script type="text/javascript">
+    //2024-08-30 21:12:34
+    if (typeof jQuery == 'undefined') {
+        var myScript= document.createElement("script");
+        myScript.type = "text/javascript";
+        myScript.src="/publish/gpowersoft/js/jquery-3.5.1.min.js";
+        document.head.appendChild(myScript);
+    }
+</script>
+<script src="/publish/gpowersoft/js/videojs-ie8.min.js"></script>
+<script src="/publish/gpowersoft/js/video.js"></script>
+<script src="/publish/gpowersoft/js/videojs-flash.min.js"></script>
+<script src="/publish/gpowersoft/js/share-video-player.js"></script>
+<link href="/publish/gpowersoft/css/video-js-default.css" rel="stylesheet" type="text/css"/><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

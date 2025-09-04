@@ -1,0 +1,955 @@
+http://keyan.ruc.edu.cn/Home/Hzxgg/Hkyxm4/9370b2392d4545d98c699c9b9e07751c.blk.htm
+<!doctype html>
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"> 
+<meta content="IE=11,10,9,edge" http-equiv="X-UA-Compatible"> 
+<meta content="IE=edge,Chrome=1" http-equiv="X-UA-Compatible"> 
+<title>
+            中国人民大学科研处
+        </title> 
+<meta name="Keywords" content="中国人民大学科研处"> 
+<meta name="Description" content="中国人民大学科研处"> 
+<link href="../../../css/swiper-4.1.6.min.css" rel="stylesheet"> 
+<link href="../../../css/global.css" rel="stylesheet"> 
+<link href="../../../css/style.css" rel="stylesheet"> 
+<link href="../../../css/share_style0_16.css" rel="stylesheet"> 
+<script src="../../../js/share.js"></script> 
+<style>
+					.Crumbs_r>ul a:nth-of-type(2){
+		     display:none;
+		}
+		
+		.Crumbs_r>ul a+a+a+a::before {
+			content: '/';
+			height: 20px;
+			line-height: 20px;
+			font-weight: 400;
+		}
+				</style><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="科研项目" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="科研项目" /><meta name="author" content="null" /><meta name="description" content="null" /><meta name="keywords" content="null" /><meta name="ArticleTitle" content="2022年度国家自然科学基金专项项目《面向碳中和实现路径的自然-社会系统多尺度模式耦合关键理论和技术预研究》项目指南" /><meta name="PubDate" content="2022-10-25 09:50:21" /><meta name="ContentSource" content="null" /><meta name="Image" content="null" /><meta name="Url" content="null" /><script type='text/javascript' src='/publish/gPublic/all.js'></script><link rel='shortcut icon' href=''></head><body >
+
+    
+        <!-- 头部 -->
+
+<div class="header w">
+            <div class="header_wrapper clearfix">
+                <h1 class="header_wrapper_left">
+                    <a class="logo" href="../../index.blk.htm">
+                        <img alt="" src="../../../images/logo.png" title="中国人民大学"/>
+                    </a>
+                </h1>
+                <div class="header_wrapper_right clearfix">
+                    <div class="login">
+                        <a href="../../index.blk.htm" >
+                            登陆内网
+                        </a>
+                       
+                    <a href="http://research.ruc.edu.cn">科研系统</a>
+                    </div>
+                    <div class="search">
+                        <form action="/cms/web/search/index.jsp" id="form" method="post">
+                            <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                                <input class="search_icon" name="" type="submit" value="" >
+                                <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                            </input>
+                            
+                        </form>
+
+                    </div>
+                    <script>
+                        function submit(){
+                            $('#form').submit();
+                        }
+                        function submit1(){
+                            $('#form1').submit();
+                        }
+                    </script>
+                </div>
+                <div class="phone_header_right">
+                    <span class="phone_header_right_nav">
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                    </span>
+                    <span class="phone_header_right_btn">
+                    </span>
+                </div>
+                <div "="" class="psoogee" style="display:none;">
+                    <a href="../../index.blk.htm" style="font-size:12px; color:#9d9d9d;  ">
+                        登陆内网
+                    </a>
+                    
+                 <a href="http://research.ruc.edu.cn">科研系统</a>
+                </div>
+            </div>
+        </div>
+        <!-- 手机端浏览下搜索框 -->
+        <div class="phone_search">
+            <div class="phone_search_conment clearfix">
+                <div class="form_input">
+                    <form action="/cms/web/search/index.jsp" id="form1" method="post">
+                        <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                            <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                        </input>
+
+                    </form>
+                </div>
+                <div class="btn">
+                    <span onclick="submit1()">
+                        搜索
+                    </span>
+                </div>
+            </div>
+        </div>
+        <!-- 导航 -->
+        <div class="nav">
+            <ul class="clearfix w">
+                <li class="home">
+                    <a href="../../index.blk.htm">
+                        首页
+                    </a>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hzhjs/index.blk.htm">
+                        关于我们
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                           部门简介
+                        </a>
+                        <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                           人员分工
+                        </a>
+                        <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                           科研秘书通讯录
+                        </a>
+                        <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                           综合信息
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                        科研项目
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                           国家级
+                        </a>
+                        <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                           省部级
+                        </a>
+                        <a href="../../Hkyxm/Hqt/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../rdzs/index.blk.htm">
+                        人大指数
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../rdzs/fbhxw2/index.blk.htm">
+                           发布会新闻
+                        </a>
+                        <a href="../../rdzs/zsbg2/index.blk.htm">
+                           指数报告
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kyjx2/index.blk.htm">
+                        科研奖项
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                           高等学校科学研究优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                           国家社会科学基金项目优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                           北京市哲学社会科学优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                           北京市科学技术奖
+                        </a>
+                        <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                           吴玉章人文社会科学终身成就奖
+                        </a>
+                        <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                           中国人民大学科学研究优秀成果奖
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyjg/index.blk.htm">
+                        科研机构
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                           高端智库
+                        </a>
+                        <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                           教育部人文社会科学重点研究基地
+                        </a>
+                        <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                           北京高校高精尖创新中心
+                        </a>
+                        <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                           北京市哲学社会科学研究基地
+                        </a>
+                        <a href="../../Hkyjg/cxgd/index.blk.htm">
+                           创新高地
+                        </a>
+                        <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                           校级科研机构
+                        </a>
+                        <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                           院级科研机构
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kygjh/index.blk.htm">
+                        合作拓展
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kygjh/gnhztz/index.blk.htm">
+                           国内合作拓展
+                        </a>
+                        <a href="../../kygjh/gjhztz/index.blk.htm">
+                           国际合作拓展
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hgzzd/index.blk.htm">
+                        规章制度
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                           全国哲学社会科学工作办公室
+                        </a>
+                        <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                           全国教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                           国家自然科学基金委员会
+                        </a>
+                        <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                           教育部（社科类）
+                        </a>
+                        <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                           教育部（科技类）
+                        </a>
+                        <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                           科技部
+                        </a>
+                        <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                           北京市哲学社会科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                           北京市教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                           北京市社科联
+                        </a>
+                        <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                           北京市科委
+                        </a>
+                        <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                           中国人民大学
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                           北京市教育委员会
+                        </a>
+                        <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                           科研活动与经费管理规范
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hdqgz/index.blk.htm">
+                        党群工作
+                    </a>
+                    <div class="nav-down">
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hcyxz/index.blk.htm">
+                        常用下载
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                           科研项目
+                        </a>
+                        <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                           研究成果
+                        </a>
+                        <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                           科研机构
+                        </a>
+                        <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                           科研系统
+                        </a>
+                        <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                           科研日历
+                        </a>
+                        <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                           科研队伍
+                        </a>
+                        <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+        <!-- 手机端导航 -->
+        <div class="phone_nav">
+            <div class="fl">
+                <ul>
+                    <li>
+                        <a href="../../index.blk.htm">
+                            <em>
+                                首页
+                            </em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../../Hzhjs/index.blk.htm">
+                            <em>
+                                关于我们
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                                  部门简介
+                               </a>
+                               <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                                  人员分工
+                               </a>
+                               <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                                  科研秘书通讯录
+                               </a>
+                               <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                                  综合信息
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/index.blk.htm">
+                            <em>
+                                科研项目
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                                  国家级
+                               </a>
+                               <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                                  省部级
+                               </a>
+                               <a href="../../Hkyxm/Hqt/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                            <em>
+                                人大指数
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../rdzs/fbhxw2/index.blk.htm">
+                                  发布会新闻
+                               </a>
+                               <a href="../../rdzs/zsbg2/index.blk.htm">
+                                  指数报告
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    
+                    <li>
+                        <a href="../../kyjx2/index.blk.htm">
+                            <em>
+                                科研奖项
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                                  高等学校科学研究优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                                  国家社会科学基金项目优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                                  北京市哲学社会科学优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                                  北京市科学技术奖
+                               </a>
+                               <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                                  吴玉章人文社会科学终身成就奖
+                               </a>
+                               <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                                  中国人民大学科学研究优秀成果奖
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyjg/index.blk.htm">
+                            <em>
+                                科研机构
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                                  高端智库
+                               </a>
+                               <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                                  教育部人文社会科学重点研究基地
+                               </a>
+                               <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                                  北京高校高精尖创新中心
+                               </a>
+                               <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                                  北京市哲学社会科学研究基地
+                               </a>
+                               <a href="../../Hkyjg/cxgd/index.blk.htm">
+                                  创新高地
+                               </a>
+                               <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                                  校级科研机构
+                               </a>
+                               <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                                  院级科研机构
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../kygjh/index.blk.htm">
+                            <em>
+                                合作拓展
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kygjh/gnhztz/index.blk.htm">
+                                  国内合作拓展
+                               </a>
+                               <a href="../../kygjh/gjhztz/index.blk.htm">
+                                  国际合作拓展
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hgzzd/index.blk.htm">
+                            <em>
+                                规章制度
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                                  全国哲学社会科学工作办公室
+                               </a>
+                               <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                                  全国教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                                  国家自然科学基金委员会
+                               </a>
+                               <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                                  教育部（社科类）
+                               </a>
+                               <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                                  教育部（科技类）
+                               </a>
+                               <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                                  科技部
+                               </a>
+                               <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                                  北京市哲学社会科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                                  北京市教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                                  北京市社科联
+                               </a>
+                               <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                                  北京市科委
+                               </a>
+                               <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                                  中国人民大学
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                                  北京市教育委员会
+                               </a>
+                               <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                                  科研活动与经费管理规范
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hdqgz/index.blk.htm">
+                            <em>
+                                党群工作
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hcyxz/index.blk.htm">
+                            <em>
+                                常用下载
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                                  科研项目
+                               </a>
+                               <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                                  研究成果
+                               </a>
+                               <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                                  科研机构
+                               </a>
+                               <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                                  科研系统
+                               </a>
+                               <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                                  科研日历
+                               </a>
+                               <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                                  科研队伍
+                               </a>
+                               <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div class="masking">
+        </div>        <!-- 部门概况中间区域内容 -->
+        <div class="RUC_DepartmentProfile clearfix">
+            <div class="w ">
+                <!-- 左边区域 -->
+                <div class="RUC_DepartmentProfile_l"></div>
+                <!-- 右边区域 -->
+                <div class="RUC_DepartmentProfile_r" style="margin:0 auto;float:none;">
+                    <div class="Crumbs">
+                        <h6>
+                           科研项目
+                        </h6>
+                        <div class="Crumbs_r">
+                            <ul>
+                               <a href="../../../index.htm">首页</a>
+                               <a href="../../index.blk.htm">内网首页</a>
+                               <a href="../index.blk.htm">最新公告</a>
+                               <a href="index.blk.htm">科研项目</a>
+                              
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text_conment">
+                        <h3 class="xs_tile">
+                           2022年度国家自然科学基金专项项目《面向碳中和实现路径的自然-社会系统多尺度模式耦合关键理论和技术预研究》项目指南
+                        </h3>
+                        <p class="xs_data">
+                            发布时间：2022.10.25 
+                        </p>
+                        <p>
+                        </p>
+                        <p style="line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">各院（系）、教师：</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">国家自然科学基金委发布了“</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">面向碳中和实现路径的自然-社会系统多尺度模式耦合关键理论和技术预研究</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">”专项项目指南，本专项项目本从申请开始直到国家自然科学基金委员会做出资助与否决定之前，不计入申请和承担总数范围，获资助后则计入申请和承担项目总数范围内。我校的截止时间为11月24日上午8点。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">联系人：科研处 孙宇，电话：62513759。</span></p> 
+<p style="text-indent:32px;line-height:150%"><br></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">现将指南全文转发如下：</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">为认真贯彻落实党中央国务院关于“双碳”重大决策部署，加快构建碳达峰碳中和“1+N”政策体系，国家多部委联合编制印发了《科技支撑碳达峰碳中和实施方案（2022-2030年）》（下文简称《实施方案》）。2022年7月18日国家自然科学基金委员会发布了《“双碳”基础研究指导纲要》（下文简称《纲要》），强调了系统性和综合性研究对碳中和战略路径选择的重要性。为贯彻落实《实施方案》和《纲要》的重要战略部署，积极应对涉及多层面、多尺度的复杂系统科学研究范式变革，对国家“双碳”政策提供定量化、动态化的科学支撑，国家自然科学基金委员会交叉融合板块决定设立“面向碳中和实现路径的自然-社会系统多尺度模式耦合关键理论和技术预研究”专项项目，以激励多学科交叉研究的引领和原创突破。</span></p> 
+<p style="text-indent:32px;line-height:150%"><strong><span style="font-size:16px;line-height:150%;font-family:'宋体'">一、科学目标</span></strong></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">鉴于碳中和问题的复杂性，迫切需要以系统科学的研究方法，并遵循地球科学、能源科学、材料科学与工程、运筹学、经济科学、管理科学、计算机科学等多学科理论，发展自然-社会系统多尺度模式耦合关键理论和技术，搭建地球系统模式与综合评估模型的耦合框架，实现“人为及自然碳源汇变化”“能源结构-非化石能源替代-储能布局”“产业结构”“政策管理”和“经济社会”在全球与区域尺度上双向耦合运行，为国家碳中和实现路径提供决策支撑平台。</span></p> 
+<p style="text-indent:32px;line-height:150%"><strong><span style="font-size:16px;line-height:150%;font-family:'宋体'">二、关键科学和技术问题</span></strong></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（一）自然-社会系统多尺度相互作用模式耦合原理与算法</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">1. </span><span style="font-size:16px;line-height:150%;font-family:'宋体'">针对碳在自然-社会耦合系统的循环，各分支系统内部有待完善的关键过程及建模技术：气候变化和微观气象条件改变对能源结构、产业结构、经济社会变化的多层次影响及反馈过程；刻画大规模间歇性可再生能源、氢能、储能、零碳负碳等能源深度转型所需各类能源技术特征的精细化建模方法；产业转移与技术演进路径对产业结构转型和政策的关键影响机制及激励兼容政策的算法设计等。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">2. </span><span style="font-size:16px;line-height:150%;font-family:'宋体'">各分支系统间多尺度相互作用原理及建模技术：碳交换的时空及分辨率匹配方法和多模式语言协调技术；开放可扩展的耦合模式框架与灵活接口技术；多模式耦合原理与算法，以及异常运行状态监测技术等。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（二）支持耦合系统运行的数据融合技术</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">1.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">支撑自然-社会耦合模式平台的数据库构建技术，数据库主要包括：可识别气候风险和可再生能源供给情况的高时空分辨率、格点化的气候变化数据；面向复杂耦合系统、观测与模式相结合的生态碳汇数据；能源、产业、经济和社会发展变化数据等。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">2.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">数据同化再分析技术：数据质量控制与偏差订正技术；人为碳排放和自然碳交换复杂同化反演技术；多元数据智能融合与联合同化再分析技术等。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（三）战略路径优化选择辅助决策支持技术</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">1.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">面向碳中和实现目标战略路径优化选择的辅助决策功能设计技术：能源结构调整、工业脱碳、产业转型与经济社会发展路径预测技术；温室气体减排对减缓气候变化的贡献机制分析技术等。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">2.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">支撑面向碳中和实现路径的自然-社会耦合模式平台发展的底层支撑技术：气候变化归因、敏感因子识别、集合预测、模拟系统误差分析技术；考虑气候变化约束、成本效益、公平效应、技术创新效应、规避风险等多指标综合分析技术等。</span></p> 
+<p style="text-indent:32px;line-height:150%"><strong><span style="font-size:16px;line-height:150%;font-family:'宋体'">三、主要研究方向</span></strong></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">本专项旨在构建以具有开放架构的新一代地球系统模式为载体，深度耦合社会科学领域各分系统的、开源共享的复杂系统模型。主要研究方向拟资助1个总课题及5个子课题，总课题与子课题间应围绕核心目标，有机联系。总课题与子课题具体包括：</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（一）自然-社会系统多尺度相互作用模式耦合和决策支撑研究的顶层设计（总课题）</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">研究可反映高分辨率、格点尺度气候变化信号对能源结构、产业结构、经济社会变化影响机理的建模方法；研究碳中和约束下，可刻画风能、太阳能资源间歇性、波动性和不确定性的建模方法；研究可体现土地利用和微气象条件影响的可再生新型能源电力装机布局的建模方法；以地球系统模式为核心、以碳循环为边界、以气候变化和碳源汇变化为桥梁，研究自然系统与社会系统的多层面、多尺度双向耦合建模技术；研发自然-社会模式时空及分辨率匹配技术、高运算复杂度的模式双向反馈快速求解技术；研究构建开放、简洁、模块化、易封装、易扩展的自然-社会耦合模式开发框架。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">构建可提供碳中和约束下，小时级时间分辨率及10 km空间分辨率的气候变化格点数据支撑系统；研发面向复杂耦合系统、观测与模式相结合的生态系统碳交换模拟支撑系统；研究不同尺度人为碳排放和自然碳交换复杂同化反演技术，构建支撑自然-社会耦合模式平台的多元数据联合同化反演碳源汇数据监测核校支持系统；研究多源、多维度、异质长序列数据背景误差协方差优化估计等方法；研发碳源汇再分析系统；构建可支持能源-产业-经济-社会数据预测机制理解的数据支撑系统。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">开发可动态支撑我国未来不同时期碳中和路径实现、保障经济社会高质量发展，能够刻画以煤电转型为主的新型电力系统布局与发展、工业脱碳、产业转型、低碳城市建设、绿色发展的经济社会发展路径选择和政策与市场需求的支撑平台；此平台可同时支撑气候变化国际谈判，以及回答气候变化科学亟待解决的重大问题。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（二）以煤电转型为主的中国能源结构变化建模及预测研究（子课题1）</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">研究碳中和约束下，可体现我国煤基能源全过程、分级分质有序转化，水电因地制宜，核电安全有序发展，以及与新能源耦合降碳技术应用的建模方法和预测技术。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（三）面向能源结构转型的中国储能布局预测研究（子课题2）</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">研究碳中和约束下，将储能、氢能等纳入能源系统整体优化的建模方法；研究基于能源大数据的储能智能调控方法及快速响应规律；研究储能技术变革对整体能源系统的影响规律及深度重构策略；研究多能互补储能柔性系统的时空多尺度布局及动态优化和预测方法；研究能源大系统的安全风险评估及防控策略。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（四）中国碳中和实现路径的预测研究（子课题3）</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">研究碳中和约束下经济社会发展、产业转型、人口迁移与结构变化情景下能源转型路径的预测与优化；研究能够刻画经济发展、产业结构转型、产业转移以及能源技术发展演进对能源转型与碳中和路径影响的建模方法；研发可体现技术创新效应、土地利用变化、基础设施和公共治理需求变化对能源转型与碳中和路径影响的建模方法。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（五）中国及全球能源转型风险、金融风险、资源风险和气候损失等建模和预测研究（子课题4）</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">研究碳中和约束下，考虑各产业供应链安全的能源双控、碳双控的总量设定与目标分解建模；研究能够刻画碳中和进程中金融风险、资源安全风险的建模方法；研究全球主要国家和地区以能源价格、经济成本为约束的未来能源转型、自主贡献更新、绿色增长与产业转型路径；研究区域尺度气候变化对劳动生产率、水资源、粮食种植、区域经济转型、产业链等影响过程的建模方法。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（六）碳中和产业转型与经济社会系统变革的政策驱动机制与异质性建模研究（子课题5）</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">研究碳中和约束下，高碳产业转型与低碳、零碳、负碳产业发展的驱动机制与复杂路径；针对不同阶段碳减排与碳中和方案的激励兼容政策设计与优化，开展建模研究；识别异质性企业主体条件下多重政策的交互机制与不确定性特征，刻画产业链风险传导特征和价值链重构路径。</span></p> 
+<p style="text-indent:32px;line-height:150%"><strong><span style="font-size:16px;line-height:150%;font-family:'宋体'">四、其他研究方向</span></strong></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">本专项同时资助培育项目，鼓励探索新原理、新技术和新方法。培育项目研究内容应聚焦以下某一具体研究方向：</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（一）研究可定量刻画自然-社会耦合系统中不同行业、产品碳足迹全生命周期的建模方法。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（二）研究面向自然-社会耦合系统的次网格过程参数化方法，及参数不确定性评估方法。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（三）研究耦合系统的稳定性测试和改进方法；研究耦合系统运行状态自动监测、诊断等测试技术。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（四）研究多源海量数据捕捉、集成与处理的自然-社会耦合系统数据汇聚、共享技术。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（五）研究碳中和约束下极端气候变化、气候风险及可再生能源等高时空分辨率格点数据构建及汇聚共享技术。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（六）研究自然-社会耦合系统关键信号提取及检测归因技术。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（七）研究基于集合预测和模拟系统误差分析的决策平台不确定性评估技术。</span></p> 
+<p style="text-indent:32px;line-height:150%"><strong><span style="font-size:16px;line-height:150%;font-family:'宋体'">五、资助计划</span></strong></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">拟资助“主要研究方向”总课题和每个子课题各1项，共资助6项；其中，总课题的直接费用资助强度为2000万元左右，子课题4的直接费用资助强度为800万元左右，其他各子课题直接费用资助强度为400万元左右。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">拟资助“其他研究方向”培育项目共8项左右，直接费用资助强度为60万元/项左右。</span></p> 
+<p style="text-indent:32px;line-height:150%"><strong><span style="font-size:16px;line-height:150%;font-family:'宋体'">六、申请要求及注意事项</span></strong></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">申请人在填报申请书前，应当认真阅读本指南和《2022年度国家自然科学基金项目指南》的相关内容，不符合项目指南和相关要求的申请项目不予受理。</span></p> 
+<p style="text-indent:32px;line-height:150%"><strong><span style="font-size:16px;line-height:150%;font-family:'宋体'">（一）申请条件</span></strong></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">申请人应当具备以下条件：</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">1.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">具有承担基础研究课题或者其他从事基础研究的经历；</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">2.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">具有高级专业技术职务（职称）或者具有博士学位。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">正在博士后流动站或者工作站内从事研究工作、正在攻读研究生学位以及无工作单位或者所在单位不是依托单位的人员不得申请本项目。</span></p> 
+<p style="text-indent:32px;line-height:150%"><strong><span style="font-size:16px;line-height:150%;font-family:'宋体'">（二）限项规定</span></strong></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">1.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">本专项项目从申请开始直到国家自然科学基金委员会做出资助与否决定之前，不计入申请和承担总数范围，获资助后则计入申请和承担项目总数范围内。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">2.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">申请人和主要参与者申请或参与申请本专项“主要研究方向”中的总课题、子课题以及“其他研究方向”的培育项目的总数限1项。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">3.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">申请人和主要参与者同年只能申请或参与申请1项专项项目中的研究项目。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">4.“</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">主要研究方向”中的总课题合作研究单位数量不得超过4个；“主要研究方向”的子课题以及“其他研究方向”的培育项目合作研究单位数量不得超过2个。</span></p> 
+<p style="text-indent:32px;line-height:150%"><strong><span style="font-size:16px;line-height:150%;font-family:'宋体'">（三）注意事项</span></strong></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">1.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">申请人应登录科学基金网络信息系统https://grants.nsfc.gov.cn/，采用在线方式撰写申请书；没有系统账号的申请人请向依托单位基金管理联系人申请开户。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">2</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">．申请书中的资助类别选择“专项项目”，亚类说明选择“研究项目”，附注说明选择“科学部综合研究项目”。项目研究期限为3年，起止时间：2023年1月1日—2025年12月31日。以上选择不准确，将不予受理。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">3.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">鼓励跨科学部申请。“申请代码1”须选择地球科学部（D）、管理科学部（G）或交叉科学部（T）的下属代码；“申请代码2”根据研究领域自主选择相应的申请代码。未按要求选择“申请代码1”，将不予受理。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">4.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">申请人应按照“申请书撰写提纲”撰写申请书。此外，补充要求如下：</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（1）申请书正文开头应首先说明申请本指南的具体研究课题或研究方向名称，如：[本申请针对“面向碳中和实现路径的自然-社会系统多尺度模式耦合关键理论和技术预研究”专项项目指南中“主要研究方向”子课题1“以煤电转型为主的中国能源结构变化建模及预测研究”撰写，……。]，以便评审专家清楚了解申请人所针对的研究题目和内容。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（2）整体申请“主要研究方向”的团队，应分别提交总课题申请书和各子课题申请书。总课题申请人在申请书中应明确说明总课题与子课题之间的分工与联系，并附上“整体申请项目承诺函”（附件）；子课题无需提供承诺函。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">5.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">申请人完成申请书撰写后，务必于2022年11月18日—2022年11月25日16时期间通过科学基金网络信息系统，在线提交电子申请书及附件材料。总课题提供的整体申请项目承诺函和各课题申请材料中所需的附件材料（有关证明信、推荐信和其他特别说明要求提交的纸质材料原件），全部以电子扫描件上传。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">6.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">依托单位应对本单位申请人所提交申请材料的真实性、完整性和合规性进行审核，对申请人编制项目预算的目标相关性、政策相符性和经济合理性进行审核，并在规定时间内提交申请材料至国家自然科学基金委员会。具体要求如下：</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（1）应在专项项目申请截止时间（2022年11月25日16时）前通过科学基金网络信息系统逐项确认提交本单位电子申请书及附件材料，无需报送纸质申请书。项目获批准后，将申请书的纸质签字盖章页装订在《资助项目计划书》最后，一并提交。签字盖章的信息应与电子申请书严格保持一致。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（2）依托单位完成电子申请书及附件材料的逐项确认后，应于申请材料提交截止时间前通过科学基金网络信息系统上传项目申请清单和本单位科研诚信承诺书的电子扫描件（请在信息系统中下载模板，打印填写后由法定代表人签字、依托单位加盖公章；若当年集中申请阶段已上传本单位科研诚信承诺书的电子扫描件，则不用再重新提交），无需提供纸质材料。材料不完整的，国家自然科学基金委员会将不予受理。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">7.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">鼓励团队整体申请“主要研究方向”的总课题及其子课题；对不能组织团队整体申请，但对某一课题确有研究优势的也可单独申请，单份申请也有可能获得资助，该申请获准立项后申请人将归入整个项目团队。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">8.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">对于申请“主要研究方向”总课题、各子课题的项目，经函评后，择优推荐上会答辩。接到答辩通知的申请人须亲自参加答辩，未能按时参加答辩者视为自动放弃申请。经评审专家组评议，国家自然科学基金委员会计划择优资助一个团队（可能会择优组合团队）。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">9.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">对于申请“其他研究方向”的培育项目，经函评后，择优推荐上会（无须答辩）。经评审专家组评议，由国家自然科学基金委员会做出资助决定。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">10.</span><span style="font-size:16px;line-height:150%;font-family:'宋体'">最终获得资助的各子课题及培育项目，应配合总课题的要求，在填写计划书时进一步优化研究方案，以形成具有密切联系的专项项目集群。</span></p> 
+<p style="text-indent:32px;line-height:150%"><strong><span style="font-size:16px;line-height:150%;font-family:'宋体'">七、咨询方式</span></strong></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（一）填报过程中遇到的技术问题，可联系国家自然科学基金委员会信息中心协助解决。联系电话：010-62317474。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（二）国家自然科学基金委员会项目材料接收工作组负责接收申请材料，如材料不完整，将不予接收。联系电话：010-62328591。</span></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'">（三）其他问题可咨询相关科学部。联系电话：010-62328511（地球科学部）、010-62327152（管理科学部）和010-62328382（交叉科学部）。</span></p> 
+<p style="text-indent:32px;line-height:150%"><br></p> 
+<p style="text-indent:32px;line-height:150%"><span style="font-size:16px;line-height:150%;font-family:'宋体'"><a href="../../../docs/2022-10/a00e1bf061ff494694dbf9832feefffa.docx" rel="nofollow">附件：整体申请项目承诺函</a></span></p> 
+<p><br></p> 
+                        <p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 底部 -->
+
+        <div class="footer">
+            <div class="footer-wrapper">
+                <div class="footer_wrapper_l">
+                    <div class="comprehensive">
+                        <div class="all_management">
+                            <h6>
+                                综合管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1108
+                            </p>
+                            <span>
+                                82509386
+                            </span>
+                        </div>
+                        <div class="project">
+                            <h6>
+                                项目管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1109
+                            </p>
+                            <span>
+                                62511037
+                            </span>
+                        </div>
+                        <div class="Research">
+                            <h6>
+                                研究机构与智库管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1101
+                            </p>
+                            <span>
+                                82509381
+                            </span>
+                        </div>
+                        <div class="Achievements">
+                            <h6>
+                                成果管理办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p class="p1">
+                                明德主楼1107
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62513695
+                            </span>
+                        </div>
+                        <div class="Scientific">
+                            <h6>
+                                科研服务平台办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p>
+                                学校综合服务中心
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62515625/82501759
+                            </span>
+                        </div>
+                        <div class="cooperation">
+                            <h6>
+                                合作拓展办公室
+                            </h6>
+                            <p>
+                                明德主楼1107
+                            </p>
+                            <span>
+                                82504518
+                            </span>
+                        </div>
+                    </div>
+                    <div class="Support">
+                        <p class="text">
+                            Copyright ©2018中国人民大学科学研究处
+                            <a herf="http://www.soogee.com/">
+                                升星时代提供服务
+                            </a>
+                        </p>
+                        <div class="join">
+                            <div class="bdsharebuttonbox bdshare-button-style0-16" data-bd-bind="1598883181765">
+                                <a class="bds_more" data-cmd="more" href="http://keyan.ruc.edu.cn/#">
+                                </a>
+                                <a class="bds_tsina" data-cmd="tsina" href="http://keyan.ruc.edu.cn/#" title="分享到新浪微博">
+                                </a>
+                                <a class="bds_weixin" data-cmd="weixin" href="http://keyan.ruc.edu.cn/#" title="分享到微信">
+                                </a>
+                                <a class="bds_qzone" data-cmd="qzone" href="http://keyan.ruc.edu.cn/#" title="分享到QQ空间">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_wrapper_r">
+                    <p class="pic">
+                        <img alt="" height="100" src="../../../images/erweima.jpeg" width="100">
+                            <span>
+                                官方微信
+                            </span>
+                        </img>
+                    </p>
+                    <!-- pc隐藏友情连接 -->
+                    <div class="hide_join">
+                        <div class="form_box">
+                            <p>
+                                友情链接
+                                <span>
+                                </span>
+                            </p>
+                        </div>
+                        <ul style="display: none;">
+ 
+                            <li>
+                                <a href="http://www.nopss.gov.cn/">
+                                    全国哲学社会科学工作办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.nsfc.gov.cn/">
+                                    国家自然科学基金委员会
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://onsgep.moe.edu.cn/">
+                                    全国教育科学规划领导小组
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A13/">
+                                    教育部社会科学司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A16/">
+                                    教育部科学技术司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.sinoss.net/">
+                                    中国高校人文社会科学信息网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://shekzx.moe.edu.cn/">
+                                    教育部高校社科发展研究中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://cssrac.nju.edu.cn/index.html">
+                                    中国社会科学研究评价中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.bjsk.org.cn/">
+                                    北京市社会科学界联合会   北京市哲学社会科学规划办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.gh.bjedu.cn/">
+                                    北京教育科学规划网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.ruc.edu.cn">
+                                    中国人民大学官网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://fo.ruc.edu.cn/">
+                                    中国人民大学财务处
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://v.ruc.edu.cn/">
+                                    微人大
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        		<script src="../../../js/jquery.min.js">
+        </script>
+        <script src="../../../js/swiper-4.1.6.min.js">
+        </script>
+        <script src="../../../js/jquery.SuperSlide.2.1.1.js" type="text/javascript">
+        </script>
+        <script type="text/javascript">
+            jQuery(".slideTxtBox").slide();
+        </script>
+        <script src="../../../js/moment.js">
+        </script>
+        <script>
+            $(function(){
+        $(".text_conment table").attr('align','center');
+
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".nav_list>ul>li>a").click(function(){
+        $(this).parent().find(">ul").toggle(500);
+     })
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".text_conment img").css("height","auto")
+ })
+        </script>
+        <script>
+            window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];
+        </script>
+    <script type="text/javascript">
+    jQuery.ajax({
+        url: '/wm/api/visit/write/article',
+        type: 'get',
+        data: {
+            siteID: 'a60122d9dfa94581ac8ef87e99a1803c',
+            articleID:'9370b2392d4545d98c699c9b9e07751c ',
+            articleName:encodeURIComponent("2022年度国家自然科学基金专项项目《面向碳中和实现路径的自然-社会系统多尺度模式耦合关键理论和技术预研究》项目指南")
+        }
+    })
+</script><script type='text/javascript' src='../../../g_style/g_article.js'></script><link rel='stylesheet' href='/publish/gPublic/all.css'><script src='/cms/web/writeLog.jsp?siteID=0adfa1438c26494f90483faf3432a121&channelID=cd071679418e4159932701d034537d62&contentID=9370b2392d4545d98c699c9b9e07751c' async='async'></script><style type="text/css">
+    .divPlayerImgResponsive{max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2{text-align:center;max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2 video{width:100%;height: auto;}
+    .article i.iconfont{font-style: normal;}
+</style>
+<script type="text/javascript">
+    //2025-07-02 21:11:50
+    if (typeof jQuery == 'undefined') {
+        var myScript= document.createElement("script");
+        myScript.type = "text/javascript";
+        myScript.src="/publish/gpowersoft/js/jquery-3.5.1.min.js";
+        document.head.appendChild(myScript);
+    }
+</script>
+<script src="/publish/gpowersoft/js/videojs-ie8.min.js"></script>
+<script src="/publish/gpowersoft/js/video.js"></script>
+<script src="/publish/gpowersoft/js/videojs-flash.min.js"></script>
+<script src="/publish/gpowersoft/js/share-video-player.js"></script>
+<link href="/publish/gpowersoft/css/video-js-default.css" rel="stylesheet" type="text/css"/><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

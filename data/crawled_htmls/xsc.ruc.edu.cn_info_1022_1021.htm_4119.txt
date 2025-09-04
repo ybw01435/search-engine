@@ -1,0 +1,409 @@
+http://xsc.ruc.edu.cn/info/1022/1021.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>“青马英才”：学习有“亮点” 理论有“温度”-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,“青马英才”：学习有“亮点”,理论有“温度”" />
+<META Name="description" Content="北京的冬天，寒意袭人，但中国人民大学“青马英才”厚重人才支持计划的成员们真切感受到了基层党员学习十九大理论的如火热情。这群年轻的学子，第一次走出课堂，做起了“先生”。在北京的大红罗社区、景山社区、西四..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1021,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>“青马英才”：学习有“亮点” 理论有“温度”</h3>
+            <i>发布日期：2018-04-02　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_img"><img alt="" src="/__local/9/3B/49/3E2DC7C2D0B86AA94474CEED65A_41100776_204A6.jpg?e=.jpg" style="width: 500px;"></p>
+<p>北京的冬天，寒意袭人，但中国人民大学“青马英才”厚重人才支持计划的成员们真切感受到了基层党员学习十九大理论的如火热情。这群年轻的学子，第一次走出课堂，做起了“先生”。在北京的大红罗社区、景山社区、西四北社区、后海西沿社区、护国寺社区，他们利用自己的专业优势，将“新时代中国特色社会主义”新理论新思想送进了社区。</p>
+<p><strong>扎根理论，关注现实</strong></p>
+<p>“用理论透析热点动向，这句话吸引到我了！”谈到报名时的想法，青马学员赵萌琪说，“平时对文本性、学术性东西学习的很多了，但如何把理论切入到当下的社会热点中，真的挺有挑战性的。”令她感到意外的是，有近百名同学提交了“青马英才”的报名申请。投简历，笔试、面试，层层筛选，凭借扎实的专业基础和综合素质，她走到了最后，成为首届“青马英才”的成员，踏上了一段难忘的求学征程。</p>
+<p>2016年10月，中国人民大学马克思主义学院启动了“青马英才”厚重人才成长支持计划。25名来自各学院的“热爱理论，关注现实，能说会道，素质全面”的“青马英才”的身后，站着一支拥有深厚理论功底和学术创新思维的“伯乐”团队。一系列选拔走来，25名青马学员的表现与几位“伯乐”的期待越来越贴近，“指导学生开展自我学习，进行社会实践，走出国门开拓视野，唱响时代先声，是我们最初同时也是最为深切的期望”，指导老师张晓萌这样解读计划的初衷。一年多来，凭借团队力量，“青马英才”成员扎实学习、精耕细作，终于花开芬芳、硕果累累。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/F/D4/9D/C146436A5FCC2CAB84B07315AB4_2A21DA9E_17F96.jpg?e=.jpg" style="width: 500px;"></p>
+<p>（青马学员赴外交部旁听例行记者发布会）</p>
+<p><strong>赳赳青马 迤逦而行</strong></p>
+<p>“青马英才”的微信公众平台“赳赳青马鸣”经常通过“经典品读”栏目推送经典理论作家的文章节选，动动手指随时可见，把原著有效植入青马学员们的学习和生活。学习原典枯燥无味？那就来读一读《马克思主义使用说明书》吧！在原典之外，每一学期“青马英才”都会为学生购置阅读书目，这些书经过几位指导老师的细心挑选，并附有学生们的读书感想和反思。</p>
+<p>在最近一次读书会中，大家一起重温了《信仰人民》这本著作。同学们学习了基层治理的理论前沿，以“问题意识”透析当下中国的国情现状，从刚刚召开的十九大出发谈党的建设如何与依靠人民紧密相连。一场读书会下来，同学们掌握了比原著更加“厚重”的知识。</p>
+<p>而对指导老师们来说，学习不仅仅止步于知识，培养“青马人”的学术追求更加重要，“知识永无止境，在不同的阶段需要去研究不同的具体领域，步步为营。但决不能忘记，一个学者要有着一个学科的终极关怀，那是始终指引他在学海中潜行的方向——不能被细碎的学术问题吞掉自己的初心，”这是每个指导老师的共识。</p>
+<p>理论学习之外，指导老师与学校领导各显神通，带来各种“干货满满”的讲座，或纵横捭阖，溯回千载，为青马学员们揭开公文写作的“前世今生”；或详尽分解摄影技巧，让摄影这项技能变得好玩又不神秘……青马学子与更多的技能知识“亲密接触”，写文章，办讲座，玩转单反，运营微博，青马人的求学之行，从不局限于理论的学习，只有更多地拓展技能，才担得起“厚重”这一追求。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/8/74/98/75D1A8B044153EA41E45ACC7706_15AE03CD_1C2D5.jpg?e=.jpg" style="width: 500px;"></p>
+<p>（青马参观中国革命军事博物馆）</p>
+<p><strong>下马看花 以身践行</strong></p>
+<p>一年以来，青马学员的足迹遍布西柏坡、正定、井冈山、上海等地，在一大旧址、南湖红船、巍巍井冈留下了研学践行的身影。“我们这一群十指不沾阳春水的书生，也该暂且离开高耸的象牙塔，上一回革命的、英雄的、光荣的‘山’”，青马成员何成云来到井冈山时如是说。参观博物馆，亲赴崇山峻岭，在实物、图片与文字中，在见证三湾改编的大枫树下，青马学员听取老红军后人何继明少将讲述毛泽东的武装斗争与政治建军智慧，将军告诫年轻的马克思主义者们要不忘来时路。满天繁星，山水为幕，六百井岗儿女，将井冈山宏阔的斗争场景展现眼前，带领青马学员诉说着昨日的历史——刀光剑影，炮声雷动，背井离乡，为了理想血洒疆场。在思想汇报中，信仰、英雄、责任这几个词成为他们提及最多的关键词。重温革命历史，唤醒红色心跳，青马人一直在路上。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/6/57/EE/24C8A53070D22BE4E061D33BE9A_613916E5_1A5C1.jpg?e=.jpg" style="width: 500px;"></p>
+<p class="vsbcontent_img"><img alt="" src="/__local/F/15/D6/B531147E0D91E2B32E6D8398A91_EED593BB_1E8C5.jpg?e=.jpg" style="width: 500px;"></p>
+<p class="vsbcontent_img"><img alt="" src="/__local/0/6C/5F/06F6ACF07964A656380050F9686_48F1E784_214ED.jpg?e=.jpg" style="width: 500px;"></p>
+<p>（在井冈山开展学习实践活动 ）</p>
+<p>走访参观不仅仅让青马学员增长了见识，更让他们懂得主动深入社会和基层，在实践中给出青年人的理性思考。2017年6月，青马学员张天宇来到新疆，以一篇《新疆观察：在这里，理解美好和无奈》记录了自己的感悟，细读下来，不仅展现了一个青年对新疆的直观感受，也让读者对新疆过去的种种误解有了客观判断。“纸上谈来终觉浅”，张天宇这样评价自己的文章，“大学教会我不人云亦云，如果恰好有机会亲临其境，那么带着既有的认知与亲历亲见相比较，对自己的判断更负责，才能让文章更接地气。”</p>
+<p><strong>唱响青年“正能量”</strong></p>
+<p>“回应社会诉求，回应人民期望，不能两耳不闻窗外事，关起门来做学问”，正如中国人民大学马克思主义学院院长郝立新在项目启动时对大家寄予的期望，青马学子将视角投向时刻都在变换的社会热点。“罗一笑事件”在网络沸腾、众说纷纭之际，青马学员崔学芳、安丽梅撰文发声“善良没错”、“与人为善并非艰难的选择题”，坚守事件反转变换中的“善良”阵地；美国大选结果出乎意料之际，青马学员杨超然撰文反思西方民主的“黑天鹅”事件，重拾西式民主的一地“鹅”毛。通过公众平台“赳赳青马鸣”，青马学子笔耕不辍，坚持贡献青年马克思主义者对社会的思考。</p>
+<p>“养兵千日，用兵一时”，青马学员们虽只经过了一年多的学习，却已经能够走出校门，挥斥方遒。党的十九大召开后，青马英才成员牢记使命担当，深入学习党的十九大精神，组织宣讲团先后前往北京市基层街道社区进行理论宣讲。在这一过程中，安丽梅同学还当选北京高校学习习近平新时代中国特色社会主义思想博士生宣讲团副团长，她说：“认识新矛盾，理解新时代，从一个吸收知识的聆听者突然转换成讲授者，并非易事，在宣讲的过程中我感受更多的是作为一名青年马克思主义者的价值感、成就感。”而“青马英才”这支年轻的理论研学团队，也因为从青年角度解读十九大精神的独特视角而获评“百校千组学讲行”主题教育活动示范学习小组称号。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/7/66/40/7971D6E776E1FC0CB61232AE1B0_4399FCDE_1BD81.jpg?e=.jpg"></p>
+<p>（青马学员赴基层社区宣讲）</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/9/80/17/F6A0B2B68BD556358AA2C514EDE_9EBC3EF0_19352.jpg?e=.jpg" style="width: 500px;"></p>
+<p>（社区党员群众认真聆听宣讲）</p>
+<p>时光荏苒，25匹小马彼此相伴已有一年，在长期的团队活动中结下了深厚的友谊。25名成员来自9个学院本硕博三个年级，专业各有特色，思维各有所长。“青马英才”给这群年轻人带来了许多改变，赵萌琪说马克思主义专业背景一度让她在人际交流中缺乏自信，“但看到‘青马英才’的活动遍地开花，越来越具有影响力和吸引力，我有了更多的专业自信！”奔走调研的漫漫长路，因为有他们而不再辛苦。每一次述评会，项目负责人、学院党委副书记吉昌华都会让大家“照照镜子”，反复对照自己的文章指问题。“多看多读，一篇好的文章写出来，接地气，才有吸引力！”</p>
+<p>“实事求是，立信立言”，首批“青马英才”正在成长为政治立场坚定、学术水平较高、文字能力扎实、有重要影响力的青年马克思主义者，对他们而言，“青马”再不是一个简单的称谓，更是一股怀抱理想、不负青春的精神。他们目光灼灼，步伐坚定，唱响青年“好声音”，弘扬时代“正能量”。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/E/65/F8/0F6E0AD20C0C7A3A49BAE9E91A5_89647CC5_227F3.jpg?e=.jpg" style="width: 500px;"></p>
+<p>转载自人大新闻网《光阴人大》专栏</p>
+<p class="vsbcontent_end">原文链接：http://news.ruc.edu.cn/archives/200012</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1022.htm">中国人民大学科技文化专题系列讲座第二场举行</a></p>
+        <p>下一条：<a href="1087.htm">湖南大学学工部来我部开展调研和交流活动</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

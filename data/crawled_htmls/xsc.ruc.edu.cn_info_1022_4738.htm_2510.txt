@@ -1,0 +1,421 @@
+http://xsc.ruc.edu.cn/info/1022/4738.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学2019级本科生军训闭营仪式举行-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,2019,20,19,本科生,本科,军训,仪式,举行" />
+<META Name="description" Content="8月6日下午，中国人民大学2019级本科生军训闭营仪式在学校田径场举行。学校党委书记靳诺，校长刘伟，党委副书记、纪委书记吴付来，党委副书记郑水泉，副校长刘元春、顾涛、胡百精出席闭营仪式。 中国人民大学2019级本科生军训团、学校相关部门及各学院负责人，军训团全体承训教官、带队老师及参训学生参加闭营仪式。仪式由党委人民武装部部长罗建晖主持。 闭营仪式在壮阔的国歌声中拉开帷幕。阅兵场上，“请党放心，强国有我”..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4738,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学2019级本科生军训闭营仪式举行</h3>
+            <i>发布日期：2021-08-06　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;">8月6日下午，中国人民大学2019级本科生军训闭营仪式在学校田径场举行。学校党委书记靳诺，校长刘伟，党委副书记、纪委书记吴付来，党委副书记郑水泉，副校长刘元春、顾涛、胡百精出席闭营仪式。<br /></p>
+<p style="text-align: center">
+ <img src="/__local/7/8D/D1/75CFC6E36D41BD37FC4537D7D5D_AD0FC8B1_E5556.png" width="500" alt="E5556" vsbhref="vurl" vurl="/_vsl/78DD175CFC6E36D41BD37FC4537D7D5D/AD0FC8B1/E5556" vheight="" vwidth="500" orisrc="/__local/7/8D/D1/75CFC6E36D41BD37FC4537D7D5D_AD0FC8B1_E5556.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">中国人民大学2019级本科生军训团、学校相关部门及各学院负责人，军训团全体承训教官、带队老师及参训学生参加闭营仪式。仪式由党委人民武装部部长罗建晖主持。</p>
+<p style="text-align: center">
+ <img src="/__local/4/1E/58/373C9DB24C64FA0111064FC8297_BD67D888_811C5.png" width="500" alt="811C5" vsbhref="vurl" vurl="/_vsl/41E58373C9DB24C64FA0111064FC8297/BD67D888/811C5" vheight="" vwidth="500" orisrc="/__local/4/1E/58/373C9DB24C64FA0111064FC8297_BD67D888_811C5.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">闭营仪式在壮阔的国歌声中拉开帷幕。阅兵场上，“请党放心，强国有我”八个大字巍然矗立，彰显着2019级本科生军训团全体师生的爱国之情和报国之志。</p>
+<p style="text-align: center">
+ <img src="/__local/6/B1/9B/FDDAEFC75B79C96244AB374DE21_FA660D3A_C2F61.png" width="500" alt="C2F61" vsbhref="vurl" vurl="/_vsl/6B19BFDDAEFC75B79C96244AB374DE21/FA660D3A/C2F61" vheight="" vwidth="500" orisrc="/__local/6/B1/9B/FDDAEFC75B79C96244AB374DE21_FA660D3A_C2F61.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">靳诺宣布分列式和军训成果汇报展示开始。以党旗、国旗和校旗为引领的16个方阵，踏步整齐铿锵，口号嘹亮有力，整齐有序通过主席台接受检阅。</p>
+<p style="text-align: center">
+ <img src="/__local/E/41/85/CE567D899675C55832B69C47A04_9B89AE3A_8128C.png" width="500" alt="8128C" vsbhref="vurl" vurl="/_vsl/E4185CE567D899675C55832B69C47A04/9B89AE3A/8128C" vheight="" vwidth="500" orisrc="/__local/E/41/85/CE567D899675C55832B69C47A04_9B89AE3A_8128C.png" class="img_vsb_content"> 
+ <img src="/__local/2/5F/5E/899FAF54F62E11D80604641A92B_893B7569_E70BD.png" width="500" alt="E70BD" vsbhref="vurl" vurl="/_vsl/25F5E899FAF54F62E11D80604641A92B/893B7569/E70BD" vheight="" vwidth="500" orisrc="/__local/2/5F/5E/899FAF54F62E11D80604641A92B_893B7569_E70BD.png" class="img_vsb_content"> 
+ <img src="/__local/7/F0/9D/3D032A422D206F64AD9839A8116_3DD7E452_FD965.png" width="500" alt="FD965" vsbhref="vurl" vurl="/_vsl/7F09D3D032A422D206F64AD9839A8116/3DD7E452/FD965" vheight="" vwidth="500" orisrc="/__local/7/F0/9D/3D032A422D206F64AD9839A8116_3DD7E452_FD965.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">在军训成果汇报展示中，2019级参训同学进行了单个军人队列动作、擒敌拳、刺杀操、警棍盾牌操以及特种战术5个特色科目展演。</p>
+<p style="text-align: center">
+ <img src="/__local/8/4F/91/D13261A555031B60362AA7A8935_C45F5EEF_1F849.png" width="500" alt="1F849" vsbhref="vurl" vurl="/_vsl/84F91D13261A555031B60362AA7A8935/C45F5EEF/1F849" vheight="" vwidth="500" orisrc="/__local/5/8B/81/131E41D10987C9A763B11A68E96_F92B984F_11BCCD.png" class="img_vsb_content"> 
+ <img src="/__local/8/A6/8D/B0A3EBF80F61F1328FB4103A799_B3DB2762_1B97C.png" width="500" alt="1B97C" vsbhref="vurl" vurl="/_vsl/8A68DB0A3EBF80F61F1328FB4103A799/B3DB2762/1B97C" vheight="" vwidth="500" orisrc="/__local/9/8A/81/79585AAB9F8FC113C8F2776A856_C2CCA748_11CC11.png" class="img_vsb_content"> 
+ <img src="/__local/D/9B/BE/F1E2D13044AD3C71966E6E6B8F5_7E20A92E_1B28C.png" width="500" alt="1B28C" vsbhref="vurl" vurl="/_vsl/D9BBEF1E2D13044AD3C71966E6E6B8F5/7E20A92E/1B28C" vheight="" vwidth="500" orisrc="/__local/D/F8/04/FB0745D56BD66612D14511AEEEC_A077D6F9_1099DA.png" class="img_vsb_content"> 
+ <img src="/__local/F/28/13/5E29B33117F74B66EEAEBDAA030_35889B46_FD707.png" width="500" alt="FD707" vsbhref="vurl" vurl="/_vsl/F28135E29B33117F74B66EEAEBDAA030/35889B46/FD707" vheight="" vwidth="500" orisrc="/__local/F/28/13/5E29B33117F74B66EEAEBDAA030_35889B46_FD707.png" class="img_vsb_content"> 
+ <img src="/__local/6/92/5B/6E306C710B7AA7A0E3D4C03906A_3B1EF0F5_260AF.png" width="500" alt="260AF" vsbhref="vurl" vurl="/_vsl/6925B6E306C710B7AA7A0E3D4C03906A/3B1EF0F5/260AF" vheight="" vwidth="500" orisrc="/__local/C/E0/63/F0F26D5353FE6C06C9988EADA5B_A134954F_1261BB.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">军训团团长王玉华同志宣读本次军训嘉奖令。2连、4连、5连、8连、9连、13连和14连共7个连队获得“优秀连队”荣誉称号，434人获得通报嘉奖，其中147名同学获得团嘉奖，287名同学获得连嘉奖。</p>
+<p style="text-align: center">
+ <img src="/__local/7/C9/22/A929675EFBCF9384C2FD59E629D_B1D4D2C6_997AA.png" width="500" alt="997AA" vsbhref="vurl" vurl="/_vsl/7C922A929675EFBCF9384C2FD59E629D/B1D4D2C6/997AA" vheight="" vwidth="500" orisrc="/__local/7/C9/22/A929675EFBCF9384C2FD59E629D_B1D4D2C6_997AA.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">一营三连高一鲁代表参训学生发言。他表示，军训让同学们展现出蓬勃的青春血性，激发了浓浓的家国情怀，成长为钢铁“战士”。感谢领导老师、组训教官和医疗后勤工作人员的辛勤付出，参训同学将牢记“请党放心，强国有我”的铮铮誓言，赓续陕公红色血脉，以昂扬的风貌努力拼搏，争做国民表率、社会栋梁。</p>
+<p style="text-align: center">
+ <img src="/__local/9/17/2F/65332DD9113D1C252E3E8C363E1_3D0F8856_9EC08.png" width="500" alt="9EC08" vsbhref="vurl" vurl="/_vsl/9172F65332DD9113D1C252E3E8C363E1/3D0F8856/9EC08" vheight="" vwidth="500" orisrc="/__local/9/17/2F/65332DD9113D1C252E3E8C363E1_3D0F8856_9EC08.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">军训团政委臧虹作军训工作总结，代表军训团对同学们圆满完成军训表示祝贺，对学校领导、承训教官、带队老师、医务人员和后勤保障人员的辛勤付出表示由衷感谢。她表示，本次军训训练项目丰富紧凑，“七个一”主题党建活动特色鲜明，文体活动丰富多彩，内务评比效果良好，各项工作均达到了预期目标。她勉励同学们传承人大红色基因，发扬军队钢铁作风，以不怕吃苦的精神直面人生一切挑战，向更高的理想阔步前进。</p>
+<p style="text-align: center">
+ <img src="/__local/E/09/15/42A1E12CAEC2A81997285F9DE56_EB1309BE_80F69.png" width="500" alt="80F69" vsbhref="vurl" vurl="/_vsl/E091542A1E12CAEC2A81997285F9DE56/EB1309BE/80F69" vheight="" vwidth="500" orisrc="/__local/E/09/15/42A1E12CAEC2A81997285F9DE56_EB1309BE_80F69.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">胡百精代表学校向承训单位北京昌平砺志国防教育培训学校赠送锦旗。</p>
+<p style="text-align: center">
+ <img src="/__local/4/0D/92/6377C1D4740A3514DFD2ED90E2C_F0E8DF42_B28AD.png" width="500" alt="B28AD" vsbhref="vurl" vurl="/_vsl/40D926377C1D4740A3514DFD2ED90E2C/F0E8DF42/B28AD" vheight="" vwidth="500" orisrc="/__local/4/0D/92/6377C1D4740A3514DFD2ED90E2C_F0E8DF42_B28AD.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">刘伟代表学校向圆满完成军训任务的同学们表示热烈祝贺，向为本次校内军训工作辛勤付出的全体承训教官、带队教师、组织工作人员、后勤保障人员和医务人员致以崇高敬意和诚挚问候。他表示，今年是学校几十年来第一次在校内进行军训，疫情形势复杂，挑战任务艰巨，在军训团全体工作人员精心组织和共同努力下，全体参训同学坚定信心、勇敢拼搏，经受了严峻的考验，顺利完成了各项训练任务。</p>
+<p style="text-align: center">
+ <img src="/__local/7/F3/FC/1731E33AEF415FF5573B0D8CF0B_33F30317_7D66E.png" width="500" alt="7D66E" vsbhref="vurl" vurl="/_vsl/7F3FC1731E33AEF415FF5573B0D8CF0B/33F30317/7D66E" vheight="" vwidth="500" orisrc="/__local/7/F3/FC/1731E33AEF415FF5573B0D8CF0B_33F30317_7D66E.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">刘伟表示，习近平总书记在庆祝中国共产党成立100周年大会上强调，“新时代的中国青年要以实现中华民族伟大复兴为己任，增强做中国人的志气、骨气、底气，不负时代，不负韶华，不负党和人民的殷切期望！”作为我们党亲手创办的第一所新型正规大学，中国人民大学自陕北公学起就有着“三分军事、七分政治”的光荣传统。在中国共产党成立一百周年之际，同学们以实际行动传承陕公红色血脉，以优异表现向党的百年华诞献礼。他勉励同学们，保持“千磨万击还坚韧”的耐力，做勇毅不惧的奋斗者；保持“直挂云帆济沧海”的动力，做本领过硬的担当者；保持“乱云飞渡仍从容”的定力，做坚守初心的爱国者。希望同学们以军训为新起点，继承和发扬军人优良传统和钢铁作风，在未来的学习生活中获得更大进步。同时，他强调当前疫情形势复杂严峻，叮嘱同学们要严格落实防疫要求，保持身心健康。</p>
+<p style="text-indent: 2em;">最后，中国人民大学2019级本科生军训团全体师生合唱强军战歌宣告闭营仪式结束。</p>
+<p style="text-indent: 2em;">中国人民大学2019级本科生军训自7月28日开始，历时10天，共有2246名学生圆满完成训练任务。在学校的周密部署下，校内各保障单位团结协作、恪尽职守，各项任务圆满完成。军训期间，学校领导多次视察军训工作、慰问参训师生，各学院负责人纷纷赴现场看望，学校武装部在八一建军节期间向承训单位教官致以节日问候并赠送慰问品，校内各保障单位克服正值暑期修缮、资源相对紧张等困难，全力维护军训活动正常进行。军训团始终严格落实疫情防控规定和要求，切实做到了军事训练和疫情防控两不误。</p>
+<p style="text-align: center">
+ <img src="/__local/2/06/DF/F118C4A9291F972D851BBA8B08D_ADD7085B_43AFF.png" width="408" vsbhref="vurl" vurl="/_vsl/206DFF118C4A9291F972D851BBA8B08D/ADD7085B/43AFF" vheight="" vwidth="408" orisrc="/__local/2/06/DF/F118C4A9291F972D851BBA8B08D_ADD7085B_43AFF.png" class="img_vsb_content"> 
+ <img src="/__local/D/DB/39/5B2C13CCFD61D33F70C8CF120BD_70DC9A10_25A7F.png" width="408" vsbhref="vurl" vurl="/_vsl/DDB395B2C13CCFD61D33F70C8CF120BD/70DC9A10/25A7F" vheight="" vwidth="408" orisrc="/__local/D/DB/39/5B2C13CCFD61D33F70C8CF120BD_70DC9A10_25A7F.png" class="img_vsb_content"> 
+ <img src="/__local/6/F8/E1/22C3FBAF48F25A0033C1E17B7EF_7588C9C2_28C41.png" width="408" vsbhref="vurl" vurl="/_vsl/6F8E122C3FBAF48F25A0033C1E17B7EF/7588C9C2/28C41" vheight="" vwidth="408" orisrc="/__local/6/F8/E1/22C3FBAF48F25A0033C1E17B7EF_7588C9C2_28C41.png" class="img_vsb_content"> 
+ <img src="/__local/9/D1/49/4677C1C75A2664227FB8ADC93BE_95D263F7_32655.png" width="408" vsbhref="vurl" vurl="/_vsl/9D1494677C1C75A2664227FB8ADC93BE/95D263F7/32655" vheight="" vwidth="408" orisrc="/__local/9/D1/49/4677C1C75A2664227FB8ADC93BE_95D263F7_32655.png" class="img_vsb_content"></p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4724.htm">迎新特辑 | 拥抱青春明媚的你</a></p>
+        <p>下一条：<a href="4606.htm">中国人民大学举行学生工作系统表彰大会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

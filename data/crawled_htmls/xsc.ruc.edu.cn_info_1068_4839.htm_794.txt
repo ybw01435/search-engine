@@ -1,0 +1,427 @@
+http://xsc.ruc.edu.cn/info/1068/4839.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>人大人从军记 | 蒋成：给青春多一枚军人勋章-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,两学一做,人大,大人,从军记,从军,蒋成,青春,一枚,军人,勋章" />
+<META Name="description" Content="人大人从军记2022征兵火热进行中人物简介蒋成，中共党员，中国人民大学法学院2015级本科生、2021级硕士研究生。2018年-2020年服役于中国人民解放军联勤保障部队某部，服役期间，先后担任班长、新闻报道员，团单位参谋助理、营房助理等，并参加重大军事演习和抗击疫情任务。新训期间，教导大队千分制综合考核全队第一，曾获“优秀义务兵”、“军事训练先进个人”等荣誉称号，曾在团级单位练兵比武竞赛中获手榴弹投掷、战术基础动..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1068,'/content.jsp',4839,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1068" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1068" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/banner.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+征兵工作</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../ztzl.htm">专题专栏</a>
+
+                 -&gt; 
+                <a href="../../ztzl/zbgz.htm">征兵工作</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>人大人从军记 | 蒋成：给青春多一枚军人勋章</h3>
+            <i>发布日期：2022-05-13　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p><strong><span style="text-indent: 2em;"><br /></span></strong></p>
+<p><strong><span style="text-indent: 2em;">人大人从军记</span></strong></p>
+<p style="text-align: center;"><strong><span style="text-indent: 2em;">2022</span><span style="text-indent: 2em;">征兵火热进行中</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/1/53/B0/A217C896AD63BB69988A9603FFC_89016C09_7A59B.png" width="500" alt="7A59B" vsbhref="vurl" vurl="/_vsl/153B0A217C896AD63BB69988A9603FFC/89016C09/7A59B" vheight="" vwidth="500" orisrc="/__local/1/53/B0/A217C896AD63BB69988A9603FFC_89016C09_7A59B.png" class="img_vsb_content"></p>
+<p style="text-align: center; text-indent: 0em;"><strong>人物简介</strong></p>
+<p style="text-indent: 2em;">蒋成，中共党员，中国人民大学法学院2015级本科生、2021级硕士研究生。2018年-2020年服役于中国人民解放军联勤保障部队某部，服役期间，先后担任班长、新闻报道员，团单位参谋助理、营房助理等，并参加重大军事演习和抗击疫情任务。新训期间，教导大队千分制综合考核全队第一，曾获“优秀义务兵”、“军事训练先进个人”等荣誉称号，曾在团级单位练兵比武竞赛中获手榴弹投掷、战术基础动作等多个单项第一，在军级单位军械员集训中因表现优异被评为“优秀学员”。退伍返校后，担任学院班级辅导员、团委就业工作部部长、本科第一党支部书记、“红船领航”计划党员先锋营队列教官等，曾获校级三好学生、优秀团学骨干、优秀共青团员、国防奖学金、法学院毕业十星等奖励和荣誉称号十余次，参与建党百年庆祝活动任务保障，4月25日习近平总书记考察人民大学期间，作为学生代表参加师生座谈会。</p>
+<p style="text-indent: 0em; text-align: center;"><strong>质变 | 携笔从戎，以青春之名去奋斗</strong></p>
+<p style="text-indent: 2em;">从决定参军入伍到正式穿上军装，无论在学校还是部队，都有许多人问他：“为什么要参军？”而每次回答前蒋成都会反问一句“为什么不去参军呢？”作为中国公民，服兵役是《宪法》规定的神圣义务，保家卫国更是中华男儿的职责所在，参军入伍不应是每一个青年的最先选择吗？国家的政策保障让每一位应征青年无后顾之忧，青春只有一次，为什么不给自己多一枚军人勋章？</p>
+<p style="text-indent: 2em;">蒋成是属于被《士兵突击》影响的那一代人，一句“不抛弃、不放弃”，给他播下了军旅梦的种子。高考时他曾报名国防生，但遗憾未能成行。来到大学，繁忙紧张的学业生活让他暂缓了入伍的脚步，大三结束，所有课程都已学完，也到了人生的重要分水岭，毕业后是工作、升学还是出国？正是此时，学校的一则征兵宣传通知让他重新燃起了参军的想法，他决定应征报名。</p>
+<p style="text-align: center">
+ <img src="/__local/7/51/D9/D5EBD20D46C2845998C5828AC43_41D20151_209A7.jpeg" width="500" alt="209A7" vsbhref="vurl" vurl="/_vsl/751D9D5EBD20D46C2845998C5828AC43/41D20151/209A7" vheight="" vwidth="500" orisrc="/__local/7/51/D9/D5EBD20D46C2845998C5828AC43_41D20151_209A7.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">俗话说：“不打无准备的仗。”在作出应征报名入伍的决定后，蒋成就开始为后续的军旅生涯做准备。在与许多退伍回来的师兄师姐交流后，他切身感觉到军营生活有时是很苦很累的，既有严苛的军事训练带来的身体上的苦，也有环境封闭、令行禁止带来约束感。为了提前适应这种环境，在入伍前的三个月，他在身体和思想上都下了苦功夫。蒋成每天都会在学校田径场上跑步练体能，在入伍前，3公里跑步就练到12min多；他还阅读许多了关于军旅生活的书籍和文章，特别是人大退伍回来创办一号哨位的周晓辉师兄撰写的书籍和公众号文章。这些文章使得蒋成的思想很受洗礼，入伍后的生活规划也变得十分明确。</p>
+<p style="text-indent: 0em; text-align: center;"><strong>转变 | 以己所长，奋斗之姿不负韶华</strong></p>
+<p style="text-indent: 2em;">新训期间，教导队每周分别从军事、政治、条令和内务等方面对新兵进行千分制考核，考评优秀加分，不及格则扣分。因为入伍前有专门训练体能，再加上经常给自己训练“加餐”，最后军事考核时，他15个军事课目全部优秀。作为大学生士兵，他积极发挥自己的文化专长，积极参加新兵论战等演讲活动，并成为教导队的新闻报道员，利用训练间隙撰写各类稿件。至于内务的评价指标，最重要一项就是“方块被”，于是磨被子，扣被角，几乎占据了他中午所有的休息时间。在部队，付出和回报是成正比的，下连时，蒋成千分制考核总分全队第一。</p>
+<p style="text-align: center">
+ <img src="/__local/A/45/E1/9037674239F783804D8D476680B_58B764B2_3DF16.png" width="500" alt="3DF16" vsbhref="vurl" vurl="/_vsl/A45E19037674239F783804D8D476680B/58B764B2/3DF16" vheight="" vwidth="500" orisrc="/__local/A/45/E1/9037674239F783804D8D476680B_58B764B2_3DF16.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">在部队，并不像许多影视剧所描述的那般“轰轰烈烈”，更多的是单调枯燥，但只要拼搏奋进，依旧可以丰富多彩。下连后，蒋成充分发挥自己的专业特长，以义务兵身份担任许多重要岗位。在担任团级单位参谋期间，他负责协助参谋编报团级单位军事训练计划，开展军事训练、练兵比武活动等；担任团级单位营房助理期间，他协助单位开展营房工程建设，协助完成3个十三五重大工程招标建设；开展新闻宣传活动，他所投稿件多次被采纳为军级强军网要闻；在军级机关宣传处借调期间，他协助负责全军强军网运营和军史馆建设前期资料收集，并参加东部战区重大军事演习。在团级单位练兵比武竞赛活动中，获两个课目单项第一、一个科目单项第三；在单位召开党代会时，他协助政工干事整编各类文件，同时作为唯一一名义务兵党员，参加党代会进行建言献策。疫情期间，联勤保障部队主要承担武汉火神山医院救治任务，他积极向单位请战奔赴武汉抗疫前线，虽然因分工原因未能如愿，但仍然积极在单位的疫情防控岗位上贡献力量，曾担任单位疫情防控值班员，每天对来往人员进行信息登记、体温检测和消杀，协助单位运输和分发抗疫物资，因表现优异，被单位表彰为抗疫先进个人。</p>
+<p style="text-indent: 2em;">除了让军营生活尽可能丰富多彩，做好人生规划，时刻保持学习状态才是真正的不负韶华。服役期间，他积极发挥自身专业特长，每周为单位战士开设普法课堂，普及法律知识；在部队紧张充实的一日生活制度中，他分阶段设置学习目标，陆续通过法律职业资格者考试和学院保研夏令营考试，退伍返校后顺利推免至法学院攻读民商法学方向法律硕士。</p>
+<p style="text-indent: 0em; text-align: center;"><strong>蜕变 | &nbsp;脱下戎装，奉献精神永存于心</strong></p>
+<p style="text-indent: 2em;">重新回归学生的角色后，蒋成并没有忘记军队教会他的“责任”与“奉献”精神。他主动担任团委就业工作部部长，协助老师开展就业实习服务与指导、政审派遣等工作；担任学院疫情防控联络员，协助学院进行疫情防控管理，每日统计上报各类疫情防控数据等。为了让更多青年学子认识部队、了解部队、前往部队，他主动担任学校征兵宣讲人，军理课程助教，结合自身军营生活进行国防动员，鼓励大学生应征入伍；为了充分发挥自己在军队中所学到的知识与本领，他担任学校“红船领航”计划党员先锋营队列教官，每周为学员开展军事训练，让青年学子切身体会军队要求，磨练坚强意志。此外，他还作为中国人民大学阳光组足球队主力队员之一，代表学校参加北京市大学生足球联赛（乙组），并跻身北京市十六强；作为中国人民大学法学院篮球队主力队员之一，代表学院参加学校篮球甲级联赛，并获得冠军。</p>
+<p style="text-align: center">
+ <img src="/__local/A/36/1C/09F97A4005562CDE022D6028B75_AF2FADB0_658CE.png" width="500" alt="658CE" vsbhref="vurl" vurl="/_vsl/A361C09F97A4005562CDE022D6028B75/AF2FADB0/658CE" vheight="" vwidth="500" orisrc="/__local/A/36/1C/09F97A4005562CDE022D6028B75_AF2FADB0_658CE.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">作为一名学生党员，蒋成积极完成组织交给的任务，在担任法学院班级辅导员和本科第一党支部书记期间，他把部队的好作风、好方法带到工作中，带领所在党支部获评校级先进党支部和第二批校级党建工作样板支部。一次深夜送发烧学生前往海淀医院就医时，一位舍友对他说到，“你只是个学生，现在都快凌晨了，就当作电话没响。”他不假思索的回答到，“学生可以不去，但我还是退伍军人，一声到，一生到！”两年的部队生活，让他学会了承担责任，对自己负责，对家人负责，对社会负责，对国家负责，对党和人民负责，这也是他在部队收获的最宝贵的人生财富！</p>
+<p style="text-indent: 2em;">在建党百年之际，蒋成积极参加了服务保障建党百年重大活动的志愿工作。既是学生党员又是退伍军人的他，在天安门广场前见证了中国共产党百年华诞的伟大时刻。在大会的庆祝中，有许多军队的英雄人物也在天安门前观礼，其中就有排雷英雄战士、时代楷模杜富国，看见他们，蒋成血液里流淌着的军魂又再次沸腾起来，这既来源于一种身份认同，又来源一种对英雄模范的敬仰与追随。</p>
+<p style="text-align: center">
+ <img src="/__local/B/02/A8/AA5B5DA34E757DD02D75C4C10FB_76120704_55608.png" width="500" alt="55608" vsbhref="vurl" vurl="/_vsl/B02A8AA5B5DA34E757DD02D75C4C10FB/76120704/55608" vheight="" vwidth="500" orisrc="/__local/B/02/A8/AA5B5DA34E757DD02D75C4C10FB_76120704_55608.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">在习近平总书记来人民大学考察期间，蒋成有幸作为学生代表在师生座谈会现场聆听总书记的重要讲话，他备受鼓舞、万分振奋。作为一名人大学子，一名退役大学生士兵，他表示，“我们新时代青年生逢盛世，肩负重任，更应心怀国之大者，将目光流转往返于党和国家所需、人民所求和专业学习、能力培养之间，不负韶华，不负时代，接续奋斗，将自身成长融入国家发展的洪流中，在实现中华民族伟大复兴的历史征程中书写无悔青春！”</p>
+<p style="text-indent: 0em; text-align: center;"><strong>寄语新兵 | 去做“最可爱的人”</strong></p>
+<p style="text-indent: 2em;">新的时代需要什么样的青年偶像？为山河无恙，而捍卫主权赤胆忠诚的人；为保护战友，而以身为盾不惜牺牲的人；为守护团圆，而风雪无阻只影独走的人；青春只有一次，去做“最可爱的人”，去成为真正的青年偶像吧！</p>
+<p><br /></p>
+<p style="text-align: center; text-indent: 0em;"><strong>征兵季</strong></p>
+<p style="text-align: center; text-indent: 0em;">去军营，练就一身过硬的本领；</p>
+<p style="text-align: center; text-indent: 0em;">去军营，塑造一颗坚韧的心灵；</p>
+<p style="text-align: center; text-indent: 0em;">去军营，享受一段无悔的青春！</p>
+<p style="text-align: center; text-indent: 0em;">2022年应征入伍报名已火热开启</p>
+<p style="text-align: center; text-indent: 0em;">参军报国，无上光荣</p>
+<p style="text-align: center; text-indent: 0em;">愿大家能够</p>
+<p style="text-align: center; text-indent: 0em;">在军队这个大舞台上施展才华</p>
+<p style="text-align: center; text-indent: 0em;">在军营这个大熔炉里淬炼成钢</p>
+<p style="text-align: center; text-indent: 0em;">书写绚烂、无悔的青春篇章！</p>
+<p style="text-align: left; text-indent: 0em;"><strong>征兵信息咨询方式：</strong></p>
+<p style="text-align: left; text-indent: 2em;">咨询电话：62515500 周老师；13401177254。</p>
+<p style="text-align: left; text-indent: 2em;">咨询qq号：1819094509（名称：人大征兵咨询）</p>
+<p style="text-align: left; text-indent: 2em;">咨询微信：扫描二维码，添加好友后即可咨询</p>
+<p style="text-align: center">
+ <img src="/__local/5/6F/22/EFEC898B0CDD28989CC96F5E0B6_5E00DE7A_44A64.png" width="500" vsbhref="vurl" vurl="/_vsl/56F22EFEC898B0CDD28989CC96F5E0B6/5E00DE7A/44A64" vheight="" vwidth="500" orisrc="/__local/5/6F/22/EFEC898B0CDD28989CC96F5E0B6_5E00DE7A_44A64.png" class="img_vsb_content"></p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4840.htm">人大人从军记 | 李秀颖：巾帼红颜，飒爽英姿</a></p>
+        <p>下一条：<a href="4735.htm">逐梦兵营绘芳华—她，光荣入伍！</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

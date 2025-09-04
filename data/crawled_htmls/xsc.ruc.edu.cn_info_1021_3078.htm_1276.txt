@@ -1,0 +1,447 @@
+http://xsc.ruc.edu.cn/info/1021/3078.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>在学生工作系统深入开展社会主义荣辱观学习实践活动的通知-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,在学生工作系统深入开展社会主义荣辱观学习实践活动的通知" />
+<META Name="description" Content="各学院分党委、分团委，各学生组织：2006年3月4日，胡锦涛总书记在看望出席全国政协十届四次会议的委员时指出，要引导广大干部群众特别是青少年牢固树立“以热爱祖国为荣、以危害祖国为耻，以服务人民为荣、以背离人..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',3078,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>在学生工作系统深入开展社会主义荣辱观学习实践活动的通知</h3>
+            <i>发布日期：2008-05-01　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start"><b>各学院分党委、分团委，各学生组织：</b></p>
+<p>2006年3月4日，胡锦涛总书记在看望出席全国政协十届四次会议的委员时指出，要引导广大干部群众特别是青少年牢固树立“以热爱祖国为荣、以危害祖国为耻，以服务人民为荣、以背离人民为耻,以崇尚科学为荣、以愚昧无知为耻，以辛勤劳动为荣、以好逸恶劳为耻，以团结互助为荣、以损人利己为耻，以诚实守信为荣、以见利忘义为耻，以遵纪守法为荣、以违法乱纪为耻，以艰苦奋斗为荣、以骄奢淫逸为耻”（以下简称“八荣八耻”）的社会主义荣辱观。</p>
+<p>胡锦涛总书记的重要论述，是新形势下社会主义思想道德建设,特别是加强和改进大学生思想政治教育的重要指导方针。为学习贯彻好胡锦涛总书记重要论述精神，筑牢全校青年学生成长成才的思想道德基础，弘扬积极健康向上的校园风尚和实事求是的大学精神，为创办“人民满意、世界一流”大学、塑造勇于担纲的“国民表率、社会栋梁”营造良好氛围，现决定在学生工作系统组织开展社会主义荣辱观学习宣传教育实践活动。现将有关事项通知如下：</p>
+<p><b>一、 </b><b>认真学习，深刻领会树立社会主义荣辱观的重大意义</b></p>
+<p><b> </b></p>
+<p>胡锦涛总书记关于“八荣八耻”的重要论述，内含爱国主义、集体主义和社会主义思想，体现了中华民族传统美德和时代要求，反映了社会主义世界观和价值观，明确了当代中国最基本的价值取向和行为准则，是马克思主义道德观的精辟概括，是新时期社会主义道德的系统总结，是科学发展观的重要组成部分，是新形势下社会主义思想道德建设的重要指导方针。</p>
+<p>树立和践行社会主义荣辱观，是坚持党的教育方针，全面推进素质教育，培养社会主义合格建设者和可靠接班人的迫切需要；是加强和改进大学生思想政治教育，推进先进性示范群体建设的迫切需要；是塑造勇于担纲的“国民表率、社会栋梁”的迫切需要；是顺利实现“人民满意、世界一流”大学战略构想的迫切需要。</p>
+<p>各单位一定要从全面落实科学发展观、构建社会主义和谐社会的根本要求出发，从办好“人民满意、世界一流”大学的长远目标出发，从为党和国家培养青年战略人才的战略高度出发，认真组织学生学习胡锦涛总书记关于社会主义荣辱观的重要论述。通过多种行之有效的方式，帮助学生理解掌握社会主义荣辱观的时代背景、重要意义、丰富内涵和根本要求，增强牢固树立社会主义荣辱观的自觉性。要通过组织学习，使广大学生充分认识到，在社会主义社会里，是非、善恶、美丑的界限绝对不能混淆，坚持什么、反对什么，倡导什么、抵制什么，都必须旗帜鲜明。要通过组织学习，在学生中大力弘扬爱国主义、集体主义、社会主义思想，倡导社会主义基本道德规范，促进良好社会风气的形成和发展。</p>
+<p><b>二、 </b><b>广泛宣传，着力营造树立社会主义荣辱观的浓厚舆论氛围</b></p>
+<p><b> </b></p>
+<p>引导学生工作系统干部、全体学生树立社会主义荣辱观，是加强公民道德建设的重要内容。各单位要通过各种形式大力宣传社会主义荣辱观，努力使“八荣八耻”人人知晓，深入人心。各分党委、分团委、学生组织要充分发挥校内报刊、网络、广播、视频、橱窗、板报、展板、学习材料等多种宣传阵地的作用，开辟专题、专栏、专版，深入报道各单位开展社会主义荣辱观学习宣传教育实践活动的新进展、新成效，创造的新做法、新经验，广泛发动学生，教育学生。要总结经验，树立典型，产生一批优秀的报道成果。要通过座谈、报告、讲演、征文等各种学生喜闻乐见的形式，大力宣传普及社会主义荣辱观。特别要组织开展好社会主义荣辱观网上学习宣传教育实践活动，积极营造良好的网上舆论环境。</p>
+<p><b>三、 </b><b>加强教育，努力形成落实社会主义荣辱观的良好风气</b></p>
+<p><b> </b></p>
+<p>在宣传教育活动中，学生工作系统干部、学生党员、优秀学生骨干要率先垂范。把落实社会主义荣辱观作为学生思想政治教育的重要方面，带头模范言行，作出表率；把树立社会主义荣辱观作为团学干部培养的重要环节，自觉剖析践行，发挥团学骨干的影响力和号召力；把学习社会主义荣辱观作为党支部、党小组、团支部、班委会、学生组织和社团学习的重要内容，并通过举办座谈、研讨等形式，在广大党员和优秀团员中开展交流活动，形成社会主义荣辱观教育阵地。</p>
+<p>各单位要研究制定开展社会主义荣辱观教育的方案和措施。把树立社会主义荣辱观作为加强和改进学生思想政治教育的重要内容，渗透到学校管理、社团活动、社会实践等各个环节。结合部门实际，以培养学生树立和实践社会主义荣辱观为目的，以先进性示范群体建设活动开展以来形成的良好学习风气为依托，丰富教育内容，创新教育形式，增强教育效果。</p>
+<p><b>四、 </b><b>注重实践，切实把树立社会主义荣辱观内化为青年学生的自觉行动</b></p>
+<p>[NextPage]</p>
+<p><b> </b></p>
+<p>我校开展社会主义荣辱观学习宣传教育实践活动，要充分调动各单位、基层党团组织以及各级学生组织的积极性，发挥各自优势，做到“五结合”，引导广大学生工作干部和学生把社会主义荣辱观自觉转化为整个学校的基本行为准则。</p>
+<p><b>（一）</b><b>践行社会主义荣辱观与党团及学生组织活动相结合</b></p>
+<p>各级党组织要切实把社会主义荣辱观的学习作为理论学习和党员活动日的重要内容，紧密结合本单位工作实际，通过举办讲座、培训、座谈、研讨、参观等多种形式，广泛开展专题学习和宣传教育实践活动。</p>
+<p>各级团组织要把社会主义荣辱观教育活动放在突出位置，制订切实可行的计划。团校培训可通过邀请专家讲座等方式，把社会主义荣辱观教育融入到教学中。各分团委也要结合实际情况开展形式多样、内容丰富的社会主义荣辱观学习实践主题活动，并将相关工作及时总结报告。</p>
+<p>各学生组织要发挥自身特色，有针对性、创造性地开展志愿服务、勤工助学、课外实践、社会调查等活动，要深入基层，注重实践，确保领会社会主义荣辱观学习宣传教育实践活动的精神实质。</p>
+<p><b>（二）</b><b>践行社会主义荣辱观与建设优良校风学风相结合</b></p>
+<p>各单位要将社会主义荣辱观学习实践活动提高到校风学风建设高度上，将其与密切关系学生学习生活的内容相结合，大力开展文明校园建设，诚信校园建设和先进校园文化建设，引导学生从改正自身不文明习惯等小事入手，从抵制作弊行为，抵制铺张浪费等身边的事入手，自觉践行社会主义荣辱观，把社会主义荣辱观的学习实践落到实处，倡导并形成优良的校风和学风。</p>
+<p><b>（三）</b><b>践行社会主义荣辱观与开展社会实践活动相结合</b></p>
+<p>各单位在开展社会主义荣辱观学习实践活动的过程中，要放眼社会，将践行社会主义荣辱观与学生社会实践活动紧密结合，组织学生走出校园，参与实践，服务社会，倡导新风。让学生在实践中加深对社会主义荣辱观的理解，扩大对社会主义荣辱观的宣传，充分发挥大学生作为先进性示范群体的示范作用和辐射作用，把社会主义道德观念带到城乡各地。</p>
+<p><b>（四）</b><b>践行社会主义荣辱观与学习形势与政策相结合</b></p>
+<p>各单位要把社会主义荣辱观学习宣传教育实践活动与学习邓小平理论、“三个代表”重要思想和科学发展观结合起来，与保持共产党员先进性教育和学生先进性示范群体建设结合起来，与奥运志愿者培训结合起来，与正在开展的人文奥运与文明礼仪教育实践活动结合起来，与纪念建党85周年活动结合起来，与纪念红军长征胜利70周年的活动结合起来，与纪念《公民道德建设实施纲要》颁布5周年宣传教育活动结合起来，努力创新形式、创新载体、创新方法，切实把社会主义荣辱观教育和实践落到实处。</p>
+<p><b>（五）</b><b>短期活动和长期规划相结合</b></p>
+<p><b> </b></p>
+<p>各单位既要坚持从点滴做起，利用各项资源创造性、有针对性地安排短期工作（如讲座、参观等），注重实效，推动广大教职工、学生自觉践行社会主义荣辱观；也要制订长期活动规划（如暑假社会实践、调研等），深入基层、深入实际、深入群众，有准备、分阶段、抓重点地进行教育实践活动，增强参加者的责任感和使命感。</p>
+<p><b>五、不断总结，积极探索践行社会主义荣辱观的长效机制</b></p>
+<p><b>（一）高度重视，精心组织。</b>各单位要充分认识深入开展社会主义荣辱观学习宣传教育实践活动的重大意义，把开展学习宣传教育实践活动作为加强和改进学生思想政治教育工作和精神文明建设的重要内容，放在突出位置。要对学习宣传教育实践社会主义荣辱观活动作出具体部署，制定切实可行的措施。</p>
+<p><b>（二）联系实际，取得实效。</b>各单位一方面要强化社会主义荣辱观的学习宣传教育，一方面要教育学生紧密结合个人实际，一一对照，着重提升价值观和道德素养，在遵纪守法、崇尚科学、团结互助、辛勤劳动等方面查找差距。</p>
+<p><b> </b></p>
+<p><b>（三）不断总结，宣传并奖励典型。</b>各单位要对本单位开展的社会主义荣辱观学习实践活动及时跟进，不断总结经验，随时向学生工作部、校团委归口报送进展情况和总结材料。党委学生工作部、校团委将在学期末召开表彰会，表彰在学习实践活动中表现突出的集体和个人。</p>
+<p><b> </b></p>
+<p><b> </b></p>
+<p><b> </b></p>
+<p class="vsbcontent_end"><b>党委学生工作部 校 团 委</b></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

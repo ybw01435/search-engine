@@ -1,0 +1,412 @@
+http://xsc.ruc.edu.cn/info/1022/5187.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>校企媒联动！比亚迪国宝守护计划走进人大暨“北京中轴线上的大思政课”2023年度展示活动成功举办-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,联动,比亚迪,比亚,国宝,守护,计划,划走,走进,人大,北京,中轴线,中轴,轴线,线上,2023,20,23,年度,展示,活动,成功,举办" />
+<META Name="description" Content="每一种文明都延续着一个国家和民族的精神血脉，既需要薪火相传、代代守护，更需要与时俱进、勇于创新。12月19日比亚迪国宝守护计划走进中国人民大学，暨“北京中轴线上的大思政课”2023年度展示活动在中国人民大学举行，这是校企媒合作，深入学习宣传贯彻习近平文化思想的生动课堂。中国人民大学校长林尚立在活动前会见来校嘉宾。文化部原党组成员、副部长，国家文物局原局长,中国文物保护基金会咨询委员会主任励小捷，中国人民..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5187,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>校企媒联动！比亚迪国宝守护计划走进人大暨“北京中轴线上的大思政课”2023年度展示活动成功举办</h3>
+            <i>发布日期：2023-12-20　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;">每一种文明都延续着一个国家和民族的精神血脉，既需要薪火相传、代代守护，更需要与时俱进、勇于创新。12月19日</p>
+<p style="text-indent: 2em;">比亚迪国宝守护计划走进中国人民大学，暨“北京中轴线上的大思政课”2023年度展示活动在中国人民大学举行，这是校企媒合作，深入学习宣传贯彻习近平文化思想的生动课堂。</p>
+<p style="text-indent: 2em;">中国人民大学校长林尚立在活动前会见来校嘉宾。文化部原党组成员、副部长，国家文物局原局长,中国文物保护基金会咨询委员会主任励小捷，中国人民大学党委副书记郑水泉，比亚迪品牌及公关处总经理李云飞，上海博物馆原馆长、上海市博物馆协会会长杨志刚，中央广播电视总台《中国国宝大会》总导演吴剑光，全国文物犯罪信息中心、陕西省公安厅刑侦局副局长门金涛，中国人民大学新闻学院院长周勇、哲学院院长臧峰宇，比亚迪品牌及公关处总经理助理曹曦，比亚迪政策研究室总监肖海平，比亚迪品牌及公关处品牌推广总监尹冬冬等出席活动。中国人民大学党委学工部（处）长杨子强主持活动。</p>
+<p>中国人民大学党委副书记郑水泉致辞<br></p>
+<p style="text-align: center"><img src="/__local/7/D7/25/22261C91C95828E8ACAF5B8CC52_405F9589_156E4.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7D72522261C91C95828E8ACAF5B8CC52/405F9589/156E4" vheight="" vwidth="500" orisrc="/__local/7/D7/25/22261C91C95828E8ACAF5B8CC52_405F9589_156E4.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">郑水泉在致辞中指出，比亚迪“国宝守护计划”和“北京中轴线上的大思政课”携手，邀请知名专家学者、文物保护一线代表齐聚人大校园，分享文物保护和文化传承的精彩故事，既是以“校地联动”与“校企联动”带动“文化联动”的有益尝试，也是推广国宝文化、弘扬文化自信的有力举措，是展现中华民族现代文明独特魅力的大思政课。</p>
+<p>比亚迪品牌及公关处总经理李云飞致辞</p>
+<p style="text-align: center"><img src="/__local/E/AF/06/AFFA7CCEB44DBF742090B9DDEF2_DC2F3559_3C233.png" width="500" vsbhref="vurl" vurl="/_vsl/EAF06AFFA7CCEB44DBF742090B9DDEF2/DC2F3559/3C233" vheight="" vwidth="500" orisrc="/__local/E/AF/06/AFFA7CCEB44DBF742090B9DDEF2_DC2F3559_3C233.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">李云飞在致辞中希望有更多年轻一代加入到文化传承与创新的行动中来，为博大精深的中国文化，注入源源不断的发展活力，最终历久弥新，源远流长。</p>
+<p>文化部原党组成员、副部长，国家文物局原局长中国文物保护基金会咨询委员会主任励小捷致辞</p>
+<p style="text-align: center"><img src="/__local/C/69/7F/2C2E957C08610AAD1F6D3E35961_CB06CA3A_141B0.jpg" width="500" vsbhref="vurl" vurl="/_vsl/C697F2C2E957C08610AAD1F6D3E35961/CB06CA3A/141B0" vheight="" vwidth="500" orisrc="/__local/C/69/7F/2C2E957C08610AAD1F6D3E35961_CB06CA3A_141B0.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">励小捷在致辞中介绍了新时代中国文化遗产保护事业的新发展，他表示，有像比亚迪这样特别重视从中国传统文化中汲取营养和源泉的企业，有这么多关心和关注着文化传承发展事业的人民大学的学生们，我特别相信我们只要坚持这样做下去，我们的国家、我们的社会一定会呈现出更加强有力的中国精神、中国智慧和中国力量。</p>
+<p>主旨演讲</p>
+<p>上海博物馆原馆长、上海市博物馆协会会长杨志刚作主旨演讲</p>
+<p style="text-align: center"><img src="/__local/A/2C/37/11FCDAE0D81B0973EA59F335A65_0BC3BE1D_16C1E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A2C3711FCDAE0D81B0973EA59F335A65/0BC3BE1D/16C1E" vheight="" vwidth="500" orisrc="/__local/A/2C/37/11FCDAE0D81B0973EA59F335A65_0BC3BE1D_16C1E.jpg" class="img_vsb_content"></p>
+<p>中国人民大学哲学院院长臧峰宇作主旨演讲</p>
+<p style="text-align: center"><img src="/__local/2/C8/D5/17D0F6AEF9E80AEF8ED93970B6C_A71F98E2_16655.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2C8D517D0F6AEF9E80AEF8ED93970B6C/A71F98E2/16655" vheight="" vwidth="500" orisrc="/__local/2/C8/D5/17D0F6AEF9E80AEF8ED93970B6C_A71F98E2_16655.jpg" class="img_vsb_content"></p>
+<p>主题分享</p>
+<p style="text-indent: 2em;">北京大学考古文博学院毕业生代表、故宫博物院古建部副研究馆员张琼，全国文物犯罪信息中心骨干代表、陕西省公安厅刑侦局四处副处长刘杨，比亚迪设计中心外饰设计经理潘子林，“行走北京中轴线”活动指导教师代表、中国人民大学历史学院青年教师郭相宜，“北京中轴线与中国式现代化”口述史访谈学生代表、首都师范大学葛晓文等五位文物保护、文化传承一线的青年代表共同分享国宝守护故事。</p>
+<p style="text-align: center"><img src="/__local/9/66/FD/F25E558270356F2BEBC90BC2326_D7826195_10E59.jpg" width="500" vsbhref="vurl" vurl="/_vsl/966FDF25E558270356F2BEBC90BC2326/D7826195/10E59" vheight="" vwidth="500" orisrc="/__local/9/66/FD/F25E558270356F2BEBC90BC2326_D7826195_10E59.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/F9/A6/60CFA1C556E2EB59C60781C34F7_7E77D215_EDFB.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8F9A660CFA1C556E2EB59C60781C34F7/7E77D215/EDFB" vheight="" vwidth="500" orisrc="/__local/8/F9/A6/60CFA1C556E2EB59C60781C34F7_7E77D215_EDFB.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/F0/3C/F53949970E7AB12A5C451A31F1E_93FBC741_A504.jpg" width="500" vsbhref="vurl" vurl="/_vsl/EF03CF53949970E7AB12A5C451A31F1E/93FBC741/A504" vheight="" vwidth="500" orisrc="/__local/E/F0/3C/F53949970E7AB12A5C451A31F1E_93FBC741_A504.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/23/0E/B6DB030D0EBD0D96AE4B3C40324_3A298CB4_14422.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0230EB6DB030D0EBD0D96AE4B3C40324/3A298CB4/14422" vheight="" vwidth="500" orisrc="/__local/0/23/0E/B6DB030D0EBD0D96AE4B3C40324_3A298CB4_14422.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/51/7A/67F762AB0630772C3348CB67C58_DF9BB21C_1552E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0517A67F762AB0630772C3348CB67C58/DF9BB21C/1552E" vheight="" vwidth="500" orisrc="/__local/0/51/7A/67F762AB0630772C3348CB67C58_DF9BB21C_1552E.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">活动中，与会嘉宾和学生代表还共同启动了2024年“北京中轴线与中华民族现代文明”征文活动。</p>
+<p style="text-align: center"><img src="/__local/2/5C/D9/35D59283AFF7BCBF396A72FC481_74E4287B_15722.jpg" width="500" vsbhref="vurl" vurl="/_vsl/25CD935D59283AFF7BCBF396A72FC481/74E4287B/15722" vheight="" vwidth="500" orisrc="/__local/2/5C/D9/35D59283AFF7BCBF396A72FC481_74E4287B_15722.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/56/3A/128145581B8D1937393F14878CA_64B3E9B8_18104.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A563A128145581B8D1937393F14878CA/64B3E9B8/18104" vheight="" vwidth="500" orisrc="/__local/A/56/3A/128145581B8D1937393F14878CA_64B3E9B8_18104.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">文化铸魂 ，“智”造潮流！世纪馆外，比亚迪国宝守护计划“国潮”体验展火热开张。同学们纷纷在国潮展前合影打卡，了解“仰望”U8和“王朝”系列“秦”“汉”“唐”“宋”“元”等车型中的中国文化元素，在中华优秀传统文化与现代科技的交相辉映下，感受中华民族现代文明的魅力和中国“智”造的实力。</p>
+<p style="text-align: center"><img src="/__local/2/FE/24/B0B06EE7F002E5E46C3627BB028_20649E04_1D9EE.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2FE24B0B06EE7F002E5E46C3627BB028/20649E04/1D9EE" vheight="" vwidth="500" orisrc="/__local/2/FE/24/B0B06EE7F002E5E46C3627BB028_20649E04_1D9EE.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/8A/95/9F6BFE152467DB5AFAED44B41B5_0C6DE63C_162C6.jpg" width="500" vsbhref="vurl" vurl="/_vsl/18A959F6BFE152467DB5AFAED44B41B5/0C6DE63C/162C6" vheight="" vwidth="500" orisrc="/__local/1/8A/95/9F6BFE152467DB5AFAED44B41B5_0C6DE63C_162C6.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/DD/D6/93C7754CD48C64783B93F9B1483_9B3CD6C8_25563.jpg" width="500" vsbhref="vurl" vurl="/_vsl/5DDD693C7754CD48C64783B93F9B1483/9B3CD6C8/25563" vheight="" vwidth="500" orisrc="/__local/5/DD/D6/93C7754CD48C64783B93F9B1483_9B3CD6C8_25563.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/7D/12/0B7F8C4FAA71A70B63E22C3EAB3_67B14C75_183D1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/C7D120B7F8C4FAA71A70B63E22C3EAB3/67B14C75/183D1" vheight="" vwidth="500" orisrc="/__local/C/7D/12/0B7F8C4FAA71A70B63E22C3EAB3_67B14C75_183D1.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/D6/24/392F219390DFE2EE3D4463176FA_8F17C234_1AF20.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9D624392F219390DFE2EE3D4463176FA/8F17C234/1AF20" vheight="" vwidth="500" orisrc="/__local/9/D6/24/392F219390DFE2EE3D4463176FA_8F17C234_1AF20.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/F1/96/6344943E43AC1B0B4B60780BF92_4CD616FA_1DC55.jpg" width="500" vsbhref="vurl" vurl="/_vsl/DF1966344943E43AC1B0B4B60780BF92/4CD616FA/1DC55" vheight="" vwidth="500" orisrc="/__local/D/F1/96/6344943E43AC1B0B4B60780BF92_4CD616FA_1DC55.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/04/BB/8F89DBDC477882471C2121B4871_F740219C_15ED9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/104BB8F89DBDC477882471C2121B4871/F740219C/15ED9" vheight="" vwidth="500" orisrc="/__local/1/04/BB/8F89DBDC477882471C2121B4871_F740219C_15ED9.jpg" class="img_vsb_content"></p>
+<p><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5185.htm">我们共同见证！2023年人大学生荣誉奖励光荣榜</a></p>
+        <p>下一条：<a href="5188.htm">大中小学一体化！这个共享联盟发起成立</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

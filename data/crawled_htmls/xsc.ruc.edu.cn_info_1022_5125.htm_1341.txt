@@ -1,0 +1,450 @@
+http://xsc.ruc.edu.cn/info/1022/5125.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>这10名人大学子，获得本年度吴玉章奖学金！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,10,名人,人大,大学,学子,获得,本年度,本年,年度,吴玉,奖学金" />
+<META Name="description" Content="勤学善思，真知至信，他们在攀登学术高峰的道路上探索无限可能；志存高远，脚踏实地，他们在扎根中国大地的实践中厚植家国情怀。踔厉奋发、勇毅前行是他们的真实写照，求真学问、练真本领是他们的潜心追求。习近平总书记在中国人民大学考察调研时寄语广大青年：“牢记党的教诲，立志民族复兴，不负韶华，不负时代，不负人民，在青春的赛道上奋力奔跑，争取跑出当代青年的最好成绩！”今天，让我们一起走近十位吴玉章奖学金获得..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5125,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>这10名人大学子，获得本年度吴玉章奖学金！</h3>
+            <i>发布日期：2023-06-12　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;"><span style="font-size: 16px;">勤学善思，真知至信，他们在攀登学术高峰的道路上探索无限可能；志存高远，脚踏实地，他们在扎根中国大地的实践中厚植家国情怀。踔厉奋发、勇毅前行是他们的真实写照，求真学问、练真本领是他们的潜心追求。习近平总书记在中国人民大学考察调研时寄语广大青年：“牢记党的教诲，立志民族复兴，不负韶华，不负时代，不负人民，在青春的赛道上奋力奔跑，争取跑出当代青年的最好成绩！”今天，让我们一起走近十位吴玉章奖学金获得者，倾听他们的青春奔跑故事。</span></p>
+<p style="text-indent: 0em;"><strong><span style="font-size: 16px;">哲学院本科生于孙腾</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/A/74/58/B6523891DD691C64F7EE28269DB_20468C65_2B395.png" width="500" vsbhref="vurl" vurl="/_vsl/A7458B6523891DD691C64F7EE28269DB/20468C65/2B395" vheight="" vwidth="500" orisrc="/__local/9/CF/41/6398093CBCA458AB62453730400_C033EF8B_258F53.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">以“求索真”为理想，他以PPE的视角巡礼古典与现代的学术长廊；以“崇尚善”为追求，他以金融科技的方法探索互联网大病众筹与农村数字普惠金融；以“礼赞美”为使命，他潜心学习外语文学并尝试诗歌创作。勤勉刻苦，271个学分凝聚着他对知识的热爱与追求；善作善成，主修3.97、两项辅修4.00的平均学分绩点见证了他对梦想的执着与坚守。在国际交流的舞台上，他以流利的外语和深厚的学术功底圆梦耶鲁；在志愿服务的行列中，他以倾情投入的400余小时诠释奉献初心。“河出潼关，风回三峡，七颠八转，我辈激昂。”他是2023年吴玉章奖学金获得者于孙腾，一位用不休不止的坚毅奋斗高歌勇气与希望的梦想家。</span></p>
+<p><strong><span style="font-size: 16px;">公共管理学院本科生朱弋天</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/A/C7/85/C52E906C25E372B413D06EF0078_D90F72DB_27958.png" width="500" vsbhref="vurl" vurl="/_vsl/AC785C52E906C25E372B413D06EF0078/D90F72DB/27958" vheight="" vwidth="500" orisrc="/__local/C/46/94/0F27685114027F342A475979552_47AA6E3E_23D032.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">扎根、奉献，做先锋。她是扎根祖国大地的探索者，在大创、小创、“求是杯”中，尝试了解和认识社会的每一个侧面；她是用力发光的志愿者，从校园各处到城市街巷，500余小时的志愿时数见证着她的足迹；她是志愿者们的“志愿者”，作为会长，她与校青协的伙伴们，一同为全校同学搭建优质的志愿服务平台；她是勤勤恳恳的服务者，班长、党支部委员、朋辈学业咨询师，在一个个岗位上，她踏实认真交出青春答卷。她是2023年吴玉章奖学金获得者朱弋天，一位立志做先锋、想让身边的人因为自己的存在而感到幸福的奋斗者。</span></p>
+<p style="text-indent: 0em;"><strong><span style="font-size: 16px;">经济学院本科生罗崇佳</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/0/36/CD/0C1FD9BA3E1C84E564341CEF473_4879F18A_23B31.png" width="500" vsbhref="vurl" vurl="/_vsl/036CD0C1FD9BA3E1C84E564341CEF473/4879F18A/23B31" vheight="" vwidth="500" orisrc="/__local/4/33/23/CBA283021E090325CBF70BD6FFD_87C674FA_1DC5ED.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">他用脚步丈量土地，用笔尖触摸田野。两年跟踪调研、两项优秀课题、10万字调研材料，是他对真实世界的探索与洞察。他是热心服务师生的团员代表，是坚守社区一线的战疫先锋，也是梦想改变世界的有志青年。他参与田野调查探寻城乡融合的未来道路，他撰写多篇报告服务国家“双碳”发展大局。他是2023年吴玉章奖学金获得者罗崇佳，一位密切关注国家前途和命运、愿为社会现实问题寻求“中国答案”的前行者。</span></p>
+<p style="text-indent: 0em;"><strong><span style="font-size: 16px;">新闻学院硕士研究生杨明聪</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/7/DF/B2/B34C77D5DBD0BAA5FEA825A70A4_B32D3546_219A1.png" width="500" vsbhref="vurl" vurl="/_vsl/7DFB2B34C77D5DBD0BAA5FEA825A70A4/B32D3546/219A1" vheight="" vwidth="500" orisrc="/__local/6/32/62/C3355F7D1F5C1F256FA6FF8F84D_41584BFB_22B337.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">走过风吹日晒，他用步履铿锵诠释“众志成城”；踏遍山回路转，他尽绵薄之力助力脱贫攻坚；闪烁点滴光芒，他守望志愿者之家服务“小雪花”……时代浪潮的奔腾不息，亦是他扎根国家发展重大历史现场的同频成长。“求是之星”是他笃定的信条，“荣誉公民”标记着山的那边“第二故乡”的地理坐标。从校学生会主席到研究生支教团团长，变动的场景中不变的是心底涌出的热忱；两次接受新闻联播采访，多次在权威主流媒体发声，奔走呼号里传递的是发自肺腑的真情。他是2023年吴玉章奖学金获得者杨明聪，一个向下扎根汲取向上力量的人大学子。</span></p>
+<p><strong><span style="font-size: 16px;">高瓴人工智能学院硕士研究生侯宇蓬</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/1/74/C8/58F3901416F75B66FC4771C8311_CD92730B_283EF.png" width="500" vsbhref="vurl" vurl="/_vsl/174C858F3901416F75B66FC4771C8311/CD92730B/283EF" vheight="" vwidth="500" orisrc="/__local/2/8D/8B/91AA12219DFD185B4171B80E7BC_7C0CE8ED_226033.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">实验频频受挫，投稿接连被拒，困难与挫折都无法冷却他对研究的热爱。实验室看到他专注的身影，讨论时感受他思维的碰撞。他坚持开放实验源代码帮助他人无痛科研，他数次获得最佳论文系列奖项，他用6篇一作国际会议论文和390余次引用交出研究生涯的满意答卷。他瞄准世界科技前沿，以持之以恒的韧劲、慎终如始的毅力，在科研的道路上下求索、攻坚克难。他是2023年吴玉章奖学金获得者侯宇蓬，一位勇闯人工智能无人区、永不停下探索脚步的开拓者。</span></p>
+<p style="text-indent: 0em;"><strong><span style="font-size: 16px;">信息学院硕士研究生涂荐泓</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/E/E0/85/C34AE63B192F9C51FC2210D19FE_079046FE_295FD.png" width="500" vsbhref="vurl" vurl="/_vsl/EE085C34AE63B192F9C51FC2210D19FE/079046FE/295FD" vheight="" vwidth="500" orisrc="/__local/3/4A/3E/5FB3D9BF20EE104BC4F990D7BA1_631DCFC3_240E07.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">面对挑战，她勇往直前，勇于探索；面对挫折，她再接再厉，追求创新。每天工作十小时是她的常态，充实与收获是让她最幸福的事。她以第一作者身份发表3篇数据库顶会论文，解决大数据时代难题；她获得OceanBase数据库大赛冠军，证明人大学子的扎实功底；她热心学术服务，引领后辈推进科研计划。她也是一名学生党建工作组织者、一名深入基层的实践达人。路漫漫其修远兮，她将继续专注研究计算机前沿课题，书写精彩人生。她是2023年吴玉章奖学金获得者涂荐泓，一位兼顾理论研究与应用落地、在创新与实践中不断突破自我的实干家。</span></p>
+<p style="text-indent: 0em;"><strong><span style="font-size: 16px;">国学院硕士研究生姬越</span></strong></p>
+<p style="text-align: center; text-indent: 2em;">
+ <img src="/__local/2/17/21/98DBEFF102252A4D787C4E4404D_DED07FED_2952E.png" width="500" vsbhref="vurl" vurl="/_vsl/2172198DBEFF102252A4D787C4E4404D/DED07FED/2952E" vheight="" vwidth="500" orisrc="/__local/F/A8/A3/B4EF0F28CD6490F717B4C7F2EC7_961B7C33_24DFE0.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">传语新声，春风自信通中外；探骊旧典，薪火长燃问古今。在浮躁的世界里，他深沉好书；在学术的天地里，他自由求索。古汉语、西夏语、藏语、梵语……他从一种种语言文字里认识中华文明的博大包容，又在现代的数字方法中探寻古代典籍的奥妙。多篇中英论文架起了学术沟通的桥梁，也留下了理想与热爱的足迹。静心沉潜，他让“冷门”不“冷”；朋辈励学，他让“绝学”不“绝”。他是2023年吴玉章奖学金获得者姬越，一位冷门“绝学”的传承者，也是中华优秀传统文化的传播人。</span></p>
+<p style="text-indent: 0em;"><strong><span style="font-size: 16px;">经济学院博士研究生匡晓璐</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/D/15/E8/52CF5B9A67FF44FFC54A562BDD1_62C3C9E2_24EDA.png" width="500" vsbhref="vurl" vurl="/_vsl/D15E852CF5B9A67FF44FFC54A562BDD1/62C3C9E2/24EDA" vheight="" vwidth="500" orisrc="/__local/F/77/69/68D546046B2011E6887A8C0769F_3AE33F62_1EDE61.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">没有登云梯，没有快车道，只有踏石留印的日日夜夜。简单、纯粹、朴素，是她的关键词。她怀抱对学术科研最纯粹的热爱，始终保持着孜孜以求的敬畏之心，日积跬步、日拱一卒。她以推动构建中国自主经济学体系为学术愿望，坚决破除西方中心主义的邯郸学步，用马克思主义讲好中国故事；她以中国经验为世界献礼，立志回答好中国之问、世界之问、人民之问、时代之问。她是2023年吴玉章奖学金获得者匡晓璐，一位怀抱学术热忱、以文载道的中国故事讲述人。</span></p>
+<p style="text-indent: 0em;"><strong><span style="font-size: 16px;">环境学院博士研究生宋丹</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/8/2F/CA/8C428AADA1096DBDFB89C61A42D_8D4FD644_24825.png" width="500" vsbhref="vurl" vurl="/_vsl/82FCA8C428AADA1096DBDFB89C61A42D/8D4FD644/24825" vheight="" vwidth="500" orisrc="/__local/A/24/42/4A4F8BEA183218CD37438738CC7_2B440316_20DE76.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">最快的脚步不是冲刺，而是坚持。面对学业，她坚持上进心，做自己的责任人；面对科研，她坐住冷板凳，守得云开见月明；面对工作，她一颗热心肠，赠人玫瑰也余香。她是与科研为伴潜心探索的博士生，是与同学们携手前进共同成长的辅导员，是实验室全心全意认真负责的大师姐。多篇SCI论文体现了她在科研工作中的努力与坚持，优秀学生辅导员称号肯定了她在学生工作中的陪伴与付出。她在人大11年的求学之路中不断进步，用坚持与拼搏不断描绘绿水青山的美好图景！她是2023年吴玉章奖学金获得者宋丹，一位立志将研究与时代并行、将一生奋斗加入到解决环境问题的环境人。</span></p>
+<p style="text-indent: 0em;"><strong><span style="font-size: 16px;">理学院博士研究生殷蔷薇</span></strong></p>
+<p style="text-align: center">
+ <img src="/__local/9/D7/95/D30396EAE5D6A588BB8B221796B_A13A786F_2C538.png" width="500" vsbhref="vurl" vurl="/_vsl/9D795D30396EAE5D6A588BB8B221796B/A13A786F/2C538" vheight="" vwidth="500" orisrc="/__local/5/E1/11/8095B8D5364524A41C6833B8971_E54350C2_2321EE.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">相遇人大，她憧憬却胆怯；相识人大，她勇敢而坚定；相知人大，她自信且从容。样品生长遇瓶颈、技术壁垒难攻克、数据处理陷泥淖……困难，挡不住前进的脚步；挫折，困不住对梦想的追逐。一心赤子科研梦，两眼坚毅入繁星；六载光阴飞似箭，十年风雨日月行；百丈攀登荆棘路，千里御风踏浪平；路平浪静回眸处，万朵蔷薇自相迎。她，是多篇SCI研究论文的发表者，是新型材料的播种者，更是基础科学的耕耘者。她是2023年吴玉章奖学金获得者殷蔷薇，一位埋头物理实验室、坚信事在人为的拓荒者。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;"><br /></span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">来自不同学院的教授代表全程参与、全心投入到今年吴玉章奖学金的评审中。面对这些即将踏上人生新旅程的优秀毕业生们，见证了每一位参评同学收获和成长的老师们会有怎样的思考或感受？让我们细听来自师长前辈的勉励和祝福。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">哲学院焦国成教授</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">对于参加“吴玉章奖学金”评审，我的感慨有三个主题词。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">第一个主题词是“赞叹”。赞叹人大优秀学子胸怀祖国、胸怀天下的青云之志，赞叹同学们始终奋进在新时代前列的精神品格，赞叹大家继承人大传统把所有精力放在正事上、放在学习上、放在研究上、放在社会工作上、放在为国家献计献策上。你们的优秀诠释了孔子的“后生可畏，焉知来者之不如今也”！</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">第二个主题词是“遗憾”。作为评委老师，很遗憾吴玉章奖学金只有十个名额，只能从四十位同学中优中选优。每一位同学无论最终是否获评，都是人大培养出的最优秀的学生。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">第三个主题词是“期望”。《论语&middot;子罕》中提到：“苗而不秀者有矣夫；秀而不实者有矣夫！”后生虽然可畏，但“四十、五十而无闻焉，斯亦不足畏也已”。因此，我特别期望优秀的学生将来能够继续优秀下去，不要做“苗而不秀者”或“秀而不实者”，希望所有同学都有一个美好的未来。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">商学院邓子梁教授</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">从冷门绝学的古文字研究，到现代前沿的人工智能语言，从兰坪县农村，到太平洋彼岸，参加这次“吴玉章奖学金评审”让我感受到了人大学子全方位的优秀。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在感到鼓舞振奋的同时，作为老师也深感重任在肩。我想对同学们说，道路非常宽广，每一位同学不管多么优秀，不管人生选择多么多样化，我相信，中国人民大学的大门永远是敞开的，将来有一天你们学成归来，母校永远欢迎你们并肩战斗。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">我想起一句话：教育是什么？教育就是当你把在校园里学的知识全部忘掉之后，还留下的东西。我认为，吴玉章奖学金对于你们来讲，就是当把奖杯奖状全部藏起来后，还能够留下来的“珍宝”。这个“珍宝”可能是今后你们在家庭中的担当，可能是在职场中的勇毅，可能体现在方方面面。希望拿到奖项的同学能够在今后持续保持优秀。对于没有拿到奖项的同学，流水不争先，争的是滔滔不绝。人生是一个很长的过程，这个过程中有非常多的机会，也有非常多的事情等着我们去做，我相信你们都可以做得很好。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">希望同学们能够在嘈杂的社会当中勇于倾听自己内心的声音，能够在时代的洪流中善于发现和发挥自己的价值，能够在时代的发展过程中勇于承担时代赋予我们的职责。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">法学院马小红教授</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">志存高远，脚踏实地；日月穿梭催人进，莫负时光莫负己。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">公共管理学院秦波教授</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">同学们用实际行动阐述了“复兴栋梁、强国先锋”，定义了我们需要培养的一流人才。所谓教学相长，这也为老师们提出新的命题：如何面向2037人大百年培养更多优秀的一流人才？在此也祝福各位同学今后再接再厉，锦绣前程！</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">劳动人事学院刘相波教授</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">吴玉章奖学金是中国人民大学学生在校期间的最高荣誉，代表了学校对学生们坚持探索、刻苦学习的肯定，也代表了学校对学生们传承一代代人大人实事求是精神的期冀。希望各位同学能够继续奋进青春赛道，跑出强国复兴好成绩。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">农业与农村发展学院郑适教授</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">人生就是一场马拉松，不是短跑冲刺。一时的成功千万不能骄傲，只有坚持坚持又坚持，持之以恒，才能真正实现梦想。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">数学学院张伦传教授</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">参评吴玉章奖学金的各位同学都是人大学子的优秀代表。你们刻苦学习，勇于实践，心中有大爱，青春在拼搏和奉献中飞扬。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">今后不管是继续深造还是走上新的工作岗位，希望你们牢记重要嘱托，不忘初心使命，扎根中华大地，融小我于大我之中，在中华民族伟大复兴的强国之路上成长为“复兴栋梁、强国先锋”。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">统计学院吴翌琳教授</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">亲爱的同学们，又是一年凤凰花开的日子！感谢你们，为这片校园带来勃勃生机！祝福你们，承载着希望走出校门！嘱咐你们，要脚踏实地，实事求是，做好眼前的每一件小事！希望你们，胸怀祖国，心系母校，做好“复兴栋梁、强国先锋”！引用吴玉章老校长的话“东风得势，时代更新。趁此时机，奋勇前进”。扬帆起航正当时，砥砺前行向未来！</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">外国语学院刁克利教授</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">日日新 年华正好，我的青春如此美妙；世无常 岁月日长，情怀天下路遥道长；轻招手,待回头。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">信息资源管理学院梁继红教授</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">同学们答辩所表现的成绩，是“我以人大为荣，人大以我为傲”的最好注解。“静水流深，实行致远”，是我此刻最想向同学们说的话。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">应用经济学院刘瑞教授</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">人大素以全国各地优秀青年才俊汇聚之地闻名，能够入围吴玉章奖学金竞选者更是精英中之精华。同学们的精彩陈述展示了每个人在校期间的精彩经历，无论评奖结果如何，都是一份值得珍藏的历史高光时刻。但是更为重要的还是未来的发展。若能坚守人大人的信仰与抱负，抵御人生道路上各种不良诱惑，排除一切千难万险和阻力，定能实现自己设定的目标，成为于祖国于世界有用的人。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">“广大青年要做社会主义核心价值观的坚定信仰者、积极传播者、模范践行者，向英雄学习、向前辈学习、向榜样学习，争做堪当民族复兴重任的时代新人，在实现中华民族伟大复兴的时代洪流中踔厉奋发、勇毅前进。”新时代赋予新使命,新征程呼唤新作为.希望每一位获奖同学能够珍惜荣誉,牢记嘱托，不负期待,以奋斗姿态继续激扬青春、追逐梦想,也希望人大学子能够以吴玉章奖学金获得者为榜样,积极响应党和人民对新时代青年的号召,勇当开路先锋、争当事业闯将.</span></p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5126.htm">实地研习“千万工程”，亲身感受“万千气象”，人大师生调研团赴浙江开展主题教育特色践学活动！</a></p>
+        <p>下一条：<a href="5121.htm">2023届毕业生纪念衫来啦！</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

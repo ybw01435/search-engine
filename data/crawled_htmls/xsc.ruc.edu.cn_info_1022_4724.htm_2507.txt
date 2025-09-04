@@ -1,0 +1,481 @@
+http://xsc.ruc.edu.cn/info/1022/4724.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>迎新特辑 | 拥抱青春明媚的你-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,迎新,特辑,拥抱,青春,明媚" />
+<META Name="description" Content=" 秋雨初霁，脚步叠叠天气微凉，心中激扬正逢金秋时节，度过夏日炎炎人大校园正敞开怀抱等待与你的相见人生的新阶段正期待你不断开辟新的天地！秋风拂面，吹来四面八方的温馨话语有送行的家长与孩子依依不舍的惜别之声有迎新工作人员与新生亲切交谈的话语之声有志愿者为新生答疑解惑之声......让我们跟随阵阵秋风一起来到2021级迎新现场吧！热情关怀显温暖     靳诺书记、刘伟校长等学校领导来到迎新现场，看望前来报到的新..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4724,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>迎新特辑 | 拥抱青春明媚的你</h3>
+            <i>发布日期：2021-09-07　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 0em; text-align: center;">秋雨初霁，脚步叠叠</p>
+<p style="text-indent: 0em; text-align: center;">天气微凉，心中激扬</p>
+<p style="text-indent: 0em; text-align: center;">正逢金秋时节，度过夏日炎炎</p>
+<p style="text-indent: 0em; text-align: center;">人大校园正敞开怀抱等待与你的相见</p>
+<p style="text-indent: 0em; text-align: center;">人生的新阶段正期待你不断开辟新的天地！</p>
+<p style="text-indent: 0em; text-align: center;">秋风拂面，吹来四面八方的温馨话语</p>
+<p style="text-indent: 0em; text-align: center;">有送行的家长与孩子依依不舍的惜别之声</p>
+<p style="text-indent: 0em; text-align: center;">有迎新工作人员与新生亲切交谈的话语之声</p>
+<p style="text-indent: 0em; text-align: center;">有志愿者为新生答疑解惑之声......</p>
+<p style="text-indent: 0em; text-align: center;">让我们跟随阵阵秋风</p>
+<p style="text-indent: 0em; text-align: center;">一起来到2021级迎新现场吧！</p>
+<p style="text-indent: 0em; text-align: center;">热情关怀显温暖</p>
+<p style="text-align: center">
+ <img src="/__local/1/BF/06/57A39AC3D02620E471F2A32D62C_B7740A2C_1794E.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/1BF0657A39AC3D02620E471F2A32D62C/B7740A2C/1794E" vheight="" vwidth="500" orisrc="/__local/1/BF/06/57A39AC3D02620E471F2A32D62C_B7740A2C_1794E.jpeg" class="img_vsb_content"> 
+ <img src="/__local/8/7A/06/DDF76B09E27D8A8EC6A2474C10A_B75B54A7_1A7BD.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/87A06DDF76B09E27D8A8EC6A2474C10A/B75B54A7/1A7BD" vheight="" vwidth="500" orisrc="/__local/8/7A/06/DDF76B09E27D8A8EC6A2474C10A_B75B54A7_1A7BD.jpeg" class="img_vsb_content"> 
+ <img src="/__local/4/1E/FA/A6FACE1B69D8FF8303BE1673376_5EABDFA3_243C4.jpeg" width="500" alt="243C4" vsbhref="vurl" vurl="/_vsl/41EFAA6FACE1B69D8FF8303BE1673376/5EABDFA3/243C4" vheight="" vwidth="500" orisrc="/__local/4/1E/FA/A6FACE1B69D8FF8303BE1673376_5EABDFA3_243C4.jpeg" class="img_vsb_content"> 
+ <img src="/__local/6/8B/C2/61A4D2B3F23BAA51E9806A54EA6_16788C92_240BB.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/68BC261A4D2B3F23BAA51E9806A54EA6/16788C92/240BB" vheight="" vwidth="500" orisrc="/__local/6/8B/C2/61A4D2B3F23BAA51E9806A54EA6_16788C92_240BB.jpeg" class="img_vsb_content"> 
+ <img src="/__local/9/A6/3A/E1D28DB0239E2C0D440ED6090B5_86AC2CED_24511.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/9A63AE1D28DB0239E2C0D440ED6090B5/86AC2CED/24511" vheight="" vwidth="500" orisrc="/__local/9/A6/3A/E1D28DB0239E2C0D440ED6090B5_86AC2CED_24511.jpeg" class="img_vsb_content"> 
+ <img src="/__local/4/B2/FF/4C91430CFCBA20A3E11868D923D_63087113_2A2CF.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/4B2FF4C91430CFCBA20A3E11868D923D/63087113/2A2CF" vheight="" vwidth="500" orisrc="/__local/4/B2/FF/4C91430CFCBA20A3E11868D923D_63087113_2A2CF.jpeg" class="img_vsb_content"> &nbsp;</p>
+<p style="text-indent: 2em;">靳诺书记、刘伟校长等学校领导来到迎新现场，看望前来报到的新生、迎新志愿者及工作人员，为新生送上学校最温暖的祝福，向志愿者及工作人员表示慰问和感谢。</p>
+<p style="text-align: center">
+ <img src="/__local/1/A4/68/61F260C0665F8886B8D97E424D9_3A557831_236F8.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/1A46861F260C0665F8886B8D97E424D9/3A557831/236F8" vheight="" vwidth="500" orisrc="/__local/1/A4/68/61F260C0665F8886B8D97E424D9_3A557831_236F8.jpeg" class="img_vsb_content"> 
+ <img src="/__local/0/CC/69/0272DB945C25FAFF13BC120BC6D_8D3BA48E_17727.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/0CC690272DB945C25FAFF13BC120BC6D/8D3BA48E/17727" vheight="" vwidth="500" orisrc="/__local/0/CC/69/0272DB945C25FAFF13BC120BC6D_8D3BA48E_17727.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">国民表率、社会栋梁</p>
+<p style="text-indent: 0em; text-align: center;">记住人大人的使命担当</p>
+<p style="text-indent: 0em; text-align: center;">从入学第一天开始</p>
+<p style="text-align: center">
+ <img src="/__local/B/91/B5/5AA6E3D5F50BBC9EAF893DA1568_E2525183_161A8.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/B91B55AA6E3D5F50BBC9EAF893DA1568/E2525183/161A8" vheight="" vwidth="500" orisrc="/__local/B/91/B5/5AA6E3D5F50BBC9EAF893DA1568_E2525183_161A8.jpeg" class="img_vsb_content"> 
+ <img src="/__local/5/82/88/1C526E73ECCC4666A5361EB5C58_E525225D_221E1.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/582881C526E73ECCC4666A5361EB5C58/E525225D/221E1" vheight="" vwidth="500" orisrc="/__local/5/82/88/1C526E73ECCC4666A5361EB5C58_E525225D_221E1.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">有条不紊，细心审核，热情中不忘严谨</p>
+<p style="text-indent: 0em; text-align: center;">疫情常态化防控条件下更要保证安全</p>
+<p style="text-align: center">
+ <img src="/__local/4/19/2A/DE49857E558AECDAD731F27B8A1_511432E1_177C6.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/4192ADE49857E558AECDAD731F27B8A1/511432E1/177C6" vheight="" vwidth="500" orisrc="/__local/4/19/2A/DE49857E558AECDAD731F27B8A1_511432E1_177C6.jpeg" class="img_vsb_content"> 
+ <img src="/__local/A/68/6F/1CA5C2F918B4FF0F789ACEF601E_C53EECF4_18B36.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/A686F1CA5C2F918B4FF0F789ACEF601E/C53EECF4/18B36" vheight="" vwidth="500" orisrc="/__local/A/68/6F/1CA5C2F918B4FF0F789ACEF601E_C53EECF4_18B36.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">师兄师姐悉心引导</p>
+<p style="text-indent: 0em; text-align: center;">入学报到之旅简洁顺畅</p>
+<p style="text-align: center">
+ <img src="/__local/9/43/E3/2890C0BD9259673D7A2506814BF_9633A4DD_2284B.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/943E32890C0BD9259673D7A2506814BF/9633A4DD/2284B" vheight="" vwidth="500" orisrc="/__local/9/43/E3/2890C0BD9259673D7A2506814BF_9633A4DD_2284B.jpeg" class="img_vsb_content"> 
+ <img src="/__local/B/00/6B/22D9592873E0BD2466B082402AC_58721A70_183BB.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/B006B22D9592873E0BD2466B082402AC/58721A70/183BB" vheight="" vwidth="500" orisrc="/__local/B/00/6B/22D9592873E0BD2466B082402AC_58721A70_183BB.jpeg" class="img_vsb_content"> 
+ <img src="/__local/3/8C/B7/32776210E651FA3133247FDD314_715298B6_21BCC.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/38CB732776210E651FA3133247FDD314/715298B6/21BCC" vheight="" vwidth="500" orisrc="/__local/3/8C/B7/32776210E651FA3133247FDD314_715298B6_21BCC.jpeg" class="img_vsb_content"> 
+ <img src="/__local/1/44/40/87E3DBCDE2B88FFE771DA52C71A_716DC8FE_25591.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/1444087E3DBCDE2B88FFE771DA52C71A/716DC8FE/25591" vheight="" vwidth="500" orisrc="/__local/1/44/40/87E3DBCDE2B88FFE771DA52C71A_716DC8FE_25591.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">面带笑容，耐心回答，周到服务</p>
+<p style="text-indent: 0em; text-align: center;">志愿者们给你最贴心的帮助</p>
+<p style="text-align: center">
+ <img src="/__local/1/A5/60/42EE6CE5AA5074F0F3BEF3F2900_9F22E9E3_27D4C.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/1A56042EE6CE5AA5074F0F3BEF3F2900/9F22E9E3/27D4C" vheight="" vwidth="500" orisrc="/__local/1/A5/60/42EE6CE5AA5074F0F3BEF3F2900_9F22E9E3_27D4C.jpeg" class="img_vsb_content"> 
+ <img src="/__local/9/2B/5E/DBF91280B54D7A81103E8F89503_8D4FF7C0_28DAE.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/92B5EDBF91280B54D7A81103E8F89503/8D4FF7C0/28DAE" vheight="" vwidth="500" orisrc="/__local/9/2B/5E/DBF91280B54D7A81103E8F89503_8D4FF7C0_28DAE.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">迎新专用车</p>
+<p style="text-indent: 0em; text-align: center;">帮助同学们解决行李运送的难题</p>
+<p style="text-align: center">
+ <img src="/__local/F/E9/B7/42CC7A67E7BE7953A5B12AA90B4_4FBB0864_20466.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/FE9B742CC7A67E7BE7953A5B12AA90B4/4FBB0864/20466" vheight="" vwidth="500" orisrc="/__local/F/E9/B7/42CC7A67E7BE7953A5B12AA90B4_4FBB0864_20466.jpeg" class="img_vsb_content"> 
+ <img src="/__local/C/D7/2A/6BAFCEE9A06CAE776FA76C60B8C_4C0CCBDB_1D2BC.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/CD72A6BAFCEE9A06CAE776FA76C60B8C/4C0CCBDB/1D2BC" vheight="" vwidth="500" orisrc="/__local/C/D7/2A/6BAFCEE9A06CAE776FA76C60B8C_4C0CCBDB_1D2BC.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">热情接待，细心服务</p>
+<p style="text-indent: 0em; text-align: center;">新生住宿接待站让你感受</p>
+<p style="text-indent: 0em; text-align: center;">人大暖心的宿舍文化</p>
+<p style="text-align: center">
+ <img src="/__local/5/FD/54/6E3EB9D6FCF66240509EE91CCAA_BB17A43D_15F60.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/5FD546E3EB9D6FCF66240509EE91CCAA/BB17A43D/15F60" vheight="" vwidth="500" orisrc="/__local/5/FD/54/6E3EB9D6FCF66240509EE91CCAA_BB17A43D_15F60.jpeg" class="img_vsb_content"> 
+ <img src="/__local/4/CB/AB/D0C89DD2BA178DD44A344B07A9D_28C34F6E_16445.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/4CBABD0C89DD2BA178DD44A344B07A9D/28C34F6E/16445" vheight="" vwidth="500" orisrc="/__local/4/CB/AB/D0C89DD2BA178DD44A344B07A9D_28C34F6E_16445.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">“开学关爱传承基金”</p>
+<p style="text-indent: 0em; text-align: center;">毕业师兄师姐捐赠的情谊</p>
+<p style="text-indent: 0em; text-align: center;">让你从容温暖地开启大学生活</p>
+<p style="text-indent: 0em; text-align: center;">精心准备待君来</p>
+<p style="text-align: center">
+ <img src="/__local/9/48/91/56D9C78CAA1064D95E7DF00E72B_983CA152_22EFE.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/9489156D9C78CAA1064D95E7DF00E72B/983CA152/22EFE" vheight="" vwidth="500" orisrc="/__local/9/48/91/56D9C78CAA1064D95E7DF00E72B_983CA152_22EFE.jpeg" class="img_vsb_content"> 
+ <img src="/__local/0/04/9E/76A645E468FD7A84F29648D8093_E994312C_25560.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/0049E76A645E468FD7A84F29648D8093/E994312C/25560" vheight="" vwidth="500" orisrc="/__local/0/04/9E/76A645E468FD7A84F29648D8093_E994312C_25560.jpeg" class="img_vsb_content"> 
+ <img src="/__local/5/1A/0D/42723B3EF38A9FE8AC232AC0616_81D22701_2905B.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/51A0D42723B3EF38A9FE8AC232AC0616/81D22701/2905B" vheight="" vwidth="500" orisrc="/__local/5/1A/0D/42723B3EF38A9FE8AC232AC0616_81D22701_2905B.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">清晨，阳光透过云霞照亮大地</p>
+<p style="text-indent: 0em; text-align: center;">迎新的老师和同学已经准备就绪</p>
+<p style="text-indent: 0em; text-align: center;">期待新同学的到来</p>
+<p style="text-align: center">
+ <img src="/__local/4/B3/8E/3FFCE9B5A208327081E22515E9D_C4AD3D3F_1A7E7.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/4B38E3FFCE9B5A208327081E22515E9D/C4AD3D3F/1A7E7" vheight="" vwidth="500" orisrc="/__local/4/B3/8E/3FFCE9B5A208327081E22515E9D_C4AD3D3F_1A7E7.jpeg" class="img_vsb_content"> 
+ <img src="/__local/D/41/76/88458C4E4E0183C1A59137B31D1_1F50B554_271E4.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/D417688458C4E4E0183C1A59137B31D1/1F50B554/271E4" vheight="" vwidth="500" orisrc="/__local/D/41/76/88458C4E4E0183C1A59137B31D1_1F50B554_271E4.jpeg" class="img_vsb_content"> 
+ <img src="/__local/4/40/9B/6F2BE337B05F0FC934EABA4CA06_27763873_214B9.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/4409B6F2BE337B05F0FC934EABA4CA06/27763873/214B9" vheight="" vwidth="500" orisrc="/__local/4/40/9B/6F2BE337B05F0FC934EABA4CA06_27763873_214B9.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">各学院精心准备，创意设计迎新点</p>
+<p style="text-indent: 0em; text-align: center;">方寸小棚饱含着对新生的关爱</p>
+<p style="text-align: center">
+ <img src="/__local/D/1A/EF/64EC410161F80E8040897C1AD85_00B4ED90_2019C.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/D1AEF64EC410161F80E8040897C1AD85/00B4ED90/2019C" vheight="" vwidth="500" orisrc="/__local/D/1A/EF/64EC410161F80E8040897C1AD85_00B4ED90_2019C.jpeg" class="img_vsb_content"> 
+ <img src="/__local/6/60/E7/DC4BC8873E2413605C0765A8064_DD1F8719_234B9.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/660E7DC4BC8873E2413605C0765A8064/DD1F8719/234B9" vheight="" vwidth="500" orisrc="/__local/6/60/E7/DC4BC8873E2413605C0765A8064_DD1F8719_234B9.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">新生住宿接待站</p>
+<p style="text-indent: 0em; text-align: center;">管理人员和迎新志愿者早早到岗</p>
+<p style="text-indent: 0em; text-align: center;">期待为你送上最美的“寓”见</p>
+<p style="text-align: center">
+ <img src="/__local/B/AC/D7/766E61C90857755B719890A8481_16052A3B_19D71.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/BACD7766E61C90857755B719890A8481/16052A3B/19D71" vheight="" vwidth="500" orisrc="/__local/B/AC/D7/766E61C90857755B719890A8481_16052A3B_19D71.jpeg" class="img_vsb_content"> 
+ <img src="/__local/2/11/CA/5408DC19B0F6CD16484315CAC18_9ECC50DD_C28B.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/211CA5408DC19B0F6CD16484315CAC18/9ECC50DD/C28B" vheight="" vwidth="500" orisrc="/__local/2/11/CA/5408DC19B0F6CD16484315CAC18_9ECC50DD_C28B.jpeg" class="img_vsb_content"> 
+ <img src="/__local/B/30/E5/B23D54ED15F51A41A87E979D851_AAECA4CB_1DD35.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/B30E5B23D54ED15F51A41A87E979D851/AAECA4CB/1DD35" vheight="" vwidth="500" orisrc="/__local/B/30/E5/B23D54ED15F51A41A87E979D851_AAECA4CB_1DD35.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;">阳光下的绿色通道</p>
+<p style="text-indent: 0em; text-align: center;">笑意融融的老师同学</p>
+<p style="text-indent: 0em; text-align: center;">让你在开学第一天就感受到人大的温暖</p>
+<p style="text-indent: 0em; white-space: normal; text-align: center;">青春宣言展风采</p>
+<p style="text-align: center">
+ <img src="/__local/3/8A/BE/14FEF0A6FC71B54BF3752F399A6_964E5B52_1154F.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/38ABE14FEF0A6FC71B54BF3752F399A6/964E5B52/1154F" vheight="" vwidth="500" orisrc="/__local/3/8A/BE/14FEF0A6FC71B54BF3752F399A6_964E5B52_1154F.jpeg" class="img_vsb_content"> 
+ <img src="/__local/B/F5/D2/91F38E4EFBA6A05F0343A5F95A5_85081F0D_1114B.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/BF5D291F38E4EFBA6A05F0343A5F95A5/85081F0D/1114B" vheight="" vwidth="500" orisrc="/__local/B/F5/D2/91F38E4EFBA6A05F0343A5F95A5_85081F0D_1114B.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; white-space: normal; text-align: center;">新起点，新征程</p>
+<p style="text-indent: 0em; white-space: normal; text-align: center;">我将在人大继续前行！</p>
+<p style="text-indent: 0em; text-align: center;">
+ <img src="/__local/E/42/90/9C3890790FB059003E29811689D_1DF81217_10E89.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/E42909C3890790FB059003E29811689D/1DF81217/10E89" vheight="" vwidth="500" orisrc="/__local/E/42/90/9C3890790FB059003E29811689D_1DF81217_10E89.jpeg" class="img_vsb_content"> 
+ <img src="/__local/5/A9/21/58AFF361040B74705D2D5D6BAF4_C60246A5_122BE.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/5A92158AFF361040B74705D2D5D6BAF4/C60246A5/122BE" vheight="" vwidth="500" orisrc="/__local/5/A9/21/58AFF361040B74705D2D5D6BAF4_C60246A5_122BE.jpeg" class="img_vsb_content"><br /></p>
+<p style="text-indent: 0em; white-space: normal; text-align: center;">很开心进入理想的大学</p>
+<p style="text-indent: 0em; white-space: normal; text-align: center;">我一定会努力成长，为人大争光！</p>
+<p style="text-align: center">
+ <img src="/__local/A/D3/E4/03E34938DBB2D26FBA66F3B0885_5FF496DF_B2438.png" width="500" vsbhref="vurl" vurl="/_vsl/AD3E403E34938DBB2D26FBA66F3B0885/5FF496DF/B2438" vheight="" vwidth="500" orisrc="/__local/A/D3/E4/03E34938DBB2D26FBA66F3B0885_5FF496DF_B2438.png" class="img_vsb_content"> 
+ <img src="/__local/2/4D/20/3BB8979D46CD8CD6F169A487DCB_4E485680_1A1AF.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/24D203BB8979D46CD8CD6F169A487DCB/4E485680/1A1AF" vheight="" vwidth="500" orisrc="/__local/2/4D/20/3BB8979D46CD8CD6F169A487DCB_4E485680_1A1AF.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 0em; text-align: center;"><span style="text-indent: 0em;">国民表率，社会栋梁</span><br /></p>
+<p style="text-indent: 0em; text-align: center;">作为人大新生代</p>
+<p style="text-indent: 0em; text-align: center;">我会努力向前辈们看齐</p>
+<p style="text-indent: 2em;">迎着秋高气爽，你们乘着清风而来，与人大开启最美的相遇。自此，中关村大街59号院是我们新的精神家园、温暖港湾。祝福大家勇敢向着未来奔跑，绽放青春之花，书写精彩人生新篇章！</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4687.htm">出发！参军入伍，不负韶华</a></p>
+        <p>下一条：<a href="4738.htm">中国人民大学2019级本科生军训闭营仪式举行</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

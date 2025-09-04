@@ -1,0 +1,771 @@
+http://xsc.ruc.edu.cn/xlzx1.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>心理咨询-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style/style.css" />
+<link rel="stylesheet" href="style/pc.css" />
+<link rel="stylesheet" href="style/ipad.css" />
+<link rel="stylesheet" href="style/iphone.css" />
+<link rel="icon" href="favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="js/TouchSlide.js"></script>
+<script src="js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="_sitegray/_sitegray_d.css" />
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="dpzw.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1277,'/dpzw.jsp',-1,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="index.htm"><img src="images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="ssjgy.jsp?wbtreeid=1277" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="images/ico5.png"></a></div>
+ <div class="icon-search"><img src="images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="ssjgy.jsp?wbtreeid=1277" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="index.htm">首页</a>
+</li>
+    <li><a href="bmjj.htm">部门简介</a>
+</li>
+    <li><a href="sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li class="hover"><a href="xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="gfjy.htm">国防教育</a>
+</li>
+    <li><a href="yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(images/ban7.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+心理咨询</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="index.htm">首页</a>
+
+                 -&gt; 
+                <a href="xlzx1.htm">心理咨询</a>
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="xlzx1/xxqgtzx.htm" class="s1">新学期个体咨询预约服务通知</a>
+</li>
+     <li><a href="xlzx1/xlszjyglxtxsdczsm.htm" class="s1">心理素质教育管理系统学生端操作说明</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+心理咨询</h2></div>
+
+<div class="ny_right_con">
+<div class="dpzw">
+
+
+
+
+<script language="javascript" src="/system/resource/js/ajax.js"></script><script language="javascript">_getBatchClickTimes('null',1472610366,'wbnews','u11')</script>
+<link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script>function seeContenta11(contentid,size,displayid){	document.getElementById(contentid).innerHTML = '[';	for(var i=0;i<=size;i++){		var allcontentid = contentid+(i+1);		if(allcontentid==displayid){			document.getElementById(contentid).innerHTML += " <span id='"+allcontentid+"' name='"+allcontentid+"'  >"+(i+1)+"</span> ";			document.getElementById(displayid).style.display = 'block';		}else{			document.getElementById(contentid).innerHTML += " <span style='cursor:pointer' id='"+allcontentid+"' name='"+allcontentid+"' onclick=seeContenta11('"+contentid+"','"+size+"','"+allcontentid+"')  >"+(i+1)+"</span> ";			document.getElementById(allcontentid).style.display = 'none';		}	}	document.getElementById(contentid).innerHTML += ']';}</script>
+<script language="javascript" src="/system/resource/js/news/mp4video.js"></script>
+<script>_addDynClicks('wbnews',1472610366,4271)</script>
+<p>
+   
+    <div id="vsb_content_2_4271_u111"><div id="vsb_content_2"><div>
+ <p style="text-indent: 0em;"><span style="font-size: 16px;">同学们好！</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;">“中国人民大学心理素质教育管理系统”已正式上线运行。同学们可通过“中国人民大学企业微信端”进行预约（校内必须连接校内</span><span style="font-size: 16px; font-family: Calibri;">WIFI</span><span style="font-size: 16px;">，校外或流量登录则需通过</span><span style="font-size: 16px; font-family: Calibri;">VPN</span><span style="font-size: 16px;">才能正常操作）。具体方法参见《心理素质教育管理系统学生端操作说明》。</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;">欢迎大家及时反馈使用中的问题和建议。在同学们的参与帮助下，我们共同为学校的心理健康工作而努力。</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;">我们的沟通方式：工作时间可拨打电话</span><span style="font-size: 16px; font-family: Calibri;">62511397</span><span style="font-size: 16px;">。其他时间可以通过邮箱</span><span style="font-size: 16px; font-family: Calibri;">rucmh@ruc.edu.cn</span><span style="font-size: 16px;">反馈意见和建议。</span></p>
+ <p style="text-indent: 0em;"><span style="font-size: 16px;">感谢同学们的支持！</span></p>
+ <p style="text-indent: 0em;"><strong><span style="font-size: 16px;">一、 咨询师介绍</span></strong></p>
+ <p style="text-align: center"><img src="/__local/C/A3/10/87F14BD27AC2737017491FD4B4B_CF16C996_E35A.png" width="500" vsbhref="vurl" vurl="/_vsl/CA31087F14BD27AC2737017491FD4B4B/CF16C996/E35A" vheight="" vwidth="500" orisrc="/__local/4/2E/6B/A96F12E32D6CD5A57EC272AAA46_C421FAF2_34E9DB.png" class="img_vsb_content"></p>
+ <p><span style="font-size: 16px;">胡邓 男 1970年</span></p>
+ <div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+  <p style="text-indent: 2em;"><span style="font-size: 16px;">•中国人民大学专职咨询师、教授</span></p>
+  <p style="text-indent: 2em;"><span style="font-size: 16px;">•中国人民大学哲学院博士</span></p>
+  <p style="text-indent: 2em;"><span style="font-size: 16px;">•中国心理学会注册心理师（X-12-015）</span></p>
+  <p style="text-indent: 2em;"><span style="font-size: 16px;">•中国心理学会注册督导师（D-19-078)</span></p>
+  <p style="text-indent: 2em;"><span style="font-size: 16px;">•咨询专长：情感问题、人际关系、婚姻家庭、性心理（含同性恋）等</span></p>
+ </div>
+</div>
+<p style="text-align: center"><img src="/__local/B/A7/3A/990072847F5C28BB668E9DE9E13_6E40BAB2_764F2.png" width="500" vsbhref="vurl" vurl="/_vsl/BA73A990072847F5C28BB668E9DE9E13/6E40BAB2/764F2" vheight="" vwidth="500" orisrc="/__local/B/A7/3A/990072847F5C28BB668E9DE9E13_6E40BAB2_764F2.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">周莉 女 1969年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <p><span style="font-size: 16px;">•中国人民大学专职咨询师、教授</span></p>
+ <p><span style="font-size: 16px;">•中国人民大学心理学博士</span></p>
+ <p><span style="font-size: 16px;">•中国心理学会注册督导师（D-21-231）</span></p>
+ <p><span style="font-size: 16px;">•中国心理学会注册心理师（X-10-022）</span></p>
+ <p><span style="font-size: 16px;">•咨询专长：情绪、自信自尊、人际、恋爱和性、家庭、学业职业发展、睡眠问题、进食问题等</span></p>
+ <p><span style="font-size: 16px;">•可做沙盘咨询、伴侣咨询、梦的分析、催眠</span></p>
+</div>
+<p style="text-align: center"><img src="/__local/B/5C/83/7F4EDDE9C799623F56029B79C72_3A070FA7_81A98.png" width="500" vsbhref="vurl" vurl="/_vsl/B5C837F4EDDE9C799623F56029B79C72/3A070FA7/81A98" vheight="" vwidth="500" orisrc="/__local/B/5C/83/7F4EDDE9C799623F56029B79C72_3A070FA7_81A98.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">侯瑞鹤 女 1976年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <p><span style="font-size: 16px;">•中国人民大学专职咨询师、副教授</span></p>
+ <p><span style="font-size: 16px;">•中国科学院心理研究所博士</span></p>
+ <p><span style="font-size: 16px;">•中国心理学会注册心理师（X-13-013）</span></p>
+ <p><span style="font-size: 16px;">•咨询专长：人际与恋爱关系、婚姻家庭、学习心理、儿童心理、自我探索</span></p>
+ <p><span style="font-size: 16px;">•可做沙盘咨询</span></p>
+</div>
+<p style="text-align: center"><img src="/__local/1/EA/2C/D2025F24ADBA0BD50565D8677D3_69F1080E_16E22.png" width="500" vsbhref="vurl" vurl="/_vsl/1EA2CD2025F24ADBA0BD50565D8677D3/69F1080E/16E22" vheight="" vwidth="500" orisrc="/__local/0/2D/35/7B8CA70E774B6F1447E0897A992_5A6480B0_1375FA.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;"></span></p>
+<p><span style="font-size: 16px;">袁萌 男 1981年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <p><span style="font-size: 16px;">•中国人民大学专职咨询师、讲师</span></p>
+ <p><span style="font-size: 16px;">•乌克兰国立基辅大学心理学硕士</span></p>
+ <p><span style="font-size: 16px;">•国家二级心理咨询师</span><span style="font-size: 16px;">（证书编号：1716000008202240）</span></p>
+ <p><span style="font-size: 16px;">•中国心理学会注册心理师（X-17-081）</span></p>
+ <p><span style="font-size: 16px;">•咨询专长：情感问题、成长问题、学业问题、职业生涯规划、人际关系、婚姻家庭等</span></p>
+</div>
+<p><span style="font-size: 16px;"><strong><span style="text-indent: 28px; font-size: 18px;"></span></strong></span></p>
+<p style="text-align: center"><img src="/__local/8/5B/2A/9CDEFD97869F5FB3FB65FA9FC6A_CE8120A9_438CF.png" width="369" vsbhref="vurl" vurl="/_vsl/85B2A9CDEFD97869F5FB3FB65FA9FC6A/CE8120A9/438CF" vheight="" vwidth="369" orisrc="/__local/8/5B/2A/9CDEFD97869F5FB3FB65FA9FC6A_CE8120A9_438CF.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">刘</span><span style="font-size: 16px;">鹏 男 1986年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <p><span style="font-size: 16px;">•中国人民大学专职咨询师</span></p>
+ <p><span style="font-size: 16px;">•中国人民大学硕士</span></p>
+ <p><span style="font-size: 16px;">•国家二级心理咨询师</span><span style="font-size: 16px;">（证书编号：1817000000204450）</span></p>
+ <p><span style="font-size: 16px;">•咨询专长：抑郁和焦虑类情绪困扰、大学生涯规划、职业生涯咨询、就业心理等等</span></p>
+</div>
+<p style="text-align: center"><img src="/__local/C/D3/31/F6650282D1FADFDCB8B8553ACFC_BC483CB0_1028B.png" width="500" vsbhref="vurl" vurl="/_vsl/CD331F6650282D1FADFDCB8B8553ACFC/BC483CB0/1028B" vheight="" vwidth="500" orisrc="/__local/D/96/DF/91A19AC33D19F921F7422B7D9C5_8D97DF12_16CC48.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">郭颖 女 1987年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <p><span style="font-size: 16px;">•中国人民大学双聘咨询师</span></p>
+ <p><span style="font-size: 16px;">•清华大学应用心理学硕士、<span style="font-size: 16px; text-indent: 32px; text-wrap: wrap;">香港中文大学硕士</span></span></p>
+ <p><span style="font-size: 16px;">•国家二级心理咨询师（证书编号：1717000008227446）</span></p>
+ <p><span style="font-size: 16px;">•咨询专长：自我探索与个人成长、恋爱情感、人际关系、情绪问题</span></p>
+ <p><span style="font-size: 16px;"><span style="font-size: 16px; text-indent: 32px; text-wrap: wrap;">•可用英语咨询</span></span></p>
+ <p><span style="font-size: 16px;"><span style="font-size: 16px; text-indent: 32px; text-wrap: wrap;"></span></span></p>
+ <p style="text-align: center"><img src="/__local/E/76/CF/855FD213295CE25F0D6F05E7D86_03F5C014_10A1F.png" width="500" vsbhref="vurl" vurl="/_vsl/E76CF855FD213295CE25F0D6F05E7D86/03F5C014/10A1F" vheight="" vwidth="500" orisrc="/__local/1/E6/EA/1E753CEC7141DEFE7B39D8AFDB9_C8D9244B_E65EFC.png" class="img_vsb_content"></p>
+ <p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">张宏宇 女 1999年</span></p>
+ <div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+  <p style="line-height: 21px;"><span style="line-height: 24px; font-size: 16px;">•中国人民大学专职咨询师</span></p>
+  <p style="line-height: 21px;"><span style="line-height: 24px; font-size: 16px;">•北京师范大学临床与咨询心理 硕士</span></p>
+  <p style="line-height: 21px;"><span style="line-height: 24px; font-size: 16px;">•咨询专长：抑郁焦虑情绪困扰、家庭关系、人际关系、恋爱关系与性、学业和生涯问题等</span></p>
+  <p style="line-height: 21px;"><span style="line-height: 24px; font-size: 16px;">•可做沙盘，性少数友善咨询</span></p>
+ </div>
+</div>
+<p style="text-align: center"><img src="/__local/8/21/34/8C4D7B1B8E3B4C183AB6ACADC47_C6CC01DB_39BFE.png" width="400" vsbhref="vurl" vurl="/_vsl/821348C4D7B1B8E3B4C183AB6ACADC47/C6CC01DB/39BFE" vheight="" vwidth="400" orisrc="/__local/8/21/34/8C4D7B1B8E3B4C183AB6ACADC47_C6CC01DB_39BFE.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">汤金松 女 1972年</span></p>
+<div style="margin-top: 0;margin-bottom: 0;margin-left: 0.32in;direction: ltr;unicode-bidi: embed">
+ <p><span style="font-size: 16px;">•中国人民大学苏州校区专职咨询师</span></p>
+ <p><span style="font-size: 16px;">•北京师范大学教育管理学博士</span></p>
+ <p><span style="font-size: 16px;">•国家二级心理咨询师</span><span style="font-size: 16px;">（证书编号：1310000008200424）</span></p>
+ <p><span style="font-size: 16px;">•中国心理学会注册心理师（X-16-060）</span></p>
+ <p><span style="font-size: 16px;">•咨询专长：社会适应、人际关系、压力和情绪管理、情感恋爱、婚姻家庭等</span></p>
+ <p><span style="font-size: 16px;"></span></p>
+ <p style="text-align: center"><img src="/__local/D/28/D2/DCF88A9ECD63B52E53ED45DAF8E_13AA0249_E9A75.png" width="500" vsbhref="vurl" vurl="/_vsl/D28D2DCF88A9ECD63B52E53ED45DAF8E/13AA0249/E9A75" vheight="" vwidth="500" orisrc="/__local/D/28/D2/DCF88A9ECD63B52E53ED45DAF8E_13AA0249_E9A75.png" class="img_vsb_content"></p>
+ <p style="text-indent: 0em;"><span style="font-size: 16px;">李恋敬 女 1979年</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;">·</span><span style="font-size: 16px;">中国人民大学校内兼职咨询师</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;">·北京大学心理硕士</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;">·国家二级心理咨询师</span><span style="font-size: 16px;">（证书编号：0902000008200618）</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;">·咨询专长：学业问题、恋爱问题、家庭和人际关系等</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;"></span></p>
+ <p style="text-align: center"><img src="/__local/6/7C/D5/6847EB2E041385C9E486432FBAF_FAE58C0D_FD47.png" width="500" vsbhref="vurl" vurl="/_vsl/67CD56847EB2E041385C9E486432FBAF/FAE58C0D/FD47" vheight="" vwidth="500" orisrc="/__local/6/10/35/325A714E6F2A8B07319FB0DBA2F_B92B5526_18E968.png" class="img_vsb_content"></p>
+ <p style="text-indent: 0em;"><span style="font-size: 16px;">王鸿飞 男 1994年</span></p>
+ <p><span style="font-size: 16px;">·中国人民大学校内兼职咨询师</span></p>
+ <p><span style="font-size: 16px;">·中国人民大学应用心理学硕士</span></p>
+ <p><span style="font-size: 16px;">·咨询专长：学业问题、生涯规划、校园适应</span></p>
+</div>
+<p style="text-align: center"><img src="/__local/9/03/25/64D6D054ACF6A7148057A13B3AA_75279D47_78AF.png" width="143" vsbhref="vurl" vurl="/_vsl/9032564D6D054ACF6A7148057A13B3AA/75279D47/78AF" vheight="" vwidth="143" orisrc="/__local/9/03/25/64D6D054ACF6A7148057A13B3AA_75279D47_78AF.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">阎川 男 1971年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <p><span style="font-size: 16px;">•中国人民大学兼职心理咨询师</span></p>
+ <p><span style="font-size: 16px;">•国家二级心理咨询师</span><span style="font-size: 16px;">（证书编号：1306000008200684）</span></p>
+ <p><span style="font-size: 16px;">•咨询专长：个人成长、考试焦虑、适应不良、家庭关系、自信心建立、恋爱关系、人际关系等</span></p>
+ <p style="text-align: center"><img src="/__local/0/0F/30/339BB6B98245D73070C6995B73C_0156D3E7_BAF88.png" width="500" vsbhref="vurl" vurl="/_vsl/00F30339BB6B98245D73070C6995B73C/0156D3E7/BAF88" vheight="" vwidth="500" orisrc="/__local/0/0F/30/339BB6B98245D73070C6995B73C_0156D3E7_BAF88.png" class="img_vsb_content"></p>
+ <p style="text-indent: 0em;"><span style="font-size: 16px;">杭宇 男 1971年</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;">•中国人民大学兼职心理咨询师</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;">•国家三级心理咨询师</span><span style="font-size: 16px;">（证书编号：1701000008301440）</span></p>
+ <p style="text-indent: 2em;"><span style="font-size: 16px;">•咨询专长：个人成长、适应不良、家庭关系、恋爱关系、人际关系等</span></p>
+ <p style="text-align: center"><img src="/__local/1/C5/8C/6C0CA1F768AB066A3795F6051F4_97564874_1F7D7.png" width="500" vsbhref="vurl" vurl="/_vsl/1C58C6C0CA1F768AB066A3795F6051F4/97564874/1F7D7" vheight="" vwidth="500" orisrc="/__local/9/3B/09/45F38983D6A6F1DAB067B3BA52C_534C4869_1E3250.png" class="img_vsb_content"></p>
+ <p style="text-indent: 0em;"><span style="font-size: 16px;">李一岚 女 1972年</span></p>
+ <p><span style="font-size: 16px;">•中国人民大学兼职心理咨询师</span></p>
+ <p><span style="font-size: 16px;">•国家二级心理咨询师</span><span style="font-size: 16px;">（证书编号：1601000008200168）</span></p>
+ <p><span style="font-size: 16px;">•咨询专长：亲密关系、亲子关系、家庭关系、情绪管理、生涯规划等</span></p>
+</div>
+<p class="vsbcontent_img"><img width="301" height="314" src="/__local/0/72/4C/CCAF48D5A727D0C80A1110F9ED2_D3679332_608AF.png" vwidth=" 301px" vheight=" 314px" vurl="/_vsl/0724CCCAF48D5A727D0C80A1110F9ED2/D3679332/608AF" vsbhref="vurl" orisrc="/__local/0/72/4C/CCAF48D5A727D0C80A1110F9ED2_D3679332_608AF.png" class="img_vsb_content" style="width: 301px; height: 314px;"></p>
+<p><span style="font-size: 16px;">肖玲燕 女 1978年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•北京大学硕士</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•国家二级心理咨询师 （证书编号： 1001000008205045）</span>
+</div>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•咨询专长：人际关系、情绪管理、恋爱、就业与发展、自我探索、家庭问题等</span></p>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/0/12/7B/AF806F20C153971FA7281F68E68_19A0E260_40DB8.png" width="322" vsbhref="vurl" vurl="/_vsl/0127BAF806F20C153971FA7281F68E68/19A0E260/40DB8" vheight="" vwidth="322" orisrc="/__local/0/12/7B/AF806F20C153971FA7281F68E68_19A0E260_40DB8.png" class="img_vsb_content"></p>
+<p style="text-indent: 0em;"><span style="font-size: 16px;">刘芳峥 女 1978年</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">•中国人民大学兼职心理咨询师</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">•中国科学院心理研究所硕士</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">•国家二级心理咨询师（证书编号：0901000008201027）</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">•咨询专长：情绪困扰（抑郁、焦虑、恐惧）、学业减压、人际关系、自我探索有成长、家庭晤谈等</span></p>
+<p class="vsbcontent_img"><img width="314" height="314" src="/__local/2/94/9B/07D13A29759ABC9CCE62B58BBD3_043E410F_608AF.png" vwidth="314" vheight="314" vurl="/_vsl/2949B07D13A29759ABC9CCE62B58BBD3/043E410F/608AF" vsbhref="vurl" orisrc="/__local/2/94/9B/07D13A29759ABC9CCE62B58BBD3_043E410F_608AF.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">丛晶 女 1978年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国科学院心理研究所硕士</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•国家二级心理咨询师 （ 证书编号： 1001000008205692 ）</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国心理学会注册心理师（X-20-157）</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•咨询专长：情感问题、人际关系、原生家庭、个人成长等</span>
+</div>
+<p class="vsbcontent_img"><img width="302" height="314" src="/__local/4/8D/27/1D3A309110B1EFC54413AA23305_3F922679_608AF.png" vwidth=" 302px" vheight=" 314px" vurl="/_vsl/48D271D3A309110B1EFC54413AA23305/3F922679/608AF" vsbhref="vurl" orisrc="/__local/4/8D/27/1D3A309110B1EFC54413AA23305_3F922679_608AF.png" class="img_vsb_content" style="width: 302px; height: 314px;"></p>
+<p><span style="font-size: 16px;">李海如 女 1978年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•北京理工大学发展与教育心理学硕士</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•国家二级心理咨询师（证书编号： 0801000008200503）</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国心理学会注册心理师（X-19-062）</span>
+</div>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•咨询专长：人际关系、情绪困扰、学业压力、自我探索与成长，恋爱问题，家庭关系，就业与发展等</span></p>
+<p class="vsbcontent_img"><img width="299" height="314" title="undefined" alt="undefined" src="/__local/9/02/EE/56C2C21050C8CBC942A8DE1A7E0_17EC520A_B598.jpg" border="0" vspace="0" hspace="0" vwidth=" 299px" vheight=" 314px" vurl="/_vsl/902EE56C2C21050C8CBC942A8DE1A7E0/17EC520A/B598" vsbhref="vurl" orisrc="/__local/9/02/EE/56C2C21050C8CBC942A8DE1A7E0_17EC520A_B598.jpg" class="img_vsb_content" style="width: 299px; height: 314px;"></p>
+<p><span style="font-size: 16px;">孟凡锐 男 1978年</span></p>
+<p><span style="font-size: 16px;">&nbsp; ·中国人民大学兼职咨询师</span></p>
+<p><span style="font-size: 16px;">&nbsp; ·精神科医师</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; text-align: left; direction: ltr; unicode-bidi: embed;"><span style="font-size: 16px;">&nbsp; ·心理治疗师</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; text-align: left; direction: ltr; unicode-bidi: embed;"><span style="font-size: 16px;">&nbsp; ·国家三级心理咨询师（证书编号：0701000008300510）</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; text-align: left; direction: ltr; unicode-bidi: embed;"><span style="font-size: 16px;">&nbsp; ·咨询专长：压力管理、适应不良、情感问题、家庭关系、人际关系、情绪问题、精神障碍康复等</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; text-align: left; direction: ltr; unicode-bidi: embed;"><span style="font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/9/60/46/E5CEE9C2B58EE09F6DD368524C2_EC1ACAFE_167C2.png" width="500" vsbhref="vurl" vurl="/_vsl/96046E5CEE9C2B58EE09F6DD368524C2/EC1ACAFE/167C2" vheight="" vwidth="500" orisrc="/__local/E/F0/56/12650BCE49C45C06C74FF828FB0_EA8F8CF0_69B590.png" class="img_vsb_content"></p>
+<p style="margin-top: 0px; margin-bottom: 0px; text-align: left; direction: ltr; unicode-bidi: embed;"><span style="font-size: 16px;"></span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">高寒 男 1978年</span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·中国人民大学兼职咨询师</span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·北京科技大学教育管理学硕士</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·国家二级心理咨询师（证书编号：1817000008228173）</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·咨询专长：情绪情感、家庭关系、人际关系、考试焦虑，个人成长等</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; text-align: left; direction: ltr; unicode-bidi: embed;"><span style="font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/1/3D/45/A38F7A185B5C962BCD3A53E3D22_40C239BF_108CC.png" width="500" vsbhref="vurl" vurl="/_vsl/13D45A38F7A185B5C962BCD3A53E3D22/40C239BF/108CC" vheight="" vwidth="500" orisrc="/__local/D/73/AD/50934BC4A0C6C787775980D4A06_2D8E50D7_12D90E2.png" class="img_vsb_content"></p>
+<p style="margin-top: 0px; margin-bottom: 0px; text-align: left; direction: ltr; unicode-bidi: embed;"><span style="font-size: 16px;"></span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">徐慧 女 1978年</span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;"> ·中国人民大学兼职咨询师</span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;"> ·北京师范大学临床与咨询心理学 硕士</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"> ·咨询专长：情绪调节、自我认同、原生家庭关系、同伴关系、伴侣关系、环境适应等</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"><span style="font-size: 16px; text-indent: 32px; text-wrap: wrap;">·可做沙盘咨询</span></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/A/86/CB/C133F5FC0DD24B457EDB42BFA24_E8682813_A7A70.png" width="500" vsbhref="vurl" vurl="/_vsl/A86CBC133F5FC0DD24B457EDB42BFA24/E8682813/A7A70" vheight="" vwidth="500" orisrc="/__local/A/86/CB/C133F5FC0DD24B457EDB42BFA24_E8682813_A7A70.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">雷丽莉 女 1980年</span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">·中国人民大学兼职咨询师</span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">·北京师范大学临床与咨询心理学 硕士</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">·国家二级心理咨询师（证书编号：1818000008202709）</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"><span style="font-size: 16px; text-indent: 32px; text-wrap: wrap;">·</span>咨询专长：情绪困扰、人际关系、学校适应、自我探索与成长等</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">·可做沙盘咨询</span></p>
+<p style="text-align: center"><img src="/__local/D/30/E7/B840EB02D73538EFE1B5EE4127E_31E6F44A_6BA83.png" width="500" vsbhref="vurl" vurl="/_vsl/D30E7B840EB02D73538EFE1B5EE4127E/31E6F44A/6BA83" vheight="" vwidth="500" orisrc="/__local/D/30/E7/B840EB02D73538EFE1B5EE4127E_31E6F44A_6BA83.png" class="img_vsb_content"></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">王丽荣 女 1981年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•北京理工大学咨询心理学硕士</span>
+</div>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•中国心理学会注册心理师（X-10-011）</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•咨询专长：深度自我探索，各类情绪困扰，家庭问题，人际关系，恋爱情感困扰等</span>
+</div>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•可做沙盘咨询</span></p>
+<p style="text-align: center"><img src="/__local/6/B3/C1/B5A619743ABF496819C7B09B41E_E70FEFDB_CD350.png" width="305" alt="CD350" height="375" vsbhref="vurl" vurl="/_vsl/6B3C1B5A619743ABF496819C7B09B41E/E70FEFDB/CD350" vheight=" 375px" vwidth=" 305px" orisrc="/__local/6/B3/C1/B5A619743ABF496819C7B09B41E_E70FEFDB_CD350.png" class="img_vsb_content" style="width: 305px; height: 375px;"></p>
+<p style="line-height: 21px; white-space: normal;"><span style="font-size: 16px;">刘玺儒 女 1982年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•首都师范大学心理学硕士</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•国家二级心理咨询师</span> 
+ <span style="font-size: 16px;">（证书编号：0701000008200711）</span>
+</div>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•咨询专长：人际关系，自我成长，情绪调节等</span></p>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/0/58/5F/74A40BB7D801B19A184038DC099_CA71DB24_976AC.png" width="500" vsbhref="vurl" vurl="/_vsl/0585F74A40BB7D801B19A184038DC099/CA71DB24/976AC" vheight="" vwidth="500" orisrc="/__local/0/58/5F/74A40BB7D801B19A184038DC099_CA71DB24_976AC.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">于姣 女 1983年</span></p>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•北京师范大学心理硕士</span>
+</div>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•国家二级心理咨询师</span> 
+ <span style="line-height: 24px; font-size: 16px;">（证书编号：1415000008200570）</span>
+</div>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">•咨询专长：情绪压力、恋爱关系、原生家庭、学业发展等</span></p>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/8/D7/50/500FD1AF22AC53B9E2F0778BE2D_25B9D830_202CA.png" width="500" vsbhref="vurl" vurl="/_vsl/8D750500FD1AF22AC53B9E2F0778BE2D/25B9D830/202CA" vheight="" vwidth="500" orisrc="/__local/C/5B/BF/9C6E6B947BB516BE048F75EC114_457F4C88_1E0305.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">刘大丽 女 1983年</span></p>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•北京师范大学心理学士</span>
+</div>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•国家二级心理咨询师</span> 
+ <span style="line-height: 24px; font-size: 16px;">（1701000008200262）</span>
+</div>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">•初级心理治疗师（30220210411070011271）</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="font-size: 16px; text-indent: 32px; text-wrap: wrap;">•</span><span style="font-size: 16px; text-indent: 32px; text-wrap: wrap;">咨询专长：抑郁、焦虑及睡眠等情绪问题、学业压力问题、恋爱及人际关系问题、家庭关系问题、个人成长等</span></p>
+<p class="vsbcontent_img"><img width="314" height="314" src="/__local/E/38/14/7E21CDB3BCBB0669E3284C862EB_0D26C352_608AF.png" vwidth="314" vheight="314" vurl="/_vsl/E38147E21CDB3BCBB0669E3284C862EB/0D26C352/608AF" vsbhref="vurl" orisrc="/__local/E/38/14/7E21CDB3BCBB0669E3284C862EB_0D26C352_608AF.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">王原 女 1984年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•北京师范大学心理学部临床与咨询心理专业硕士</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•国家二级心理咨询师 （证书编号：0901000008201139）</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•咨询专长：成长问题、学业问题、职业生涯规划、人际关系等&nbsp;</span>
+</div>
+<p class="vsbcontent_img"><img width="305" height="314" src="/__local/B/01/11/146CA1DFB7F840B7361B0FC03A9_777C4A05_608AF.png" vwidth=" 305px" vheight=" 314px" vurl="/_vsl/B0111146CA1DFB7F840B7361B0FC03A9/777C4A05/608AF" vsbhref="vurl" orisrc="/__local/B/01/11/146CA1DFB7F840B7361B0FC03A9_777C4A05_608AF.png" class="img_vsb_content" style="width: 305px; height: 314px;"></p>
+<p><span style="font-size: 16px;">李昂 男 1986年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国人民大学兼职咨询师</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国人民大学硕士</span>
+</div>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•国家二级心理咨询师（证书编号：0601000008300248）</span></p>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•咨询专长：人际关系，恋爱关系，自尊自信，父母关系，环境适应，个人规划等</span></p>
+<p class="vsbcontent_img"><img width="314" height="314" src="/__local/C/DD/77/A500A2CC1BE24DE7E1EE876E653_47FAD55D_608AF.png" vwidth="314" vheight="314" vurl="/_vsl/CDD77A500A2CC1BE24DE7E1EE876E653/47FAD55D/608AF" vsbhref="vurl" orisrc="/__local/C/DD/77/A500A2CC1BE24DE7E1EE876E653_47FAD55D_608AF.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">范津津 女 1988年</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">&nbsp; ·中国人民大学兼职咨询师</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">&nbsp; ·华中师范大学临床心理与心理咨询硕士</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">&nbsp; ·国家二级心理咨询师（证书编号：1217000008201587）</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">&nbsp; ·咨询专长：人际关系、自我成长、学业困难等</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/D/79/EC/202846FA0FF3F578A74131489FF_E5A6562D_1338A.png" width="500" vsbhref="vurl" vurl="/_vsl/D79EC202846FA0FF3F578A74131489FF/E5A6562D/1338A" vheight="" vwidth="500" orisrc="/__local/E/5B/AE/9762049927A146369C799663773_2D93FAF5_D7042A.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">王筱月 女 1988年</span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·中国人民大学兼职咨询师</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·北京师范大学应用心理 硕士</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·咨询专长：情绪调节、人际关系、恋爱情感、适应性问题等</span></p>
+<p style="text-align: center"><img src="/__local/B/00/B3/E1B638C4E25D1172574C35C1E65_DF15D9CC_108CB.png" width="314" alt="108CB" height="394" vsbhref="vurl" vurl="/_vsl/B00B3E1B638C4E25D1172574C35C1E65/DF15D9CC/108CB" vheight=" 394px" vwidth=" 314px" orisrc="/__local/D/77/9D/3146FB842EC08E4B306A1F2D4D1_563D403F_94C1B8.png" class="img_vsb_content" style="width: 314px; height: 394px;"></p>
+<p style="line-height: 21px; white-space: normal;"><span style="font-size: 16px;">姜珊 女 1990年</span></p>
+<p style="line-height: 21px; white-space: normal;"><span style="font-size: 16px;">&nbsp; ·中国人民大学兼职咨询师</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">&nbsp; ·郑州大学心理学硕士</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">&nbsp; ·国家二级心理咨询师（证书编号：1817000008231109）</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">&nbsp; ·咨询专长：情绪改善、情感困扰、个人成长、家庭关系、人际关系等</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/3/85/F1/43ABC404BF4473A226DAEB24D4F_ED3B62CB_F93A.png" width="500" vsbhref="vurl" vurl="/_vsl/385F143ABC404BF4473A226DAEB24D4F/ED3B62CB/F93A" vheight="" vwidth="500" orisrc="/__local/8/6F/16/3859C2ED8C4061575206B7638CF_940A350C_5CBC82.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">李方 女 1990年</span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·中国人民大学兼职咨询师</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·北京师范大学应用心理 硕士</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·国家二级心理咨询师（证书编号：1604000008200684）</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"> &nbsp;·咨询专长：亲密关系、性心理、人际关系、原生家庭、女性成长等</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/8/01/9E/2D4551BEADEE72CBA99FA40FABF_CC1571B5_1040D.png" width="500" vsbhref="vurl" vurl="/_vsl/8019E2D4551BEADEE72CBA99FA40FABF/CC1571B5/1040D" vheight="" vwidth="500" orisrc="/__local/A/8A/29/6E32F24E773E0124A9A8A519064_7AF13E7B_402689.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">阎静 女 1991年</span></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">·中国人民大学兼职咨询师</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">·北京师范大学心理健康教育 硕士</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">·国家二级心理咨询师（证书编号：1302000008200999）</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">·咨询专长：焦虑抑郁、亲密关系、原生家庭、自我成长议题等</span></p>
+<p><br></p>
+<p style="text-align: center"><img src="/__local/F/6A/10/E333101D656AF666DCE0C86BF13_21800FBC_4235.jpg" width="241" alt="4235" vsbhref="vurl" vurl="/_vsl/F6A10E333101D656AF666DCE0C86BF13/21800FBC/4235" vheight="" vwidth="241" orisrc="/__local/F/6A/10/E333101D656AF666DCE0C86BF13_21800FBC_4235.jpg" class="img_vsb_content"></p>
+<p><span style="font-family: 楷体; font-weight: bold; font-size: 16px;"></span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">赵茜 女 1993年</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">·中国人民大学兼职咨询师</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">·国家三级心理咨询师（证书编号：1801000008300240）</span></p>
+<p style="margin-top:0;margin-bottom:0;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">·咨询专长：自我探索和个人成长、情绪压力、人际关系和亲密关系、家庭问题等</span></p>
+<p class="vsbcontent_img"><img width="314" height="314" src="/__local/E/5A/72/AFCB686FF46E6BD32AD342515DE_059EEA9B_608AF.png" vwidth="314" vheight="314" vurl="/_vsl/E5A72AFCB686FF46E6BD32AD342515DE/059EEA9B/608AF" vsbhref="vurl" orisrc="/__local/E/5A/72/AFCB686FF46E6BD32AD342515DE_059EEA9B_608AF.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">张笑旸 女 1994年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国人民大学兼职咨询师</span>
+</div>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•北京师范大学咨询与临床心理学硕士</span>
+</div>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•中国心理学会注册心理师（X-22-285）</span></p>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•咨询专长：人际关系、家庭关系、情绪问题等</span></p>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/A/90/4D/93DA613BE172ED799983822EEA8_B395C1C1_15D6F.png" width="500" vsbhref="vurl" vurl="/_vsl/A904D93DA613BE172ED799983822EEA8/B395C1C1/15D6F" vheight="" vwidth="500" orisrc="/__local/1/56/87/6043C3F27353F45A0326BB87767_7BC597CB_1578B3.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap-mode: wrap;"><span style="line-height: 24px; font-size: 16px;">王碧雪 女 1994年</span></p>
+<div style="line-height: 21px; text-wrap-mode: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•中国人民大学兼职咨询师</span>
+</div>
+<div style="line-height: 21px; text-wrap-mode: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•北京林业大学 临床与咨询心理学硕士</span>
+</div>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap-mode: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">•咨询专长：个人成长，情绪调节，原生家庭，完美主义，人际关系，学业与适应等</span></p>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/4/79/F2/A4A2CA8C6FA9FFA10F61ED59487_AEB9F19F_28C72.png" width="500" vsbhref="vurl" vurl="/_vsl/479F2A4A2CA8C6FA9FFA10F61ED59487/AEB9F19F/28C72" vheight="" vwidth="500" orisrc="/__local/1/D4/97/0E134CB5F2475C89353A6DFB170_D546FF8E_26AF85.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">胡雅姣 女 1996年</span></p>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•北京师范大学临床与咨询心理学 硕士</span>
+</div>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">•国家三级咨询师（证书编号：1727000008302630）</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"></span><span style="line-height: 24px; text-indent: 32px; font-size: 16px;">•咨询专长：自我探索、自我关爱、情绪管理、压力管理、生涯规划、人际关系等</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; text-indent: 32px; font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/3/0F/8A/E8949F3D301969E2E123C946BAF_20140C02_C8C0.png" width="500" vsbhref="vurl" vurl="/_vsl/30F8AE8949F3D301969E2E123C946BAF/20140C02/C8C0" vheight="" vwidth="500" orisrc="/__local/2/FB/DF/EA2F02DB360EB464F02979CFBC6_F4775967_15486B9.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;"></span></p>
+<p style="line-height: 21px; text-wrap-mode: wrap;"><span style="line-height: 24px; font-size: 16px;">李明远 男 1996年</span></p>
+<div style="line-height: 21px; text-wrap-mode: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="line-height: 21px; text-wrap-mode: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•北京师范大学临床与咨询心理学 硕士</span>
+</div>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap-mode: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">•咨询专长：情绪压力、人际关系、亲密关系、个人成长等</span></p>
+<p style="text-align: center"><img src="/__local/1/CF/2D/28E22683F30581F37950EE25E36_9D610775_1A47C.png" width="500" vsbhref="vurl" vurl="/_vsl/1CF2D28E22683F30581F37950EE25E36/9D610775/1A47C" vheight="" vwidth="500" orisrc="/__local/5/90/BE/BADDD4D022FFDBEB7734DC88005_15E0CA42_413394.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">朱玲颖 女 1996年</span></p>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•北京师范大学应用心理 硕士</span>
+</div>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">•咨询专长：人际关系，情绪压力，个人成长等</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;"></span></p>
+<p style="text-align: center"><img src="/__local/D/BB/DC/4F295D9009A28B3920940744104_B0DDFCA1_1EC8F.png" width="500" vsbhref="vurl" vurl="/_vsl/DBBDC4F295D9009A28B3920940744104/B0DDFCA1/1EC8F" vheight="" vwidth="500" orisrc="/__local/7/C7/A5/7E8647B99C6D7F60A3F09EA0B4C_1C245856_236E3C.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">龚炜琦 女 1998年</span></p>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•北京师范大学临床与咨询心理学 硕士</span>
+</div>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">•注册系统助理心理师</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="font-size: 16px; text-indent: 32px; text-wrap: wrap;">•</span><span style="font-size: 16px; text-indent: 32px; text-wrap: wrap;">咨询专长：情绪困扰、职业发展、个人成长、亲密关系、少数群体议题等</span><span style="line-height: 24px; font-size: 16px;"></span><br></p>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-weight: bold; font-family: 楷体; color: black; font-size: 16px;"></span><span style="line-height: 24px; text-indent: 32px; font-size: 16px; text-wrap: wrap;">•可做沙盘</span></p>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="line-height: 24px; text-indent: 32px; font-size: 16px; text-wrap: wrap;"></span></p>
+<p style="text-align: center"><img src="/__local/4/32/3D/E275FFA896BF4B32BBDD5F5C153_13DFDCA7_41B13.png" width="500" vsbhref="vurl" vurl="/_vsl/4323DE275FFA896BF4B32BBDD5F5C153/13DFDCA7/41B13" vheight="" vwidth="500" orisrc="/__local/4/32/3D/E275FFA896BF4B32BBDD5F5C153_13DFDCA7_41B13.png" class="img_vsb_content"></p>
+<p style="line-height: 21px; text-wrap: wrap;"><span style="line-height: 24px; font-size: 16px;">杨殊智 女 1998年</span></p>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•中国人民大学兼职心理咨询师</span>
+</div>
+<div style="line-height: 21px; text-wrap: wrap; margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; direction: ltr; unicode-bidi: embed;">
+ <span style="line-height: 24px; font-size: 16px;">•北京师范大学临床与咨询心理学 硕士</span>
+</div>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed;"><span style="line-height: 24px; font-size: 16px;">•咨询专长：个人成长、人际关系、情绪调节等</span></p>
+<p style="margin-top: 0px; margin-bottom: 0px; margin-left: 0.32in; line-height: 21px; text-wrap: wrap; direction: ltr; unicode-bidi: embed; text-indent: 0em;"><strong><span style="line-height: 24px; font-size: 16px;">二、 心理医生</span></strong><span style="line-height: 24px; font-size: 16px;"><br></span></p>
+<p style="line-height: 21px; white-space: normal; text-align: center;"><span style="text-align: center; text-indent: 0px; font-size: 16px;"> &nbsp;</span> <img width="314" height="314" src="/__local/E/98/64/6D06ACDA2F91391821468B23554_EFD21CB4_608AF.png" vwidth="314" vheight="314" vurl="/_vsl/E98646D06ACDA2F91391821468B23554/EFD21CB4/608AF" vsbhref="vurl" orisrc="/__local/E/98/64/6D06ACDA2F91391821468B23554_EFD21CB4_608AF.png" class="img_vsb_content" style="text-align: center; text-indent: 0px;"></p>
+<p><span style="font-size: 16px;">马红梅 女 1977年</span></p>
+<p style="margin-top:6px;margin-bottom:0;margin-left:.25in;text-align:left;direction:ltr;unicode-bidi:embed;vertical-align: baseline"><span style="font-size: 16px;">·中国人民大学校医院精神科医生</span></p>
+<p style="margin-top:6px;margin-bottom:0;margin-left:.25in;text-align:left;direction:ltr;unicode-bidi:embed;vertical-align: baseline"><span style="font-size: 16px;">·预约电话：62513678</span></p>
+<p style="margin-top: 6px; margin-bottom: 0px; margin-left: 0.25in; text-align: left; direction: ltr; unicode-bidi: embed; vertical-align: baseline; text-indent: 0em;"><strong><span style="font-size: 16px;">三、 实习咨询师</span></strong></p>
+<p class="vsbcontent_img"><img width="314" height="314" title="undefined" alt="undefined" src="/__local/E/F4/32/2138935D3344E67A9F4F781D92E_0F23453F_4A0A9.png" border="0" vspace="0" hspace="0" vwidth="314" vheight="314" vurl="/_vsl/EF4322138935D3344E67A9F4F781D92E/0F23453F/4A0A9" vsbhref="vurl" orisrc="/__local/E/F4/32/2138935D3344E67A9F4F781D92E_0F23453F_4A0A9.png" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">曾鑫 女 1989年</span></p>
+<div style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed">
+ <span style="font-size: 16px;">•中国人民大学实习咨询师</span>
+</div>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•中科院心理所 在职研究生</span></p>
+<p style="margin-top:0;margin-bottom:0;margin-left:.32in;text-align:left;direction:ltr;unicode-bidi:embed"><span style="font-size: 16px;">•咨询专长：情绪管理、人际关系、压力管理等</span></p></div></div>
+    <span id="vsb_content_2_4271_u11" name="vsb_content_2_4271_u11"></span><br /><br />
+    
+</p>
+
+
+</div>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="index.htm">首页</a></span> <em><img src="images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="bmjj.htm">部门简介</a></span> <em><img src="images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="sxjy.htm">思想教育</a></span> <em><img src="images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="xlzx1.htm">心理咨询</a></span> <em><img src="images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="xjgl2.htm">学籍管理</a></span> <em><img src="images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="dwjs.htm">队伍建设</a></span> <em><img src="images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="xyfd.htm">学业辅导</a></span> <em><img src="images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="gfjy.htm">国防教育</a></span> <em><img src="images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="yzs_sq.htm">“一站式”社区</a></span> <em><img src="images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

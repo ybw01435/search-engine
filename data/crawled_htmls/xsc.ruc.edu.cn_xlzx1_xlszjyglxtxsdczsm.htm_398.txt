@@ -1,0 +1,438 @@
+http://xsc.ruc.edu.cn/xlzx1/xlszjyglxtxsdczsm.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>心理素质教育管理系统学生端操作说明-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../style/style.css" />
+<link rel="stylesheet" href="../style/pc.css" />
+<link rel="stylesheet" href="../style/ipad.css" />
+<link rel="stylesheet" href="../style/iphone.css" />
+<link rel="icon" href="../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../js/TouchSlide.js"></script>
+<script src="../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../copy_1_dpzw.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1416,'/copy_1_dpzw.jsp',-1,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../index.htm"><img src="../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../ssjgy.jsp?wbtreeid=1416" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../ssjgy.jsp?wbtreeid=1416" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="../index.htm">首页</a>
+</li>
+    <li><a href="../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li class="hover"><a href="../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../images/ban7.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+心理咨询</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../xlzx1.htm">心理咨询</a>
+
+                 -&gt; 
+                <a href="xlszjyglxtxsdczsm.htm">心理素质教育管理系统学生端操作说明</a>
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="xxqgtzx.htm" class="s1">新学期个体咨询预约服务通知</a>
+</li>
+     <li><a href="xlszjyglxtxsdczsm.htm" class="s1">心理素质教育管理系统学生端操作说明</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+心理素质教育管理系统学生端操作说明</h2></div>
+
+<div class="ny_right_con">
+<div class="dpzw">
+
+
+
+
+<script language="javascript" src="/system/resource/js/ajax.js"></script><script language="javascript">_getBatchClickTimes('null',1472610366,'wbnews','u11')</script>
+<script>function seeContenta11(contentid,size,displayid){	document.getElementById(contentid).innerHTML = '[';	for(var i=0;i<=size;i++){		var allcontentid = contentid+(i+1);		if(allcontentid==displayid){			document.getElementById(contentid).innerHTML += " <span id='"+allcontentid+"' name='"+allcontentid+"'  >"+(i+1)+"</span> ";			document.getElementById(displayid).style.display = 'block';		}else{			document.getElementById(contentid).innerHTML += " <span style='cursor:pointer' id='"+allcontentid+"' name='"+allcontentid+"' onclick=seeContenta11('"+contentid+"','"+size+"','"+allcontentid+"')  >"+(i+1)+"</span> ";			document.getElementById(allcontentid).style.display = 'none';		}	}	document.getElementById(contentid).innerHTML += ']';}</script>
+<script language="javascript" src="/system/resource/js/news/mp4video.js"></script>
+<script>_addDynClicks('wbnews',1472610366,5037)</script>
+<p>
+   
+    <div id="vsb_content_5037_u111"><div id="vsb_content"><p style="text-align:center;line-height:200%"><span style="font-family: 宋体, SimSun; font-size: 16px;"><strong><span style="font-family: 宋体, SimSun; line-height: 200%;">心理咨询系统学生端操作说明</span></strong></span></p>
+<p style="text-align:center;line-height:200%"><span style="font-family: 宋体, SimSun; font-size: 16px;"><strong> </strong></span></p>
+<p style="text-align:left;margin-top:auto;margin-bottom: auto;"><span style="font-size: 16px; font-family: 宋体;">1 心理咨询系统入口</span></p>
+<p style="text-align:left;text-indent:32px"><span style="font-family: 宋体, SimSun; font-size: 16px;">点击【中国人民大学企业微信号】——【应用聚合】——【校园生活】模块里的【心理健康】，点击进入系统。（需在校园网环境进入）</span></p>
+<p style="text-align: left; margin-top: auto; margin-bottom: auto;"><span lang="EN-US" style="font-size:16px;font-family:宋体"></span></p>
+<p style="text-align: center">
+ <img src="/__local/D/02/7E/D55D41DAFC3019757A3534181E7_C95880AA_21CB.jpg" width="360" vsbhref="vurl" vurl="/_vsl/D027ED55D41DAFC3019757A3534181E7/C95880AA/21CB" vheight="" vwidth="360" orisrc="/__local/D/02/7E/D55D41DAFC3019757A3534181E7_C95880AA_21CB.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/3/0A/9C/C418DA780CEF61A6F6256C65F56_9E07B5EF_1DBC.jpg" width="359" vsbhref="vurl" vurl="/_vsl/30A9CC418DA780CEF61A6F6256C65F56/9E07B5EF/1DBC" vheight="" vwidth="359" orisrc="/__local/3/0A/9C/C418DA780CEF61A6F6256C65F56_9E07B5EF_1DBC.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/7/6E/4B/8A650ED2A3DE404186A0407FAB2_332924AD_18B1.jpg" width="252" vsbhref="vurl" vurl="/_vsl/76E4B8A650ED2A3DE404186A0407FAB2/332924AD/18B1" vheight="" vwidth="252" orisrc="/__local/7/6E/4B/8A650ED2A3DE404186A0407FAB2_332924AD_18B1.jpg" class="img_vsb_content"></p>
+<p style="text-align: left; margin-top: auto; margin-bottom: auto;"><span lang="EN-US" style="font-size:16px;font-family:宋体">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><br /></p>
+<p style="text-align:left;margin-top:auto;margin-bottom: auto;"><span style="font-family: 宋体, SimSun; font-size: 16px;">2 首页介绍</span></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">学生端包括顶部菜单：待办、已约（已预约的记录）、已测（已完成的测评）、实践（团体活动）、自助（心理自助资源）</span></p>
+<p style="text-align: center">
+ <img src="/__local/8/8C/C7/C4BD308FF2F2C1F377D9170BC20_01171A20_BF47.png" width="163" vsbhref="vurl" vurl="/_vsl/88CC7C4BD308FF2F2C1F377D9170BC20/01171A20/BF47" vheight="" vwidth="163" orisrc="/__local/8/8C/C7/C4BD308FF2F2C1F377D9170BC20_01171A20_BF47.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">底部菜单：首页、预约（申请预约咨询时段）、紧急求助（非工作时间遇到问题，校内、校外的求助渠道）、我的（修改、查看系统内信息）</span></p>
+<p style="text-align: left; margin-top: auto; margin-bottom: auto; text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;"><span style="font-size: 16px; font-family: 宋体;">注：</span><span style="font-size: 16px; font-family: 宋体;">待办包括<span style="font-size: 16px; font-family: 宋体, SimSun; color: black; background: rgb(255, 233, 40);">预约提醒、测评待办任务、待填问卷</span>等内容，由系统自动触发，填写或者查看后，待办自动消失，已预约、已测评记录，可以在已约、已测中查找。</span></span></p>
+<p style="text-align: left; margin-top: auto; margin-bottom: auto; text-indent: 2em;"><span style="font-size: 16px; font-family: 宋体;"><br /></span></p>
+<p style="text-align: left; margin-top: auto; margin-bottom: auto; text-indent: 0em;"><span style="font-size: 16px; font-family: 宋体;">3&nbsp;预约</span></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">进入系统如左下图，点击左下角【预约】按钮，输入手机号和邮箱，进入预约页面，如右下图：</span></p>
+<p style="text-align: center">
+ <img src="/__local/E/5F/99/208247BA9C3F0E33DD46AFFA669_73024500_879F.jpg" width="433" vsbhref="vurl" vurl="/_vsl/E5F99208247BA9C3F0E33DD46AFFA669/73024500/879F" vheight="" vwidth="433" orisrc="/__local/E/5F/99/208247BA9C3F0E33DD46AFFA669_73024500_879F.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/6/9E/62/18AEB0F4BC4B1CCB1441D7F4E2C_DD01B244_DA02.jpg" width="438" vsbhref="vurl" vurl="/_vsl/69E6218AEB0F4BC4B1CCB1441D7F4E2C/DD01B244/DA02" vheight="" vwidth="438" orisrc="/__local/6/9E/62/18AEB0F4BC4B1CCB1441D7F4E2C_DD01B244_DA02.jpg" class="img_vsb_content"></p>
+<p style="text-align:center;"><br /></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体; font-size: 16px;">选择点击合适的时段，弹出签署【咨询知情同意书】页面，如中下图，随后进行电子签字确认。</span></p>
+<p><span style="font-size:16px;font-family: 宋体"></span></p>
+<p style="text-align: center">
+ <img src="/__local/5/21/54/10A070DF92172057E15C68BFD0A_60CF5F1C_74E0.jpg" width="373" vsbhref="vurl" vurl="/_vsl/5215410A070DF92172057E15C68BFD0A/60CF5F1C/74E0" vheight="" vwidth="373" orisrc="/__local/5/21/54/10A070DF92172057E15C68BFD0A_60CF5F1C_74E0.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/6/B7/1F/D82393701E2DFFDD03BEF34E453_37527B63_CE3E.jpg" width="366" vsbhref="vurl" vurl="/_vsl/6B71FD82393701E2DFFDD03BEF34E453/37527B63/CE3E" vheight="" vwidth="366" orisrc="/__local/6/B7/1F/D82393701E2DFFDD03BEF34E453_37527B63_CE3E.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/8/F3/57/A2F1E0F3B0FE1DA5D1D6EDA9812_AB6B022D_5975.jpg" width="363" vsbhref="vurl" vurl="/_vsl/8F357A2F1E0F3B0FE1DA5D1D6EDA9812/AB6B022D/5975" vheight="" vwidth="363" orisrc="/__local/8/F3/57/A2F1E0F3B0FE1DA5D1D6EDA9812_AB6B022D_5975.jpg" class="img_vsb_content"></p>
+<p style="text-align: left; text-indent: 2em;"><span style="font-size:16px;font-family:宋体">填写【来访登记表】、咨询问题类型后，提交预约。</span></p>
+<p style="text-align:left;"><span style="font-size:16px;font-family:宋体"></span></p>
+<p style="text-align: center">
+ <img src="/__local/6/C1/44/7218CFFA8DC0EA2808F4E21A64F_269644A1_7220.jpg" width="406" vsbhref="vurl" vurl="/_vsl/6C1447218CFFA8DC0EA2808F4E21A64F/269644A1/7220" vheight="" vwidth="406" orisrc="/__local/6/C1/44/7218CFFA8DC0EA2808F4E21A64F_269644A1_7220.jpg" class="img_vsb_content"></p>
+<p style="text-align:left;"><span style="font-size:16px;font-family:宋体"></span></p>
+<p style="text-align: left; text-indent: 2em;"><span style="font-size:16px;font-family:宋体">如需取消预约，点击已约记录，弹出预约操作页面如左下图，填写相应信息后提交弹出右下提示窗口即为取消成功；</span></p>
+<p style="text-align:left;"><span style="font-size:16px;font-family:宋体"></span></p>
+<p style="text-align: center">
+ <img src="/__local/E/58/61/727468073270169EC91E286CA00_140C9C90_BD86.jpg" width="423" vsbhref="vurl" vurl="/_vsl/E5861727468073270169EC91E286CA00/140C9C90/BD86" vheight="" vwidth="423" orisrc="/__local/E/58/61/727468073270169EC91E286CA00_140C9C90_BD86.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/9/A4/4C/6FBEAD127A6D5B70FD80EC6FAA8_3BB459FD_A481.jpg" width="443" vsbhref="vurl" vurl="/_vsl/9A44C6FBEAD127A6D5B70FD80EC6FAA8/3BB459FD/A481" vheight="" vwidth="443" orisrc="/__local/9/A4/4C/6FBEAD127A6D5B70FD80EC6FAA8_3BB459FD_A481.jpg" class="img_vsb_content"></p>
+<p style="text-align:left;"><span style="font-size: 16px; font-family: 宋体;">4 测评</span></p>
+<p style="text-indent: 2em;"><span style="font-size:16px;font-family:宋体">提交预约后进入系统，在【待办】栏会显示测评待办，请完成所有学校要求做完的测评，如下图：</span></p>
+<p><span style="font-size:16px;font-family:宋体"></span></p>
+<p style="text-align: center">
+ <img src="/__local/4/47/A6/F26F2C4A955BFCCA86038C97DF7_25C2F53A_9840.jpg" width="362" vsbhref="vurl" vurl="/_vsl/447A6F26F2C4A955BFCCA86038C97DF7/25C2F53A/9840" vheight="" vwidth="362" orisrc="/__local/4/47/A6/F26F2C4A955BFCCA86038C97DF7_25C2F53A_9840.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size:16px;font-family:宋体">点击测评，请按照提示补充电话号码、邮箱等相关信息。补充完成后，逐一填写测评问卷。填写问卷时，弹出心理测评知情同意书，勾选【同意】并点击【确认】按钮后，进入测评指导语页面。（请核对个人信息是否有误，如有误请联系技术支持。）</span></p>
+<p style="text-align: center">
+ <img src="/__local/8/A1/2D/440753FCC4B98E7D7B0308E937C_0E621DF7_9FA6.jpg" width="383" vsbhref="vurl" vurl="/_vsl/8A12D440753FCC4B98E7D7B0308E937C/0E621DF7/9FA6" vheight="" vwidth="383" orisrc="/__local/8/A1/2D/440753FCC4B98E7D7B0308E937C_0E621DF7_9FA6.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/4/86/25/73654E25D0ED6CB047B53BC78F7_0D358204_B13E.jpg" width="385" vsbhref="vurl" vurl="/_vsl/4862573654E25D0ED6CB047B53BC78F7/0D358204/B13E" vheight="" vwidth="385" orisrc="/__local/4/86/25/73654E25D0ED6CB047B53BC78F7_0D358204_B13E.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size:16px;font-family:宋体">点击【开始答题】名称进入测评，中途可以保存，保存后重新进入测评，直接跳转到上次暂存的题目，答完点击【提交测评】，如下图</span></p>
+<p style="text-align: center">
+ <img src="/__local/7/F4/18/DBDA03A86B2FE9470FC140589AF_2959EF15_8439.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7F418DBDA03A86B2FE9470FC140589AF/2959EF15/8439" vheight="" vwidth="500" orisrc="/__local/7/F4/18/DBDA03A86B2FE9470FC140589AF_2959EF15_8439.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size:16px;font-family:宋体">请依次完成普查要求的测评，确保【待办】栏中没有未完成的测评（如下图），即可以退出系统。</span></p>
+<p style="text-align: center">
+ <img src="/__local/D/D2/D1/202BA5A8BBC54E2B2091721F693_F9281CBC_7E3D.jpg" width="393" vsbhref="vurl" vurl="/_vsl/DD2D1202BA5A8BBC54E2B2091721F693/F9281CBC/7E3D" vheight="" vwidth="393" orisrc="/__local/D/D2/D1/202BA5A8BBC54E2B2091721F693_F9281CBC_7E3D.jpg" class="img_vsb_content"></p>
+<p><br /></p></div></div>
+    <span id="vsb_content_5037_u11" name="vsb_content_5037_u11"></span><br /><br />
+    
+</p>
+
+
+</div>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../index.htm">首页</a></span> <em><img src="../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../bmjj.htm">部门简介</a></span> <em><img src="../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../sxjy.htm">思想教育</a></span> <em><img src="../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../xlzx1.htm">心理咨询</a></span> <em><img src="../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../xjgl2.htm">学籍管理</a></span> <em><img src="../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../dwjs.htm">队伍建设</a></span> <em><img src="../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../xyfd.htm">学业辅导</a></span> <em><img src="../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../gfjy.htm">国防教育</a></span> <em><img src="../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

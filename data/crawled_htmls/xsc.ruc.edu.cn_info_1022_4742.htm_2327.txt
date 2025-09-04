@@ -1,0 +1,397 @@
+http://xsc.ruc.edu.cn/info/1022/4742.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>学校领导走访学工系统并与师生代表座谈-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,学校领导,学校,校领导,领导,走访,学工,系统,并与,师生,代表,座谈" />
+<META Name="description" Content="11月18日上午，中国人民大学党委书记张东刚实地走访学工系统各单位，了解学生工作开展情况、与师生座谈交流，并看望慰问北京2022冬奥会志愿者代表。副校长胡百精一同走访并主持座谈会。 在党委学生工作部（处），张东刚一行着重了解了思想政治教育、学生资助、辅导员发展、学籍管理等工作，并参观了心理健康教育与咨询中心，重点了解了心理健康课程建设。张东刚表示，要充分发挥“形势与政策”专题研讨课、“网络安全课堂”等鲜..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4742,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>学校领导走访学工系统并与师生代表座谈</h3>
+            <i>发布日期：2021-11-19　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;">11月18日上午，中国人民大学党委书记张东刚实地走访学工系统各单位，了解学生工作开展情况、与师生座谈交流，并看望慰问北京2022冬奥会志愿者代表。副校长胡百精一同走访并主持座谈会。</p>
+<p style="text-align: center">
+ <img src="/__local/B/04/DF/BF3BDB96BC8C31B35863DC85392_4AB5BC06_16175.jpg" width="500" alt="16175" vsbhref="vurl" vurl="/_vsl/B04DFBF3BDB96BC8C31B35863DC85392/4AB5BC06/16175" vheight="" vwidth="500" orisrc="/__local/F/79/3F/93EB857287D511CCAA44E41C4C3_B33DBD34_3C24EA.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">在党委学生工作部（处），张东刚一行着重了解了思想政治教育、学生资助、辅导员发展、学籍管理等工作，并参观了心理健康教育与咨询中心，重点了解了心理健康课程建设。张东刚表示，要充分发挥“形势与政策”专题研讨课、“网络安全课堂”等鲜活的思政教育方式优势，进一步提升大学生思政教育质量，培养爱党爱国的新时代人才。心理健康是人才培养的重要环节，要进一步完善相关课程，特别关注毕业生的心理健康状况，构建更完善的心理健康防护网。</p>
+<p style="text-indent: 2em;">在听取了党委研究生工作部的建设情况后，张东刚指出，要重视研究生的学生工作，结合并抓住研究生的群体特征，做好研究生入学、培养、就业等环节工作。</p>
+<p style="text-align: center">
+ <img src="/__local/F/8C/06/29619ABA2F5652E548EC02DA57B_D6E0670B_17E72.jpg" width="500" alt="17E72" vsbhref="vurl" vurl="/_vsl/F8C0629619ABA2F5652E548EC02DA57B/D6E0670B/17E72" vheight="" vwidth="500" orisrc="/__local/9/AD/F9/1F4352F33D7C7AA397D07DA1E60_8191B4DB_3F5928.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">在招生就业处，张东刚详细询问了招生就业工作基本情况，并指出，就业工作要从服务国家发展及服务学生成长出发，鼓励学生到基层去、到西部去、到祖国需要的地方去。</p>
+<p style="text-align: center">
+ <img src="/__local/E/EE/A7/CC5F864EEC7AC39F7FE896DFF19_F23603B1_14D23.jpg" width="500" alt="14D23" vsbhref="vurl" vurl="/_vsl/EEEA7CC5F864EEC7AC39F7FE896DFF19/F23603B1/14D23" vheight="" vwidth="500" orisrc="/__local/8/86/78/CC32E3AB8D286C29D7771385046_EDE9E018_379F5B.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">在校团委，张东刚听取了关于思想政治引领、学生社会实践、校园文化建设等工作的汇报，对“第一封家书”主题教育活动、“千人百村”社会调研、“陕北公学”原创精品话剧等团学品牌工作予以充分肯定，并表示，要进一步加强学生实践活动的多样性，提升学生在团日活动、实践项目中的参与感、获得感。</p>
+<p style="text-align: center">
+ <img src="/__local/8/A9/16/952AEF3D7AA7D86E6AD3AB67B35_395B3AA4_1AF0B.jpg" width="500" alt="1AF0B" vsbhref="vurl" vurl="/_vsl/8A916952AEF3D7AA7D86E6AD3AB67B35/395B3AA4/1AF0B" vheight="" vwidth="500" orisrc="/__local/C/CE/0D/6D4E774D5C2C3C853EABCB65F6E_EAAAC6CE_3194D2.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">随后，张东刚一行出席学生工作座谈会，以“传承红色基因，造就时代新人”为主题，与各学院学工书记、专职辅导员和班主任代表、学生代表进行交流。</p>
+<p style="text-indent: 2em;">党委研究生工作部副部长、社会与人口学院党委副书记唐颖汇报了学院充分发挥“朋辈互助”作用、开设独具社会学特色的“田野课堂”，协同服务学生成长的情况。公共管理学院党委副书记徐景阳汇报了在“以成就学生为使命，竭诚为满足学生不断变化的需求想办法”根本思路指导下开展学生工作的心得，并结合疫情防控和学业辅导工作分享了工作体会。理学院党委副书记金霞以加强兼职辅导员队伍建设、党团支部协同育人，打造思政教育“移动课堂”三个途径为重点，汇报了学院研究生思想工作开展情况。应用经济学院党委副书记裴建锁汇报了学院在育人过程中的推出有益探索，介绍了“关键前八周”新生入学教育系列活动、与新闻学院一同开展脱贫攻坚史系列访谈暨“832”工程等情况。商学院团委书记张煦昀分享了工作感悟，认为学生工作要捕捉情绪于细微时、扎根工作于学生中，构建师生互信立足点，聚焦思想引领，围绕同学兴趣，融入主流价值的支撑点。“十佳班主任”、外国语学院2019级英语本科一班班主任周铭在汇报中认为，班主任要“像父母一样思考问题”“像朋友一样感受问题”“像师长一样解决问题”，陪伴学生成长。</p>
+<p style="text-indent: 2em;">国际关系学院2018级本科生林泽玮、财政金融学院2021级硕士生曹世祥以及经济学院2020级博士生陈诚结合自身学习生活和社会实践的经历和感受，汇报了自己在中国人民大学的收获与成长，并围绕大学生普遍关注的问题，向学校建言献策。</p>
+<p style="text-indent: 2em;">胡百精主持座谈会时指出，辅导员队伍是学校育人工作的可靠力量，各位辅导员要旗帜鲜明讲政治，细致用心做工作，积极探索学生工作新路径、新方法，把学生工作进一步融入人才培养大格局，做出成绩、做出水平、做出特色，深化“三全育人”综合改革，不断提升育人工作水平，更好地落实“立德树人”根本任务。</p>
+<p style="text-indent: 2em;">张东刚代表学校党委向学工系统教职员工的辛勤工作表示感谢。他表示，学工队伍是学生工作的主力军，是学生知心的好朋友。中国人民大学学生工作的最大优势在于学校的红色基因和鲜明底色，拥有一支敢于担当、敢于拼搏、专业化程度高的学生工作队伍。面向未来，学生工作仍要始终奋进在时代前列，除了能力过硬，更需要情感炙热，始终将学生放在第一位，站在新时代的历史节点思考为党育人、为国育才的历史使命，用心用情培养党和国家的建设者、接班人，传承好中国共产党、中国人民大学的精神和力量。</p>
+<p style="text-indent: 2em;">张东刚强调，学生工作特别是思想政治工作是高校党的政治建设的重要内容。新形势下，作为学工队伍的骨干，广大学工干部要在“大思政”格局中扮演着更加重要的角色，坚持因事而化、因时而进、因势而新，不断加强和改进学生思想政治工作。一是要做立场坚定、政治过硬的引路人，切实抓好理论武装和思想引领；二是要做服务大局、服务师生的实干者，真正做到“上接天线”“下接地气”；三是要做勇于探索、“独树一帜”的创造者，既深度挖掘传统与特色，又加快推动改革与创新。希望广大学工干部在日常工作中要眼中有“人”、心中有“爱”、脚下有“路”，坚持想同学之所想、急同学之所急、解同学之所难，在工作中不断增强服务意识、提高服务能力，推动中国人民大学学生工作在新时代不断开启崭新局面、迈上更高台阶。</p>
+<p style="text-indent: 2em;">学校办公室、党委宣传部、党委学生工作部（处）、党委研究生工作部、招生就业处、校团委等部门主要负责人陪同走访并参加座谈会。</p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4744.htm">首都高校心理健康教育学生骨干培养研讨会暨中国人民大学朋辈心理中心十年发展论坛召开</a></p>
+        <p>下一条：<a href="4732.htm">加强班级建设 凝聚奋进力量——学工部举办2020-2021学年中国人民大学十佳班集体展评会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

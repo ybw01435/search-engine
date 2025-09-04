@@ -1,0 +1,391 @@
+http://xsc.ruc.edu.cn/info/1022/4405.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>2020级新生入学教育报告会 | 张黎明主讲“牢记总书记嘱托、在奋发有为中践行初心使命”讲座-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,2020,级新生,新生,入学,教育报,教育,报告会,报告,张黎明,张黎,黎明,明主,主讲,牢记,总书记,书记,嘱托,奋发有为,奋发,发有,有为,践行,初心,使命,讲座" />
+<META Name="description" Content="9月27日下午，中国人民大学校外辅导员张黎明同志以“牢记总书记嘱托、在奋发有为中践行初心使命”为主题，为2020级新生作入学教育报告，向同学们分享了自己不忘初心的奋斗故事，鼓励大家牢记使命、不断奋斗。全体新生通过线上直播平台积极参与。张黎明介绍了部分先进个人和国企在抗疫工作中的突出贡献，提到了战疫一线人员的奉献精神与全国上下团结一心对疫情大考的重要作用，呼吁青年一代要不怕苦、不怕难，牢记初心使命，积极..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4405,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>2020级新生入学教育报告会 | 张黎明主讲“牢记总书记嘱托、在奋发有为中践行初心使命”讲座</h3>
+            <i>发布日期：2020-09-28　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">9月27日下午，中国人民大学校外辅导员张黎明同志以“牢记总书记嘱托、在奋发有为中践行初心使命”为主题，为2020级新生作入学教育报告，向同学们分享了自己不忘初心的奋斗故事，鼓励大家牢记使命、不断奋斗。全体新生通过线上直播平台积极参与。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/5/12/F2/6E20E6C579F2D99B1A6425D082C_981C152D_10DBA.jpg" vsbhref="vurl" vurl="/_vsl/512F26E20E6C579F2D99B1A6425D082C/981C152D/10DBA" vheight="" vwidth="500" orisrc="/__local/5/12/F2/6E20E6C579F2D99B1A6425D082C_981C152D_10DBA.jpg" class="img_vsb_content"></p>
+ <p>张黎明介绍了部分先进个人和国企在抗疫工作中的突出贡献，提到了战疫一线人员的奉献精神与全国上下团结一心对疫情大考的重要作用，呼吁青年一代要不怕苦、不怕难，牢记初心使命，积极展现青春风采。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/C/DC/C3/7935DFBF6CD21BAB62EE4873288_D9BC1E61_11080.jpg" vsbhref="vurl" vurl="/_vsl/CDCC37935DFBF6CD21BAB62EE4873288/D9BC1E61/11080" vheight="" vwidth="500" orisrc="/__local/C/DC/C3/7935DFBF6CD21BAB62EE4873288_D9BC1E61_11080.jpg" class="img_vsb_content"></p>
+ <p>围绕“回望初心，担当使命”，张黎明认为中国共产党始终坚持“为中华民族谋幸福，为中国人民谋复兴”，带领人民不断奋斗创新，才使得中国实现了从站起来到富起来再到强起来的伟大飞跃。国家电网以“为美好生活充电、为美丽中国赋能”为发展初心，为新中国的建设贡献了巨大力量。对于他自身而言，学生时代父亲的以身作则、工作早期师傅们的言传身教以及如今黄旭华等前辈的为国尽瘁，都不断激励着他牢记初心使命。回望初心，重拾勇气和力量，尔后披荆斩棘，不断前行。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/0/9B/AF/391AFC9BBDAC2FEA16EB16CB486_1876295E_F2AE.jpg" vsbhref="vurl" vurl="/_vsl/09BAF391AFC9BBDAC2FEA16EB16CB486/1876295E/F2AE" vheight="" vwidth="500" orisrc="/__local/0/9B/AF/391AFC9BBDAC2FEA16EB16CB486_1876295E_F2AE.jpg" class="img_vsb_content"></p>
+ <p>当提到“爱国奋斗，执着拼搏”时，张黎明以自己参加共和国勋章和国家荣誉称号颁授仪式、庆祝建国70周年大会等活动的亲身体验，与同学们分享了他对于英模们的敬重、对于祖国富强的自豪、对于伟大时代和国家的感激。他用习总书记年轻时期在梁家河的奋斗故事，呼吁中国青年要热爱伟大祖国，把握时代脉搏，不断攻坚克难、奋斗拼搏。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/C/2D/DE/60450D86CD816379743DC9A321E_F613C0C7_FF2E.jpg" vsbhref="vurl" vurl="/_vsl/C2DDE60450D86CD816379743DC9A321E/F613C0C7/FF2E" vheight="" vwidth="500" orisrc="/__local/C/2D/DE/60450D86CD816379743DC9A321E_F613C0C7_FF2E.jpg" class="img_vsb_content"></p>
+ <p>张黎明向同学们介绍了国家电网及自己的相关工作。国家电网作为国家的“电力担当”，一直秉持着“为民服务”的宗旨。建设特色共产党员服务队，实现工作开展的常态化、制度化，搭起一架党联系群众的连心桥。作为服务队的领头人，张黎明同志曾启动惠民志愿服务行动，推进邻里节能互助，解决了群众的许多困难。此后，他还开展过服务队共建活动，整合资源、打破行业壁垒，推动志愿服务一体化、高效化，更好落实“为民服务”的宗旨。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/E/AE/0A/3D55CEE7411A6C79A085257A5CC_5145E88B_10668.jpg" vsbhref="vurl" vurl="/_vsl/EAE0A3D55CEE7411A6C79A085257A5CC/5145E88B/10668" vheight="" vwidth="500" orisrc="/__local/E/AE/0A/3D55CEE7411A6C79A085257A5CC_5145E88B_10668.jpg" class="img_vsb_content"></p>
+ <p>张黎明分享了自己在工作中的创新故事。作为“改革先锋”，他一直致力于开拓创新，不断学习新知识，不断尝试，只为寻找最方便的路径，尽可能减小损害、保障安全、降低强度、实现标准化作业。张黎明呼吁同学们要好好珍惜新时代，不忘初心，脚踏实地，不断创新进取，为祖国复兴贡献自己的力量。</p>
+ <p>马克思主义学院2020级本科生吴柯嘉表示，踏在祖国大地上的双脚才能步履铿锵，看向时代前列的目光才能遇见明媚。时代楷模张黎明，在三十多年间，以点亮万家灯火的执着信念，锐意创新的不懈追求，在电工实践的一线，向我们诠释了初心的力量，绽放劳动的光彩，更为社会树立了脊梁，与人大精神产生了共鸣。“国民表率”当如此脚踏实地，“社会栋梁”应如此贴近时代。从毛泽东主席的殷切希望到吴玉章老校长的兢兢业业，再到今天我们学习、生活、实践各个方面，无论外部环境怎么变，实事求是的底色没有变，投身劳动的热情没有变。听完讲座后，我们更应该牢记我们的来路，担当人大的使命，开辟未来的海阔天空。</p>
+ <p class="vsbcontent_end">经济学院2020级本科生江玮宁表示，对于大学生的我们而言，学生时代的初心就是我们现阶段的心中理想与目标，我们需要有足够的毅力，持之以恒，才能在人生路上走的不留遗憾。对于我们而言，工作仿佛还未曾到来，但是在班级学院学校工作中，我们也不应该忘记自己服务他人、锻炼自己的初心，我们永远不应该忘记自己为什么出发，不怕苦，不怕累，十年如一日的坚持，勤勤恳恳做事。当代青年，应该时刻回首初心，担当使命，坚定前行。爱国奋斗，执着拼搏，永远以国家利益为己任，永远为祖国拼搏奋斗。哪怕身处平凡之位，也要努力做出不平凡的事，成为不平凡的人。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4427.htm">张晓京书记主讲新生入学教育报告会之“学以成人，破解大学生活适应难题”</a></p>
+        <p>下一条：<a href="4391.htm">胡百精副校长主讲2020级新生入学教育报告会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

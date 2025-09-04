@@ -1,0 +1,691 @@
+http://keyan.ruc.edu.cn/wwsy/kydt/rwsklt/03f5b44bb4e84eaaa37c92ac1ccf8874.htm
+<!doctype html>
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"> 
+<meta content="IE=11,10,9,edge" http-equiv="X-UA-Compatible"> 
+<meta content="IE=edge,Chrome=1" http-equiv="X-UA-Compatible"> 
+<title>
+            中国人民大学科研处
+        </title> 
+<meta name="Keywords" content="中国人民大学科研处"> 
+<meta name="Description" content="中国人民大学科研处"> 
+<link href="../../../css/swiper-4.1.6.min.css" rel="stylesheet"> 
+<link href="../../../css/global.css" rel="stylesheet"> 
+<link href="../../../css/style.css" rel="stylesheet"> 
+<link href="../../../css/share_style0_16.css" rel="stylesheet"> 
+<script src="../../../js/share.js"></script><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="人文社科论坛" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="人文社科论坛" /><meta name="author" content="佚名" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ArticleTitle" content="第四届中国人文社会科学论坛（2004年）" /><meta name="PubDate" content="2011-12-15 15:20:20" /><meta name="ContentSource" content="本站原创" /><meta name="Image" content="null" /><meta name="Url" content="null" /><script type='text/javascript' src='/publish/gPublic/all.js'></script><link rel='shortcut icon' href=''></head><body >
+
+    
+        <!-- 头部 -->
+
+<div class="header w">
+            <div class="header_wrapper clearfix">
+                <h1 class="header_wrapper_left">
+                    <a class="logo" href="../../../index.htm">
+                        <img alt="" src="../../../images/logo.png" title="中国人民大学"/>
+                    </a>
+                </h1>
+                <div class="header_wrapper_right clearfix">
+                    <div class="login">
+                        <a href="../../../Home/index.blk.htm" >
+                            登陆内网
+                        </a>
+                        
+            <a href="http://research.ruc.edu.cn">科研系统</a>
+                    </div>
+                    <div class="search">
+            <form action="/cms/web/search/index.jsp" id="form" method="post">
+                <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                    <input class="search_icon" name="" type="submit" value="" >
+                <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                </input>
+              
+            </form>
+
+                    </div>
+                    <script>
+                        function submit(){
+                            $('#form').submit();
+                        }
+                        function submit1(){
+                            $('#form1').submit();
+                        }
+                    </script>
+                </div>
+                <div class="phone_header_right">
+                    <span class="phone_header_right_nav">
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                    </span>
+                    <span class="phone_header_right_btn">
+                    </span>
+                </div>
+                <div "="" class="psoogee" style="display:none;">
+                    <a href="../../../Home/index.blk.htm"  style="font-size:12px; color:#9d9d9d;  ">
+                        登陆内网
+                    </a>
+                   
+                 <a href="http://research.ruc.edu.cn">科研系统</a>
+                </div>
+            </div>
+        </div>
+        <!-- 手机端浏览下搜索框 -->
+        <div class="phone_search">
+            <div class="phone_search_conment clearfix">
+                <div class="form_input">
+          <form action="/cms/web/search/index.jsp" id="form1" method="post">
+              <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+              <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+              </input>
+
+          </form>
+                </div>
+                <div class="btn">
+                    <span onclick="submit1()">
+                        搜索
+                    </span>
+                </div>
+            </div>
+        </div>
+        <!-- 导航 -->
+        <div class="nav">
+            <ul class="clearfix w">
+                <li class="home">
+                    <a href="../../index.htm">
+                        首页
+                    </a>
+                </li>
+                <li class="li-goto">
+                    <a href="../../zhjs/index.htm">
+                        关于我们
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../zhjs/bmjj/index.htm">
+                           部门简介
+                        </a>
+                        <a href="../../zhjs/ryfg/index.htm">
+                           人员分工
+                        </a>
+                        <a href="../../zhjs/kymstxl/index.htm">
+                           科研秘书通讯录
+                        </a>
+                        <a href="../../zhjs/NHNzhxx/index.htm">
+                           综合信息
+                        </a>
+                    </div>
+                </li>
+        <li class="li-goto">
+            <a href="../../kyxm2/gjj/gjskhjyysdlxk/index.htm">
+                科研项目
+            </a>
+            <div class="nav-down">
+                <a href="../../kyxm2/gjj/index.htm">
+                   国家级
+                </a>
+                <a href="../../kyxm2/sbj/index.htm">
+                   省部级
+                </a>
+                <a href="../../kyxm2/qt/index.htm">
+                   其他
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../../rdzs/index.htm">
+                人大指数
+            </a>
+            <div class="nav-down">
+                <a href="../../rdzs/fbhxw/index.htm">
+                   发布会新闻
+                </a>
+                <a href="../../rdzs/zsbg/index.htm">
+                   指数报告
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../../kyjx/index.htm">
+                科研奖项
+            </a>
+            <div class="nav-down">
+                <a href="../../kyjx/gdxxkxyjyxcgj/index.htm">
+                   高等学校科学研究优秀成果奖
+                </a>
+                <a href="../../kyjx/gjshkxjjxmyxcgj/index.htm">
+                   国家社会科学基金项目优秀成果奖
+                </a>
+                <a href="../../kyjx/bjszxshkxyjyxcgj/index.htm">
+                   北京市哲学社会科学优秀成果奖
+                </a>
+                <a href="../../kyjx/bjskxjsj/index.htm">
+                   北京市科学技术奖
+                </a>
+                <a href="../../kyjx/wyzrwshkxzscjj/index.htm">
+                   吴玉章人文社会科学终身成就奖
+                </a>
+                <a href="../../kyjx/zgrmdxkxyjyxcgj/index.htm">
+                   中国人民大学科学研究优秀成果奖
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../../kyjg/index.htm">
+                科研机构
+            </a>
+            <div class="nav-down">
+                <a href="../../kyjg/gxxxzk/index.htm">
+                   高端智库
+                </a>
+                <a href="../../kyjg/jybrwskzdyjjd/index.htm">
+                   教育部人文社会科学重点研究基地
+                </a>
+                <a href="../../kyjg/bjgxgjjcxzx/index.htm">
+                   北京高校高精尖创新中心
+                </a>
+                <a href="../../kyjg/bjszxshkxyjjd/index.htm">
+                   北京市哲学社会科学研究基地
+                </a>
+                <a href="../../kyjg/cxgd2/index.htm">
+                   创新高地
+                </a>
+                <a href="../../kyjg/kxyyjjg/index.htm">
+                   跨学院研究机构
+                </a>
+                <a href="../../kyjg/ysyjjg/index.htm">
+                   院属研究机构
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../../dqgz/index.htm">
+                党群工作
+            </a>
+            <div class="nav-down">
+            </div>
+        </li>
+
+      </ul>
+        </div>
+        <!-- 手机端导航 -->
+        <div class="phone_nav">
+            <div class="fl">
+                <ul>
+                    <li>
+                        <a href="../../index.htm">
+                            <em>
+                                首页
+                            </em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../../zhjs/index.htm">
+                            <em>
+                                关于我们
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../zhjs/bmjj/index.htm">
+                                  部门简介
+                               </a>
+                               <a href="../../zhjs/ryfg/index.htm">
+                                  人员分工
+                               </a>
+                               <a href="../../zhjs/kymstxl/index.htm">
+                                  科研秘书通讯录
+                               </a>
+                               <a href="../../zhjs/NHNzhxx/index.htm">
+                                  综合信息
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+          <li>
+              <a href="../../kyxm2/gjj/gjskhjyysdlxk/index.htm">
+                  <em>
+                      科研项目
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../../kyxm2/gjj/index.htm">
+                        国家级
+                     </a>
+                     <a href="../../kyxm2/sbj/index.htm">
+                        省部级
+                     </a>
+                     <a href="../../kyxm2/qt/index.htm">
+                        其他
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../../rdzs/index.htm">
+                  <em>
+                      人大指数
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../../rdzs/fbhxw/index.htm">
+                        发布会新闻
+                     </a>
+                     <a href="../../rdzs/zsbg/index.htm">
+                        指数报告
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../../kyjx/index.htm">
+                  <em>
+                      科研奖项
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../../kyjx/gdxxkxyjyxcgj/index.htm">
+                        高等学校科学研究优秀成果奖
+                     </a>
+                     <a href="../../kyjx/gjshkxjjxmyxcgj/index.htm">
+                        国家社会科学基金项目优秀成果奖
+                     </a>
+                     <a href="../../kyjx/bjszxshkxyjyxcgj/index.htm">
+                        北京市哲学社会科学优秀成果奖
+                     </a>
+                     <a href="../../kyjx/bjskxjsj/index.htm">
+                        北京市科学技术奖
+                     </a>
+                     <a href="../../kyjx/wyzrwshkxzscjj/index.htm">
+                        吴玉章人文社会科学终身成就奖
+                     </a>
+                     <a href="../../kyjx/zgrmdxkxyjyxcgj/index.htm">
+                        中国人民大学科学研究优秀成果奖
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../../kyjg/index.htm">
+                  <em>
+                      科研机构
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../../kyjg/gxxxzk/index.htm">
+                        高端智库
+                     </a>
+                     <a href="../../kyjg/jybrwskzdyjjd/index.htm">
+                        教育部人文社会科学重点研究基地
+                     </a>
+                     <a href="../../kyjg/bjgxgjjcxzx/index.htm">
+                        北京高校高精尖创新中心
+                     </a>
+                     <a href="../../kyjg/bjszxshkxyjjd/index.htm">
+                        北京市哲学社会科学研究基地
+                     </a>
+                     <a href="../../kyjg/cxgd2/index.htm">
+                        创新高地
+                     </a>
+                     <a href="../../kyjg/kxyyjjg/index.htm">
+                        跨学院研究机构
+                     </a>
+                     <a href="../../kyjg/ysyjjg/index.htm">
+                        院属研究机构
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../../dqgz/index.htm">
+                  <em>
+                      党群工作
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                  </li>
+                
+              </ul>
+          </li>
+        </ul>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div class="masking">
+        </div>        <!-- 部门概况中间区域内容 -->
+        <div class="RUC_DepartmentProfile clearfix">
+            <div class="w ">
+                <!-- 左边区域 -->
+                <div class="RUC_DepartmentProfile_l"></div>
+                <!-- 右边区域 -->
+                <div class="RUC_DepartmentProfile_r" style="margin:0 auto;float:none;">
+                    <div class="Crumbs">
+                        <h6>
+                           人文社科论坛
+                        </h6>
+                        <div class="Crumbs_r">
+                            <ul>
+                               <a href="../../../index.htm">首页</a>
+                               <a href="../../index.htm">外网首页</a>
+                               <a href="../index.htm">科研动态</a>
+                               <a href="index.htm">人文社科论坛</a>
+                              
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text_conment">
+                        <h3 class="xs_tile">
+                           第四届中国人文社会科学论坛（2004年）
+                        </h3>
+                        <p class="xs_data">
+                            发布时间：2011.12.15 
+                        </p>
+                        <p>
+                        </p>
+                        <P>纵论全球经济金融大势，指点中国改革发展迷津。5月 30日，“中国人文社会科学论坛2004”在喜气盈人的人民大学世纪馆内隆重举行，罗伯特&#8226;蒙代尔教授、帕德玛&#8226;德赛教授、埃德蒙德&#8226;菲尔普斯教授、米切尔&#8226;斯宾思教授、罗纳德&#8226;麦金农教授、贾格迪什&#8226;巴格沃蒂教授、石弘光教授、吴敬琏教授、厉以宁教授、韦钰、黄达、王传纶、龙永图等学界重量级大师共聚一堂，一起探讨本次论坛的主题"未来之路：全球经济与金融体系中的中国"。&nbsp;&nbsp; </P>
+<P>上午9时，世纪馆内响起激越的乐曲声、雷鸣般的掌声以及师生和来宾们的欢呼声，论坛在热烈的气氛中开幕。</P>
+<P>论坛由中国人民大学副校长冯惠玲教授主持。</P>
+<P>全国政协副主席，全国工商联主席黄孟复出席论坛并致开幕词。</P>
+<P>中国人民大学校长纪宝成教授做开题讲演。</P>
+<P>美国哥伦比亚大学教授、1999年诺贝尔经济学奖得主、“最优货币区理论”的奠基人蒙代尔教授做基调演讲《21世纪全球经济与金融体系中的中国的地位和作用》。</P>
+<P>黄孟复主席在热情洋溢的致辞中，简明概括了中国民营经济的发展状况，并指出了经济发展中遇到的困难和问题，他非常赞赏本次论坛能就这些问题展开深入广泛的探讨。他指出，26年的改革开放使中国经济保持了持续高速的发展，这一良好的发展势头还将继续保持下去。现在中国经济发展的模式已经发生了变化，尤其是去年的"非典"告诉我们，经济发展一定要和社会发展协调起来，要和卫生、医疗、教育、环境保护、社会保障等协调起来，因为发展经济的目的是要造就惠及十几亿人口的全面小康社会。黄孟复认为，一个以人为本的全面的协调的可持续发展的科学发展观现在已经形成，中国经济发展将又上一个台阶。如果以前我们是以高速、高效为主要目标，今后中国经济的发展将要走可持续发展的道路。黄孟复强调，中国经济发展取得很大成绩，但是也面临非常大的困难和问题。要正视和解决这些问题，就必须重视两个方面：一是要建立市场对资源起制约作用的体制，这就是社会主义市场经济体制；二是要坚持科学的发展观。</P>
+<P>纪宝成校长的开题演讲主题为《把握经济全球化的历史机遇，探索中国未来改革发展之路》。他指出，哲学社会科学作为研究人类精神世界、人的社会存在和人类社会并行发展的学问，是人们认识世界、改造世界的工作，也是推动社会发展的进步力量。《中共中央关于进一步繁荣哲学社会科学的意见》表明了党和政府对哲学社会科学的重视，并为其发展指明了方向。中国人民大学是以人文社会科学为主的世界知名高等学府，67年来形成治学严谨、兼容并蓄、融会中西、追求卓越、引领潮流的独特风格，被誉为"中国人文社会科学高等教育与研究领域的一面旗帜"。2002年4月28日江泽民同志考察人民大学时再次重申了哲学社会科学与自然科学的"四个同等重要"，希望把人民大学建设成为以人文社会科学为主的世界知名的一流大学。可以说，中国人民大学在繁荣发展人文社会科学方面具有当仁不让的使命。</P>
+<P>纪校长指出，由人大发起并主办的中国人文社会科学论坛，为国内外人文社会科学领域的理论和政策专家提供了相互交流的高级平台。本论坛自2001年创办以来已经成功举办三届，已经成为中国思想界、理论界、学术界最具影响力的重大年度活动之一，成为繁荣发展我国哲学社会科学的一股重要力量。纪校长强调，中国人文社会科学论坛一直关注一系列重大问题，本次论坛的主题是"未来之路：全球经济与金融体系中的中国"，分解出六大分论题，请最为权威的中外学者搭配对话，既是对以往论坛所取得成就的继承和沿袭，更是针对新形势所做出的开拓创新，她兼具传承历史的视角和与时俱进的取向。学者们针对论坛主题和各个分论题思想交流，必将带给我们深刻的思想启迪，学术启迪和政策启迪，这对于深刻认识处于战略机遇期我国经济与社会的全面协调和可持续发展，对于正确处理和应对当前我国经济和社会发展所面临的机遇和挑战，对于推动中国人文社会科学与世界的交流交汇都将是十分有益的。</P>
+<P>纪校长逐一介绍了六大分论题及对话和评论学者。他在演讲中特别感谢了多年来对中国的经济和金融改革给予了高度关注的、中国人民大学的尊贵的老朋友罗伯特&#8226; 蒙代尔教授。纪宝成校长还满怀喜悦地宣布，人民大学酝酿已久的全英文学术出版物《中国经济与政治评论》将在年内创刊并向全世界发行，本次论坛各位专家学者德对话将全文刊载在该刊创刊号上。</P>
+<P>随后论坛进入分论题阶段。出席论坛的中外12位专家学者围绕着未来之路：全球经济与金融体系中的中国这一主题和六个专题进行了深入的交流，让大家领略到了中外大家的学术创见与风采。论坛六个论题既自成体系，又相互映衬。论题调动了各位学者和广大观众积极思考的兴趣，在观点的碰撞交流中激发与会者对中国未来发展方向的思考与关注。</P>
+<P>中国国务院发展研究中心研究员、全国政协常委吴敬琏教授就"转型经济中政府的作用"问题同转型经济理论的奠基人、美国哥伦比亚大学帕德玛&#8226;德赛教授（Padma Desai）进行对话；</P>
+<P>北京大学教授、全国政协常委厉以宁教授就"就业、通货膨胀与可持续经济增长"问题同就业与增长理论的代表人物、美国哥伦比亚大学埃德蒙德&#8226;菲尔普斯教授（Edmund S Phelps）进行对话；</P>
+<P>中国工程院院士、中国政协科教科文体委员会副主任韦钰就"教育、信息技术革命、人力资本与中国经济发展"问题同2001年诺贝尔经济学奖获得者、美国斯坦福大学米切尔&#8226;斯宾思教授（A.Michael Spence）进行对话；</P>
+<P>中国金融学会名誉会长、中国人民大学黄达教授就"全球经济发展中的人民币：国有化的利益、风险与路径"问题同金融发展理论奠基人、美国斯坦福大学罗纳德&#8226;麦金农教授（Ronald I. Mckinnon）进行对话；</P>
+<P>著名经济学家、中国人民大学王传纶教授就"经济发展与财政安全"问题同日本一桥大学校长、日本政府税收委员会主席石弘光教授对话；</P>
+<P>博鳌亚洲论坛秘书长、中国入世谈判首席专家龙永图先生就"21世纪中国在世界贸易体系中的地位：机遇与责任"问题同世界贸易组织顾问、美国哥伦比亚大学贾格迪什&#8226;巴格沃蒂教授（Jagdish Bhagwati）对话。</P>
+<P>当天参加论坛的有：中央政策研究室，国务院研究室，国务院发展研究中心，教育部，财政部，商务部，国务院新闻办公室，国家税务总局，中国人民银行，中国证券监督委员会，北京市政府和20多个中央政府的领导，中国国家开发银行，中国农业银行，中国民生银行，中国海洋石油工业总公司，中国电信，中国联想控股公司等机构和企业的负责人，部分研究机构的专家学者，北京大学、清华大学，人民大学，北京师范大学，中央财经大学全国30多所高校的师生代表共计4000余人。</P>
+<P>新华社，人民日报，中央电视台，经济日报，光明日报，中国新闻社等海内外一百多家媒体，新浪网全程直播此次盛会。在场观众和新浪网的网友向大师踊跃提问，形成了良好的互动效果。</P>
+<P>持续了八个小时的论坛在热烈依然的气氛中落下帷幕。纪宝成校长走上讲台，对大学生们专心致志、潜心学问的精神风貌表示赞赏并予以鼓励。他说，在你们如此年轻的时候，一天之内能够听到如此众多的顶尖大师的精彩演讲，享受学术大餐，人生难得！希望大家仔细回味研究这次论坛，最大限度地吸收学术大餐的营养。他寄语莘莘学子：第一，要努力学习、研究大师分析问题的角度、方法和研究问题的价值取向。第二，由于时间短，有些问题仅仅点到为止，希望同学们沿着大师的思路，把点到的问题继续研究下去，取得一定的成果。</P>
+<P>专题报道链接<A href="http://news1.ruc.edu.cn/102376/102585/">http://news1.ruc.edu.cn/102376/102585/</A></P>
+<P>&nbsp;</P>
+<P>附件：</P>
+<P><A title=第四届人文社科论坛议程 href="../../../Article/UploadFiles/201112/2011121515245812.doc">第四届人文社科论坛议程</A><BR></P> 
+                        <p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 底部 -->
+
+        <div class="footer">
+            <div class="footer-wrapper">
+                <div class="footer_wrapper_l">
+                    <div class="comprehensive">
+                        <div class="all_management">
+                            <h6>
+                                综合管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1108
+                            </p>
+                            <span>
+                                82509386
+                            </span>
+                        </div>
+                        <div class="project">
+                            <h6>
+                                项目管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1109
+                            </p>
+                            <span>
+                                62511037
+                            </span>
+                        </div>
+                        <div class="Research">
+                            <h6>
+                                研究机构与智库管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1101
+                            </p>
+                            <span>
+                                82509381
+                            </span>
+                        </div>
+                        <div class="Achievements">
+                            <h6>
+                                成果管理办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p class="p1">
+                                明德主楼1107
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62513695
+                            </span>
+                        </div>
+                        <div class="Scientific">
+                            <h6>
+                                科研服务平台办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p>
+                                学校综合服务中心
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62515625/82501759
+                            </span>
+                        </div>
+                        <div class="cooperation">
+                            <h6>
+                                合作拓展办公室
+                            </h6>
+                            <p>
+                                明德主楼1107
+                            </p>
+                            <span>
+                                82504518
+                            </span>
+                        </div>
+                    </div>
+                    <div class="Support">
+                        <p class="text">
+                            Copyright ©2018中国人民大学科学研究处
+                            <a herf="http://www.soogee.com/">
+                                升星时代提供服务
+                            </a>
+                        </p>
+                        <div class="join">
+                            <div class="bdsharebuttonbox bdshare-button-style0-16" data-bd-bind="1598883181765">
+                                <a class="bds_more" data-cmd="more" href="http://keyan.ruc.edu.cn/#">
+                                </a>
+                                <a class="bds_tsina" data-cmd="tsina" href="http://keyan.ruc.edu.cn/#" title="分享到新浪微博">
+                                </a>
+                                <a class="bds_weixin" data-cmd="weixin" href="http://keyan.ruc.edu.cn/#" title="分享到微信">
+                                </a>
+                                <a class="bds_qzone" data-cmd="qzone" href="http://keyan.ruc.edu.cn/#" title="分享到QQ空间">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_wrapper_r">
+                    <p class="pic">
+                        <img alt="" height="100" src="../../../images/erweima.jpeg" width="100">
+                            <span>
+                                官方微信
+                            </span>
+                        </img>
+                    </p>
+                    <!-- pc隐藏友情连接 -->
+                    <div class="hide_join">
+                        <div class="form_box">
+                            <p>
+                                友情链接
+                                <span>
+                                </span>
+                            </p>
+                        </div>
+                        <ul style="display: none;">
+ 
+                            <li>
+                                <a href="http://www.nopss.gov.cn/">
+                                    全国哲学社会科学工作办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.nsfc.gov.cn/">
+                                    国家自然科学基金委员会
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://onsgep.moe.edu.cn/">
+                                    全国教育科学规划领导小组
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A13/">
+                                    教育部社会科学司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A16/">
+                                    教育部科学技术司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.sinoss.net/">
+                                    中国高校人文社会科学信息网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://shekzx.moe.edu.cn/">
+                                    教育部高校社科发展研究中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://cssrac.nju.edu.cn/index.html">
+                                    中国社会科学研究评价中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.bjsk.org.cn/">
+                                    北京市社会科学界联合会   北京市哲学社会科学规划办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.gh.bjedu.cn/">
+                                    北京教育科学规划网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.ruc.edu.cn">
+                                    中国人民大学官网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://fo.ruc.edu.cn/">
+                                    中国人民大学财务处
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://v.ruc.edu.cn/">
+                                    微人大
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        		<script src="../../../js/jquery.min.js">
+        </script>
+        <script src="../../../js/swiper-4.1.6.min.js">
+        </script>
+        <script src="../../../js/jquery.SuperSlide.2.1.1.js" type="text/javascript">
+        </script>
+        <script type="text/javascript">
+            jQuery(".slideTxtBox").slide();
+        </script>
+        <script src="../../../js/moment.js">
+        </script>
+        <script>
+            $(function(){
+        $(".text_conment table").attr('align','center');
+
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".nav_list>ul>li>a").click(function(){
+        $(this).parent().find(">ul").toggle(500);
+     })
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".text_conment img").css("height","auto")
+ })
+        </script>
+        <script>
+            window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];
+        </script>
+    <script type="text/javascript">
+    jQuery.ajax({
+        url: '/wm/api/visit/write/article',
+        type: 'get',
+        data: {
+            siteID: 'a60122d9dfa94581ac8ef87e99a1803c',
+            articleID:'03f5b44bb4e84eaaa37c92ac1ccf8874 ',
+            articleName:encodeURIComponent("第四届中国人文社会科学论坛（2004年）")
+        }
+    })
+</script><script type='text/javascript' src='../../../g_style/g_article.js'></script><link rel='stylesheet' href='/publish/gPublic/all.css'><script src='/cms/web/writeLog.jsp?siteID=0adfa1438c26494f90483faf3432a121&channelID=dd31d685eb8145ac905dc058523f24c1&contentID=03f5b44bb4e84eaaa37c92ac1ccf8874' async='async'></script><style type="text/css">
+    .divPlayerImgResponsive{max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2{text-align:center;max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2 video{width:100%;height: auto;}
+    .article i.iconfont{font-style: normal;}
+</style>
+<script type="text/javascript">
+    //2024-08-30 21:12:34
+    if (typeof jQuery == 'undefined') {
+        var myScript= document.createElement("script");
+        myScript.type = "text/javascript";
+        myScript.src="/publish/gpowersoft/js/jquery-3.5.1.min.js";
+        document.head.appendChild(myScript);
+    }
+</script>
+<script src="/publish/gpowersoft/js/videojs-ie8.min.js"></script>
+<script src="/publish/gpowersoft/js/video.js"></script>
+<script src="/publish/gpowersoft/js/videojs-flash.min.js"></script>
+<script src="/publish/gpowersoft/js/share-video-player.js"></script>
+<link href="/publish/gpowersoft/css/video-js-default.css" rel="stylesheet" type="text/css"/><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

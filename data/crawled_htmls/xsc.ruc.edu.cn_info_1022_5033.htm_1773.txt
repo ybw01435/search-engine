@@ -1,0 +1,499 @@
+http://xsc.ruc.edu.cn/info/1022/5033.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>讲准讲深讲透讲活！中国人民大学推动党的二十大精神进“形势与政策”课专项行动启航-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,推动,二十,十大,精神,形势,政策,专项,项行,行动,启航" />
+<META Name="description" Content="一、六大课程体系设置，系统多元书记校长主讲“新时代新征程”第一课在这里，有最权威的大会精神解读——书记校长领衔主讲第一课！“中国式现代化大讲堂”学科示范课在这里，有最深入的学术阐述——学术大师解读中国式现代化！“大道之行”名家讲座课在这里，有最生动的大会精神宣讲——党的二十大代表把热气腾腾的大会精神带进课堂！“时代之问”师生研讨课在这里，有最活跃的思辨研讨——一起参观学习、交流座谈、情景模拟、..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5033,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>讲准讲深讲透讲活！中国人民大学推动党的二十大精神进“形势与政策”课专项行动启航</h3>
+            <i>发布日期：2022-10-27　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="margin-top: 0px; margin-bottom: 0px; padding: 0px; outline: 0px; max-width: 100%; box-sizing: border-box; clear: both; min-height: 1em; color: rgb(64, 48, 34); font-family: system-ui, -apple-system, BlinkMacSystemFont, &quot;Helvetica Neue&quot;, &quot;PingFang SC&quot;, &quot;Hiragino Sans GB&quot;, &quot;Microsoft YaHei UI&quot;, &quot;Microsoft YaHei&quot;, Arial, sans-serif; font-size: 16px; letter-spacing: 1px; white-space: normal; background-color: rgb(255, 255, 255); text-align: left; visibility: visible; text-indent: 0em; overflow-wrap: break-word !important;"><span style="font-family: 宋体, SimSun;">一、六大课程体系设置，系统多元</span><span style="font-family: 宋体, SimSun; font-size: 16px; color: rgb(0, 0, 0);"></span></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px; background-color: rgb(255, 255, 255); color: rgb(64, 48, 34); letter-spacing: 1px; text-indent: 2em;">书记校长主讲“新时代新征程”第一课</span></strong></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px; text-indent: 2em;">在这里，有最权威的大会精神解读——书记校长领衔主讲第一课！</span></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px; background-color: rgb(255, 255, 255); color: rgb(64, 48, 34); letter-spacing: 1px; text-indent: 2em;">“中国式现代化大讲堂”学科示范课</span></strong></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px; text-indent: 2em;">在这里，有最深入的学术阐述——学术大师解读中国式现代化！</span></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px; text-indent: 2em;">“大道之行”名家讲座课</span></strong></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px; text-indent: 2em;">在这里，有最生动的大会精神宣讲——党的二十大代表把热气腾腾的大会精神带进课堂！</span><strong><span style="font-family: 宋体, SimSun; font-size: 16px; text-indent: 2em;">“时代之问”师生研讨课</span></strong></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px; text-indent: 2em;">在这里，有最活跃的思辨研讨——一起参观学习、交流座谈、情景模拟、主题演讲！</span></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px; text-indent: 2em;">“复兴之约”青年宣讲课</span></strong></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px; text-indent: 2em;">在这里，有最担当的行动自觉——大中小思想政治教育一体化贯通的青年宣讲课！</span></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px; text-indent: 2em;">“奋进之路”社会实践课</span></strong></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px; text-indent: 2em;">在这里，有最鲜活的实践田野——社会大课堂与校园小课堂紧密结合的大调研！</span></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;"><br /></span></p>
+<p style="text-indent: 0em;"><span style="font-family: 宋体, SimSun; font-size: 16px;"><strong>一条主线</strong></span></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">旗帜鲜明用中国式现代化伟大实践贯穿课程始终，中国式现代化既是实践的理论，又是理论的实践，既有世界和中国发展大势，也有世界与中国特色比较。</span></p>
+<p style="text-indent: 0em;"><strong><span style="text-indent: 2em; font-family: 宋体, SimSun; font-size: 16px;">两种资源</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">开设“中国式现代化大讲堂”，邀请各专业学科带头人，结合专业特色、突出学术特点，分专题讲清楚中国式现代化的道理学理哲理。</span></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">打造“大道之行”名家讲座课，邀请党政领导、企业骨干、行业模范、优秀校友等，结合事业发展、突出实践属性，在真实画面中讲清楚中国式现代化为了谁、需要谁、依靠谁。</span></p>
+<p style="text-indent: 0em;"><strong><span style="text-indent: 2em; font-family: 宋体, SimSun; font-size: 16px;">三种角色</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">通过“时代之问”师生研讨课、“复兴之约”青年宣讲课、“奋进之路”社会实践课，让同学们从听众变成参与者，在问与答、讲与演、知与行的真实互动中把宏大的形势与政策转化为自己的思考与行动。</span></p>
+<p style="text-indent: 0em;"><br /></p>
+<p style="text-indent: 0em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">二、师资队伍雄厚，学术与实践结合</span></p>
+<p style="text-indent: 0em;"><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">“大道之行”名家讲座课</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">首批名家授课人：党的二十大代表、主席团成员、第二十届中央候补委员、全国妇联副主席（兼）、北京知识产权法院副院长、中国人民大学校友宋鱼水，党的二十大代表、“党代表通道”嘉宾、第二十届中央候补委员、新疆喀什大学党委副书记、副校长祖力亚提&middot;司马义，党的二十大代表、南京航空航天大学马克思主义学院党委书记徐川将把“热气腾腾”的大会精神带到校园，传递给更多同学，通过一线视角，为同学们讲好新时代十年伟大变革的故事。</span></p>
+<p style="text-align: center">
+ <img src="/__local/3/CF/DD/D790ED6A7EC8E5A4F4D19833DAC_B6E4F00E_1439A.png" width="500" vsbhref="vurl" vurl="/_vsl/3CFDDD790ED6A7EC8E5A4F4D19833DAC/B6E4F00E/1439A" vheight="" vwidth="500" orisrc="/__local/0/BF/88/67369E1489FE1E3CAD0B45ABEF2_02D7726F_102810.png" class="img_vsb_content"></p>
+<p style="text-align: center;">党的二十大代表宋鱼水</p>
+<p style="text-align: center">
+ <img src="/__local/0/1D/06/C23F8F41D2A4EAD5B0205958AB3_F0130E2D_D8CDE.png" width="500" vsbhref="vurl" vurl="/_vsl/01D06C23F8F41D2A4EAD5B0205958AB3/F0130E2D/D8CDE" vheight="" vwidth="500" orisrc="/__local/0/1D/06/C23F8F41D2A4EAD5B0205958AB3_F0130E2D_D8CDE.png" class="img_vsb_content"></p>
+<p style="text-align: center;">党的二十大代表祖力亚提&middot;司马义</p>
+<p style="text-align: center">
+ <img src="/__local/3/B7/8C/5C5BE3B17E739723A89FE2BD6E5_E28964F6_8709C.png" width="500" vsbhref="vurl" vurl="/_vsl/3B78C5C5BE3B17E739723A89FE2BD6E5/E28964F6/8709C" vheight="" vwidth="500" orisrc="/__local/3/B7/8C/5C5BE3B17E739723A89FE2BD6E5_E28964F6_8709C.png" class="img_vsb_content"></p>
+<p style="text-align: center;">党的二十大代表徐川</p>
+<p><br /></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">“中国式现代化大讲堂”学科示范课</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">首次打造的“中国式现代化大讲堂”学科示范课代表：国际关系学院院长杨光斌、经济学院院长刘守英、应用经济学院院长郑新业、新闻学院执行院长周勇、哲学院院长臧峰宇、历史学院院长朱浒等将结合专业特色、突出学术特点，分专题讲清楚中国式现代化的重大意义、本质要求、鲜明特色，努力在构建中国自主知识体系的过程中把已经发生和正在发生的中国奇迹、中国故事、中国经验讲得更深更透。</span></p>
+<p style="text-align: center">
+ <img src="/__local/2/61/F3/F1708C1433CAD4BF7D6E8CBB3FD_77EC0ED1_14F09.jpg" width="500" vsbhref="vurl" vurl="/_vsl/261F3F1708C1433CAD4BF7D6E8CBB3FD/77EC0ED1/14F09" vheight="" vwidth="500" orisrc="/__local/2/61/F3/F1708C1433CAD4BF7D6E8CBB3FD_77EC0ED1_14F09.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">杨光斌</p>
+<p style="text-align: center">
+ <img src="/__local/6/73/D0/F78843EAACA936092FFB4C13B9B_DC42C814_12460.jpg" width="500" vsbhref="vurl" vurl="/_vsl/673D0F78843EAACA936092FFB4C13B9B/DC42C814/12460" vheight="" vwidth="500" orisrc="/__local/6/73/D0/F78843EAACA936092FFB4C13B9B_DC42C814_12460.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">刘守英</p>
+<p style="text-align: center">
+ <img src="/__local/5/21/DA/7B185014A90E2C17C4A8BB8E5F0_9A25097C_12F56.jpg" width="500" vsbhref="vurl" vurl="/_vsl/521DA7B185014A90E2C17C4A8BB8E5F0/9A25097C/12F56" vheight="" vwidth="500" orisrc="/__local/5/21/DA/7B185014A90E2C17C4A8BB8E5F0_9A25097C_12F56.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">郑新业</p>
+<p style="text-align: center">
+ <img src="/__local/5/7F/6C/ACE2D43DB10BBEB1BD83A2A0CE7_4402D718_13093.jpg" width="500" vsbhref="vurl" vurl="/_vsl/57F6CACE2D43DB10BBEB1BD83A2A0CE7/4402D718/13093" vheight="" vwidth="500" orisrc="/__local/5/7F/6C/ACE2D43DB10BBEB1BD83A2A0CE7_4402D718_13093.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">周勇</p>
+<p style="text-align: center">
+ <img src="/__local/5/C5/FD/6458D63780B0D8555A99F65A4DE_ED5E71B0_13992.jpg" width="500" vsbhref="vurl" vurl="/_vsl/5C5FD6458D63780B0D8555A99F65A4DE/ED5E71B0/13992" vheight="" vwidth="500" orisrc="/__local/5/C5/FD/6458D63780B0D8555A99F65A4DE_ED5E71B0_13992.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">臧峰宇</p>
+<p style="text-align: center">
+ <img src="/__local/9/B9/EE/F21F8318DBB6C33D44F3D7F303F_808D8C01_113B4.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9B9EEF21F8318DBB6C33D44F3D7F303F/808D8C01/113B4" vheight="" vwidth="500" orisrc="/__local/9/B9/EE/F21F8318DBB6C33D44F3D7F303F_808D8C01_113B4.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">朱浒</p>
+<p><strong><span style="font-size: 16px;">“复兴之约”青年宣讲课</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在“复兴之约”青年宣讲课模块，学校“延河讲师团”等学生理论宣讲团队将走进广大中小学，以青年声音宣讲党的二十大精神，通过中小学生喜闻乐见的方式宣传党的奋斗历程和伟大成就、光荣传统和优良作风、实践创造和理论创新。中国人民大学附属中学校长刘小惠、湖南省湘潭市韶山学校校长颜翊作为“复兴之约”青年宣讲课联建基地代表将立足课堂主渠道、用好校内多元的大舞台、用活社会大课堂、构建大师资体系，与人大师生结对成长，做大中小思想政治教育一体化的“先锋闯将”。</span></p>
+<p style="text-align: center">
+ <img src="/__local/A/3A/BA/D29DA26AAAB6B41E7A0AE6916A6_A2DBFEA8_1257A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A3ABAD29DA26AAAB6B41E7A0AE6916A6/A2DBFEA8/1257A" vheight="" vwidth="500" orisrc="/__local/A/3A/BA/D29DA26AAAB6B41E7A0AE6916A6_A2DBFEA8_1257A.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">刘小惠</p>
+<p style="text-align: center">
+ <img src="/__local/6/BC/22/C76400D8683755724948CD5D161_3DA5F2C8_7A8D.jpg" width="484" vsbhref="vurl" vurl="/_vsl/6BC22C76400D8683755724948CD5D161/3DA5F2C8/7A8D" vheight="" vwidth="484" orisrc="/__local/6/BC/22/C76400D8683755724948CD5D161_3DA5F2C8_7A8D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;">颜翊</p>
+<p><span style="font-size: 16px;">三、第一时间举办集体备课会</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在全党全国掀起学习宣传贯彻党的二十大精神热潮之际，中国人民大学围绕党的二十大精神进“形势与政策”课举行集体备课会。</span></p>
+<p style="text-align: center">
+ <img src="/__local/3/49/75/DED2F64D4DB1C75D0CDBF317FFD_575E7EA7_26735.jpg" width="500" vsbhref="vurl" vurl="/_vsl/34975DED2F64D4DB1C75D0CDBF317FFD/575E7EA7/26735" vheight="" vwidth="500" orisrc="/__local/3/49/75/DED2F64D4DB1C75D0CDBF317FFD_575E7EA7_26735.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">校党委书记张东刚，校长林尚立，教育部二级巡视员、社科司教学与出版处处长陈睿，校党委副书记郑水泉、齐鹏飞，党委副书记、副校长胡百精等和“大道之行”名家讲座课、“中国式现代化大讲堂”学科示范课、“复兴之约”青年宣讲课代表集体备课。部分院系负责同志、兄弟院校专家代表、“复兴之约”青年宣讲课联建基地代表等共同参与。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">张东刚在备课会上表示</span></strong><span style="font-size: 16px;">，中国人民大学作为中国共产党创办的第一所新型正规大学，以“党办的大学让党放心、人民的大学不负人民”的精神品格，第一时间研究部署推动党的二十大精神“进教材、进课堂、进学生头脑”。“形势与政策”课是第一时间引导学生准确理解党的基本理论、基本路线、基本方略的重要渠道，是及时将党的理论、党的声音、党的号召、党的要求传递给广大学生的重要载体，讲好“形势与政策”课，关键要把党的理论创新成果及其蕴含的立场观点方法讲准讲深讲透讲活，把新时代伟大十年党和国家事业取得的历史性成就、发生的历史性变革及其在党史、新中国史、改革开放史、社会主义发展史、中华民族发展史上的里程碑意义讲准讲深讲透讲活。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">一要突出政治站位，在全面准确、学深悟透上下功夫，把真理的力量讲出来，让学生知其言更知其义、知其然更知其所以然，从而更加自觉坚持和捍卫“两个确立”，增强“四个意识”、坚定“四个自信”、做到“两个维护”。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">二要突出历史方位，在感悟变革、感恩奋进上下功夫，把时代的气象讲出来，讲出一个立志于民族千秋伟业、致力于人类和平与发展崇高事业的世界第一大执政党，走过百年奋斗历程后踏上新的征程的历史坐标。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">三要突出学术品位，在融会贯通、话语转换上下功夫，把理论的透彻讲出来，坚持政治性和学理性相统一，增强用学术讲政治的意识和能力，以透彻的学理分析回应学生，以彻底的思想理论说服学生，用真理的强大力量引导学生。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">四是突出育人本位，在创新形式、解疑释惑上下功夫，把青年的使命责任讲出来，增强课程的感召力、说服力、互动性、实践性，通过社会实践把思政小课堂与社会大课堂结合起来，引导青年学生在参与中提高，在提高中成长，培养造就更多有理想、敢担当、能吃苦、肯奋斗的“先锋分子”。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">林尚立在备课会上指出</span></strong><span style="font-size: 16px;">，学习宣传贯彻党的二十大精神是当前和今后一个时期的首要政治任务，全校上下要按照习近平总书记“五个牢牢把握”的重要要求，深入学习贯彻党的二十大精神，在全面学习、全面把握、全面落实上下功夫。作为思想政治理论课的重要组成，“形势与政策”课的理论武装时效性、释疑解惑针对性、教育引导综合性都比较强，各部门、学院要把握主题主线、明确思路任务、细化工作方案，围绕中国式现代化这一至关重要的理论与实践主题，聚焦其展现的新形态与新制度、新平台与新理论、新主体与新规模、新逻辑与新路径、新时代与新格局，在学习、研究、宣传党的二十大精神上走在前列，扎实有效地做好“进教材、进课堂、进师生头脑”工作。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">陈睿对学校第一时间围绕推动党的二十大精神进“形势与政策”课组织集体备课会表示充分肯定</span></strong><span style="font-size: 16px;">。她表示，作为中国共产党创办的第一所新型正规大学，作为在人文社会科学领域独树一帜的一流大学，中国人民大学在学习宣传贯彻党的二十大精神方面站位高、行动早、举措实、合力强，充分利用了学校和社会各方面的学科资源、学术资源、人才资源，多学科、多维度、多层次地展现了人民大学思想政治理论课建设的品质与效果。她希望人民大学能够通过此次专项行动，进一步创新形式、优化效果、形成经验，推出一批在全国具有影响力的思政“金课”。</span></p>
+<p style="text-indent: 2em;"><strong><span style="font-size: 16px;">党委学生工作部（处）负责人杨子强在集体备课会上做了汇报</span></strong><span style="font-size: 16px;">。他从明确一条主线、用好两种资源、转换三种角色、开拓四类空间等方面介绍了推动党的二十大精神进“形势与政策”课专项行动的有关安排。“延河讲师团”团长、马克思主义学院博士研究生薛思齐作为学生代表发言。</span></p>
+<p><br /></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">学校党政办、党委宣传部、党委研究生工作部、教务处、招生就业处、校友工作办公室、校团委、马克思主义学院负责人，“形势与政策”课师生代表，“优秀辅导员工作室”代表，“延河讲师团”成员代表等参加了集体备课会。</span></p>
+<p style="text-indent: 0em;"><br /></p>
+<p style="text-indent: 0em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">四、中国人民大学推动党的二十大精神进“形势与政策”课专项行动</span></p>
+<p style="text-indent: 0em;"><span style="font-family: 宋体, SimSun; font-size: 16px;"></span></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">为深入贯彻落实习近平总书记关于加强和改进高校思想政治工作的重要论述和中共中央、国务院《关于加强和改进新形势下高校思想政治工作的意见》精神，及时、准确、深入地推动党的二十大精神进教材进课堂进学生头脑，进一步加强中国人民大学“形势与政策”课的理论武装时效性、释疑解惑针对性、教育引导综合性，特启动本专项行动。</span></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">主题更突出</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">深入学习党的二十大精神，以中国式现代化伟大实践贯穿新时代思政课堂。</span></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">思路更清晰</span></strong></p>
+<p style="text-indent: 2em;"><span style="font-family: 宋体, SimSun; font-size: 16px;">紧紧围绕学习宣传党的二十大精神，重点聚焦以中国式现代化全面推进中华民族伟大复兴的使命任务，结合《高校“形势与政策”课教学要点》，通过多种形式，把坚定“四个自信”贯穿教学全过程，引导学生正确认识世界和中国发展大势，正确认识中国特色和国际比较，正确认识时代责任和历史使命，正确认识远大抱负和脚踏实地，争做有理想、敢担当、能吃苦、肯奋斗的新时代好青年。</span></p>
+<p style="text-indent: 0em;"><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">任务更明确</span></strong></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">“新时代新征程”第一课</span></strong></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">形式：邀请张东刚书记、林尚立校长围绕党的二十大精神做专场报告，引导广大师生深刻认识新时代十年伟大变革的重大意义，深刻领悟“两个确立”的决定性意义，深入理解党的创新理论的道理学理哲理，更加自觉增强“四个意识”、坚定“四个自信”、做到“两个维护”，心怀“国之大者”，发扬斗争精神、坚持团结奋斗。</span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">牵头单位：学校党政办、党委宣传部、党委学生工作部（处）<br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">参与单位：党委研究生工作部、校团委、马克思主义学院<br /></span></p>
+<p><br /></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">“中国式现代化大讲堂”学科示范课</span></strong><span style="font-family: 宋体, SimSun; font-size: 16px;"><br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">时间：贯穿整学年（第一阶段为10月-12月）</span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">形式：邀请学校领导、各院系院长书记、知名学者围绕中国式现代化与中华民族伟大复兴讲授示范课程，结合专业特色、突出学术特点，分专题讲清楚中国式现代化的重大意义、本质要求、鲜明特色，引导学生做到知其言更知其义、知其然更知其所以然。</span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">牵头单位：党委学生工作部（处）、各学院（书院）</span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">参与单位：党委宣传部、党委研究生工作部<br /></span></p>
+<p><br /></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">“大道之行”名家讲座课</span></strong><span style="font-family: 宋体, SimSun; font-size: 16px;"><br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">时间：贯穿整学年（第一阶段为10月-12月）<br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">形式：邀请党的二十大代表、党政领导干部、理论专家、企事业单位管理者、各行业先进模范、优秀校友等结合新时代十年取得的伟大成就、新时代新征程的使命任务、新青年新发展的时代机遇等开展主题讲座，用社会大课堂充实校园小课堂。<br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">牵头单位：党委学生工作部（处）、党委研工部、校团委</span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">参与单位：校友工作办公室、各学院（书院）及校研团工委和校院研究生会、学生会等学生组织</span></p>
+<p><br /></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">“时代之问”师生研讨课</span></strong></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">时间：贯穿整学年（第一阶段为10月-12月）</span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">形式：发挥学生主体作用，充分利用党团活动、主题班会、学生社区主题活动等载体，鼓励学生结合党史、新中国史、改革开放史、社会主义发展史、中华民族发展史的学习，积极发挥“青年大学习”“ 寻源&middot;先锋&middot;家书”等品牌效应，开展交流座谈、小组展示、演讲辩论、情景模拟等形式多样的研讨活动。<br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">牵头单位：党委学生工作部（处）、校团委<br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">参与单位：各学院（书院）<br /></span></p>
+<p><br /></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">“复兴之约”青年宣讲课</span></strong><span style="font-family: 宋体, SimSun; font-size: 16px;"><br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">时间：贯穿整学年<br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">形式：组织延河讲师团、博士生宣讲团等学生理论宣讲团体，走进中小学，以青年声音宣讲党的二十大精神，通过中小学生喜闻乐见的方式宣传党的奋斗历程和伟大成就、光荣传统和优良作风、实践创造和理论创新，做大中小思想政治教育一体化的“先锋闯将”。<br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">牵头单位：校团委、马克思主义学院<br /></span></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">参与单位：招生就业处<br /></span></p>
+<p><br /></p>
+<p><strong><span style="font-family: 宋体, SimSun; font-size: 16px;">“奋进之路”社会实践课</span></strong></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">时间：2023年1月-8月</span><br /></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">形式：结合 “千人百村”“街巷中国”“案例中国”社会调研、“治国理政”实岗锻炼、“理解中国”学术实训以及“厚重人才培养计划”等品牌项目，鼓励学生以鲜明的问题意识、敏锐的学术触觉、专业的研究能力，积极投身以“四用”为遵循的新时代实践育人活动，鼓励参与“大小创”学术竞赛，为中国式现代化提供青年方案。</span><br /></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">牵头单位：校团委</span><br /></p>
+<p><span style="font-family: 宋体, SimSun; font-size: 16px;">参与单位：</span><span style="font-family: 宋体, SimSun; font-size: 16px;">党委学生工作部（处）、党委研究生工作部、教务处</span></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5034.htm">党创办的第一所大学与中学联合举办学习党的二十大精神主题活动丨联合启动首批大中小学思想政治教育一体化建设项目</a></p>
+        <p>下一条：<a href="5032.htm">凝聚党心民意，推进复兴伟业！人大学子热切关注新一届中央政治局常委与中外记者见面会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

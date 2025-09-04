@@ -1,0 +1,398 @@
+http://xsc.ruc.edu.cn/info/1391/4952.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>[中国纪检监察报]周晓辉：青春不负家国梦-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,先锋践学,中国,纪检监察,纪检,监察,周晓辉,周晓,青春,不负,国梦" />
+<META Name="description" Content="周晓辉（右）作为北京2022年冬残奥会世园公园站第21棒火炬手，在北京世园公园顺利完成火炬交接。（受访者供图）五四青年节前夕，习近平总书记来到中国人民大学考察调研，我有幸作为学生代表，在师生座谈会上汇报了自己的学习生活和军旅生涯，聆听了习近平总书记对新时代青年的殷切嘱托，备受教育，深感使命在肩。2009年，我来到中国人民大学新闻学院。在本科三年级时，我报名参军，成为武警黑龙江省总队的一名战士。中断学业去..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1391,'/content.jsp',4952,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1391" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1391" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/banner.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+先锋践学</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../xjh_cxl_dxf.htm">学讲话·闯新路·当先锋</a>
+
+                 -&gt; 
+                <a href="../../xjh_cxl_dxf/xfjx.htm">先锋践学</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>[中国纪检监察报]周晓辉：青春不负家国梦</h3>
+            <i>发布日期：2022-05-17　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p>
+ <img class="img_vsb_content" src="/__local/A/3D/A7/1CB72B8A19AB592E32E68010CED_2394557D_AA45F.jpg?e=.jpg" alt="" width="685" height="1024" srcset="https://news.ruc.edu.cn/wp-content/uploads/2022/05/wKinmmKCmpqAGLEzAArPZGCGsos684.jpg 685w, https://news.ruc.edu.cn/wp-content/uploads/2022/05/wKinmmKCmpqAGLEzAArPZGCGsos684-100x150.jpg 100w, https://news.ruc.edu.cn/wp-content/uploads/2022/05/wKinmmKCmpqAGLEzAArPZGCGsos684-201x300.jpg 201w" sizes="(max-width: 685px) 100vw, 685px" title="" vsbhref="vurl" vurl="/_vsl/A3DA71CB72B8A19AB592E32E68010CED/2394557D/AA45F?e=.jpg" vheight=" auto" vwidth="685" orisrc="/__local/A/3D/A7/1CB72B8A19AB592E32E68010CED_2394557D_AA45F.jpg" style="border: 0px; box-shadow: rgba(0, 0, 0, 0.3) 0px 1px 3px; max-width: 490px; height: auto; margin-left: auto; border-radius: 4px; display: block; margin-right: auto; caret-color: rgb(89, 57, 57); color: rgb(89, 57, 57); font-family: Arial, Verdana, sans-serif, 宋体; white-space: normal; text-size-adjust: auto;">
+ <img class="img_vsb_content" src="/__local/A/16/E2/6AC9CA2169A467DC097E782BC18_BEDFED8F_1B3A0.jpeg?e=.jpeg" alt="" width="602" height="400" srcset="https://news.ruc.edu.cn/wp-content/uploads/2022/05/image-18.jpeg 400w, https://news.ruc.edu.cn/wp-content/uploads/2022/05/image-18-216x144.jpeg 216w, https://news.ruc.edu.cn/wp-content/uploads/2022/05/image-18-226x150.jpeg 226w" sizes="(max-width: 602px) 100vw, 602px" title="" vsbhref="vurl" vurl="/_vsl/A16E26AC9CA2169A467DC097E782BC18/BEDFED8F/1B3A0?e=.jpeg" vheight=" auto" vwidth="602" orisrc="/__local/A/16/E2/6AC9CA2169A467DC097E782BC18_BEDFED8F_1B3A0.jpeg" style="border: 0px; box-shadow: rgba(0, 0, 0, 0.3) 0px 1px 3px; max-width: 490px; height: auto; margin-left: auto; border-radius: 4px; display: block; margin-right: auto; caret-color: rgb(89, 57, 57); color: rgb(89, 57, 57); font-family: Arial, Verdana, sans-serif, 宋体; white-space: normal; text-size-adjust: auto;"></p>
+<p style="text-indent: 2em; text-align: center;">周晓辉（右）作为北京2022年冬残奥会世园公园站第21棒火炬手，在北京世园公园顺利完成火炬交接。（受访者供图）</p>
+<p style="text-indent: 2em;">五四青年节前夕，习近平总书记来到中国人民大学考察调研，我有幸作为学生代表，在师生座谈会上汇报了自己的学习生活和军旅生涯，聆听了习近平总书记对新时代青年的殷切嘱托，备受教育，深感使命在肩。</p>
+<p style="text-indent: 2em;">2009年，我来到中国人民大学新闻学院。在本科三年级时，我报名参军，成为武警黑龙江省总队的一名战士。中断学业去当兵，身边曾有很多人不理解我的选择。我想，对于一个年轻人来说，在一个合适的时间成为一名战士，不只是为国之利刃增添锋芒，也是一次自我的打磨和重生。迄今为止，这是我人生中最难忘的两年，未来如果我有幸成为自己想成为的人，那一定与这两年息息相关。</p>
+<p style="text-indent: 2em;">2011年12月13日凌晨4点，发自北京的一趟军列将我带到了冰城哈尔滨。那时的冰城还在夜幕中沉睡，我没有来得及看清它的样子，就被拉到了山里接受打磨——从一个学生变成一名战士。</p>
+<p style="text-indent: 2em;">黑龙江冬天极度严寒，从未体验过的近零下三十度的低温，是对我很大的考验。开始训练第一天，我就病倒了，高烧39.3℃。严寒之下，连标准的军姿训练仿佛都是那么难：膝盖和肩膀僵硬，脚底板麻木了，趾尖被冻得没有了知觉。看似简单的卧倒和匍匐，练起来也多次受伤——一声令下，手、膝盖、胳膊肘依次“冲向”地面，雪面下面尖利的石子，将皮肤硌出伤痕，要是姿势不标准，用力猛了还可能导致胳膊骨折。每次在室外训练与站岗，大家呼出的鼻息都会凝结在衣服与眉毛上，变成厚厚的冰晶。</p>
+<p style="text-indent: 2em;">在黑龙江当兵的两年，是用这样一些数字填充起来的：奔跑了3500公里，站了500多个小时的夜岗，在雪地拉练300公里，手写参军日记700多篇，写下几十篇通讯文章，连续两年获得优秀士兵荣誉称号，也整整两年没有回家见到父母……军营里的生活让我深刻感受到了“淬火成钢”这几个字的意思——在这样一个寒气逼人的环境中日复一日艰苦训练，身体和意志都会强大起来。</p>
+<p style="text-indent: 2em;">印象最深刻的，是2013年8月参加的抗洪抢险任务。一天中午，我们还没来得及吃午饭，就紧急集合奔赴七百多公里外的抗洪前线，夜晚到达了黑龙江逊克县，紧接着就去勘测洪水险点。我和战友们打地铺住在一个小学里，每天听哨声集合，去一个又一个险点。我们一共在抗洪前线战斗了20多天，最终我荣立三等功。离开时，当地村民在街头送行，我们敬礼告别，心中感动不已，眼泪直接流下来了——那一刻，我找到了青春的意义。</p>
+<p style="text-indent: 2em;">2013年11月25日，我离开了军营。回到校园，我总在想，要通过什么样的方式，让今天更多的青年人了解军营，告诉他们青春不只有诗和远方，还有家国与边关。于是，我拉着退役的同学一起创办了“一号哨位”微信公众号，通过新媒体平台讲述中国军人和军营的故事。</p>
+<p style="text-indent: 2em;">之所以叫“一号哨位”，因为我在部队站的第一班岗，就在“一号哨位”，我对这四个字有特别深的情怀。“一号哨位”是军营的大门哨，无论进入军营还是离开军营，都必经“一号哨位”。可以说，“一号哨位”寄托了很多人的军旅情怀。</p>
+<p style="text-indent: 2em;">这些年，我把“一号哨位”作为自己军旅生活的延长线，以一名退役军人的身份，继续在互联网上站岗放哨。团队从最开始的两个人，逐渐吸引一些退役战友和军属的加入，现在已有十个人，都是有着浓厚军旅情怀的伙伴。我们讲述军人故事，传播军旅文化，在网络上持续传递中国军人和退役军人的正能量事迹，目前“一号哨位”全网的关注者已经超过了1000万。我们也在联合退役军人服务保障部门、企业和高校，搭建一个帮助退役军人找工作的平台，为退役军人和军属提供就业服务。</p>
+<p style="text-indent: 2em;">今年春节前夕，我们组织热心网友给西藏喀喇昆仑一个海拔5000多米的边防连队送去了一车特殊的年货——来自全国各个省份的特产。这批年货由网友们分别寄送到北京，我们再统一发出，一共走了半个多月，终于在大年初四也就是立春那天，送到了边防官兵的手里。有网友说，“我们为边防送去了一个春天”。</p>
+<p style="text-indent: 2em;">星光不问赶路人，历史属于奋斗者。85年前，陕北公学“三分军事，七分政治”的教学原则，用血与火浇筑了人民大学与人民军队的同根同源；85年后，作为在人民军队淬炼、在人民大学求知的青年人，我会继续奋斗，在属于自己的赛道上跑出最好成绩。</p>
+<p style="text-indent: 2em;">（周晓辉，系中国人民大学新闻学院博士研究生。原文刊载于《中国纪检监察报》2022年5月17日第5版）</p>
+<p style="text-indent: 2em;">原文链接：<a href="https://jjjcb.ccdi.gov.cn/epaper/index.html?guid=1526271372387418113">[中国纪检监察报]周晓辉：青春不负家国梦</a></p>
+<p style="text-indent: 2em;">（责任编辑：何睿）</p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4951.htm">[人民日报]周晓辉：党和人民需要“一大批这样的先锋分子”（人民论坛）</a></p>
+        <p>下一条：<a href="4950.htm">携笔从戎：军旅为青春的赛道提供无限可能</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

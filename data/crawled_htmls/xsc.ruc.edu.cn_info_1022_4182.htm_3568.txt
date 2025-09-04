@@ -1,0 +1,430 @@
+http://xsc.ruc.edu.cn/info/1022/4182.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学举办2019年学生奖励颁奖典礼-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,举办,2019,学生,奖励,颁奖典礼,颁奖,典礼" />
+<META Name="description" Content=" 2019年12月26日下午，中国人民大学学生奖励颁奖典礼在世纪馆隆重举行。中国人民大学党委书记靳诺、副校长贺耀敏、党委副书记郑水泉、副校长杜鹏，一级教授刘小枫、经济学院教授方福前、历史学院教授黄爱平、文学院教授程光炜、应用经济学院教授张可云、马克思主义学院教授邱吉、信息资源管理学院教授徐拥军，教育部全国学生资助管理中心高校处副处长丁华，香港信善基金会董事局主席陈观威、董事黄秀德，中国农业银行机构业务部..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4182,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学举办2019年学生奖励颁奖典礼</h3>
+            <i>发布日期：2019-12-26　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">2019年12月26日下午，中国人民大学学生奖励颁奖典礼在世纪馆隆重举行。中国人民大学党委书记靳诺、副校长贺耀敏、党委副书记郑水泉、副校长杜鹏，一级教授刘小枫、经济学院教授方福前、历史学院教授黄爱平、文学院教授程光炜、应用经济学院教授张可云、马克思主义学院教授邱吉、信息资源管理学院教授徐拥军，<span style="text-indent: 28px;">教育部全国学生资助管理中心高校处副处长丁华，</span>香港信善基金会董事局主席陈观威、董事黄秀德，中国农业银行机构业务部副总经理牛小龙，京东集团高级副总裁、战略合作部负责人胡胜利，北京中国高校校友海外联谊会秘书长李培松，得到APP副总裁柴颖娟，中油财务有限责任公司人事部（党委组织部）何玲，华为技术有限公司北研招聘调配部部长徐琳琳以及学校学生工作委员会成员单位、教育基金会等负责人和嘉宾出席典礼并为获奖学生代表颁发荣誉证书。</p>
+ <p>学生处处长罗建晖介绍了2019年学生奖励项目评审情况。他指出，在深入推进“三全育人”综合改革的背景下，我校全面落实立德树人根本任务，坚持资助育人导向，强化学生奖励的引领作用。今年，我校增设了学习进步奖学金、研究生学习优秀奖学金、得到奖学金、基本助学金等奖励和资助项目，对学生奖励资助工作共进行了13项改革，全面优化了学生奖励资助体系。本次颁奖典礼是对上一学年在思想品德、学业成绩、科技创造、体育竞赛、文艺活动、志愿服务及社会实践等方面涌现出的品学兼优、表现突出的同学进行的表彰，希望同学们珍惜这份荣誉，传承人大“始终奋进在时代前列”的精神品质，以优异的成绩回报母校，奉献社会和国家。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/F/AB/83/EBEE675654EC85C9ADEDFDB71B8_21C30C47_15958.jpg" vwidth="500" vheight="" vurl="/_vsl/FAB83EBEE675654EC85C9ADEDFDB71B8/21C30C47/15958" vsbhref="vurl" orisrc="/__local/F/AB/83/EBEE675654EC85C9ADEDFDB71B8_21C30C47_15958.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDS0Fn4shnxXDu4ok1nicQXAWwqicNu8APVAic03d55U80EWMVoY8sphOicg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" vwidth="32" vheight="32" vurl="/_vsl/6DD5FD32C94CDADD3F1118EC6B0D735C/B1C25575/AE" vsbhref="vurl" orisrc="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" class="img_vsb_content"></p>
+ <p>“穷理正心，求学为务。贤集八方，修己治人。际逢昭代，博学以慎思，诠今考古钩沉远；学洽盛时，明辨而笃行，释外归中探赜真。正值此良辰，谨以本科生国家奖学金、国家励志奖学金、研究生国家奖学金、台湾港澳及华侨学生奖学金为莘莘学子贺！”随着颁奖词的宣读，中国人民大学一级教授刘小枫、教育部全国学生资助管理中心高校处副处长丁华为10名国家奖学金、国家励志奖学金、研究生国家奖学金、台湾港澳及华侨学生奖学金获奖代表颁发荣誉证书。获奖代表、哲学院2016级博士生张当在发言中表示，必将不忘党和国家的重视和嘱托，不忘母校老师的辛勤和汗水，不忘社会和家庭的期待和栽培，常怀感恩，继续奋进。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/F/3F/81/7912856A845789EC9D2A360FD20_1069E70A_13AB9.jpg" vwidth="500" vheight="" vurl="/_vsl/F3F817912856A845789EC9D2A360FD20/1069E70A/13AB9" vsbhref="vurl" orisrc="/__local/F/3F/81/7912856A845789EC9D2A360FD20_1069E70A_13AB9.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/F/68/E9/AAA9518F39D422C0CE8F7FE90B3_539C20AD_1939C.jpg" vwidth="500" vheight="" vurl="/_vsl/F68E9AAA9518F39D422C0CE8F7FE90B3/539C20AD/1939C" vsbhref="vurl" orisrc="/__local/F/68/E9/AAA9518F39D422C0CE8F7FE90B3_539C20AD_1939C.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDVxBKVEUPd96C5ibIcUjlyQJWdMaBaPpvNgicWZpSnHWdTdqQG5nq0Flg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" vwidth="32" vheight="32" vurl="/_vsl/6DD5FD32C94CDADD3F1118EC6B0D735C/B1C25575/AE" vsbhref="vurl" orisrc="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" class="img_vsb_content"><img width="33" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDEc5H5G9RBFrruXMHAdiaPIyibkcpO8ySakt0m5MQjHWAJaJh22j6gpQw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/E/4B/F0/79D04325E8096D2667DE812ABC7_7070D70F_AE.png" vwidth="33" vheight="32" vurl="/_vsl/E4BF079D04325E8096D2667DE812ABC7/7070D70F/AE" vsbhref="vurl" orisrc="/__local/E/4B/F0/79D04325E8096D2667DE812ABC7_7070D70F_AE.png" class="img_vsb_content"></p>
+ <p>经济学院教授方福前、中油财务有限责任公司人事部（党委组织部）何玲、华为技术有限公司北研招聘调配部部长徐琳琳、北京中国高校校友海外联谊会秘书长李培松为中国石油奖学金、华为奖学金、费孝通奖学金等学习优秀奖学金的获奖代表颁发荣誉证书。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/0/94/61/E51D0BB985F251CD72E30B2D0C1_2D390805_196DF.jpg" vwidth="500" vheight="" vurl="/_vsl/09461E51D0BB985F251CD72E30B2D0C1/2D390805/196DF" vsbhref="vurl" orisrc="/__local/0/94/61/E51D0BB985F251CD72E30B2D0C1_2D390805_196DF.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDTlMYlgz2VfsTRbmNtPskEODB4qWfqyibuJkkImT7Y8SpsZ11eCsLaUA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" vwidth="32" vheight="32" vurl="/_vsl/6DD5FD32C94CDADD3F1118EC6B0D735C/B1C25575/AE" vsbhref="vurl" orisrc="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" class="img_vsb_content"></p>
+ <p>历史学院教授黄爱平、文学院教授程光炜、学生处副处长袁世琨、教务处副处长赵晓宇为获得学习进步奖学金的获奖代表颁发荣誉证书。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/1/2A/C9/66CBC519C72BEF7077A7CFB8D1E_DABE9B5C_192E9.jpg" vwidth="500" vheight="" vurl="/_vsl/12AC966CBC519C72BEF7077A7CFB8D1E/DABE9B5C/192E9" vsbhref="vurl" orisrc="/__local/1/2A/C9/66CBC519C72BEF7077A7CFB8D1E_DABE9B5C_192E9.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="33" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDAVab0Bgt3ulVBKEamIicKn1jlNAEjSic4DNN4XFiaB1ibiajI7UIFFgXH5A/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" vwidth="32" vheight="33" vurl="/_vsl/A47AB9A845083B21BC2EF27824A9BDAD/769E163D/AE" vsbhref="vurl" orisrc="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" class="img_vsb_content"></p>
+ <p>党委宣传部副部长伍聪、学生处副处长邓晖、研究生院培养办公室主任胡树刚、国际交流处副处长林媛、校团委副书记李晰为优秀学生干部荣誉称号、社会工作与志愿服务奖学金、优秀社团骨干奖学金、文体优秀奖学金的获奖代表颁发荣誉证书。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/5/69/2F/1D8B1828FF1580063CF76951E31_F14F059B_1B11B.jpg" vwidth="500" vheight="" vurl="/_vsl/5692F1D8B1828FF1580063CF76951E31/F14F059B/1B11B" vsbhref="vurl" orisrc="/__local/5/69/2F/1D8B1828FF1580063CF76951E31_F14F059B_1B11B.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDlfKAQM4117AEFD2KISDLtewhMZ4VQUl3LITPdn3Ct4A5FoN2zxvMibA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" vwidth="32" vheight="32" vurl="/_vsl/6DD5FD32C94CDADD3F1118EC6B0D735C/B1C25575/AE" vsbhref="vurl" orisrc="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" class="img_vsb_content"></p>
+ <p>招生就业处副处长郭琴、财务处副处长张江涛、保卫处副处长刘存东、资产与后勤管理处副处长邓斌、后勤集团副总经理田岩为十佳班集体荣誉称号、十佳宿舍荣誉称号、十佳班级辅导员荣誉称号的获奖代表颁发荣誉证书。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/3/3B/8A/B9C0E20264B8EF030333953BFF0_A5586BD1_19017.jpg" vwidth="500" vheight="" vurl="/_vsl/33B8AB9C0E20264B8EF030333953BFF0/A5586BD1/19017" vsbhref="vurl" orisrc="/__local/3/3B/8A/B9C0E20264B8EF030333953BFF0_A5586BD1_19017.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJD5UYjhB4SeTFfGX1icP3J4reBiaTxdOafYPN8TYfZ44KCyWHKBXCWKCtw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" vwidth="32" vheight="32" vurl="/_vsl/6DD5FD32C94CDADD3F1118EC6B0D735C/B1C25575/AE" vsbhref="vurl" orisrc="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" class="img_vsb_content"></p>
+ <p>应用经济学院教授张可云、信息资源管理学院教授徐拥军、教育基金会副秘书长王志成、得到APP副总裁柴颖娟为得到奖学金获奖代表颁发荣誉证书。柴颖娟副总裁在致辞中介绍了得到奖学金的设立初衷以及读书活动的开展情况，并对人民大学的读书氛围和人大学生的阅读素养给予了肯定。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/7/A5/41/BF9841A9BEEBE39743DE54AAE91_72F6B603_E8BD.jpg" vwidth="500" vheight="" vurl="/_vsl/7A541BF9841A9BEEBE39743DE54AAE91/72F6B603/E8BD" vsbhref="vurl" orisrc="/__local/7/A5/41/BF9841A9BEEBE39743DE54AAE91_72F6B603_E8BD.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/9D/0D/D028E3565AD7543289134C6E9E8_C4651207_17CD6.jpg" vwidth="500" vheight="" vurl="/_vsl/A9D0DD028E3565AD7543289134C6E9E8/C4651207/17CD6" vsbhref="vurl" orisrc="/__local/A/9D/0D/D028E3565AD7543289134C6E9E8_C4651207_17CD6.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="33" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDlnib07ek9520tA0Nz729VhsGqKmdsQDz1SZPAvNZqR6zOldGWY7qsUw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" vwidth="32" vheight="33" vurl="/_vsl/A47AB9A845083B21BC2EF27824A9BDAD/769E163D/AE" vsbhref="vurl" orisrc="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" class="img_vsb_content"><img width="33" height="33" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDnOJZrLGiaOeZtJqyiadDxKYbfasUNFRDPzRp2FGKXOO0pf0etg5CiaDZA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/E/83/FC/59A480C6288756AF07AF0A1D881_56A5BADF_AE.png" vwidth="33" vheight="33" vurl="/_vsl/E83FC59A480C6288756AF07AF0A1D881/56A5BADF/AE" vsbhref="vurl" orisrc="/__local/E/83/FC/59A480C6288756AF07AF0A1D881_56A5BADF_AE.png" class="img_vsb_content"></p>
+ <p>党委组织部常务副部长张斌，马克思主义学院教授邱吉，香港信善基金会董事局主席陈观威、董事黄秀德为信善奖学金获奖代表颁发荣誉证书。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/1/18/93/2546A2DD69A49E3A67553D1D909_D4CD3155_179BA.jpg" vwidth="500" vheight="" vurl="/_vsl/118932546A2DD69A49E3A67553D1D909/D4CD3155/179BA" vsbhref="vurl" orisrc="/__local/1/18/93/2546A2DD69A49E3A67553D1D909_D4CD3155_179BA.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDv4icUzqJDIqx4pOhlGOpr3oVKXcvvGRG8ibmjpKAP66D3qbKZwoTsrVw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" vwidth="32" vheight="32" vurl="/_vsl/6DD5FD32C94CDADD3F1118EC6B0D735C/B1C25575/AE" vsbhref="vurl" orisrc="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" class="img_vsb_content"></p>
+ <p>校长助理、学校办公室主任顾涛与京东集团高级副总裁、战略合作部负责人胡胜利共同为京东特等奖学金、京东奖学金、京东成长奖学金获奖代表颁发荣誉证书。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/4/0C/31/D5168C93B001AB07D5808484FBC_3843DABC_17B01.jpg" vwidth="500" vheight="" vurl="/_vsl/40C31D5168C93B001AB07D5808484FBC/3843DABC/17B01" vsbhref="vurl" orisrc="/__local/4/0C/31/D5168C93B001AB07D5808484FBC_3843DABC_17B01.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDGDz9icjYsJeEy0rnV0HKPN5o0ibbg1FznaSkYE6cib7PFftIJ6GrDZyDg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" vwidth="32" vheight="32" vurl="/_vsl/6DD5FD32C94CDADD3F1118EC6B0D735C/B1C25575/AE" vsbhref="vurl" orisrc="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" class="img_vsb_content"></p>
+ <p>中国人民大学副校长杜鹏与中国农业银行机构业务部副总经理牛小龙共同为中国农业银行奖学金获奖代表颁发荣誉证书。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/B6/0A/302E2F015A11C9E29E0B90AEC93_CC8BB8B6_178A1.jpg" vwidth="500" vheight="" vurl="/_vsl/CB60A302E2F015A11C9E29E0B90AEC93/CC8BB8B6/178A1" vsbhref="vurl" orisrc="/__local/C/B6/0A/302E2F015A11C9E29E0B90AEC93_CC8BB8B6_178A1.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="33" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDUSiaphicSRqD6QBeVeiaJatdLPiboKLekdLJLnRQkLebxryyr2RSNEE9Sg/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" vwidth="32" vheight="33" vurl="/_vsl/A47AB9A845083B21BC2EF27824A9BDAD/769E163D/AE" vsbhref="vurl" orisrc="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" class="img_vsb_content"></p>
+ <p>中国人民大学党委副书记郑水泉为宝钢优秀学生奖获奖代表颁发荣誉证书。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/63/ED/5E6ACD108EDF3F96858B0A18024_2354F8DE_16C16.jpg" vwidth="500" vheight="" vurl="/_vsl/263ED5E6ACD108EDF3F96858B0A18024/2354F8DE/16C16" vsbhref="vurl" orisrc="/__local/2/63/ED/5E6ACD108EDF3F96858B0A18024_2354F8DE_16C16.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="33" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDA4avThnXl8vxP2IvLtg9fY97VQxZrP6zCJnQRWwib9rRFI8bYu4heUA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" vwidth="32" vheight="33" vurl="/_vsl/A47AB9A845083B21BC2EF27824A9BDAD/769E163D/AE" vsbhref="vurl" orisrc="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" class="img_vsb_content"></p>
+ <p>中国人民大学副校长贺耀敏为校长特别奖学金获奖代表颁发荣誉证书。“‘不是雪中须送炭，聊装风景要诗来。’善举莫大于扶危，德行莫厚于济困；读书莫贵于明理，明理莫贵于践行。捐赠细胞，点燃生命之火；道义担肩，诠释人大之光。你们是人大的荣耀，更是人民的骄傲！此刻的你们，无愧于“校长特别奖学金”的光荣称号，无愧于人大学子的精神使命，更无愧于这个时代的责任与担当！”伴随着校长特别奖学金颁奖词的宣读，哲学院2016级本科生宋书准、哲学院2017级本科生丁猛、商学院2016级本科生罗家棋依次上台领取证书。获奖代表罗家棋同学在获奖感言中对学校、老师和同学们的关怀和支持表示了感谢。他回顾了自己捐献造血干细胞的过程和感想，号召更多的同学们加入造血干细胞捐献者行列，勇做国民表率，给需要的人以希望。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/FF/5A/74273B180114E9B11DB88584202_19FC9583_16C1D.jpg" vwidth="500" vheight="" vurl="/_vsl/CFF5A74273B180114E9B11DB88584202/19FC9583/16C1D" vsbhref="vurl" orisrc="/__local/C/FF/5A/74273B180114E9B11DB88584202_19FC9583_16C1D.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/6/BC/CE/3176AA13422A2A6545730EAD756_48F6523B_10325.jpg" vwidth="500" vheight="" vurl="/_vsl/6BCCE3176AA13422A2A6545730EAD756/48F6523B/10325" vsbhref="vurl" orisrc="/__local/6/BC/CE/3176AA13422A2A6545730EAD756_48F6523B_10325.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDkPTCJ48h3CxTpdyRoNO6lEib3r9fj3hOsKaQ7tviaWD5Sic5O8CKLN40g/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" vwidth="32" vheight="32" vurl="/_vsl/6DD5FD32C94CDADD3F1118EC6B0D735C/B1C25575/AE" vsbhref="vurl" orisrc="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" class="img_vsb_content"><img width="33" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDPD2zobBs5WrrF6UYPJCQrD1Cao6VwPpQsdlibYbIGSXVvBbmCwFT1AA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/E/4B/F0/79D04325E8096D2667DE812ABC7_7070D70F_AE.png" vwidth="33" vheight="32" vurl="/_vsl/E4BF079D04325E8096D2667DE812ABC7/7070D70F/AE" vsbhref="vurl" orisrc="/__local/E/4B/F0/79D04325E8096D2667DE812ABC7_7070D70F_AE.png" class="img_vsb_content"></p>
+ <p>中国人民大学党委书记靳诺为10名吴玉章奖学金获奖代表颁发荣誉证书。“潜龙腾渊，鳞爪飞扬；鹰隼试翼，风尘翕张。知德行礼，究心穷理致宙宇；辨章考源，研几素隐阑玄黄。识通义晓，学懋深微视野阔，重道敬师良；朋志友恭，文华博雅胸襟周，锦心情义长。你们是人大学子的优秀代表，是明日之阳、希望之光。希望你们无愧于母校，无愧于时代，熠熠兮流烂，葳蕤自生光！”伴随颁奖词的宣读，财政金融学院2016级本科生赵豫立、统计学院2016级本科生周楷雅、商学院2017级博士生王诗桪、理学院2016级博士生王聪、新闻学院2016级博士生杨奇光、马克思主义学院2016级本科生林子、国际关系学院2016级博士生陈兆源、环境学院2019级博士生翁智雄、法学院2016级本科生张雨蓁、公共管理学院2016级本科生张子墨依次走上颁奖台，靳诺书记为他们颁发荣誉证书，并向他们表示祝贺。赵豫立同学分享了自己学习和实践的经历，并表示愿意与所有优秀学子一道，将人大精神传承下去。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/9/17/D1/89CC00B31F524551B4F585F36C1_14FC0030_16BCE.jpg" vwidth="500" vheight="" vurl="/_vsl/917D189CC00B31F524551B4F585F36C1/14FC0030/16BCE" vsbhref="vurl" orisrc="/__local/9/17/D1/89CC00B31F524551B4F585F36C1_14FC0030_16BCE.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/6/FE/C6/C8BC11A986E50C4EA88620AEAD3_A364BAC1_12A2B.jpg" vwidth="500" vheight="" vurl="/_vsl/6FEC6C8BC11A986E50C4EA88620AEAD3/A364BAC1/12A2B" vsbhref="vurl" orisrc="/__local/6/FE/C6/C8BC11A986E50C4EA88620AEAD3_A364BAC1_12A2B.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="33" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDzW15oUEsz1ia6ZaGyFb5hqia0SHKBfk6PZAs61dfvr9icT7N8Bf5jHBCw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" vwidth="32" vheight="33" vurl="/_vsl/A47AB9A845083B21BC2EF27824A9BDAD/769E163D/AE" vsbhref="vurl" orisrc="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" class="img_vsb_content"><img width="33" height="33" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDSibTheo9fJItibJj2FRliaxXiaNCbJWbRojTwXUDb9TTHovTriaD2AtQhFA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/E/83/FC/59A480C6288756AF07AF0A1D881_56A5BADF_AE.png" vwidth="33" vheight="33" vurl="/_vsl/E83FC59A480C6288756AF07AF0A1D881/56A5BADF/AE" vsbhref="vurl" orisrc="/__local/E/83/FC/59A480C6288756AF07AF0A1D881_56A5BADF_AE.png" class="img_vsb_content"></p>
+ <p>靳诺书记发表讲话。她首先向获得表彰的同学们送上祝贺、向潜心育人的老师们致以敬意、向到场为获奖同学送上鼓励的嘉宾表示感谢。她指出，中国人民大学不忘初心，牢记新时代高等教育的使命和责任，紧扣立德树人根本任务，健全三全育人体制机制，全面落实“以本为本”，回归“四个回归”，扎实推进双一流建设。她表示，在优秀校友和企业家的资助下，学校推出了几项特别的学生奖励，强化了学生奖励在价值引领、学业促进、素质提升、能力发展等方面的作用。她勉励同学们：用远大的理想抱负强筋壮骨，将自己的理想同国家的命运紧密联系；用过硬的本领才干摸爬滚打，努力获取广博见识，更好发挥个人价值；用可贵的精神品质滋养进补，学会明辨是非、弘扬向上精神、常怀感恩之心。她强调，希望同学们明白成绩代表过去，优秀贵在坚持。做到处优而不养尊，受挫而不短志，珍惜荣誉，奋勇投身新时代，在中华民族伟大复兴的历史发展中绘制自己的锦绣蓝图。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/E8/76/4208E40FD57F4493403641FD39F_3D759B8F_DFCA.jpg" vwidth="500" vheight="" vurl="/_vsl/CE8764208E40FD57F4493403641FD39F/3D759B8F/DFCA" vsbhref="vurl" orisrc="/__local/C/E8/76/4208E40FD57F4493403641FD39F_3D759B8F_DFCA.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="32" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDjtkiayhXQG7o5kyicTiaia8kUaIMybmahOkUMma6mYv4cYMVZsvN9ic02uw/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" vwidth="32" vheight="32" vurl="/_vsl/6DD5FD32C94CDADD3F1118EC6B0D735C/B1C25575/AE" vsbhref="vurl" orisrc="/__local/6/DD/5F/D32C94CDADD3F1118EC6B0D735C_B1C25575_AE.png" class="img_vsb_content"></p>
+ <p>全体领导老师、颁奖嘉宾及获奖学生代表合影留念。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/4/57/B4/6AEDF48DB92D53C3A4CDC705F83_54A0F74E_18B16.jpg" vwidth="500" vheight="" vurl="/_vsl/457B46AEDF48DB92D53C3A4CDC705F83/54A0F74E/18B16" vsbhref="vurl" orisrc="/__local/4/57/B4/6AEDF48DB92D53C3A4CDC705F83_54A0F74E_18B16.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="32" height="33" alt="https://mmbiz.qpic.cn/mmbiz_jpg/Via4skgdf4q8639JBzCqdNribOuZnhLcJDLyXeWShFGNc2Y73mWZKgam937VJNzl5CkyRKdj0C5jXz2UUCkiaTEbA/640?wx_fmt=jpeg&amp;tp=webp&amp;wxfrom=5&amp;wx_lazy=1&amp;wx_co=1" src="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" vwidth="32" vheight="33" vurl="/_vsl/A47AB9A845083B21BC2EF27824A9BDAD/769E163D/AE" vsbhref="vurl" orisrc="/__local/A/47/AB/9A845083B21BC2EF27824A9BDAD_769E163D_AE.png" class="img_vsb_content"></p>
+ <p>颁奖典礼开始前，靳诺书记会见了出席典礼的嘉宾，并就学校发展、人才培养等与嘉宾进行了交流。贺耀敏副校长、郑水泉副书记、杜鹏副校长出席会见。</p>
+ <p class="vsbcontent_end">2019年，中国人民大学共有850名学生获得教育部评定的国家奖学金、国家励志奖学金、研究生国家奖学金及港澳台侨学生奖学金。共评选出吴玉章奖学金、校长特别奖学金、宝钢优秀学生奖、京东特等奖学金等特设类奖学金获奖学生45人，学习学术类奖学金获奖学生4460人，服务贡献类奖学金获奖学生3026人，文艺体育类获奖学生253人，三好学生荣誉称号获奖学生2982人。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4183.htm">学校领导与青年学子共庆元旦并看望慰问师生员工</a></p>
+        <p>下一条：<a href="4176.htm">“国企公开课”中国人民大学报告会举行</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

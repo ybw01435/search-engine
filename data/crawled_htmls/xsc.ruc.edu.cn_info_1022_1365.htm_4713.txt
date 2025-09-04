@@ -1,0 +1,410 @@
+http://xsc.ruc.edu.cn/info/1022/1365.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>取道传统，关乎人文：“明德人文”正在进行时-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,取道传统,关乎人文：“明德人文”正在进行时" />
+<META Name="description" Content="在学校深化教育改革，推进人文学部建设的背景下，在学校党委学生工作部（处）的大力倡导与推进下，人文学部各学院根据我校本科学生人才培养目标，优化整合现有教育资源，推出了“明德人文”厚重人才成长支持计划，力..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1365,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>取道传统，关乎人文：“明德人文”正在进行时</h3>
+            <i>发布日期：2016-04-01　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<div><p class="vsbcontent_start">在学校深化教育改革，推进人文学部建设的背景下，在学校党委学生工作部（处）的大力倡导与推进下，人文学部各学院根据我校本科学生人才培养目标，优化整合现有教育资源，推出了“明德人文”厚重人才成长支持计划，力图打破学科壁垒，为提升人才培养水平进行积极尝试。中国人民大学“明德人文”厚重人才成长支持计划的出炉恰逢其时，该计划以“立德树人”为理念，把培育和践行社会主义核心价值观融入人才培养的全过程。将“爱国、爱党、爱社会主义”的“三爱教育”与人文学科教育相结合，打破单一学科和专业的培养模式，综合利用文史哲等人文学科资源，全面提升学生的综合人文素质。</p>
+</div><div><p>首届“明德人文”厚重人才成长支持计划由文学院任执行学院。杨慧林教授担任项目执行委员会主任，学生工作部（处）部长宋大我、文学院副院长徐楠担任副主任；文学院党委副书记胡玲莉担任项目执行委员会秘书长。项目选拔出了来自人文学部文学、历史、哲学、国学、马克思、艺术六个学院的22名学习成绩和道德品质优秀，参与热情强烈和发展潜力突出的本科二年级学生以及4名辅导员；邀请了来自文学院的杨庆祥副教授、历史学院胡恒副教授、哲学院的张霄副教授、国学院的华建光副教授担任项目的校内导师。项目还聘请了中国人民大学文学院94级校友、北京师范大学艺术与传媒学院书法系教授、中国书法家协会成员邓宝剑担任校外导师。项目得到了学校有关部门和人文学部兄弟院系的鼎力支持。希望通过该项目的实施，配合学校本科人才路线图的培养目标，在学生第一课堂之外，通过为期一年半的相关课程学习、研究实践、国际交流、课题研究、公益服务，为优秀学生搭建知行合一的成长、成才平台，着力培养胸怀宽阔、专业扎实，兼具国际视野和本土情怀，具有实践能力和公益意识的厚重人才。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/A/C2/E6/CD0A1D6339710D34DAA02745DF5_E438D771_B2258.png?e=.png" style="width: 500px;"></p>
+</div><div><p>杨慧林教授在导师学员交流会上发言</p>
+</div><div><p>一直以来，项目坚持团队导向、以文化人，注重信息的交流反馈。项目从2015年11月开始进行学员选拔，现已开展了一系列团队活动：</p>
+</div><div> </div><div><p><strong> 学员论文撰写</strong></p>
+</div><div><p>2015年11月，项目入选学员根据个人兴趣与研究方向，独立写作一篇不少于3000字的论文，导师根据学员在文章中展现的兴趣方向与学术潜质，将学员编入相应导师的学习小组。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/6/85/BE/281DE967866D57A05F1CCFF8187_163E73B4_18F73.jpg?e=.jpg" style="width: 500px;"> </p>
+</div><div> </div><div><p><strong> 全员见面大会</strong></p>
+</div><div><p>2015年12月18日，中国人民大学“明德人文”厚重人才成长支持计划项目执行办公室于人文楼八层会议室召开了全员见面大会，介绍了项目工作人员和团队职能分工，并对本学期的工作内容进行了相关说明。发放了学员手册，全体学员分组进行了破冰与交流。各职能小组进行初次小组会面交流，就本组工作进行了初步规划。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/2/B2/07/6826026C54EC968D6325206FEE7_F97F5E04_17873.jpg?e=.jpg" style="width: 500px;"> </p>
+</div><div> </div><div><p><strong> 项目启动仪式</strong></p>
+</div><div><p>2015年12月23日，学校于八百人大教室召开2015级班主任大会及厚重人才成长支持计划启动仪式，项目执行委员会秘书长胡玲莉、项目主管老师黄彦菲、学员导师华建光、张霄，辅导员吴素琴、李屹、张培均、刘启民、陈楚湘和部分学员代表参加，沈晖代表全体学员作大会发言。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/7/56/4D/88D916C90EBAE7EB5061A8A2F13_B082635C_1AC69.jpg?e=.jpg" style="width: 500px;"> </p>
+</div><div> </div><div><p><strong> 文化观影活动</strong></p>
+</div><div><p>2015年12月21日、26日，在导师杨庆祥、张霄的带领下，明德人文全体成员及四位辅导员分两批参加了观影活动，观影影片为《火星救援》与《老炮儿》。观影活动结束后，同学们还会撰写感想文章，并由导师组织评述和讨论。明德人文文化观影活动既让同学们尽快融入集体，又让同学们通过观影对影片中的故事进行思考和反思，关注社会，关注现实。 </p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/D/EE/66/DEA7DEA110BB4835EFF40D79EC9_93D84E68_27380.jpg?e=.jpg" style="width: 500px;"> </p>
+</div><div> </div><div><p><strong> 导师学员深入交流会</strong></p>
+</div><div><p>2015年12月30日，中国人民大学“明德人文”厚重人才成长支持计划项目执行办公室于人文楼七层会议室召开了导师学员交流会，梳理了项目的运行流程和培训内容，并且由导师针对主题活动的设计进行了相关说明。本次交流会确定了四位导师对各组学员的培养计划和要求，并在深入交谈中加强了师生之间的认识和沟通。接下来，导师根据各个学员的不同特点和兴趣，在“明德人文”厚重人才成长支持计划的总纲下制定针对学生个人的培养计划，通过定期交流、共同活动、作业回访等形式，配合开展“明德人文”的相关活动。最后，本次会议布置了寒假期间学员回家的文化观察和反思任务。</p>
+</div><div><p><strong></p>
+<p class="vsbcontent_img"><img alt="" src="/__local/C/90/CD/45810570D4342D260AD135870BA_F6AB39DA_A7810.png?e=.png" style="width: 500px;"></strong></p>
+</div><div> </div><div><p><strong> 书法研习第一讲暨新学期第一次全体学员讨论会</strong></p>
+</div><div><p>2016年3月6日，北京师范大学艺术与传媒学院书法系教授，中国书法家协会成员，中国人民大学文学院校友邓宝剑老师给大家带来了一场精彩的书法入门讲座。他首先与同学们交流学习书法的益处，即提升趣味、领受愉悦、收摄身心、破除我执。正如康德所言，书法作为一种审美，是“非功利的愉快”。在书法课的最后，杨慧林教授回顾了当年自己学习书法的经历，对邓老师的讲授内容表示赞同，并且鼓励“明德人文”的同学们充分利用优良的条件，努力研习书法艺术。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/E/E6/15/C04859BA8B362A0563EE39EC8EC_3442F2A5_6BB1F.png?e=.png" style="width: 500px;"> </p>
+</div><div><p>书法课开始前，项目召开了新学期学员讨论会。本次讨论会收集了学员的寒假作业（包括观影心得和寒假读书报告），导师将根据以此继续指导学生思考和写作。另外，本次讨论会准备了3月份全体研讨会事宜，确定由杨庆祥副教授主持，全体成员围绕春节经历和读书体会，就“看不见的底层”为题讨论“春晚”及其背后的文化现象。同时，本次会议将布置学员旁听学习导师推荐课程事宜，确定跟读旁听的方式。</p>
+</div><div> </div><div><p><strong> 第一次主题研讨会</strong></p>
+</div><div><p>2016年3月13日，杨庆祥导师带领的学员活动小组牵头开展了第一次主题研讨会，这次讨论会以“从春晚看当下中国的文化想象”为切入点展开讨论，学员们积极参与，场面热烈。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/3/83/DF/298928E72957A4A7BC00867DA9B_06752884_5F141.png?e=.png" style="width: 500px;"> </p>
+</div><div> </div><div><p><strong> 首都博物馆观展活动</strong></p>
+</div><div><p>2016年3月19日，在胡恒老师、华建光老师和杨庆祥老师的带领下，明德人文成员们来到首都博物馆参观学习了《五色炫曜》江西南昌汉代海昏侯国考古发掘五年成果展和《王后·母亲·女将》河南殷墟妇好墓考古发掘四十周年纪念展。在活动中，老师们利用馆内现有的展览设施为大家详细介绍了商文明和汉文明的发展历程。同学们也通过对展品的仔细观察，对妇好和海昏侯的墓葬特点有了感性体认。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/7/10/8F/2AA8F8B5120BA3609541F908543_71207733_218D9.jpg?e=.jpg" style="width: 500px;"> </p>
+</div><div><p>“明德人文”项目一直以塑造学员人文精神为意旨，注重从传统和当下的中国文化现实中砥砺其人性，厚重其人格。《周易·贲卦·彖传》有云：“刚柔交错，天文也；文明以止，人文也。观乎天文以察时变，观乎人文以化成天下。”“天文”指天道自然，“人文”指社会人伦。“明德人文”取道于古老的中国智慧，希望通过丰富多样的文化实践活动，触类旁通，举一反三，成就现代中国学子的智慧与情怀境界。</p>
+</div><div> </div><div><p class="vsbcontent_end">“明德人文”厚重人才成长支持计划项目供稿</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1367.htm">第一届京津冀高校辅导员挂职锻炼启动座谈会在我校举行</a></p>
+        <p>下一条：<a href="1359.htm">刘伟校长看望我校在燕山大学挂职干部，并应邀为秦皇岛市委市政府作专题讲座</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

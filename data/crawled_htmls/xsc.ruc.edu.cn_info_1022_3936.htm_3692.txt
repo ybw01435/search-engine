@@ -1,0 +1,393 @@
+http://xsc.ruc.edu.cn/info/1022/3936.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>弘扬爱国主义精神 | 中国人民大学组织学生代表赴小岗村、南京开展社会实践调研-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,弘扬,爱国主义精神,爱国主义,爱国,国主,主义精神,主义,精神,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,组织学,组织,学生,代表,小岗村,小岗,岗村,南京,开展,社会实践,社会,实践,调研" />
+<META Name="description" Content="7月3日至6日，我校学生代表前往小岗村、南京开展爱国主义学习活动。3日上午，同学们来到凤阳小岗村，参观大包干纪念馆和沈浩同志先进事迹陈列馆。在大包干纪念馆，同学们详细了解大包干的历史背景和抉择过程，感悟“敢闯敢试、敢为人先”的大包干精神。在沈浩同志先进事迹陈列馆，同学们聆听了沈浩同志的感人事迹，纷纷表示要向沈浩同志学习，全心全意为人民服务。在南京，同学们重温了战争年代的苦难辉煌，再忆峥嵘岁月，激扬..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',3936,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>弘扬爱国主义精神 | 中国人民大学组织学生代表赴小岗村、南京开展社会实践调研</h3>
+            <i>发布日期：2019-07-20　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">7月3日至6日，我校学生代表前往小岗村、南京开展爱国主义学习活动。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/7/CD/43/68C623353156EC23827DB37D57A_07898AF3_29215.jpg" vwidth="500" vheight="" vurl="/_vsl/7CD4368C623353156EC23827DB37D57A/07898AF3/29215" vsbhref="vurl" orisrc="/__local/7/CD/43/68C623353156EC23827DB37D57A_07898AF3_29215.jpg" class="img_vsb_content"></p>
+ <p>3日上午，同学们来到凤阳小岗村，参观大包干纪念馆和沈浩同志先进事迹陈列馆。在大包干纪念馆，同学们详细了解大包干的历史背景和抉择过程，感悟“敢闯敢试、敢为人先”的大包干精神。在沈浩同志先进事迹陈列馆，同学们聆听了沈浩同志的感人事迹，纷纷表示要向沈浩同志学习，全心全意为人民服务。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/E/A3/42/DAA742DBB582557703A8736471A_95EFDB92_18CDE.jpg" vwidth="500" vheight="" vurl="/_vsl/EA342DAA742DBB582557703A8736471A/95EFDB92/18CDE" vsbhref="vurl" orisrc="/__local/E/A3/42/DAA742DBB582557703A8736471A_95EFDB92_18CDE.jpg" class="img_vsb_content"></p>
+ <p>在南京，同学们重温了战争年代的苦难辉煌，再忆峥嵘岁月，激扬爱国真情，接受精神洗礼，传承红色基因。</p>
+ <p>在侵华日军南京大屠杀遇难同胞纪念馆，同学们回首那一段黑暗而沉重的历史，缅怀无辜死难的同胞，坚定对和平的追求与向往。不忘过去才能开创未来。对侵华日军暴行的揭露，对受难同胞苦痛的记忆，唤起了同学们内心深处的忧患意识和奋斗激情，激发着同学们涵养爱国情、笃定报国志、砥砺强国行的决心。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/4/EF/BE/0394AF0192C49C5705C3C0A724A_737D80FB_2A409.jpg" vwidth="500" vheight="" vurl="/_vsl/4EFBE0394AF0192C49C5705C3C0A724A/737D80FB/2A409" vsbhref="vurl" orisrc="/__local/4/EF/BE/0394AF0192C49C5705C3C0A724A_737D80FB_2A409.jpg" class="img_vsb_content"></p>
+ <p>在雨花台烈士陵园，同学们驻足于一位位革命先烈的介绍前，认真阅读，细心思索，向烈士的光辉生平，致以最崇高的敬意。在中国革命的风雨长夜里，他们襟怀救国救民的理想，勇敢站在时代前列，为推翻旧世界，建立新中国，义无反顾，不怕牺牲。他们的英雄事迹，闪耀着伟大民族精神的光芒，展示了中国共产党的光荣传统和优良作风，激励着新时代青年开拓进取、勇于担当，为实现中华民族伟大复兴中国梦贡献青春力量。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/9D/0C/952D820A85C71F9ED1C825D18A5_91E6B722_14FA4.jpg" vwidth="500" vheight="" vurl="/_vsl/C9D0C952D820A85C71F9ED1C825D18A5/91E6B722/14FA4" vsbhref="vurl" orisrc="/__local/C/9D/0C/952D820A85C71F9ED1C825D18A5_91E6B722_14FA4.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/5/08/82/958AD17CDC957BA919A70D91F5C_91B1E67A_1ADEF.jpg" vwidth="500" vheight="" vurl="/_vsl/50882958AD17CDC957BA919A70D91F5C/91B1E67A/1ADEF" vsbhref="vurl" orisrc="/__local/5/08/82/958AD17CDC957BA919A70D91F5C_91B1E67A_1ADEF.jpg" class="img_vsb_content"></p>
+ <p>在南京总统府，同学们回眸古都的壮阔历史，领略近代中国的风云变幻。在中国共产党代表团梅园新村纪念馆，同学们参观周恩来等老一辈共产党人故居，体会他们不畏艰险、服务人民的精神，感受他们的政治智慧和革命风范。在南京抗日航空烈士纪念馆，同学们瞻仰烈士陵园，表达最深切的哀思。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/6/24/33/D834EC3BCF8CBB368D795C54EE1_4D6AEE25_27927.jpg" vwidth="500" vheight="" vurl="/_vsl/62433D834EC3BCF8CBB368D795C54EE1/4D6AEE25/27927" vsbhref="vurl" orisrc="/__local/6/24/33/D834EC3BCF8CBB368D795C54EE1_4D6AEE25_27927.jpg" class="img_vsb_content"></p>
+ <p>同学们还参观了中山陵等历史遗迹，体悟历史与现实的交织，把握继承与发展的脉络，坚持不忘初心，继续前进，进一步增强中国特色社会主义道路自信、理论自信、制度自信、文化自信。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/7/60/66/64218985585CAB9AAB72A153B85_76E8AFA8_25C2E.jpg" vwidth="500" vheight="" vurl="/_vsl/7606664218985585CAB9AAB72A153B85/76E8AFA8/25C2E" vsbhref="vurl" orisrc="/__local/7/60/66/64218985585CAB9AAB72A153B85_76E8AFA8_25C2E.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_end">通过在南京的调研，同学们回顾了历史的征程，明晰了前行的方向，更加清醒地认识到肩负的责任与使命，立志在实现中国梦的光荣实践里放飞青春梦想，在为人民利益的不懈奋斗中书写人生华章。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="3944.htm">中国人民大学2016级本科生宋书准捐献造血干细胞</a></p>
+        <p>下一条：<a href="3935.htm">对话国企骨干校外辅导员 | 中国人民大学学生代表赴天津、安徽调研纪实</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

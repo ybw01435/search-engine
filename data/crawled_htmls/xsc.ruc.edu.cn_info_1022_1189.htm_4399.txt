@@ -1,0 +1,402 @@
+http://xsc.ruc.edu.cn/info/1022/1189.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>绿色直达梦想，青春放飞希望——中国人民大学2017级新生入学绿色通道纪实-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,绿色直达梦想,青春放飞希望——中国人民大学2017级新生入学绿色通道纪实" />
+<META Name="description" Content="2017年9月9日清晨6:00，设立在中国人民大学新生入学现场的“绿色通道”早早开放，如期迎来2017级家庭经济困难新生。本着尊重学生、爱护学生、激励学生的理念，绿色通道提供快捷高效的一站式服务，为各类面临暂时困难..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1189,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>绿色直达梦想，青春放飞希望——中国人民大学2017级新生入学绿色通道纪实</h3>
+            <i>发布日期：2017-09-10　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">2017年9月9日清晨6:00，设立在中国人民大学新生入学现场的“绿色通道”早早开放，如期迎来2017级家庭经济困难新生。本着尊重学生、爱护学生、激励学生的理念，绿色通道提供快捷高效的一站式服务，为各类面临暂时困难的新生送去第一份温暖。</p>
+<p>当天上午，学校党委书记靳诺、校长刘伟，党委常务副书记张建明、常务副校长王利明、副校长洪大用、副书记郑水泉等学校领导在各相关部门负责人的陪同下先后来到新生入学“绿色通道”工作现场，了解学校迎新资助工作进展，看望在场新生、家长和工作人员。</p>
+<p>靳诺书记详细了解了学生资助项目实施情况，绿色通道入学流程，以及四川和新疆地震灾区受灾学子的报到情况。她向在场的学生家长表示，将孩子交到人民大学，请放心。靳诺书记对绿色通道各项贴心的安排表示肯定，希望各相关部门加强调查研究，进一步完善学校资助体系，落实各项资助政策，对于有需要的同学给予及时、精准、高效的支持。</p>
+<p>刘伟校长在绿色通道迎新区询问了绿色通道学生报到情况和“爱心礼包”的发放情况，对学生资助工作的落实情况给予了肯定。适逢几名新生正在办理绿色通道手续，刘伟校长与他们亲切交谈，鼓励他们发奋学习、自强成才，并叮嘱学校相关部门和学院要采取妥当的方式方法，主动、深入、持续关注学习生活出现困难的同学。</p>
+<p>截至下午6:00，学校已经为203名学生办理了绿色通道入学手续。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/4/BA/3C/B748C9B22C40D30C34BC06DAC99_99408DBF_42F01.jpg?e=.jpg" style="width: 500px;"></p>
+<p><strong>快捷高效，多维关怀一键申请</strong></p>
+<p>本着“早发现、早解决；多层次、重实效；强基础、促发展”的工作理念，学校早在暑期就进行了周密的部署，制定了家庭经济困难学生入学资助帮扶工作方案，延伸资助工作的空间和时间，大力发挥隐形资助政策的积极作用，坚决不让任何一名学生因家庭经济困难而辍学。</p>
+<p>为了保护受助学生的隐私，同时使新生入学“绿色通道”更加快捷高效，今年的“绿色通道”申请工作充分发挥“互联网+”思维,利用“微人大”服务平台开展。从8月10日起，家庭经济困难新生在通过“微人大”进行预报到的同时，即可完成“绿色通道入学预申请”和“新生奖励性贷学金预申请”。学生报到当天，持相关贫困证明材料，直接到“绿色通道”现场办理手续即可。</p>
+<p><strong>物质保障，助力梦想扬帆起航</strong></p>
+<p>为了尽最大可能保障贫困新生顺利入学，减少贫困新生入学初期的经济和生活压力，我校新生入学绿色通道帮扶项目不断拓展资助渠道、提高补助金额、优化援助政策。</p>
+<p>“绿色通道”为每位贫困新生准备了价值3000元的学习生活用品大礼包，包含卧具、书包、移动硬盘、餐卡、购书卡、手机SIM卡、健身卡、校内超市学习生活用品购物券、学生平安综合险和免除军训费、体检费等，全面满足了贫困新生入学初期学习生活上的物质需求。学生根据自身需求，还可自愿申请2000元的新生奖励性贷学金。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/5/2A/E6/4571DF09432BD5AD2664B2BC016_33491587_3AC73.jpg?e=.jpg" style="width: 500px;"></p>
+<p><strong>精细管理，提前筹备排查情况</strong></p>
+<p>8月8日，四川阿坝州九寨沟县发生7.0级地震，8月9日，新疆博尔塔拉州精河县发生6.6级地震，灾情牵动着祖国人民的心。</p>
+<p>8月8日当晚，学校立即启用针对受灾地区学生的“应急资助预案”，会同各学院，对震源地及周边地区2017级新生进行了逐一排查，了解学生情况，及时按照学校学生资助工作体系开展有针对性的资助工作，不让任何一名学生因灾害放弃学业。</p>
+<p>针对受灾地区学生，学校给予了重点关注和辅导，通过应急资助机制，及时对有需要的学生发放救助资金、提供心理辅导。来自灾区的困难新生还可以申请通过“绿色通道”入学，进入中国人民大学“绿色成长支持计划”。</p>
+<p>此外，学生资助管理中心还积极关注各类微公益捐赠平台，及时发现人民大学学生及家庭出现临时困难的信息，及时按照学校政策为他们提供临时补助、路费补贴等资助。</p>
+<p>8月12日至9月8日，我校开通“资助工作热线”电话两部，接受家庭经济困难新生咨询。新生入学以后，学校会对家庭经济困难学生进行全面摸底，了解其家庭状况，填写《中国人民大学家庭经济困难学生认定申请表》，形成数据库，便于今后学生资助工作的有效管理与开展。</p>
+<p><strong>志愿帮扶，乐人乐己延续温暖</strong></p>
+<p>在绿色通道现场，有这样一群身披绿色绶带的绿色通道志愿者，他们热忱耐心，为同学们解答疑惑，提供校内生活信息，帮助受助新生完成绿色通道的各项流程。他们中有人从凌晨4点就开始在岗位上忙碌，从月明星稀到烈日炎炎，用真诚的笑容和专业的引导帮助新生。</p>
+<p>来自某学院的一名新生表示，绿色通道项目缓解了自己家庭经济方面的压力，志愿者们认真负责，态度亲切，一路办理下来很舒心，让他对四年大学生活充满期待。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/3/7A/D4/18AB6A2BC888C0A3F1FD9EB54E9_AAAD5E74_3C6E0.jpg?e=.jpg" style="width: 500px;"></p>
+<p>早在1995年，中国人民大学在全国高校首创“绿色通道”。自开通以来，中国人民大学已经按照国家学生资助政策和教育部学生资助工作的总体要求，以充分尊重学生尊严、精准回应学生需求、激励学生自强成才为导向，在积极探索实践中构筑了以“绿色通道”为起点，以经济资助、奖励计划、勤工助学、成长支持和心理辅导为主体，“绿色成长支持计划”为主要平台的学生资助工作体系，不断拓展资助渠道、提高补助金额、优化援助政策，努力推动学生资助工作及时高效地发挥育人作用。</p>
+<p>文字：李延平 王垚 高伟琴 莫凡</p>
+<p class="vsbcontent_end">图片：傅磊 陈正柏 方可圆</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1192.htm">我校组织开展2016级本科生军训服装捐赠活动</a></p>
+        <p>下一条：<a href="1186.htm">中国人民大学举行2017级新生班主任、班级辅导员岗前培训会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

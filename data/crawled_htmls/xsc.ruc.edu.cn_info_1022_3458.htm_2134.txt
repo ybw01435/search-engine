@@ -1,0 +1,398 @@
+http://xsc.ruc.edu.cn/info/1022/3458.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>构建交流平台 促进自我管理-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,构建交流平台,促进自我管理" />
+<META Name="description" Content="为深入贯彻落实中央16号文件关于进一步加强和改进大学生思想政治教育工作的精神，进一步加强和改进学生公寓的教育和管理，我校结合学生公寓实施思想政治和素质教育的新形势，成立了学生公寓自我管理委员会，充分发挥..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',3458,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>构建交流平台 促进自我管理</h3>
+            <i>发布日期：2008-05-01　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">为深入贯彻落实中央16号文件关于进一步加强和改进大学生思想政治教育工作的精神，进一步加强和改进学生公寓的教育和管理，我校结合学生公寓实施思想政治和素质教育的新形势，成立了学生公寓自我管理委员会，充分发挥学生组织自我管理的优势，提高公寓管理工作的针对性和有效性。</p>
+<p>4月7日晚，我校本科及研究生“学生公寓自我管理委员会”（以下简称“自管会”）成立动员会相继召开，各公寓专兼职辅导员和各院系推荐的学生骨干参加了动员会，并就公寓自管会负责人的推选等事宜进行了讨论。</p>
+<p>在随后的一周里，天地人大BBS站上学生公寓讨论区以及相关版面正式开通，《中国人民大学学生公寓自我管理委员会章程（讨论稿）》建言修订工作也陆续展开。</p>
+<p>4月20日，随着宜园三楼等研究生公寓“自管会”的成立，我校学生公寓自我管理委员会全部宣告成立。</p>
+<p>通过成立“自管会”，建立一支具有影响力的学生自管队伍，组织学生开展自我教育、自我管理与自我服务，将激发学生践行社会主义荣辱观，展现当代大学生良好精神风貌的光荣感、自豪感和责任感，助力学生思想政治教育工作。在采访中我们看到，这一举措得到了同学们的热情响应，正在显现出积极的效果。</p>
+<p><b>自管：发挥学生主动性</b></p>
+<p>强调学生的主体定位，重视青年学生自我教育、自我管理和自我服务的能力，是我校开展学生思想政治教育的一贯思路。只有充分发挥学生自身主动性，才能最大限度地利用思想政治教育资源，提高思想政治教育工作效率，从而实现教育效果的最大化。成立“公寓自管会”正是对这一思想的贯彻。</p>
+<p>党委学生工作部部长高祥阳老师在动员大会中指出，学生是自我教育的主体，在公寓里成立学生组织，是对学生自我教育主体地位的充分尊重，是改进学生公寓教育、管理和提高服务的迫切需要。高老师同时指出了自我管理的要求：要本着联系同学、服务同学、锤炼自我的高度负责的精神，在创建和谐校园、宜居宿舍方面作出自己的贡献。</p>
+<p>此次“自管会”的成员由学院推荐和自荐相结合的方式产生，各公寓楼自管会均设主任1名，副主任4-5名，在辅导员的指导下开展宿舍卫生、纪律、安全、文化等方面的活动，促进文明校园和宜居宿舍的建设，增进同学之间的友谊和团结。成立“自管会”的信息公布后，同学们纷纷投来简历，提出自己对这份工作的见解，毛遂自荐竞选主任。天地人大BBS站上学生公寓讨论区以及相关版面正式开通后，也在同学当中引起了热烈反响，同学们关于自管会的讨论一度成为天地人大BBS头条。</p>
+<p><b>服务：用实际行动说话</b></p>
+<p>化管理观念为服务意识是同学们对“公寓自管会”成员最深刻的印象。这与自管会成员们积极、热情的工作是分不开的。“公寓自管会”成立伊始，自管会会成员就开始在同学们当中进行积极宣传，通过海报、板报、天地人大BBS等渠道广泛搜集同学们关于宿舍建设的意见，并针对各自存在的问题制定严密的工作计划，以实际行动取得同学们的信任和支持。</p>
+<p>社会与人口学院02级的杨龙森同学是品园二楼自管会主任，在谈到近期工作计划时说：“近期将和楼管合作，严格公寓到访登记制度。同时在公寓楼内制作宣传标语和海报，提醒大家使用文明用语，节水节电，保持宿舍及公共卫生，通过宿舍文明建设，从身边做起，践行社会主义荣辱观。”</p>
+<p>知行一楼自管会主任冯彩虹同学对明确委员责任制提出了自己的构想，她说：“我们打算实行双向负责制，一方面，每栋楼的宣传、安全、卫生、心理、文体等工作由公寓自管会的主任和分管副主任牵头负责，统一管理；另一方面，每个成员分别负责一部分宿舍的日常工作，把每个宿舍的管理和服务责任到人。这样职责明晰，能够保障工作的有效推进，同时还有利于深入了解同学的需求和存在的问题，从而更有针对性地进行管理和服务。”</p>
+<p>同一栋楼的李群群同学说出了全体自管会委员们想说的话：“化管理为服务不能成为一句空话。事实胜于雄辩，我们要用实际行动来说话！”</p>
+<p><b>交流：邻里情深是一家</b></p>
+<p>为进一步发动同学们的积极性和主动性，方便宿舍成员之间的交流，我校在天地人大BBS站上专门开通了学生公寓讨论区以及相关版面。各公寓的辅导员和同学纷纷登陆讨论区进行交流，表达了对公寓建设的美好祝愿，也就公寓管理和社区文化建设进行了探讨。</p>
+<p>品园一楼辅导员发贴号召本楼同学共同努力创造和谐社区。知行五楼辅导员提出“我爱我家”的口号，欢迎大家以公寓版面为平台，交流感悟见闻，交流学习心得，凝聚邻里感情，共建和谐宿舍楼。知行一楼宿舍自管会的同学们则迅速进入角色，利用这一网络平台发动大家为公寓社区建设建言献策，得到了同学们的响应。ID为nono的同学建议在楼道和水房张贴温馨提示，提醒晚归的同学保持安静，避免影响他人休息；建议开展公共卫生宣传，号召大家共同维持公共卫生，建设宜居公寓。</p>
+<p>共同话题的讨论使同学们关系更加融洽，加深了同学们之间的感情，同学们禁不住对这一新的交流平台纷纷表示“可喜可贺”。[NextPage]</p>
+<p><b>选择，就不会轻言放弃</b></p>
+<p>万事开头难，尽管自管会的委员们很积极、热情，但是探索期间一些困难是无法预见的。委员们也深知这一点，而且，他们早就作好了打持久战的心理准备</p>
+<p>委员们的克服困难的决心都很坚定。知行一楼卫生委员李群群同学说：“困难是肯定有的，但我们做的是相当有意义同时又具有挑战性的工作，不管遇到什么困难，我们都会想办法尽力去克服。”</p>
+<p class="vsbcontent_end">马克思主义学院的许庆林同学是品园二楼的自管会副主任兼宣传委员，在谈到他的选择时，他很是激动：“我们的任务是自我管理、自我教育、自我服务，这是一件对我们所有同学都非常有益的事情，但同时它也是一件任重而道远的事情。既然我们选择了一条好的路子，我们就不会轻言放弃。我们的目标是：让大家主动把我们共同的公寓建设成为我们美丽的家园！”</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="3327.htm">欢乐温馨联欢会 关心自强未来路——记我校2008年“尊重、关心、互助、自强”师生新年联欢会</a></p>
+        <p>下一条：<a href="3470.htm">我校举行2006年寒假在校学生春节团拜会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

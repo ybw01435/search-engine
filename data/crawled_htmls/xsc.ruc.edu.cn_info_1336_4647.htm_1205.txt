@@ -1,0 +1,450 @@
+http://xsc.ruc.edu.cn/info/1336/4647.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>军训影像 | 军训第1天：你好，军装-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,学生军训,军训,影像,你好,军装" />
+<META Name="description" Content="7月28日早晨，中国人民大学2019级本科生军训开营仪式在世纪馆如期举行。开营仪式会场现场的同学们第一次训练站军姿、走队列、整理着装军训第一餐第一次唱响军歌新奇又充满活力的军训第一天结束啦，同学们也经历了许多不一样..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1336,'/content.jsp',4647,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1336" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1336" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/banner.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+学生军训</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../ztzl.htm">专题专栏</a>
+
+                 -&gt; 
+                <a href="../../ztzl/xsjx.htm">学生军训</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>军训影像 | 军训第1天：你好，军装</h3>
+            <i>发布日期：2021-07-28　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<p class="vsbcontent_start">身着迷彩，肩负钢枪，英姿劲发，也许是每个少儿郎心底对军人形象的憧憬，而今我们也将拥有一次体验迷彩生活的机会。我们总需要这样一段经历，在辛劳中磨炼意志，在严谨中铸造坚韧。</p>
+<p style="text-align: right;">（12连 刘昱）</p>
+<p style="text-align: center;"><strong>开营仪式</strong></p>
+<p>7月28日早晨，中国人民大学2019级本科生军训开营仪式在世纪馆如期举行。</p>
+<p class="vsbcontent_img">
+ <img src="/__local/F/06/FC/F79C9E8F7BC148536A7A48328E0_E9E0A58D_2C170.jpg" alt="2C170" vsbhref="vurl" vurl="/_vsl/F06FCF79C9E8F7BC148536A7A48328E0/E9E0A58D/2C170" vheight="" vwidth="500" width="500" orisrc="/__local/4/02/D3/E2C8798990613F0C1F410C9645E_341823B0_8114CB.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/E/CB/8F/3C17E75579AD1A73969C199BFE1_EEAF111E_29BE4.jpg" vsbhref="vurl" vurl="/_vsl/ECB8F3C17E75579AD1A73969C199BFE1/EEAF111E/29BE4" vheight="" vwidth="500" width="500" orisrc="/__local/F/74/86/9D277B08FBE0D948D2B730B4F1D_3BBCE081_7C2649.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/C/94/F7/3871D28FDDB5C229614DF577752_8B11D6A3_DC89.jpg" alt="DC89" vsbhref="vurl" vurl="/_vsl/C94F73871D28FDDB5C229614DF577752/8B11D6A3/DC89" vheight="" vwidth="500" width="500" orisrc="/__local/8/82/65/0D85E03D35E1CAC3EF0E48F2E60_42B245FA_F81F69.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;"><strong>开营仪式会场</strong></p>
+<p class="vsbcontent_img">
+ <img src="/__local/9/35/0F/852923D4F90011B55C72615C961_33843454_19FCB.jpg" vsbhref="vurl" vurl="/_vsl/9350F852923D4F90011B55C72615C961/33843454/19FCB" vheight="" vwidth="500" width="500" orisrc="/__local/E/BA/E9/D34375F31705ABF1BE90F51AF4A_AA3758BC_566440.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/2/FC/ED/1430D1EBBD6BF2C9B7707784581_7E73450A_1C08F.jpg" vsbhref="vurl" vurl="/_vsl/2FCED1430D1EBBD6BF2C9B7707784581/7E73450A/1C08F" vheight="" vwidth="500" width="500" orisrc="/__local/C/CA/8C/50917C94FF3033F4D0D04611F1B_26C691B4_EB1C6F.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/1/0E/EE/33EA9675ACD9A50FB839CAFC722_D73081E3_2EBFA.jpg" alt="2EBFA" vsbhref="vurl" vurl="/_vsl/10EEE33EA9675ACD9A50FB839CAFC722/D73081E3/2EBFA" vheight="" vwidth="500" width="500" orisrc="/__local/6/B3/71/E7916124107E0B9FA84EBF957B8_B71A85EE_52BC0E.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/0/B3/F7/D6736E451C4400C5623FDAB7539_51FCF816_32F9E.jpg" vsbhref="vurl" vurl="/_vsl/0B3F7D6736E451C4400C5623FDAB7539/51FCF816/32F9E" vheight="" vwidth="500" width="500" orisrc="/__local/7/96/2F/FA27E25295C2326D8AE09823204_0F24DD0F_1127B2A.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/6/5B/CE/EF053247113EA9CE26C754ACC10_3C9A07AB_423D0.jpg" vsbhref="vurl" vurl="/_vsl/65BCEEF053247113EA9CE26C754ACC10/3C9A07AB/423D0" vheight="" vwidth="500" width="500" orisrc="/__local/E/D4/0C/C5B883307076D6D4B8E40B44FF6_4CF70AED_1048D4A.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;"><strong>现场的同学们</strong></p>
+<p style="text-align: center">
+ <img src="/__local/C/D7/93/C6C4D7720F0E4A4F4DAD85B3A1D_498F50B3_28724.jpg" vsbhref="vurl" vurl="/_vsl/CD793C6C4D7720F0E4A4F4DAD85B3A1D/498F50B3/28724" vheight="" vwidth="500" width="500" orisrc="/__local/3/F5/F0/B960A9AA87D48089FA86463DE25_88183251_4FB7DC.jpg" class="img_vsb_content">第<strong>一次训练</strong> 
+ <img src="/__local/2/CA/50/86A4E33F627DAA21643661B10B5_E622C43D_16F1C.jpg" alt="16F1C" vsbhref="vurl" vurl="/_vsl/2CA5086A4E33F627DAA21643661B10B5/E622C43D/16F1C" vheight="" vwidth="500" width="500" orisrc="/__local/0/9E/00/387B986D75B72A7C39DA94B8767_F0608861_15EAEC.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/4/2C/F8/C0C11BB7413931A1BC231F2F00B_29C9236A_FE6B.jpg" vsbhref="vurl" vurl="/_vsl/42CF8C0C11BB7413931A1BC231F2F00B/29C9236A/FE6B" vheight="" vwidth="500" width="500" orisrc="/__local/9/A9/7C/F89E8801E6CF545D4B74B3DCFF1_A512D9A2_459218.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/E/E1/78/676EC5F6AE5FA547DB49AFBC53B_99FBA5E3_15AFC.jpg" vsbhref="vurl" vurl="/_vsl/EE178676EC5F6AE5FA547DB49AFBC53B/99FBA5E3/15AFC" vheight="" vwidth="500" width="500" orisrc="/__local/8/D3/9C/83C56331CAC1CC3520EC43B7C5C_024F2844_4BBEC1.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/3/08/BD/C4F80B937F46BAE0CCDAE1EAFB7_0BF30545_28ABD.jpg" alt="28ABD" vsbhref="vurl" vurl="/_vsl/308BDC4F80B937F46BAE0CCDAE1EAFB7/0BF30545/28ABD" vheight="" vwidth="500" width="500" orisrc="/__local/C/08/6B/0408D89C3860A769F7CE1132558_3A7D577B_88917E.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/0/22/D4/8C6220AB468AC1E42EEFF0DDDE5_6CA5E7EF_22281.jpg" vsbhref="vurl" vurl="/_vsl/022D48C6220AB468AC1E42EEFF0DDDE5/6CA5E7EF/22281" vheight="" vwidth="500" width="500" orisrc="/__local/2/CF/C8/B9D28685DE2F76E025C5E2550F2_26CC72B8_AC6880.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/3/82/B9/8E4DB20D24B271B1C7048AF7FD9_18F86655_20403.jpg" vsbhref="vurl" vurl="/_vsl/382B98E4DB20D24B271B1C7048AF7FD9/18F86655/20403" vheight="" vwidth="500" width="500" orisrc="/__local/9/EB/7B/0FAF371F8DF52C652726388320F_8E9962FF_3A70BB.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/4/8C/7E/89D01EDBCAA8B51C17AB6261DF5_400EFDAA_1964D.jpg" vsbhref="vurl" vurl="/_vsl/48C7E89D01EDBCAA8B51C17AB6261DF5/400EFDAA/1964D" vheight="" vwidth="500" width="500" orisrc="/__local/9/6B/0A/D83022DFFC2576193165A2BA91C_FDD3B93A_31B780.jpg" class="img_vsb_content"></p>
+<p style="text-align: center">
+ <img src="/__local/E/9C/51/60AE8537E089A736F75C2FE488A_7ABB3548_17CF2.jpg" vsbhref="vurl" vurl="/_vsl/E9C5160AE8537E089A736F75C2FE488A/7ABB3548/17CF2" vheight="" vwidth="500" width="500" orisrc="/__local/9/B7/94/E00EF2468FA9E32A22E6316977A_002EBE59_B313C.jpg" class="img_vsb_content"> 
+ <img src="/__local/A/6F/84/D4C950E42F8DB945C340EE42F5A_49B7A370_1ADD5.jpg" alt="1ADD5" vsbhref="vurl" vurl="/_vsl/A6F84D4C950E42F8DB945C340EE42F5A/49B7A370/1ADD5" vheight="" vwidth="500" width="500" orisrc="/__local/3/77/8D/00727771CF4733134C134B81C5A_698B7EC3_2C50D2.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;"><strong>站军姿、走队列、整理着装</strong></p>
+<p class="vsbcontent_img">
+ <img src="/__local/3/CE/D0/7AD6E928EECBD4ABC3E85992590_B1CBFB7A_4F93A.jpg" vsbhref="vurl" vurl="/_vsl/3CED07AD6E928EECBD4ABC3E85992590/B1CBFB7A/4F93A" vheight="" vwidth="500" width="500" orisrc="/__local/F/46/94/E636C4C9BF3F8E22194E0CA030C_B7A665CB_121BC18.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/F/FC/27/F160512239980D53D210D8CFC98_5B2FA8E0_3B22C.jpg" vsbhref="vurl" vurl="/_vsl/FFC27F160512239980D53D210D8CFC98/5B2FA8E0/3B22C" vheight="" vwidth="500" width="500" orisrc="/__local/5/85/4B/5FE8A2DB0904C6335497187B614_44C5356A_116D7D7.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/E/62/E0/064EFA0D68B8ACA4B2AF4DAE426_5F016F83_4B4AA.jpg" alt="4B4AA" vsbhref="vurl" vurl="/_vsl/E62E0064EFA0D68B8ACA4B2AF4DAE426/5F016F83/4B4AA" vheight="" vwidth="500" width="500" orisrc="/__local/D/A1/49/7B83DB09A1724E41DAC304DC483_517E9CE7_5DB5A8.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/E/B1/2D/D43B071500496205FA36EC7D2DF_48C0AF0B_1F724.jpg" vsbhref="vurl" vurl="/_vsl/EB12DD43B071500496205FA36EC7D2DF/48C0AF0B/1F724" vheight="" vwidth="500" width="500" orisrc="/__local/A/AB/4B/860FF22858B7EC7B19468327A34_69F6A213_442843.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/A/3A/AD/637CD215B7B80D8F1C0EA515168_A11E5A63_23841.jpg" vsbhref="vurl" vurl="/_vsl/A3AAD637CD215B7B80D8F1C0EA515168/A11E5A63/23841" vheight="" vwidth="500" width="500" orisrc="/__local/4/DD/F2/837D66508F2C5FD0A9F5F9AF522_812CEBE9_10548DB.jpg" class="img_vsb_content"></p>
+<p style="text-align: center;"><strong>军训第一餐</strong></p>
+<p class="vsbcontent_img">
+ <img src="/__local/6/BB/AC/DFF542AE50C8B2A8A1DF7B455CC_1D281447_D8C6.jpg" alt="D8C6" vsbhref="vurl" vurl="/_vsl/6BBACDFF542AE50C8B2A8A1DF7B455CC/1D281447/D8C6" vheight="" vwidth="500" width="500" orisrc="/__local/0/7A/7E/CDBF364D2C3B0D2D52E18350725_8B7E4F5D_318925.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/0/57/AF/25D6BD197DA0458DC6927A847B4_CB96BD3B_2398B6.bmp" vsbhref="vurl" vurl="/_vsl/057AF25D6BD197DA0458DC6927A847B4/CB96BD3B/2398B6" vheight="" vwidth="500" width="500" orisrc="/__local/0/57/AF/25D6BD197DA0458DC6927A847B4_CB96BD3B_2398B6.bmp" class="img_vsb_content"></p>
+<p style="text-align: center;"><strong>第一次唱响军歌</strong></p>
+<p class="vsbcontent_img">
+ <img src="/__local/7/24/23/2A8C896481005116E68333FF77E_11729E21_20088.jpg" alt="20088" vsbhref="vurl" vurl="/_vsl/724232A8C896481005116E68333FF77E/11729E21/20088" vheight="" vwidth="500" width="500" orisrc="/__local/5/0E/E6/2F6DB4C5F401DD4DD2687EFB5B9_E4CE056E_8D1C86.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/D/E6/60/3A2A7C8F054E7523DC04F838129_E0E6DF04_17392.jpg" alt="17392" vsbhref="vurl" vurl="/_vsl/DE6603A2A7C8F054E7523DC04F838129/E0E6DF04/17392" vheight="" vwidth="500" width="500" orisrc="/__local/1/47/87/A9EFFEF85029305C0D7DF5627CE_C86D3046_7542A1.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/1/BC/47/9779E22C572AFA823334178AF42_5F8BA01C_18AD2.jpg" alt="18AD2" vsbhref="vurl" vurl="/_vsl/1BC479779E22C572AFA823334178AF42/5F8BA01C/18AD2" vheight="" vwidth="500" width="500" orisrc="/__local/0/40/BB/31BEE2C010221D47D28F0B77C05_EB2448A3_783047.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/8/D0/B9/5F806901D4507850298CAA276F9_C61D538D_15505.jpg" alt="15505" vsbhref="vurl" vurl="/_vsl/8D0B95F806901D4507850298CAA276F9/C61D538D/15505" vheight="" vwidth="500" width="500" orisrc="/__local/7/57/36/9C4600EB6DF7AA587C6AD5E3DAC_AECB8275_75B33F.jpg" class="img_vsb_content"></p>
+<p class="vsbcontent_img">
+ <img src="/__local/A/10/F8/E95A8ED3679CD8A1B2C2E26AAD2_5FB683D7_1ADB3.jpeg" alt="1ADB3" vsbhref="vurl" vurl="/_vsl/A10F8E95A8ED3679CD8A1B2C2E26AAD2/5FB683D7/1ADB3" vheight="" vwidth="500" width="500" orisrc="/__local/C/7D/AF/28E1A97F1CEDE646BF99FEF0275_7B26E25E_D76003.jpeg" class="img_vsb_content"></p>
+<p>新奇又充满活力的军训第一天结束啦，同学们也经历了许多不一样的“第一次”，让我们继续期待明天精彩的军训旅程吧！</p>
+<p><br /></p>
+<p><span style="color: rgb(127, 127, 127);">摄影 | 杨雨桐、陈露、莫越、殷展鹏、李合淳、曾妍</span></p>
+<p class="vsbcontent_end"><span style="color: rgb(127, 127, 127);">编辑 | 林宇轩、杨雨桐</span></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4648.htm">军训新闻 | 胡百精副校长视察2019级本科生军训团筹备组织情况</a></p>
+        <p>下一条：<a href="4646.htm">军训新闻 | 中国人民大学2019级本科生军训开营仪式举行</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

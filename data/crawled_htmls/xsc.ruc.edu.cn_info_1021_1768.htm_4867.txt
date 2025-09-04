@@ -1,0 +1,534 @@
+http://xsc.ruc.edu.cn/info/1021/1768.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>关于2012—2013学年学生奖励评审工作的通知-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,关于2012—2013学年学生奖励评审工作的通知" />
+<META Name="description" Content="各学院、校团委、体育部：根据教育部奖学金相关评审通知工作要求和《中国人民大学学生奖励管理办法》之规定，为充分发挥奖优促学的激励作用，现启动我校2012-2013学年学生奖励评审工作，并将有关工作通知如下：一、..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',1768,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>关于2012—2013学年学生奖励评审工作的通知</h3>
+            <i>发布日期：2013-09-25　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start"><strong>各学院、校团委、体育部：</strong></p>
+<p>根据教育部奖学金相关评审通知工作要求和《中国人民大学学生奖励管理办法》之规定，为充分发挥奖优促学的激励作用，现启动我校2012-2013学年学生奖励评审工作，并将有关工作通知如下：</p>
+<p><strong>一、参评对象</strong></p>
+<p>（一）个人奖项：限二年级及以上年级在籍全日制脱产本科生、研究生、第二学生学位生和港澳台侨学生；延期毕业学生不予参评；留学生可参评荣誉类奖学金，不参评其他类奖项。</p>
+<p>（二）集体奖项：申报“先进班集体”限非新生班级；申报“文明宿舍”为全校非新生宿舍；申报“优秀社团”限在学校正式注册并成立至少满一年。</p>
+<p><strong>二、奖项设置</strong></p>
+<p>我校2012—2013学年学生奖励项目包括个人奖项和集体奖项，具体内容如下：</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0"><tr><td><p><strong>学生奖励</strong></p>
+</td><td><p><strong>奖励类别</strong></p>
+</td><td><p><strong>奖励项目</strong></p>
+</td><td><p><strong>评选对象</strong></p>
+</td></tr><tr><td rowspan="20"><p>个人奖项</p>
+</td><td rowspan="3"><p>荣誉类奖学金</p>
+</td><td><p>吴玉章奖学金</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td><p>宝钢奖学金</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td><p>校长特别奖学金</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td rowspan="5"><p>学习类奖学金</p>
+</td><td><p>本科生学习优秀奖学金（含社会赞助）</p>
+</td><td><p>本</p>
+</td></tr><tr><td><p>国家励志奖学金</p>
+</td><td><p>本</p>
+</td></tr><tr><td><p>博士生国家奖学金</p>
+</td><td><p>博</p>
+</td></tr><tr><td><p>硕士生国家奖学金</p>
+</td><td><p>硕</p>
+</td></tr><tr><td><p>研究生社会赞助类奖学金</p>
+</td><td><p>研</p>
+</td></tr><tr><td rowspan="8"><p>专项类奖学金</p>
+</td><td><p>科研创新奖学金</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td><p>优秀班干部奖学金</p>
+</td><td><p>本</p>
+</td></tr><tr><td><p>优秀学生干部奖学金</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td><p>文体优秀奖学金</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td><p>社会工作与志愿服务奖学金</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td><p>基础学科奖学金</p>
+</td><td><p>本</p>
+</td></tr><tr><td><p>国学基础奖学金</p>
+</td><td><p>硕、本（国学）</p>
+</td></tr><tr><td><p>港澳及华侨学生奖学金、台湾学生奖学金</p>
+</td><td><p>研、本（港澳台侨生）</p>
+</td></tr><tr><td rowspan="4"><p>荣誉称号</p>
+</td><td><p>三好学生</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td><p>优秀研究生</p>
+</td><td><p>研</p>
+</td></tr><tr><td><p>优秀学生兼职辅导员</p>
+</td><td><p>研（助管）</p>
+</td></tr><tr><td><p>十佳宿舍长、优秀宿舍长</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td rowspan="3"><p>集体奖项</p>
+</td><td><p>班集体</p>
+</td><td><p>先进班集体</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td><p>学生宿舍</p>
+</td><td><p>十佳宿舍、文明宿舍</p>
+</td><td><p>研、本</p>
+</td></tr><tr><td><p>学生社团</p>
+</td><td><p>标兵社团、优秀社团</p>
+</td><td><p>全校</p>
+</td></tr></table><p><strong>三、参评条件</strong></p>
+<p>（一）参评时段：本次奖励评审工作综合考察申报学生和集体在2012-2013学年的具体表现，时限为2012年9月1日至2013年8月31日。</p>
+<p>（二）参评学生和集体应坚持四项基本原则，拥护党的政策，爱国爱校，守法诚信。违反国家法律受到司法或行政处罚，或者受到党纪、团纪和学校行政处分的个人和集体，不得参加本学年度奖励的评定。</p>
+<p>（三）有一门或以上科目不及格者，不得参评本学年度个人奖项。</p>
+<p><strong>四、评审程序与基本日程安排</strong></p>
+<p><strong>（一）制定奖励工作方案（9月初—9月20日）</strong></p>
+<p>学生处根据国家、学校和社会赞助奖学金设置情况制定本学年度奖励项目设置、经费预算及评审工作方案。</p>
+<p><strong>（二）启动奖励工作程序（9月25日）</strong></p>
+<p>召开奖励评审工作会议，下发《中国人民大学关于2012-2013学年学生奖励评审工作的通知》。</p>
+<p><strong>（三）各学院、校团委和体育部完成初评、公示及申报（9月25日-10月18日 ）</strong></p>
+<p>1．各学院公示吴玉章和宝钢奖学金候选人推荐名单（9月23日前）；</p>
+<p>2．各学院推荐上报吴玉章和宝钢奖学金候选人（9月25日前）；</p>
+<p>3．各学院完成学年鉴定，各学院、校团委和体育部完成奖励初评，并公示各类奖励项目推荐名单（不含吴玉章和宝钢奖学金）（10月14日前）；</p>
+<p>4．校团委、体育部把所评奖项名单转学生所属学院（10月17日前）；</p>
+<p>5．各学院上报各类奖励项目推荐名单（不含吴玉章和宝钢奖学金）（10月18日前）。</p>
+<p><strong>（四）学校评审及上报审批（10月30日）</strong></p>
+<p>1．吴玉章奖学金公开竞评：10月23日前；</p>
+<p>2．学校完成审核并公示：10月28日前；</p>
+<p>3．学生工作委员会审定及上报：10月30日前</p>
+<p><strong>（五）市级奖项评比、</strong><strong>奖励名单公布及表彰（11月）</strong></p>
+<p><strong>以上评审工作各项日程安排在实际工作过程中可能会有所调整。</strong></p>
+<p><strong>五、材料提交说明</strong></p>
+<p><strong>材料提交时间：</strong>10月18日下午17:00前。</p>
+<p><strong>（一）奖学金需提交的材料及邮箱</strong></p>
+<p>需提交的材料：《2012-2013学年奖学金推荐名单汇总表》、各类奖学金学生申请表。</p>
+<p>请各学院将纸质版评审材料报至学生处615室（联系人：储著斌，电话：62514807），电子版材料也请一并发送至：zizhuban@ruc.edu.cn邮箱。</p>
+<p><strong>（二）</strong><strong>优秀学生兼职辅导员和先进班集体</strong><strong>需提交的材料及邮箱</strong></p>
+<p>需提交的材料：《优秀学生兼职辅导员推荐推荐名单》、《2012-2013学年学院推荐校级先进班集体汇总表》、《中国人民大学校级先进班集体登记表》、按照“五好”标准撰写的2000字左右的班级特色事迹材料、班级成员名单和班级成员获奖证明复印件。</p>
+<p>请各学院于将纸质版评审材料报至学生处619室（联系人：任宪伟，电话：62512596），电子版材料也请一并发送至：banjiti@ruc.edu.cn邮箱。</p>
+<p><strong>（三）文明宿舍、优秀宿舍长需提交的材料及邮箱</strong></p>
+<p>需提交的材料：《文明宿舍申报表》。</p>
+<p>请各学院将纸质版评审材料报至学生处619室（联系人：袁世琨，电话：62515533），电子版材料也请一并发送至：zhusufudao@ruc.edu.cn邮箱。</p>
+<p><strong>（四）优秀社团需提交的材料及邮箱</strong></p>
+<p>需提交的材料：《优秀社团申报表》。</p>
+<p>评选相关材料报至校团委科研楼A座804室（联系人：潘晨，电话：62511889），电子版材料也请一并发送至：rucslpyb@126.com邮箱。</p>
+<p><strong>六、工作要求</strong></p>
+<p>（一）评奖评优工作关乎学生切身利益，请各学院党政领导班子高度重视，切实按照“公平、公正、公开”原则，确保程序规范，评审公平，过程公开，结果公正，圆满完成各项评审工作任务。</p>
+<p>（二）各单位需按照国家、学校奖励评审工作有关规定和本通知要求，依照奖励范围、评审条件和评审名额等各项具体要求，严格评审，规范操作。</p>
+<p>（三）各单位应切实做好奖励评审的宣传工作，确保工作透明，学生知晓。</p>
+<p>（四）各单位应严格遵循公示工作要求，初评结果在本单位范围内进行在不少于3天的公示，广泛听取师生意见，并及时处理异议。</p>
+<p>（五）按教育部要求，各学院需成立由学院主要领导任主任委员，研究生导师、行政管理人员和研究生代表任委员的<strong>研究生国家奖学金评审委员会</strong>，负责本学院研究生国家奖学金的组织评审工作。请各学院于9月27日前将委员会名单报学生工作部（处）（北区食堂615室）备案，名单需由学院主管领导签字并加盖公章。</p>
+<p><strong>七、注意事项</strong></p>
+<p><strong>（一）奖励额度</strong></p>
+<p>为促进公平，扩大奖励覆盖面，更有效发挥奖学金的激励作用，学生个人奖项所获奖励金额原则上不超过10000元人民币（研究生国家奖学金除外），以适当限制奖励额度，请各学院在安排奖项分配时予以注意。</p>
+<p><strong>（二）学习类奖学金</strong></p>
+<p>为优化学习类奖学金获奖同学结构，原则上同一学生只能获得一项学习类奖学金（差额评选项目除外）。</p>
+<p>国家励志奖学金需在家庭经济困难学生（学校认定的贫困生数据库中学生）中评选，且不能与国家奖学金同时兼得。国家励志奖学金获奖学生须为其备注对应可获得学习优秀奖学金的等级。</p>
+<p><strong>（三）专项类奖学金</strong></p>
+<p>优秀学生干部与优秀班干部奖学金不能兼得。</p>
+<p>校团委、体育部所评选专项类奖学金项目获奖同学名单经公示后转交学生所在学院，由各学院统一上报给学生处，学院无需对其再次公示，但需在名单备注栏注明由校团委或体育部推荐。</p>
+<p><strong>（四）研究生学习类奖学金</strong></p>
+<p>研究生只能获得研究生国家奖学金和研究生学习类社会赞助类奖学金项目中一项。</p>
+<p><strong>（五）校级“三好学生”</strong></p>
+<p>申报学生需至少获得一项2012-2013年度学生奖励。</p>
+<p><strong>（六）上学期末转专业的学生在原就读学院进行参评。</strong></p>
+<p>附件一: <a href="/__local/F/CC/94/149B8901D3B5FA9F03CEFBCA2F6_234F0744_325187.zip?e=.zip">奖学金评审材料</a></p>
+<p>附件二: <a href="/__local/A/67/47/DEF31B9AA21F07FB9E21ECF37BD_86A4966A_B1C0.rar?e=.rar">班集体、学生兼职辅导员评审材料</a></p>
+<p>附件三: <a href="/__local/3/EC/FB/58927C474C4F21B1249001463E3_2ED8B3FC_35C51.rar?e=.rar">文明宿舍、优秀宿舍长评审材料</a></p>
+<p>附件四: <a href="/__local/C/C2/5A/AA9AC9FB7001216E03943C798CA_367B9938_7A00.doc?e=.doc">“标兵社团”、“优秀社团”申报表</a> </p>
+<p>学生工作部（处）</p>
+<p>2013年9月24日</p>
+<p class="vsbcontent_end">（联系人：储著斌，电话：62514807）</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

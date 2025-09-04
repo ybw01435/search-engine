@@ -1,0 +1,423 @@
+http://xsc.ruc.edu.cn/info/1022/4751.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>形势与政策专题研讨课 | 坚持党对人才工作的全面领导-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,形势,政策,专题研讨,专题,研讨,坚持,人才,工作,全面,领导" />
+<META Name="description" Content="12月15日，一场内容深刻、讨论热烈的形势与政策专题研讨课在立德楼906开讲。中国人民大学党委书记张东刚教授，副校长胡百精教授以“坚持党对人才工作的全面领导”为主题讲授“形势与政策”专题研讨课。中国人民大学劳动人事学院院长杨伟国教授，马克思主义学院杨德山教授应邀到现场导学。马克思主义学院党委书记兼常务副院长王易，副院长宋学勤，党委副书记、专职辅导员朱岩，专职辅导员李晓雨，班主任王莅，博士生江烜；劳动人..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4751,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>形势与政策专题研讨课 | 坚持党对人才工作的全面领导</h3>
+            <i>发布日期：2021-12-17　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;">12月15日，一场内容深刻、讨论热烈的形势与政策专题研讨课在立德楼906开讲。</p>
+<p style="text-indent: 2em;">中国人民大学党委书记张东刚教授，副校长胡百精教授以“坚持党对人才工作的全面领导”为主题讲授“形势与政策”专题研讨课。中国人民大学劳动人事学院院长杨伟国教授，马克思主义学院杨德山教授应邀到现场导学。</p>
+<p style="text-align: center">
+ <img src="/__local/1/C2/09/7093739278DD76D5FC6B5AA2DD3_FB9CD5DE_1EB6F.jpeg" width="500" alt="1EB6F" vsbhref="vurl" vurl="/_vsl/1C2097093739278DD76D5FC6B5AA2DD3/FB9CD5DE/1EB6F" vheight="" vwidth="500" orisrc="/__local/1/C2/09/7093739278DD76D5FC6B5AA2DD3_FB9CD5DE_1EB6F.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">马克思主义学院党委书记兼常务副院长王易，副院长宋学勤，党委副书记、专职辅导员朱岩，专职辅导员李晓雨，班主任王莅，博士生江烜；劳动人事学院党委书记唐鑛，党委副书记、专职辅导员吴自强，专职辅导员李佳琦，班级辅导员姜龙钰作为助教为同学们答疑解惑。</p>
+<p style="text-indent: 2em;">马克思主义学院马克思主义理论专业2019级本科班、劳动人事学院2021级本科3班的40余名同学参与课程学习。党委学生工作部、教务处、校团委负责人到场学习观摩。</p>
+<p style="text-indent: 2em;">此次研讨课以视频教学、专题导学、分组研讨、教师总结相结合的小班研讨模式展开。</p>
+<p style="text-indent: 2em; text-align: center;"><strong>精心导学 鞭辟入里</strong></p>
+<p style="text-indent: 2em;">课程开始，师生共同观看导学视频短片，学习习近平总书记在中央人才工作会议上的重要讲话精神。</p>
+<p style="text-align: center">
+ <img src="/__local/0/90/73/27076F4431FAE612B4DB26ADBA7_815C09E2_16C18.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/0907327076F4431FAE612B4DB26ADBA7/815C09E2/16C18" vheight="" vwidth="500" orisrc="/__local/0/90/73/27076F4431FAE612B4DB26ADBA7_815C09E2_16C18.jpeg" class="img_vsb_content"> 
+ <img src="/__local/7/29/7D/7B4168B0FDCE39EB0021D496467_B730E164_14CA3.jpeg" width="500" alt="14CA3" vsbhref="vurl" vurl="/_vsl/7297D7B4168B0FDCE39EB0021D496467/B730E164/14CA3" vheight="" vwidth="500" orisrc="/__local/7/29/7D/7B4168B0FDCE39EB0021D496467_B730E164_14CA3.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">杨德山教授和杨伟国教授结合自身研究领域，分别就“党对人才工作全面领导的历程和经验”和“深入领会中央人才工作会议精神的五个关键词”两个主题进行导学。</p>
+<p style="text-indent: 2em;">杨德山教授从新民主主义革命时期、社会主义革命和建设时期、改革开放和社会主义现代化建设新时期、中国特色社会主义新时代四个阶段讲授了百年来党对人才工作全面领导的历程，总结了四条党对人才工作全面领导的经验：百年间党的人才工作紧密围绕党的事业、党的政治路线和中心任务展开，党始终将政治领导放在首位，真诚、平等地与人才交往，创造条件并鼓励人才在实践中成长、成熟。</p>
+<p style="text-align: center">
+ <img src="/__local/9/8E/B3/8663F9A3EC84BAF564EB80C7B63_E5BCD0BD_1314A.jpeg" width="500" alt="1314A" vsbhref="vurl" vurl="/_vsl/98EB38663F9A3EC84BAF564EB80C7B63/E5BCD0BD/1314A" vheight="" vwidth="500" orisrc="/__local/9/8E/B3/8663F9A3EC84BAF564EB80C7B63_E5BCD0BD_1314A.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">杨伟国教授从新征程与大问题出发，结合 “党的领导”、“创新”、“战略人才力量”、“人才制度”、“人才自主培养”五个关键词为同学们深度讲解中央人才工作会议精神。他表示，中央人才工作会议精神也充分体现了习近平总书记对青年的关心和期待，同学们要不负所托，成为锻炼真本领、掌握硬实力的新时代爱党爱国人才。</p>
+<p style="text-align: center">
+ <img src="/__local/E/5D/EA/B0AB951E34A3D312BB02A47226B_313449D9_EABB.jpeg" width="500" alt="EABB" vsbhref="vurl" vurl="/_vsl/E5DEAB0AB951E34A3D312BB02A47226B/313449D9/EABB" vheight="" vwidth="500" orisrc="/__local/E/5D/EA/B0AB951E34A3D312BB02A47226B_313449D9_EABB.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">马克思主义学院博士生宣讲团讲师、2019级党的建设专业博士研究生江烜以“培养优秀人才，铸就伟大荣光”为题作主题分析，表示作为青年，要紧跟党的步伐，学好本领，挖掘潜能，为党和国家的事业积蓄力量。</p>
+<p style="text-align: center">
+ <img src="/__local/5/77/C6/2400CE4DE5694B36677131F2907_B47A9258_12683.jpeg" width="500" alt="12683" vsbhref="vurl" vurl="/_vsl/577C62400CE4DE5694B36677131F2907/B47A9258/12683" vheight="" vwidth="500" orisrc="/__local/5/77/C6/2400CE4DE5694B36677131F2907_B47A9258_12683.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>问答交流 师生互动</strong></p>
+<p style="text-indent: 2em;">在研讨交流环节，老师和同学们分为四个小组，结合研讨话题进行了充分的讨论交流。同学们与名师面对面，踊跃发言提问，在老师的引导下，提出问题，交流思考，分享感悟。</p>
+<p style="text-align: center">
+ <img src="/__local/B/DD/32/92D82773D1FC14C17521652E6A3_1FDB7850_1AC7C.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/BDD3292D82773D1FC14C17521652E6A3/1FDB7850/1AC7C" vheight="" vwidth="500" orisrc="/__local/B/DD/32/92D82773D1FC14C17521652E6A3_1FDB7850_1AC7C.jpeg" class="img_vsb_content"> 
+ <img src="/__local/0/D3/44/E72D32EEAC9F06C448F1FF8BCF8_15928A9F_182F7.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/0D344E72D32EEAC9F06C448F1FF8BCF8/15928A9F/182F7" vheight="" vwidth="500" orisrc="/__local/0/D3/44/E72D32EEAC9F06C448F1FF8BCF8_15928A9F_182F7.jpeg" class="img_vsb_content"> 
+ <img src="/__local/5/87/84/EEDF472A615FC75EA4629DE1814_A62F27DB_19241.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/58784EEDF472A615FC75EA4629DE1814/A62F27DB/19241" vheight="" vwidth="500" orisrc="/__local/5/87/84/EEDF472A615FC75EA4629DE1814_A62F27DB_19241.jpeg" class="img_vsb_content"> 
+ <img src="/__local/3/EC/BC/250CE7C26DBFF3D027EAF2B7FCD_88ED395F_1D44B.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/3ECBC250CE7C26DBFF3D027EAF2B7FCD/88ED395F/1D44B" vheight="" vwidth="500" orisrc="/__local/3/EC/BC/250CE7C26DBFF3D027EAF2B7FCD_88ED395F_1D44B.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">研讨结束后，荆瑞、赵博雅、王守康、周锟阳四位同学从对会议精神的学习、高校人才培养以及作为中国人民大学的学生应该怎么做等角度，代表小组汇报了同学们思考感悟。</p>
+<p style="text-align: center">
+ <img src="/__local/0/2E/1C/62B2E2339E3D296C9FA1FF8D8BA_9376DEEF_1495C.jpeg" width="500" alt="1495C" vsbhref="vurl" vurl="/_vsl/02E1C62B2E2339E3D296C9FA1FF8D8BA/9376DEEF/1495C" vheight="" vwidth="500" orisrc="/__local/0/2E/1C/62B2E2339E3D296C9FA1FF8D8BA_9376DEEF_1495C.jpeg" class="img_vsb_content"> 
+ <img src="/__local/9/53/BC/5118FA4C4A5D19A9C049C94D09B_1FB9D4F3_13E2F.jpeg" width="500" alt="13E2F" vsbhref="vurl" vurl="/_vsl/953BC5118FA4C4A5D19A9C049C94D09B/1FB9D4F3/13E2F" vheight="" vwidth="500" orisrc="/__local/9/53/BC/5118FA4C4A5D19A9C049C94D09B_1FB9D4F3_13E2F.jpeg" class="img_vsb_content"> 
+ <img src="/__local/6/A6/AE/DF8C2E325822562270774D31EC6_BA39B057_14D4B.jpeg" width="500" alt="14D4B" vsbhref="vurl" vurl="/_vsl/6A6AEDF8C2E325822562270774D31EC6/BA39B057/14D4B" vheight="" vwidth="500" orisrc="/__local/6/A6/AE/DF8C2E325822562270774D31EC6_BA39B057_14D4B.jpeg" class="img_vsb_content"> 
+ <img src="/__local/E/7A/AB/22500D74A38B88DF254762B56CE_1CD74C5C_13CF0.jpeg" width="500" alt="13CF0" vsbhref="vurl" vurl="/_vsl/E7AAB22500D74A38B88DF254762B56CE/1CD74C5C/13CF0" vheight="" vwidth="500" orisrc="/__local/E/7A/AB/22500D74A38B88DF254762B56CE_1CD74C5C_13CF0.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;"><strong>精练总结 高屋建瓴</strong></p>
+<p style="text-indent: 2em;">胡百精副校长对同学们的课前思考及课上分享表示高度肯定。他表示，习近平总书记在中央人才工作会议的重要讲话高屋建瓴、视野宏大、内涵丰富、思想深刻，是新时代人才工作的纲领性文件。他勉励同学们谨记总书记对青年寄予的希望，将自身成长成才的奋斗历程融入中华民族伟大复兴的历史洪流中，努力成长为堪当民族复兴大任的新时代人才。</p>
+<p style="text-align: center">
+ <img src="/__local/0/0C/86/B3E219357842B4A80FB0FBF48E0_FC561749_13991.jpeg" width="500" alt="13991" vsbhref="vurl" vurl="/_vsl/00C86B3E219357842B4A80FB0FBF48E0/FC561749/13991" vheight="" vwidth="500" orisrc="/__local/0/0C/86/B3E219357842B4A80FB0FBF48E0_FC561749_13991.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">张东刚书记最后作课程总结。他以“主题鲜明、设计合理，导得深、动得真”的评价，充分肯定了整堂课的教学成效，希望同学们在课后结合课堂上的收获进一步深化理解，充分学习领会中央人才工作会议的重要精神。</p>
+<p style="text-align: center">
+ <img src="/__local/1/47/CC/F27C1539486270271B68003E93F_E004E128_18193.jpeg" width="500" alt="18193" vsbhref="vurl" vurl="/_vsl/147CCF27C1539486270271B68003E93F/E004E128/18193" vheight="" vwidth="500" orisrc="/__local/1/47/CC/F27C1539486270271B68003E93F_E004E128_18193.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">围绕课程主题，张东刚书记勉励同学们要从中国共产党的百年成就与经验、中华民族伟大复兴战略全局和世界百年未有之大变局，以及青年一代的责任使命三个角度认真学习领会中央人才工作会议精神，梳理会议的历史背景，领会会议的历史意义，把握会议的核心要义，掌握会议的本质内涵，并在学习的过程中把自己摆进去，强化使命担当，听党话、跟党走，把自己培养成为党和国家需要的高水平复合型人才，奋进新时代的强国一代，扎根中国大地做大事，为中华民族复兴伟业贡献智慧和力量。</p>
+<p style="text-indent: 0em;">此次“形势与政策”专题研讨课收到了同学们的积极反馈：</p>
+<p style="text-indent: 2em;">马克思主义学院2019级本科生高嘉潞学习感悟：<span style="text-indent: 2em;">本次课程通过视频学习、专家导学、小组研讨、教师总结的课堂形式，为我们生动地解读了党的人才工作会议精神，这对于我来说是一种全新的授课体验。在小组研讨环节，同学们针对老师讲授的内容积极发言，总结收获，提出思考，通过老师们的精辟解答进一步深化认识，学习得到进一步的拓展。张东刚书记最后的总结特别令我印象深刻，他强调要为党和社会主义事业培养可靠的接班人，真正的立德树人不能仅仅停留在口头上，更要落实到实践中，要融入到青年人才的内心里，让我很受触动。这堂课让我更加明白了坚持党对人才工作的全面领导的重大意义，更加清楚理想信念对于我们的重要作用，在未来的学习生活中，我会把所学理论应用于实践，牢记习近平总书记对青年的希望嘱托，不断进步成长。</span></p>
+<p style="text-indent: 2em;">劳动人事学院2021级本科生周锟阳学习感悟：<span style="text-indent: 2em;">本次研讨课带给我一种严肃却又不失活泼的讨论体验。在导学环节，导学专家做了拓展引申，带领我们从多角度认识理解党的人才工作，为我的学习延伸了视角。在后面的研讨环节中，我和老师们面对面交流感想心得、思考问题出路。在一步一步的引导下，大家一起进行了颇有纵深的讨论，这为我今后进行讨论学习提供了优秀的样板。更重要的是，这堂课使我对党的领导和党的人才工作都有了更深层次的认识理解。张东刚书记的讲授既有深度又引人入胜，对今天的研讨做了一个完美的收官，让我深刻意识到，我们人大学子要铁肩义担强国梦，不负韶华为人民。</span></p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4789.htm">“我和我的人大”师生恳谈会（第2期）顺利举办！</a></p>
+        <p>下一条：<a href="4750.htm">春风化雨润人心，五年来，我们一直在路上</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

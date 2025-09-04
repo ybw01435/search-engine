@@ -1,0 +1,470 @@
+http://xsc.ruc.edu.cn/info/1021/4120.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>关于2020届毕业生图像采集工作的通知-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,关于,2020,毕业生,毕业,图像,采集,工作,通知" />
+<META Name="description" Content="​ 2020届毕业生：    为保证毕业生学历证书发放、学历电子注册、毕业后学信网在线学历认证等相关工作顺利进行，请2020届毕业生同学按照规定的时间和要求完成图像采集。具体安排如下： 一、图像采集范围    （一）我校2020届全体毕业生（含春季及夏季毕业生），包括本科生、硕士研究生、博士研究生，含延期毕业学生。 （二）往年已参加毕业生图像采集但未按时毕业、预计于2020年毕业的学生，此次图像采集仍需参加。二、图像采集..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',4120,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/style/component/news/content/format2.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>关于2020届毕业生图像采集工作的通知</h3>
+            <i>发布日期：2019-11-22　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content_2"><div class="v_news_content">
+<style><!--  /* Font Definitions */  @font-face {font-family:宋体; panose-1:2 1 6 0 3 1 1 1 1 1;} @font-face {font-family:"Cambria Math"; panose-1:2 4 5 3 5 4 6 3 2 4;} @font-face {font-family:Calibri; panose-1:2 15 5 2 2 2 4 3 2 4;} @font-face {font-family:方正小标宋简体;} @font-face {font-family:仿宋; panose-1:2 1 6 9 6 1 1 1 1 1;} @font-face {font-family:"\@宋体"; panose-1:2 1 6 0 3 1 1 1 1 1;} @font-face {font-family:"\@仿宋";} @font-face {font-family:"\@方正小标宋简体";}  /* Style Definitions */  p.MsoNormal, li.MsoNormal, div.MsoNormal {margin:0cm; margin-bottom:.0001pt; text-align:justify; text-justify:inter-ideograph; font-size:10.5pt; font-family:"Calibri",sans-serif;} p.MsoHeader, li.MsoHeader, div.MsoHeader {mso-style-link:"页眉 字符"; margin:0cm; margin-bottom:.0001pt; text-align:center; vsb_temp-mode:char; border:none; padding:0cm; font-size:9.0pt; font-family:"Calibri",sans-serif;} p.MsoFooter, li.MsoFooter, div.MsoFooter {mso-style-link:"页脚 字符"; margin:0cm; margin-bottom:.0001pt; vsb_temp-mode:char; font-size:9.0pt; font-family:"Calibri",sans-serif;} span.a {mso-style-name:"页眉 字符"; mso-style-link:页眉;} span.a0 {mso-style-name:"页脚 字符"; mso-style-link:页脚;} .MsoChpDefault {font-size:10.0pt; font-family:"Calibri",sans-serif;} @page WordSection1 {size:595.3pt 841.9pt; margin:72.0pt 72.0pt 72.0pt 72.0pt; vsb_temp:15.6pt;} div.WordSection1 {page:WordSection1;}  /* List Definitions */  ol {margin-bottom:0cm;} ul {margin-bottom:0cm;} --></style>
+<div class="WordSection1" style="vsb_temp: 15.6pt;">
+ <p class="MsoNormal" style="text-align: center;"><strong><span style="font-family: 方正小标宋简体; font-size: 22pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">&nbsp;</span></span></strong></p>
+ <p class="MsoNormal"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">2020</span><span style="font-family: 仿宋; font-size: 16pt;">届毕业生：</span></p>
+ <p class="MsoNormal"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">&nbsp;&nbsp;&nbsp; </span><span style="font-family: 仿宋; font-size: 16pt;">为保证毕业生学历证书发放、学历电子注册、毕业后学信网在线学历认证等相关工作顺利进行，请<span lang="EN-US">2020</span>届毕业生同学按照规定的时间和要求完成图像采集。具体安排如下： </span></p>
+ <p class="MsoNormal" style="text-indent: 0cm; margin-left: 0cm;"><strong><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">一、</span></strong><strong><span style="font-family: 仿宋; font-size: 16pt;">图像采集范围</span></strong></p>
+ <p class="MsoNormal"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">&nbsp;&nbsp;&nbsp; </span><span style="font-family: 仿宋; font-size: 16pt;">（一）我校<span lang="EN-US">2020</span>届全体毕业生（含春季及夏季毕业生），包括本科生、硕士研究生、博士研究生，含延期毕业学生。 </span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">（二）往年已参加毕业生图像采集但未按时毕业、预计于<span lang="EN-US">2020</span>年毕业的学生，此次图像采集仍需参加。</span></p>
+ <p class="MsoNormal"><strong><span style="font-family: 仿宋; font-size: 16pt;">二、图像采集单位</span></strong></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">根据教育部《关于高等教育学历证书像片电子图像采集工作程序及要求的通知》（教毕指<span lang="EN-US">[2002]4</span>号）第三条，“由中国图片社完成高等教育学历证书像片电子图像信息采集工作”。中国图片社有限责任公司于<span lang="EN-US">2017</span>年<span lang="EN-US">12</span>月正式委托北京美天易拍网络技术有限公司（易拍数码影像中心）承担包括我校在内的北京部分高校毕业生图像采集工作。</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">毕业生采集的照片需由该公司及时上传教育部学信网，以保证学历电子注册信息可用于网上查询和学历认证。学生若未按本通知要求拍摄图像而影响毕业手续办理或毕业后无法进行学信网学历认证，责任自负。</span></p>
+ <p class="MsoNormal"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">&nbsp;&nbsp; &nbsp;</span><span style="font-family: 仿宋; font-size: 16pt;">如需了解详细信息，可访问易拍数码影像中心公众号“易拍证照”进行查询。</span></p>
+ <p class="MsoNormal"><strong><span style="font-family: 仿宋; font-size: 16pt;">三、图像采集安排及费用说明</span></strong></p>
+ <p class="MsoNormal"><span style="font-family: 仿宋; font-size: 16pt;">（一）校内集中拍摄</span></p>
+ <p class="MsoNormal"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">1.</span><span style="font-family: 仿宋; font-size: 16pt;">图像采集时间、地点</span></p>
+ <p class="MsoNormal" style="text-indent: -48pt; margin-left: 79.9pt;"><span style="font-family: 仿宋; font-size: 16pt;">时间：<span lang="EN-US">11</span>月<span lang="EN-US">28</span>日（周四）、<span lang="EN-US">29</span>日（周五）、<span lang="EN-US">30</span>日（周六）</span></p>
+ <p class="MsoNormal" style="margin-left: 79.8pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">8</span><span style="font-family: 仿宋; font-size: 16pt;">：<span lang="EN-US">00-12</span>：<span lang="EN-US">00</span>，<span lang="EN-US"> 13</span>：<span lang="EN-US">00-17</span>：<span lang="EN-US">00</span>。 </span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">地点：世纪馆北大厅、世纪馆北<span lang="EN-US">102</span>室</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">（各学院学生分时段前来采集图像的安排见附件一） </span></p>
+ <p class="MsoNormal"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">2.</span><span style="font-family: 仿宋; font-size: 16pt;">注意事项</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">（<span lang="EN-US">1</span>）认真填写《高等教育学历认证图像采集信息表》（信息表及填写规范见附件<span lang="EN-US">2</span>、<span lang="EN-US">3)</span>。该表可提前下载打印填妥后带到采集地点交给拍摄工作人员，也可于采集地点现场填写。</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">（<span lang="EN-US">2</span>）拍照时请勿穿着蓝色服装，保持头发整齐<span lang="EN-US">,</span>可适当化淡妆。</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">（<span lang="EN-US">3</span>）拍照现场注意保管好个人财物。</span></p>
+ <p class="MsoNormal"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">3.</span><span style="font-family: 仿宋; font-size: 16pt;">收费标准</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">根据中国图片社《关于证照信息采集收费标准的说明》，现场拍照采集收取照片工本费<span lang="EN-US">20 </span>元<span lang="EN-US">/</span>人（含<span lang="EN-US">1</span>寸数码彩照<span lang="EN-US"> 4 </span>张、<span lang="EN-US">2</span>寸数码彩照<span lang="EN-US"> 6 </span>张），学生在拍摄当天直接向拍摄工作人员以现金或电子支付方式缴纳费用。现场拍摄一律不提供原图。如需要原图，请在<span lang="EN-US">2020</span>年<span lang="EN-US">3</span>月<span lang="EN-US">1</span>日后，自行前往易拍实体店索取（须缴纳原图光盘制作工本费<span lang="EN-US">10</span>元）。</span></p>
+ <p class="MsoNormal" style="text-indent: 0cm; margin-left: 0cm;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">（二）</span><span style="font-family: 仿宋; font-size: 16pt;">补拍</span></p>
+ <p class="MsoNormal"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">1.</span><span style="font-family: 仿宋; font-size: 16pt;">图像采集时间、地点</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">无法参加校内集中拍摄的学生，请在集中拍摄后<span lang="EN-US">4</span>周内前往易拍数码影像实体店补拍。</span></p>
+ <div style="padding: 1pt 4pt; border: 1pt solid rgb(0, 0, 0); border-image: none;">
+  <p class="MsoNormal" style="border-width: medium medium 0.5pt; border-style: none none solid; border-color: rgb(0, 0, 0); padding: 0cm 0cm 1pt; border-image: none;"><strong><span style="font-family: 仿宋; font-size: 16pt;">易拍数码影像中心<span lang="EN-US"> | </span>高校毕业数码证照补拍点 </span></strong></p>
+  <p class="MsoNormal" style="border-width: medium medium 0.5pt; border-style: none none solid; border-color: rgb(0, 0, 0); padding: 1pt 0cm; border-image: none;"><strong><span style="font-family: 仿宋; font-size: 16pt;">地点：东三环中路国贸桥（地铁<span lang="EN-US">C</span>出口），建外<span lang="EN-US">SOHO</span>东区<span lang="EN-US">2</span>号楼<span lang="EN-US">1803</span>房间</span></strong></p>
+  <p class="MsoNormal" style="border-width: medium medium 0.5pt; border-style: none none solid; border-color: rgb(0, 0, 0); padding: 1pt 0cm; border-image: none;"><strong><span style="font-family: 仿宋; font-size: 16pt;">时间：<span lang="EN-US">9:30</span>—<span lang="EN-US">12:00 13:00</span>—<span lang="EN-US">17:00</span>（周二<span lang="EN-US">--</span>周日，周一、法定节日及高校寒暑假期（<span lang="EN-US">2</span>月<span lang="EN-US">/8</span>月）休息）</span></strong></p>
+  <p class="MsoNormal" style="padding: 1pt 0cm 0cm; border: rgb(0, 0, 0); border-image: none;"><strong><span style="font-family: 仿宋; font-size: 16pt;">电话：<span lang="EN-US">58691620</span>（正常营业时间，无需预约）</span></strong></p>
+ </div>
+ <p class="MsoNormal"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">2.</span><span style="font-family: 仿宋; font-size: 16pt;">收费标准</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">根据中国图片社《关于证照信息采集收费标准的说明》，补拍收取照片工本费<span lang="EN-US">30</span>元<span lang="EN-US">/</span>人（含<span lang="EN-US">1</span>寸数码彩照<span lang="EN-US"> 4 </span>张、<span lang="EN-US">2</span>寸数码彩照<span lang="EN-US"> 6 </span>张、提供学信网学历照片电子版原图），于补拍时直接向易拍实体店缴纳。补拍一般为拍摄后<span lang="EN-US">10</span>天取件。</span></p>
+ <p class="MsoNormal"><span style="font-family: 仿宋; font-size: 16pt;">（三）自主提交</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">未能参加校内集中拍摄且不能在规定时间内参加补拍的毕业生，本人自行联系易拍数码影像中心提交个人数码照片（含<span lang="EN-US">1</span>寸数码彩照<span lang="EN-US"> 4 </span>张、<span lang="EN-US">2</span>寸数码彩照<span lang="EN-US"> 6 </span>张、提供学信网学历照片电子版原图）。届时将根据如下标准审核照片，不符合标准的照片将被退回。</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">1.</span><span style="font-family: 仿宋; font-size: 16pt;">标准蓝色背景，正面免冠</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">2.</span><span style="font-family: 仿宋; font-size: 16pt;">数字文件为拍摄原文件，除裁剪外不得有任何处理 ，图像大小在<span lang="EN-US">30K-900K</span>之间，格式为<span lang="EN-US">jpg</span></span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">3.</span><span style="font-family: 仿宋; font-size: 16pt;">头部占画面比例合适（头部高度约占画面<span lang="EN-US">1/2</span>）</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">4.</span><span style="font-family: 仿宋; font-size: 16pt;">图像清晰，色彩自然</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">5.</span><span style="font-family: 仿宋; font-size: 16pt;">图像命名为身份证号，不能添加学号、姓名、空格等其他字符</span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">6.</span><span style="font-family: 仿宋; font-size: 16pt;">非生活照、手机自拍照、美化美颜照<span lang="EN-US">&nbsp;&nbsp;&nbsp; </span></span></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><strong><span style="font-family: 仿宋; font-size: 16pt;">由于学历学位证书照片、学信网学历认证照片技术要求较高，建议毕业生优先选择校内集中拍摄或实体店补拍，确保顺利完成图像采集。</span></strong></p>
+ <p class="MsoNormal"><strong><span style="font-family: 仿宋; font-size: 16pt;">四、工作联系人</span></strong></p>
+ <p class="MsoNormal" style="text-indent: 32pt;"><span style="font-family: 仿宋; font-size: 16pt;">学籍管理办公室 李老师 电话：<span lang="EN-US">62512788</span></span></p>
+ <p class="MsoNormal" style="text-align: center; margin-right: 32pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+ <p class="MsoNormal" style="text-align: center; margin-right: 32pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="font-family: 仿宋; font-size: 16pt;">学生处</span></p>
+ <p class="MsoNormal" style="text-align: right;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">2019</span><span style="font-family: 仿宋; font-size: 16pt;">年<span lang="EN-US">11</span>月<span lang="EN-US">20</span>日</span></p>
+ <p class="MsoNormal"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">&nbsp;</span></p>
+ <p class="MsoNormal"><span style="font-family: 仿宋; font-size: 16pt;">附件：</span></p>
+ <p class="MsoNormal" style="text-align: left;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">&nbsp;&nbsp;&nbsp; 1</span><span style="font-family: 仿宋; font-size: 16pt;">、<span lang="EN-US">2020</span>届毕业生图像采集具体时间、地点安排<span lang="EN-US">(</span>分学院）</span></p>
+ <p class="MsoNormal" style="text-align: left;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">&nbsp;&nbsp;&nbsp; 2</span><span style="font-family: 仿宋; font-size: 16pt;">、《高等教育学历认证图像采集信息表》</span></p>
+ <p class="MsoNormal" style="text-align: left; margin-right: 32pt;"><span lang="EN-US" style="font-family: 仿宋; font-size: 16pt;">&nbsp;&nbsp;&nbsp; 3</span><span style="font-family: 仿宋; font-size: 16pt;">、《高等教育学历认证图像采集信息表》填写规范<span lang="EN-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></p>
+</div>
+</div></div><div id="div_vote_id"></div>
+    
+    <p>
+        <UL style="list-style-type:none;"> 
+            <li>附件【<a href="/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1472610366&wbfileid=3659473" target="_blank">2020届毕业生图像采集具体时间、地点安排（分学院）.docx</a>】已下载<span id="nattach3659473"><script language="javascript">getClickTimes(3659473,1472610366,"wbnewsfile","attach")</script></span>次</li>
+            <li>附件【<a href="/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1472610366&wbfileid=3659471" target="_blank">《高等教育学历认证图像采集信息表》.doc</a>】已下载<span id="nattach3659471"><script language="javascript">getClickTimes(3659471,1472610366,"wbnewsfile","attach")</script></span>次</li>
+            <li>附件【<a href="/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1472610366&wbfileid=3659472" target="_blank">《高等教育学历认证图像采集信息表》填写规范.doc</a>】已下载<span id="nattach3659472"><script language="javascript">getClickTimes(3659472,1472610366,"wbnewsfile","attach")</script></span>次</li>
+        </UL>
+    </p>
+ </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

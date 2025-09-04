@@ -1,0 +1,414 @@
+http://xsc.ruc.edu.cn/info/1022/4626.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>投笔从戎赓传承，军营舞台在召唤 | 达人来了——与退伍大学生士兵面对面活动成功举办-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,投笔从戎,从戎,传承,军营,舞台,召唤,达人,来了,退伍,大学生,大学,学生,士兵,面对面,面对,对面,活动,成功,举办" />
+<META Name="description" Content="近日，“达人来了——与退伍大学生士兵面对面”交流活动在学生活动中心求是讲堂举办，我校8位优秀退役大学生代表周晓辉、彭厚坚、邓远豪、邢得正、尼玛扎西、李田雨、孟祥铮及蒋成向来自全校各学院近百名同学分享了他们从军的经历和感悟，号召同学们将爱国之心化为报国之行，积极投身军旅报效祖国，让青春在军营中绽放出耀眼的光彩。宣讲会伊始，大家共同回顾了习近平总书记给南开大学8名新入伍大学生回信的新闻报道视频，感悟..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4626,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>投笔从戎赓传承，军营舞台在召唤 | 达人来了——与退伍大学生士兵面对面活动成功举办</h3>
+            <i>发布日期：2021-05-28　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">近日，“达人来了——与退伍大学生士兵面对面”交流活动在学生活动中心求是讲堂举办，我校8位优秀退役大学生代表周晓辉、彭厚坚、邓远豪、邢得正、尼玛扎西、李田雨、孟祥铮及蒋成向来自全校各学院近百名同学分享了他们从军的经历和感悟，号召同学们将爱国之心化为报国之行，积极投身军旅报效祖国，让青春在军营中绽放出耀眼的光彩。</p>
+ <p>宣讲会伊始，大家共同回顾了习近平总书记给南开大学8名新入伍大学生回信的新闻报道视频，感悟习近平总书记对广大青年学子参军报国的殷切期望和深情勉励。</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/2/51/14/30FA095F1E89D6605048B1EE56A_90DC8E14_E52B.jpg" vsbhref="vurl" vurl="/_vsl/2511430FA095F1E89D6605048B1EE56A/90DC8E14/E52B" vheight="" vwidth="500" orisrc="/__local/2/51/14/30FA095F1E89D6605048B1EE56A_90DC8E14_E52B.jpg" class="img_vsb_content"></p>
+ <p>随后，党委人民武装部副部长邓晖老师作征兵政策宣讲。她从当代大学生为什么要参军讲起，详细介绍了今年的征兵政策，勉励大家携笔从戎、参军报国，响应祖国号召和时代呼唤，传承人大红色基因，把热血挥洒到实现强军梦的伟大实践之中，在军队这个大舞台上施展才华，在军营这个大熔炉里淬炼成钢。</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/3/FF/F7/41C86D2D60790AD5BB32DD3782E_4564B4D5_A4D6.jpg" vsbhref="vurl" vurl="/_vsl/3FFF741C86D2D60790AD5BB32DD3782E/4564B4D5/A4D6" vheight="" vwidth="500" orisrc="/__local/3/FF/F7/41C86D2D60790AD5BB32DD3782E_4564B4D5_A4D6.jpg" class="img_vsb_content"></p>
+ <p>接着，8名优秀退役大学生代表依次上台以访谈的形式与现场同学分享他们的军营故事与感悟。</p>
+ <p>李田雨用视频展示了女兵的飒爽英姿和部队的工作生活。李田雨表示，参军入伍带给了自己人格的塑造，部队严明的生活纪律带来了良好生活习惯的养成，在遇到问题时也有了迎难而上的勇气和克服困难的韧劲。在军营中，她对“平凡而伟大”有了更加深刻的认识，她鼓励同学们投身军营，勇担属于青年一代的历史使命。</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/9/25/7A/B126DEBF0A5E53346346421D53F_FD851085_8411.jpg" vsbhref="vurl" vurl="/_vsl/9257AB126DEBF0A5E53346346421D53F/FD851085/8411" vheight="" vwidth="500" orisrc="/__local/9/25/7A/B126DEBF0A5E53346346421D53F_FD851085_8411.jpg" class="img_vsb_content"></p>
+ <p>“我深深地觉得，军营是个好地方，值得我们以青春之名去奋斗。”周晓辉和大家分享了在他人生迷茫时刻选择参军入伍后的蜕变和成长。714天，714篇日记，他把军营生活的一点一滴凝聚在笔尖，记录下动人的迷彩青春。用自己创办微信公众号“一号哨位”的经历告诉同学们，部队中有别处没有的风景，也能为个人发展提供广阔的舞台。他相信每位学子在经历军旅生涯的历练后，都会由衷地感谢参军的两年时光。&nbsp;</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/E/F1/C8/AECA17ACF8E3EDE94D67997418F_558B503A_8AEA.jpg" vsbhref="vurl" vurl="/_vsl/EF1C8AECA17ACF8E3EDE94D67997418F/558B503A/8AEA" vheight="" vwidth="500" orisrc="/__local/E/F1/C8/AECA17ACF8E3EDE94D67997418F_558B503A_8AEA.jpg" class="img_vsb_content"></p>
+ <p>彭厚坚向大家讲述了他参军的心路历程，在湘潭红色基因的指引下，他心中早已有了军旅生涯的种子，参军入伍是对红色精神的传承和发扬。“作为研究生，24岁是我可以报名参军的最后一次机会。”他讲到，在军队中自己的专业知识有了更广阔的舞台，在军旅题材的雕刻、书法创作过程中，他将个人专业与部队文化建设相结合，留下了属于自己的独家青春记忆。</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/E/19/46/7CBA06BA634C1F08C68CDC43133_EF942125_AD9A.jpg" vsbhref="vurl" vurl="/_vsl/E19467CBA06BA634C1F08C68CDC43133/EF942125/AD9A" vheight="" vwidth="500" orisrc="/__local/E/19/46/7CBA06BA634C1F08C68CDC43133_EF942125_AD9A.jpg" class="img_vsb_content"></p>
+ <p>作为专业第一，邓远豪的参军之路有些与众不同，他称决心考出专业第一的目的就是为了证明自己已经做好了参军的准备。“参军两年，我一直在探索，如何让我这名大学生士兵为部队多做些贡献。”他认为军队给他的最大收获便是进一步培养了他不畏困难的决心和勇气。他用自己参加军营大比武的经历告诉大家，军队可以带给人全方位的磨炼，在军营“淬炼成钢”后可以用更加乐观积极的态度去面对生活中出现的困难。</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/9/02/48/D3BD75CFF10689E4E095AB199A3_33CCBF2D_B0C1.jpg" vsbhref="vurl" vurl="/_vsl/90248D3BD75CFF10689E4E095AB199A3/33CCBF2D/B0C1" vheight="" vwidth="500" orisrc="/__local/9/02/48/D3BD75CFF10689E4E095AB199A3_33CCBF2D_B0C1.jpg" class="img_vsb_content"></p>
+ <p>邢得正介绍了他在海军服役的情况，他以部队服役期间所了解的英雄事迹，勉励同学们传承红色基因，勇担时代使命。他通过自己的求职经历向大家分享退役大学生士兵在求职中的相关政策和优势，并表示参军入伍是一生都不会后悔的选择。</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/B/4D/5F/F2D6C100CCE661B376C2D0C133F_E8C045C6_A2DE.jpg" vsbhref="vurl" vurl="/_vsl/B4D5FF2D6C100CCE661B376C2D0C133F/E8C045C6/A2DE" vheight="" vwidth="500" orisrc="/__local/B/4D/5F/F2D6C100CCE661B376C2D0C133F_E8C045C6_A2DE.jpg" class="img_vsb_content"></p>
+ <p>尼玛扎西分享了他在西藏军区的部队生活，在回忆自己的军旅生活时，他表示戍边执行任务的过程让他心智更加成熟也更加珍惜现在的生活，吃苦的过程让他更加懂得感恩和知足，两年的从军经历对个人成长起到了重要的作用和积极的影响，应征入伍是青春无悔的选择。&nbsp;</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/B/6F/9D/1B8B9C716E5362C5F4CEE17BC30_F988682B_9384.jpg" vsbhref="vurl" vurl="/_vsl/B6F9D1B8B9C716E5362C5F4CEE17BC30/F988682B/9384" vheight="" vwidth="500" orisrc="/__local/B/6F/9D/1B8B9C716E5362C5F4CEE17BC30_F988682B_9384.jpg" class="img_vsb_content"></p>
+ <p>孟祥铮用一曲嘹亮的军歌把全体听众带回了充满热血的军营，他用自己参加演习和训练的经历展现了军旅生活的丰富多彩。“军营真的不只有五公里和一些摔摔打打，更多的是对我们的淬炼以及带给我们成长上的蜕变。”他为保家卫国的那段时光感到荣耀，通过引用广为流传的俗语“不当兵后悔一辈子”表达了他对军营的怀念和对其他同学参军意愿的支持。</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/A/5B/EF/C188669838ACECCB02132981354_2B94BC39_5FD0.jpg" vsbhref="vurl" vurl="/_vsl/A5BEFC188669838ACECCB02132981354/2B94BC39/5FD0" vheight="" vwidth="500" orisrc="/__local/A/5B/EF/C188669838ACECCB02132981354_2B94BC39_5FD0.jpg" class="img_vsb_content"></p>
+ <p>“既是兵，也是学生”，蒋成介绍了自己在新兵营中难忘的经历。他表示，专业知识在军营中同样有用武之地。他积极发挥自己的专业特长，每周为单位官兵开设普法课堂，讲授法律知识，解答法律问题，并以自己在军营中通过设定目标的方式完成司法考试这一事例，勉励同学们在部队中做好本职工作的同时也要坚持学业上的精进。</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/3/38/47/0D3EB0F5DBB893A9D9F4E9F57E3_1E482CD7_9986.jpg" vsbhref="vurl" vurl="/_vsl/338470D3EB0F5DBB893A9D9F4E9F57E3/1E482CD7/9986" vheight="" vwidth="500" orisrc="/__local/3/38/47/0D3EB0F5DBB893A9D9F4E9F57E3_1E482CD7_9986.jpg" class="img_vsb_content"></p>
+ <p>在互动环节中，退役大学生代表们针对同学们个性化的问题做了专门的讲解，解答了同学们的疑惑。</p>
+ <p style="text-align: center;">
+  <img width="500" src="/__local/A/1A/6D/FE52EFC954D41251C92E81241E6_5D6D31C8_E073.jpg" vsbhref="vurl" vurl="/_vsl/A1A6DFE52EFC954D41251C92E81241E6/5D6D31C8/E073" vheight="" vwidth="500" orisrc="/__local/A/1A/6D/FE52EFC954D41251C92E81241E6_5D6D31C8_E073.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_end">宣讲结束，同学们意犹未尽，继续向嘉宾咨询问题，并踊跃来到现场设立的信息收集处，留下自己的报名信息，表明愿为国防建设贡献出自己的力量。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4606.htm">中国人民大学举行学生工作系统表彰大会</a></p>
+        <p>下一条：<a href="4596.htm">心潮澎湃！这堂思政课，我们从大历史观看百年党史</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

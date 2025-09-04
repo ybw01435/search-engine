@@ -1,0 +1,516 @@
+http://xsc.ruc.edu.cn/info/1022/5142.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>军训进行时 | “人大红”遇见“军博绿”：军强才能国安！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,军训,进行,行时,人大,大红,遇见,才能,国安" />
+<META Name="description" Content="9月15日，在国防教育日即将到来之际，中国人民大学2023级本科生军训团全体师生到中国人民革命军事博物馆参观学习。感受大国重器，回望历史长河中国人民革命军事博物馆是中国第一个综合类军事博物馆，位于北京市复兴路9号。展览大楼于1958年10月兴建，1959年7月建成，1960年8月1日正式开放，是向国庆10周年献礼的首都十大建筑之一，馆藏文物以党领导的国防和人民军队文物实物、中国人民解放军军事史、中国古近代军事文物和世界军..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5142,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>军训进行时 | “人大红”遇见“军博绿”：军强才能国安！</h3>
+            <i>发布日期：2023-09-16　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;"><span style="font-size: 16px;">9月15日，在国防教育日即将到来之际，中国人民大学2023级本科生军训团全体师生到中国人民革命军事博物馆参观学习。</span></p>
+<p style="text-align: center"><img src="/__local/5/78/20/8CA9F64F5F9037F0A4DD0E4CE09_BA39A386_2C4FE.jpg" width="500" vsbhref="vurl" vurl="/_vsl/578208CA9F64F5F9037F0A4DD0E4CE09/BA39A386/2C4FE" vheight="" vwidth="500" orisrc="/__local/5/78/20/8CA9F64F5F9037F0A4DD0E4CE09_BA39A386_2C4FE.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/EA/64/9BAFE8676772E3D698C97899927_BB677342_3E2AD.jpg" width="500" vsbhref="vurl" vurl="/_vsl/CEA649BAFE8676772E3D698C97899927/BB677342/3E2AD" vheight="" vwidth="500" orisrc="/__local/C/EA/64/9BAFE8676772E3D698C97899927_BB677342_3E2AD.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/0C/84/3B56298B5DBD1EB77B55ACE6760_132DEE2F_1380B.png" width="500" vsbhref="vurl" vurl="/_vsl/F0C843B56298B5DBD1EB77B55ACE6760/132DEE2F/1380B" vheight="" vwidth="500" orisrc="/__local/2/7B/E7/65744CC90E1132A2A279C180D9E_D163E85F_101A32.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/50/D4/B6F51D69F49C229A5CF368F0623_1780AE21_309AE.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B50D4B6F51D69F49C229A5CF368F0623/1780AE21/309AE" vheight="" vwidth="500" orisrc="/__local/B/50/D4/B6F51D69F49C229A5CF368F0623_1780AE21_309AE.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/D3/E6/F4D7B98DBAC586ACA516EC1F3C6_0E75A080_3E6C6.jpg" width="500" vsbhref="vurl" vurl="/_vsl/CD3E6F4D7B98DBAC586ACA516EC1F3C6/0E75A080/3E6C6" vheight="" vwidth="500" orisrc="/__local/C/D3/E6/F4D7B98DBAC586ACA516EC1F3C6_0E75A080_3E6C6.jpg" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">感受大国重器，回望历史长河</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">中国人民革命军事博物馆是中国第一个综合类军事博物馆，位于北京市复兴路9号。展览大楼于1958年10月兴建，1959年7月建成，1960年8月1日正式开放，是向国庆10周年献礼的首都十大建筑之一，馆藏文物以党领导的国防和人民军队文物实物、中国人民解放军军事史、中国古近代军事文物和世界军事文物为主。</span></p>
+<p style="text-align: center"><img src="/__local/E/82/07/B821F05DF19D6CB300B5C5858B8_F917E21E_25973.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E8207B821F05DF19D6CB300B5C5858B8/F917E21E/25973" vheight="" vwidth="500" orisrc="/__local/E/82/07/B821F05DF19D6CB300B5C5858B8_F917E21E_25973.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">同学们依次参观 “新时代国防和军队建设成就展”“中国共产觉领导的革命战争陈列”“人民军队庆祝中国共产党成立100周年主题展览”和兵器大厅。行走在陈列之间，同学们身临其境，感受人民军队在中国共产党的领导下取得重大成果。</span></p>
+<p style="text-align: center"><img src="/__local/F/03/58/682905422A72DF452AF13728760_BC5A61A9_249DA.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F0358682905422A72DF452AF13728760/BC5A61A9/249DA" vheight="" vwidth="500" orisrc="/__local/F/03/58/682905422A72DF452AF13728760_BC5A61A9_249DA.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/17/24/A457F226AAD123450125E363249_F1B1F99F_2021E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/11724A457F226AAD123450125E363249/F1B1F99F/2021E" vheight="" vwidth="500" orisrc="/__local/1/17/24/A457F226AAD123450125E363249_F1B1F99F_2021E.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/DA/4B/0453CDBB897C61D86EE828E36E1_F9AB9EF4_44936.jpg" width="500" vsbhref="vurl" vurl="/_vsl/2DA4B0453CDBB897C61D86EE828E36E1/F9AB9EF4/44936" vheight="" vwidth="500" orisrc="/__local/2/DA/4B/0453CDBB897C61D86EE828E36E1_F9AB9EF4_44936.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/59/23/D249CEF9B3556626BED3A3E4A5C_4EB51ACA_4466D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F5923D249CEF9B3556626BED3A3E4A5C/4EB51ACA/4466D" vheight="" vwidth="500" orisrc="/__local/F/59/23/D249CEF9B3556626BED3A3E4A5C_4EB51ACA_4466D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/2B/A6/3D9988AE6B9FB5DF1D819732BB5_30CA20AC_202F0.jpg" width="500" vsbhref="vurl" vurl="/_vsl/32BA63D9988AE6B9FB5DF1D819732BB5/30CA20AC/202F0" vheight="" vwidth="500" orisrc="/__local/3/2B/A6/3D9988AE6B9FB5DF1D819732BB5_30CA20AC_202F0.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/5A/BF/A232C2AE7B11AB5201AD0E497CF_1B76FA14_4D5D7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/C5ABFA232C2AE7B11AB5201AD0E497CF/1B76FA14/4D5D7" vheight="" vwidth="500" orisrc="/__local/C/5A/BF/A232C2AE7B11AB5201AD0E497CF_1B76FA14_4D5D7.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/59/6F/3468C2B77C31286228A0A46D11B_04E2D002_4529E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7596F3468C2B77C31286228A0A46D11B/04E2D002/4529E" vheight="" vwidth="500" orisrc="/__local/7/59/6F/3468C2B77C31286228A0A46D11B_04E2D002_4529E.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/E0/0C/DC36DD1188F641511E7689783F1_4E286318_2D0DA.jpg" width="500" vsbhref="vurl" vurl="/_vsl/8E00CDC36DD1188F641511E7689783F1/4E286318/2D0DA" vheight="" vwidth="500" orisrc="/__local/8/E0/0C/DC36DD1188F641511E7689783F1_4E286318_2D0DA.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/AB/03/FF4609E7FB0085F04E5ED86092E_AEF3D1DA_FA0C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/EAB03FF4609E7FB0085F04E5ED86092E/AEF3D1DA/FA0C" vheight="" vwidth="500" orisrc="/__local/E/AB/03/FF4609E7FB0085F04E5ED86092E_AEF3D1DA_FA0C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/54/63/1D76B40FA8ABBB56BA7D060DA45_E05BF103_12E5C.png" width="500" vsbhref="vurl" vurl="/_vsl/054631D76B40FA8ABBB56BA7D060DA45/E05BF103/12E5C" vheight="" vwidth="500" orisrc="/__local/E/AE/53/30363CD391EBF92305D555F90B5_172180D4_11B93F.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/81/09/4CD7D3B5FDBECDFCE61A32DC9AC_74165A59_1B28D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/381094CD7D3B5FDBECDFCE61A32DC9AC/74165A59/1B28D" vheight="" vwidth="500" orisrc="/__local/3/81/09/4CD7D3B5FDBECDFCE61A32DC9AC_74165A59_1B28D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/97/CC/A9BE056593857982509A9925C22_6525C4A9_22458.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A97CCA9BE056593857982509A9925C22/6525C4A9/22458" vheight="" vwidth="500" orisrc="/__local/A/97/CC/A9BE056593857982509A9925C22_6525C4A9_22458.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/EB/DF/9DB0ED3F8CD5A2EACEC75132445_69901626_21954.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3EBDF9DB0ED3F8CD5A2EACEC75132445/69901626/21954" vheight="" vwidth="500" orisrc="/__local/3/EB/DF/9DB0ED3F8CD5A2EACEC75132445_69901626_21954.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/54/BD/781E7E78E72C273BC39C563E773_17BF1C3C_2B920.jpg" width="500" vsbhref="vurl" vurl="/_vsl/154BD781E7E78E72C273BC39C563E773/17BF1C3C/2B920" vheight="" vwidth="500" orisrc="/__local/1/54/BD/781E7E78E72C273BC39C563E773_17BF1C3C_2B920.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/36/5A/E997FBE8B42EDCB242E0D96C6BE_9EC777F4_3F6D2.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9365AE997FBE8B42EDCB242E0D96C6BE/9EC777F4/3F6D2" vheight="" vwidth="500" orisrc="/__local/9/36/5A/E997FBE8B42EDCB242E0D96C6BE_9EC777F4_3F6D2.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/D5/B9/BD120A36F7E18FF677A5F04747F_36B93D43_43EEA.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7D5B9BD120A36F7E18FF677A5F04747F/36B93D43/43EEA" vheight="" vwidth="500" orisrc="/__local/7/D5/B9/BD120A36F7E18FF677A5F04747F_36B93D43_43EEA.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/EB/08/379F176089147FDAC34EE02F88A_49BE7925_322FB.jpg" width="500" vsbhref="vurl" vurl="/_vsl/AEB08379F176089147FDAC34EE02F88A/49BE7925/322FB" vheight="" vwidth="500" orisrc="/__local/A/EB/08/379F176089147FDAC34EE02F88A_49BE7925_322FB.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">军旗熠熠，飞机架架，从战场到军博，它们见证着人民军队的忠诚与担当，见证着人民军队的不断发展。</span></p>
+<p style="text-align: center"><img src="/__local/7/C4/B1/4F43C72192AB64C03F68F1F6AC9_16E2A9E1_36E05.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7C4B14F43C72192AB64C03F68F1F6AC9/16E2A9E1/36E05" vheight="" vwidth="500" orisrc="/__local/7/C4/B1/4F43C72192AB64C03F68F1F6AC9_16E2A9E1_36E05.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/4E/19/52AA67D1649EC55BF689B385C1E_A933FEB5_35C9B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/54E1952AA67D1649EC55BF689B385C1E/A933FEB5/35C9B" vheight="" vwidth="500" orisrc="/__local/5/4E/19/52AA67D1649EC55BF689B385C1E_A933FEB5_35C9B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/31/07/B9CF3C91724D692C7A4BD89F482_2FA145D9_2E841.jpg" width="500" vsbhref="vurl" vurl="/_vsl/13107B9CF3C91724D692C7A4BD89F482/2FA145D9/2E841" vheight="" vwidth="500" orisrc="/__local/1/31/07/B9CF3C91724D692C7A4BD89F482_2FA145D9_2E841.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/E5/18/C07214F40CE28E5639BD95B3096_37C3A450_21F0C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BE518C07214F40CE28E5639BD95B3096/37C3A450/21F0C" vheight="" vwidth="500" orisrc="/__local/B/E5/18/C07214F40CE28E5639BD95B3096_37C3A450_21F0C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/21/00/D554EECECB3849BF7C9D94189E4_FD6006FF_23A96.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F2100D554EECECB3849BF7C9D94189E4/FD6006FF/23A96" vheight="" vwidth="500" orisrc="/__local/F/21/00/D554EECECB3849BF7C9D94189E4_FD6006FF_23A96.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/59/2D/3CAC4F42F3DA77CA115BBD42F00_7B2A4B77_200DD.jpg" width="500" vsbhref="vurl" vurl="/_vsl/4592D3CAC4F42F3DA77CA115BBD42F00/7B2A4B77/200DD" vheight="" vwidth="500" orisrc="/__local/4/59/2D/3CAC4F42F3DA77CA115BBD42F00_7B2A4B77_200DD.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/7F/44/F83874D53D81909499A9665007A_8A5D638D_1B11C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B7F44F83874D53D81909499A9665007A/8A5D638D/1B11C" vheight="" vwidth="500" orisrc="/__local/B/7F/44/F83874D53D81909499A9665007A_8A5D638D_1B11C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/91/DF/532D8810CCDF2AB013F8F1EFC4E_E095CB85_12A80.jpg" width="500" vsbhref="vurl" vurl="/_vsl/091DF532D8810CCDF2AB013F8F1EFC4E/E095CB85/12A80" vheight="" vwidth="500" orisrc="/__local/0/91/DF/532D8810CCDF2AB013F8F1EFC4E_E095CB85_12A80.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/DD/86/BB836AD71712EB1040D19E119F5_4225DE83_2E57B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/FDD86BB836AD71712EB1040D19E119F5/4225DE83/2E57B" vheight="" vwidth="500" orisrc="/__local/F/DD/86/BB836AD71712EB1040D19E119F5_4225DE83_2E57B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/1A/F2/FEEAB5B4E949CA0D7CEF3D69149_962A0DA8_1308C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F1AF2FEEAB5B4E949CA0D7CEF3D69149/962A0DA8/1308C" vheight="" vwidth="500" orisrc="/__local/F/1A/F2/FEEAB5B4E949CA0D7CEF3D69149_962A0DA8_1308C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/E2/45/B62080005332B5DDCC95868B8CC_E655056C_1CC1E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7E245B62080005332B5DDCC95868B8CC/E655056C/1CC1E" vheight="" vwidth="500" orisrc="/__local/7/E2/45/B62080005332B5DDCC95868B8CC_E655056C_1CC1E.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/1F/2D/C96F4EBFF0422C042E1BE055259_7D7680E6_20B0E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/11F2DC96F4EBFF0422C042E1BE055259/7D7680E6/20B0E" vheight="" vwidth="500" orisrc="/__local/1/1F/2D/C96F4EBFF0422C042E1BE055259_7D7680E6_20B0E.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/85/43/AA73312FE73ECA51741AB79067F_58DA4EA8_1AD67.jpg" width="500" vsbhref="vurl" vurl="/_vsl/18543AA73312FE73ECA51741AB79067F/58DA4EA8/1AD67" vheight="" vwidth="500" orisrc="/__local/1/85/43/AA73312FE73ECA51741AB79067F_58DA4EA8_1AD67.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/BB/D0/9AFD2C6FAE83C2BB321B24F6A1D_E07B1BD8_2C45E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9BBD09AFD2C6FAE83C2BB321B24F6A1D/E07B1BD8/2C45E" vheight="" vwidth="500" orisrc="/__local/9/BB/D0/9AFD2C6FAE83C2BB321B24F6A1D_E07B1BD8_2C45E.jpg" class="img_vsb_content"></p>
+<p><span style="font-size: 16px;">传承国防精神，致敬革命先烈</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">有一种信仰，经久不变；有一个梦想，接续传承。当“迷彩绿”与“人大红”相遇，当百年强军梦与新时代青年相逢，同学们写下这样的感想：</span></p>
+<p><span style="font-size: 16px;">清澈的爱，只为中国</span></p>
+<p><span style="font-size: 16px;">一营一连 姚熠羲</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在军博，路过的第一个令我印象深刻的地方是一面摆满英雄相片的红墙。我并不懂武器、不懂军备，只站过军姿、踢过正步，所以偶然之间和英雄的相片对视时，我想象起数十年前的战场——要如何在那样艰苦的环境下维持严明的纪律，要如何在复杂的战场中英勇杀敌。要有怎样的勇气才能为国为民牺牲一切，要有怎样的毅力才能咬牙坚持到最后一刻？</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">从小米加步枪到抗战胜利七十周年阅兵之盛况，我无法想象军人们付出了多少鲜血，无法想象科研工作者们付出了多少努力，无法想象中国人民一路走来如何艰苦卓绝，又如何谱写出共产党的苦难辉煌。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">生活在如今的中国，我真真切切地感到幸福。我亲历着这个美好的年代，我从不相信流言蜚语，我知道无论是从前的战争还是过去的疫情，“人民至上”的誓言至今仍穿透纸背铿锵有力——因为我亲眼看见了，我所见的即是真实。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">因为我相信他们，清澈的爱，只为中国。</span></p>
+<p><span style="font-size: 16px;">一面党旗，一片忠诚</span></p>
+<p><span style="font-size: 16px;">一营二连 张晓玉</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">“哪有什么岁月静好，只不过是有人替你负重前行”走进军事博物馆庄严的大门，我们怀着无比崇敬的情绪重温历史足迹，忆往昔峥嵘岁月，受益匪浅，感慨良多。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">“下次你路过，人间已无我，但我的国家依然是五岳向上，一切江河依然是滚滚向东,民族的意志永远向前”，革命烈士的精神跨越时空。我们看到扫雷队长杜富国被炸烂的军服，看到了战士们在帽子里留下的誓言，看到了英雄们诚挚的誓言......一面党旗，一片忠诚，一分誓言，一颗赤心，老一辈革命家正是在这样的环境中进行着中国最伟大的战争，我们永远不会忘记他们——我们最可爱的同志！</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">时光飞逝，如今，祖国科技高速发展，国防科技硕果累累，人民安全得到保证，在为祖国感到自豪的同时，我们还需居安思危，意识到自己承担的责任，时代在发展，未来我们还会遇到层出不穷的挑战，吾辈青年当不驰于空想，不骛于虚声，切身投入到伟大的国防事业当中。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">保护国防安全是每个人义不容辞的责任，前辈筚路蓝缕，吾辈更应珍惜前人用汗水和血泪造就的和平，长江后浪推前浪，为祖国的繁荣复兴贡献自己的一份力量，为国家安宁，人民幸福发挥自己的光和热！</span></p>
+<p><span style="font-size: 16px;">大好河山，寸土不让</span></p>
+<p><span style="font-size: 16px;">一营三连 张静涵</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">我看到了在二楼展示的人民军队缴获和使用的武器装备，特别是人民军队历史上的功勋武器，揭示了革命战争年代人民军队以弱胜强、以劣胜优的战斗精神和光荣传统，展示新中国兵器装备从无到有、再到强的发展历程。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">其中最触动我的是2020年6月15日中印边境冲突事件。外军公然违背与我方达成的共识，悍然越线挑衅，在交涉和激烈斗争中，团长祁发宝身先士卒，身负重伤；营长陈红军、战士陈祥榕突入重围营救，奋力反击，英勇牺牲；战士肖思远，突围后义无反顾返回营救战友，战斗至生命最后一刻；战士王焯冉，在渡河前出支援途中，拼力救助被冲散的战友脱险，自己却淹没在冰河之中。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">他们用自己的生命捍卫了国家主权和领土完整，换来了我们的和平与幸福，在展板旁边有一个很高的圆柱，上面有一串红色的数字。底下是几块刻有“大好河山，寸土不让”的石头。清澈的爱，只为祖国，大好河山，寸土不让。卫国戍边英雄们为捍卫国家领土主权、维护边境地区安宁献出了生命。英雄从未走远，精神薪火必将永远相传。我们要永远铭记英雄烈士们的事迹，勇于自强担当，挥洒青春热血，在祖国需要的地方建功立业。</span></p>
+<p><span style="font-size: 16px;">以史为鉴，不忘初心</span></p>
+<p><span style="font-size: 16px;">二营四连 潘怡灵</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">昨天上午我们参观了军事博物馆，深感震撼。当看到一幕幕的历史如此鲜活的摆在我们面前，随之而来的是忍不住的泪水。我们无法忘记前辈们所付出的心血，只有铭记历史，才能往前发展。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">中华民族正处腾飞之际，中国人面对世界，感受到的是摆脱旧社会、打开经济之窗、进行改革开放的动力，同时又面临着随时接受世界强国挑战、反对强权主义和恐怖主义，捍卫国家安全，保证国家长治久安的压力。在这种形势下，只有始终保持中华民族的凝聚力和创造力，继承先烈为中华民族建立的丰功伟绩，继承他们用生命培育的革命精神，始终保持万众一心，奋发图强，才能把中国特色社会主义事业不断推向前进。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">历史是一面镜子，我们明得失，知荣辱，求发展。如今中国已然处于高速发展的时代，但我们仍然要牢记“落后就要挨打”，不忘初心和使命，为了中华民族伟大复兴负重前行！</span></p>
+<p><span style="font-size: 16px;">无谓乎生死，只关乎家国</span></p>
+<p><span style="font-size: 16px;">二营五连 汪孙文</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在国防教育日的前夕，我们参观了中国人民革命军事博物馆。这是中国最大的军事博物馆，具有丰富的设施和先进的展品。初来北京的我们，第一次感受到了军队的力量。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">这是一个展示军事历史和装备的地方，充满了激动人心和令人敬畏的氛围。在博物馆的这一个小时里，我学到了很多关于军事的知识，还深深感受到了勇气、奉献、团结的力量。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">强国必须强军，军强才能国安。这句在展厅里的话无比打动我，我仿佛看到了几百年前中国人民在外国人的炮火下被蹂躏的场景，我同样也看到了中华人民军队在数百年里的成长与进步。不管是天上的歼20等雄鹰，还是地上的东风导弹，更有在海里的霸主三艘航母，让我切实感受到了中国人民站起来了的力量。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">这里的精神更是让人动容，这里有数不清的荣誉勋章，那都是中国军人毕生追求的目标。我看到了杜富国等革命战士的英姿，更感叹于四位在守卫边界而牺牲的战士，忘不了在展厅高高悬挂抗疫战士的亲笔签名。这就是中国军人，宁可前进一步死，绝不后退半步生的必胜观念。这才是真正的中国军魂！</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">无所谓生死，只关乎家国。是我在军博中国的最大收获，我们中国青年理应如此，清澈的爱只为祖国，还应努力做复兴栋梁，强国先锋，为中华崛起而奋斗。</span></p>
+<p><span style="font-size: 16px;">站在潮头，勇担使命</span></p>
+<p><span style="font-size: 16px;">二营六连 马晶瑄</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在刚刚参观过军事博物馆的展览后，我深感震撼与启发。这是一次难忘的经历，从历史文物到现代武器，这座军事博物馆展示了一个多世纪以来人类在战争领域所取得的进步。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">走进军事博物馆，我首先见证了中国的军事力量不断崛起的历程。勋章与奖状、战争场景的复原和军人的雕塑......无一不展示着军事底蕴的雄厚。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">走到现代军事科技的展馆，映入眼帘的是一艘艘军舰的模型，精致的小船模型在碧蓝的海面上乘风破浪，天河计算机与月球车模型陈列在两旁，展现出官兵科技素养的提高，坚持把提高官兵科技素养作为一项基础性工作来抓，在全军大力传播科学精神、普及科学知识，使学习科技、运用科技在全军蔚然成风。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">随后，我又参观到了张崇岫抗美援朝摄影作品展，生动展示了当年抗美援朝时的艰苦环境与士兵们的顽强精神。透过一幅幅黑白的照片，我仿佛看见他端着照相机同战友们一道，顶着枪林弹雨，一次次冲向火线，以惊人的毅力、超常的胆识、娴熟的摄影技术，拍摄了中国人民志愿军赴汤蹈火，顽强作战、殊死搏斗的英雄群像，记录了一场场战役的珍贵历史瞬间，留存了人民军队军事斗争史上以“钢少气多”力克“钢多气少”的宝贵影像档案。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">总的来说，参观军事博物馆是一项不可或缺的爱国主义教育活动，让我们深刻地了解了和平与安全的来之不易，认识到自身肩负的责任与使命，这为我未来的学习生活产生了重要的影响，同时也坚定了为祖国贡献自己力量的决心。</span></p>
+<p><span style="font-size: 16px;">强军才能国安</span></p>
+<p><span style="font-size: 16px;">三营七连 陈信成</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">“强军才能国安。”展览中的一句话不仅回答了当今中国为何重视国防事业发展之问，更是点明了一个在整条历史脉络当中亘古不变的道理。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">一走进军事博物馆的大门，两侧的浮雕便闯入视野，将中国厚重的历史里那贯穿始终的战争记录。从古时一场场关键战役，到近代史中辛亥革命，北伐战争等武装革命，再到党引领人民攘外安内的解放战争和抗美援朝……</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">军事永远是一个国家、一个政权得以留存的坚实基础。不论是宋朝的崇文抑武、三冗问题导致的靖康之耻，还是晚清时泱泱大国只因落后的军事力量让这个民族一次次受到重创竟然到了几近覆灭的程度，历史的教训无时不在提醒我们：强军！</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">“领航强军向复兴”，展览的名字印证了这一看法。在党的十八大以来，在习近平强军思想的引领下，这支军队不断加强思想支持，在党的集中领导下作风优良能打胜仗；这支军队不断进行科技创新，切实提升军队战斗力，护一方人民平安；这支军队不断开展改革，在体制、结构等方面提升治军效率，逐步建设为新时代的人民军队。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">“强军才能国安。”吾辈无需踌躇，而是要将绚丽青春融入祖国前进的洪流中，助力实现中华民族伟大复兴！</span></p>
+<p><span style="font-size: 16px;">钢铁长城不倒</span></p>
+<p><span style="font-size: 16px;">三营八连 吴彤雨风</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">曾经，我们的祖国千疮百孔；曾经，我们的家园遍体鳞伤。我们也曾有过危难的日子，然而现在，我们徜徉在无限欢乐的海洋。幸好有他们，无惧无畏的人民战士；幸好有它们，巍然屹立的钢铁长城。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">军博记录的，就是那一段前赴后继、舍生忘死的光辉历史；展厅陈列的，就是那一面岿然不动、御敌无数的铁血城墙。也许每一位男生都会流离驻足于满墙的各式枪械之前吧，那场景是何等的壮观——手枪小巧玲珑，步枪笔直坚挺；炮弹摄人心魄，军刀寒芒袭人；冲锋枪不怒自威，机枪雄伟挺拔。目光投向他们，如同一下穿越到了那个无谓生死的年代，站上了那个危机四伏的战场。也许每一把武器都锈迹斑斑，都沾着战士们的鲜血，但是正是这些锈迹刻下了历史的可歌可泣，正是这些鲜血绘就了如今的盛世荣光！我的心在颤抖，久久，我无法离去。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">有话说“没有想要保护的人，枪就成了无用的玩具”现在，它们躺在陈列柜中，静静地，候着人们去观赏，去嗟叹，去重温过往，它们似乎已经退下了自己曾经的光环；可是，在它们的记忆力，他们也曾保护着无数跟我们一样的普通人，它们也如同曾经的主人一样，即使终将消散在历史的长河，却依然会留下一个共同的响亮名号：英雄。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">钢铁长城，永远地保护着它的人民，永不倒下。</span></p>
+<p><span style="font-size: 16px;">铁血沥沥展英姿</span></p>
+<p><span style="font-size: 16px;">军旗熠熠耀忠魂</span></p>
+<p><span style="font-size: 16px;">三营九连 杨秦春晓</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">时维九月，序属三秋。帝都炎夏的热浪仍未退去，我们亦怀着滚烫如斯的心情，前往国家军事博物馆，瞻仰先辈卓著功勋，以抒吾辈强国之志。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">从石库门到天安门，从兴业路到复兴路，百年党史风华正茂；从南昌起义到三湾改编再到古田会议，强军战歌历久弥坚。而武器装备从美式到苏式再到自主研发，一路筚路蓝缕，终成可歌可泣的历史壮举。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">江山代有才人出，各领风骚数百年。一代代共产党人，一代代中国军人，以自己的血、汗、泪，乃至珍贵的生命，护佑天下苍生，扬我巍巍华夏。0079功勋喷气式歼击机上的9颗红星，是一级战斗英雄王海功勋的象征，也镌刻着中国空军的骄傲与荣光；“清澈的爱，只为中国”，是中印边界5名烈士在生命的最后一刻对祖国的深情告白。从钱七虎到程开甲再到沈忠芳，鼎鼎大名，国之干城；从辽宁舰到山东舰再到福建舰，初心依旧，勇往直前。黄继光、董存瑞、王杰；杜富国、陈红军、王继才，以及所有为了祖国繁荣昌盛殒身不恤的铁血军人，人民永远不会忘记！历史永远不会忘记！</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">一代人有一代人的使命，一代人有一代人的担当。前有英雄，繁星璀璨；后有来者，正气凛然。我辈莘莘学子，吾等人大后浪，当高举爱国强军旗帜，自觉投入时代洪流，共襄中华民族伟大复兴盛举！</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">目光所至，皆为华夏；五星闪耀，皆为信仰。愿以吾辈之青春，捍卫盛世之中华！</span></p>
+<p><span style="font-size: 16px;">热血赤胆，只为和平</span></p>
+<p><span style="font-size: 16px;">四营十连 李雨桐</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">踏入军博，最先映入眼眸的是三种色调——炽热的红，坚毅的白，璀璨的金，宛若这片广袤美丽的土地上所有的，捍卫其神圣不可侵犯的完整，守护其与生活于其上的人民的安全的战士们的热血，忠诚与荣光。这座博物馆与其陈列的所有展品都闪耀着一种震撼人心的美丽，这种美并不停留在视觉所触碰的表面，而是深入与灵魂共振的内里，它承载着汗水，泪水与鲜血，它镌刻着过去，现在与未来的，关于守护与被守护的光阴。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">每一件武器的锋芒都蕴藉着日夜研发的心血，不改以武止戈的初心；每一个物件的背后都埋藏着一段动人心弦的故事，唤起热泪盈眶的共鸣。漫步展厅，人群来往。我看到老人在长椅上互相依偎着休息，我想他们或曾亲历过那段艰苦卓绝的历史；我走近喀喇昆仑上永不磨灭的牺牲，看到小男孩在戍边将士宽大坚实的臂膀后伸出自己的双臂，我知道“清澈的爱，只为中国”将永远传承；低头看向自己身前金字红底的“先锋”字样，我体会到“复兴栋梁，强国先锋”的责任的分量，恍然明白没有一个观众置身事外，不论过去，现在与将来，我们都在这关于守护与和平的宏大乐章中合唱。</span></p>
+<p><span style="font-size: 16px;">历史不会忘记</span></p>
+<p><span style="font-size: 16px;">四营十一连 张朝阳</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">历史不会忘记英雄。在民族危难之际，有一呼百应的将军，有冲锋陷阵的士兵，有运筹帷幄的谋士，有奔走呼号的学者，他们奔跑在大革命、土地革命、抗日战争、解放战争的第一线，扛起民族独立、人民解放的旗帜。他们的名字、他们的事业镌刻在历史的丰碑上，百炼成金。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">历史不会忘记人民。中国共产党的革命史历史就是与人民群众紧密联系的历史：从工人农民发起的反帝爱国运动到上交的参军状，从长征时老阿妈亲手送上的草鞋到小车拉来的淮海大捷，老百姓没有置身事外。全国人民行动起来，铸就了祖国的钢铁长城。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">历史不会忘记每一个铭记历史的人。英雄诞生于人民，人民就是英雄。新时代，我们身着“先锋”文化衫，在军训期间来到中国人民革命军事博物馆，聆听百年前那一群人的声音。习总书记强调：“向英雄学习，向前辈学习，向榜样学习”，我们是复兴栋梁，我们是强国先锋，我们是时候该接过历史的接力棒，铭记历史、创造历史、成为历史。</span></p>
+<p><span style="font-size: 16px;">有人才才能强军</span></p>
+<p><span style="font-size: 16px;">四营十二连 周家润</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">当矗立在博物馆中的东风导弹出现在我面前的时候，我激动得讲不出一句话；当我了解到“东风二号”导弹研制过程中的曲折与努力之后，我深刻地认识到只有“军强”才能“国安”。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在东风二号研制发展的过程中，中国国防部五院克服重重困难，即使在1960年苏联撤走技术援助的情况下，终于在1962年研制完成。然而，首飞却失败了。作为设计师的林津悲痛欲绝，双膝跪倒在弹坑之前，哭道“这个坑是为我准备的，就把我埋进去吧！”在这里，我看到一个科学家精益求精、不许失败的严谨态度；也看到一位国防工作者 “铁肩担道义”的责任感与使命感；更看到一位中国人对国家军事力量变得更加强大殷切期盼与希望……</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">东风二号在1964年成功点火升空，另一位科学家王永志起到了不可磨灭的作用：他带着“把一切问题消灭在地面”的信念，敲开了钱学森的门，提出了自己的设想。只有像这样的科研工作者前赴后继，提出新方法、解决新问题，才能从根本上用科技为军事赋能，从而提高军事力量。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">习近平总书记说“强国必须强军，强军才能国安”，说“全面推进科技强军、人才强军”，都蕴含着深刻的道理：只有有众多能力强、技术硬，又有责任、使命感，还用于创新、敢于创新的军事科技人才，才能推动建设一支“听党指挥、能打胜仗”的世界一流军队，从而保证国家安全稳定地向前发展，真正做到“富国和强军相统一”。</span></p>
+<p><span style="font-size: 16px;">峥嵘岁月，今朝续写</span></p>
+<p><span style="font-size: 16px;">五营十三连 尚若雨</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">中国人民革命军事博物馆的一切都给我留下了深刻的印象，一小时的参观显得尤为短暂，恢弘的建筑，各种的文物，无处不展示着中国人民革命历史的悠久与辉煌。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">步入大厅，立体的雕塑演绎了从古至今中国人民的革命历史，中间的毛主席雕像目视前方，从容沉稳的目光穿透历史风云，展望着中华民族伟大复兴的美好前景。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在各种展牌和文物中穿梭，我们仿佛与时空对话，一步步从近代的腥风血雨中走到现代的繁荣富强。在其中，有几个场景尤其令我念念不忘。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">朱德同志的党证旁的文字讲述了朱德同志自觉接受党的管理监督，参与党的组织生活，严格要求自己，身体力行。在日理万机的忙碌生活中以一个普通党员的身份出现在群众的生活之中，在小组会中也只叫毛同志、朱同志，不叫别的名字。这是“军队置于党的领导之下”的生动写照，彰显了古田会议的精神，也擦亮了中国共产党人的亮丽名片。与巨大的军魂雕塑及两相对照的入党誓词与军人誓词遥相呼应，书写了“党指挥枪”的传奇历史，为当今的军队建设树立了精神坐标和前辈榜样。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">更有赵一曼女士的瓷碗，道道裂痕诉说着斗争的艰难，昭示着革命者的情怀；被缴获的国民党军官衣物与我党衣物的对比同样令人感动，那些脚踏实地的、富于实干精神的人们，那些为人民解放立下汗马功劳的人们，他们的衣物如此朴素，一如他们的胸怀，无比坦白：还有历史书上未能详尽提及的人们，他们诠释了“功成不必在我，功成必定有我”奉献精神。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">走出军博，一路有耄耋老者，有稚嫩幼儿，我们的年龄不同，经历不同，可是同样的心潮澎湃，同样的充满信仰，中国的未来，就在这些坚定前行的人们手中！</span></p>
+<p><span style="font-size: 16px;">观先辈万里征途</span></p>
+<p><span style="font-size: 16px;">看今朝民强国富</span></p>
+<p><span style="font-size: 16px;">五营十四连 李佳静</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">簌簌秋风送爽，缕缕花香萦绕。举目四望，我看见人大学子朝气蓬勃的脸颊，以及阳光下熠熠生辉的红海。跟随讲解员的步伐，同学们徐徐步入室内，毛主席的雕塑映入眼帘，让人不禁驻足、瞻仰，那一刻我脑海中浮现出一句铿锵有力的誓言：愿将一生献宏谋！之后，我们进入到中国近代史展览馆，鲜明的图片、直观的视频、巧妙的排版、独特的设计，种种元素交融之间，营造出沉浸式的观感氛围，呈现出一段段战火纷飞的岁月。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">置身其中，我仿佛能看到红军战士在过草地、爬雪山时紧握的拳头，我仿佛能听到革命英雄在百团大战突破日寇囚笼政策时嘶声裂肺的怒吼，我仿佛能触摸到仁人志士在解放战争时期奋力举起的支持中共的旗帜……此刻，展柜里陈列的种种旧物，洗净铅华，于无声中道来筚路蓝缕，于无形中唱响英雄凯歌。而在自行参观环节，我的目光汇聚在大国重器展览馆，里面陈列了数不胜数细致复刻海陆空先进国防装备的模型，我想，这，就是泱泱大国的底气，华夏民族的志气，中华儿女的英气。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">我还留恋于中国双年油画展之中，徜徉在百花齐放的艺术品之间，感悟流年、洗礼、丰碑、伟业，领会赤诚、担当、坚守、毅力，展望创新、发展、长新、领航……各具特色的作品无一例外地呈现出同一个时代主题，描摹着同一个伟大的岁月。那岁月镌刻着先辈们前赴后继的足迹，承载着历史波澜壮阔的重量。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">北宋张载有云：“为天地立心，为生民立命，为往圣继绝学，为盛世开太平”，我深知“一代人有一代人的长征”，在建设社会主义现代化强国的新时代，这重量已然担负在青年人的身上，我们人大学子必定会奋勇争先，踔厉前行，牢记“党办的大学让党放心；人民的大学不负人民”的使命，以扶桑初日之姿，丹心书国梦，奋斗壮轩辕！</span></p>
+<p><span style="font-size: 16px;">吾辈当自强</span></p>
+<p><span style="font-size: 16px;">五营十五连 张朝阳</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">“有什么不能的，外国人能造出来的，我们中国人同样能造得出来，难道中国人比外国人矮一截不成！”钱学森在回答陈赓大将时斩钉截铁的语句镌刻在导弹陈列室的墙面上，红色的背景掩映着火箭冲天而起的弥漫烟雾。</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在今天，我们可以自豪地说，中国人确实有能力独立造出自己的火箭、导弹！我不禁开始思考，为何一定要有国产而非他国的先进武器列装呢？答案似乎是不言而喻的，当今世界国家竞争的实质是以经济、军事、科技实力为核心的综合国力较量，弱国无外交，真理只在大炮射程之内。近代以来屈辱的历史时时告诫我们，中国当自强！作为后发国家，中国距离世界一流水平仍有较大的提升空间。即使时至今日，习近平总书记也强调“和平与发展已经成为时代主题，但世界仍很不太平，战争的达摩克里斯之剑，仍然悬在人类头上，我们要以史为鉴，坚定维护和平的决心！”</span></p>
+<p style="text-indent: 2em;"><span style="font-size: 16px;">在未来，中国的军事发展如何行稳致远呢？答案或许两字足矣——“创新”。创新是引领发展的第一动力，抓创新就是抓发展，谋创新就是谋未来。未来的世界，惟创新者进，惟创新者强，惟创新者胜。建设军事水平一流的国家，必须坚持科技优先，发挥科技创新的关键和中坚力量。创新改变世界，科技引领未来！创新不止于军事科技，正处于世界风云、百年未有之大变局的我们，自当站在潮头浪尖，勇担创新使命，不忘初心，牢记使命，砥砺前行！</span></p>
+<p style="text-align: center"><img src="/__local/6/2D/98/DA213036DCB5D1A891B8F768BDE_2DB581B1_E324.jpg" width="500" vsbhref="vurl" vurl="/_vsl/62D98DA213036DCB5D1A891B8F768BDE/2DB581B1/E324" vheight="" vwidth="500" orisrc="/__local/6/2D/98/DA213036DCB5D1A891B8F768BDE_2DB581B1_E324.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/09/B4/8DDF282F79E42E057C6753F33D4_41F78F60_A499.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D09B48DDF282F79E42E057C6753F33D4/41F78F60/A499" vheight="" vwidth="500" orisrc="/__local/D/09/B4/8DDF282F79E42E057C6753F33D4_41F78F60_A499.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/2A/BB/8566C04F6886E0B993B2E98C33C_179A56C5_3DBCA.jpg" width="500" vsbhref="vurl" vurl="/_vsl/A2ABB8566C04F6886E0B993B2E98C33C/179A56C5/3DBCA" vheight="" vwidth="500" orisrc="/__local/A/2A/BB/8566C04F6886E0B993B2E98C33C_179A56C5_3DBCA.jpg" class="img_vsb_content"></p>
+<p><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5147.htm">做好心理教育，提升育人效能！高校心理健康教育效能专家研讨会在中国人民大学举办</a></p>
+        <p>下一条：<a href="5141.htm">人大2023本科生开学典礼举行</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

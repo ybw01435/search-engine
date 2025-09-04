@@ -1,0 +1,478 @@
+http://xsc.ruc.edu.cn/info/1021/2289.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学2011年冬季学生公寓安全卫生管理“雷霆行动”暨迎接北京市学生公寓标准化达标验收工作方案-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,中国人民大学2011年冬季学生公寓安全卫生管理“雷霆行动”暨迎接北京市学生公寓标准化达标验收工作方案" />
+<META Name="description" Content="一、工作目的推进学生公寓安全卫生管理和文明宿舍创建工作，提高公寓内学生成长辅导和生活服务水平，积极参评北京市标准化学生公寓，努力构建温馨公寓和平安校园。二、工作重点1、以建立健全宿舍管理长效机制为保..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',2289,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>中国人民大学2011年冬季学生公寓安全卫生管理“雷霆行动”暨迎接北京市学生公寓标准化达标验收工作方案</h3>
+            <i>发布日期：2011-11-21　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">一、工作目的</p>
+<p>推进学生公寓安全卫生管理和文明宿舍创建工作，提高公寓内学生成长辅导和生活服务水平，积极参评北京市标准化学生公寓，努力构建温馨公寓和平安校园。</p>
+<p>二、工作重点</p>
+<p>1、以建立健全宿舍管理长效机制为保障，大力倡导健康文明生活方式，不断促进学生自我管理，积极推进文明宿舍创建工作。</p>
+<p>2、以公寓安全和内务卫生为重点，动员全校学生共同参与宿舍环境治理，消除安全隐患和卫生死角，切实提高学生的安全意识和能力。</p>
+<p>3、以迎接标准化学生公寓达标验收工作为契机，大力改善公寓设施和服务水平，为学生创造更为优质的公寓生活环境。</p>
+<p><a href="/__local/B/3E/3C/53FE7E33185A909B31ECC5F9580_42705D1A_4A3BF.docx?e=.docx">《我校召开学生公寓标准化建设专题培训会》</a></p>
+<p>三、组织单位</p>
+<p>1、发起单位：学生公寓管理委员会</p>
+<p>2、参与单位：党委宣传部、党委学生工作部、保卫处、校团委、校医院、后勤集团，各学院，校学生会、校研究生会、校公寓学生自我管理委员会等。</p>
+<p>四、工作内容</p>
+<p>（一）宣传动员</p>
+<p>1、时间：11月21日—25日</p>
+<p>2、内容：</p>
+<p>（1）马俊杰副书记、陈一兵副校长组织召开学生公寓管理委员会成员单位负责人专题工作会，进行工作部署。</p>
+<p><a href="/__local/4/3F/3C/5CD309B05FFD0BFEF96DBDFFE65_074A9A5E_41E97.docx?e=.docx">《2011年冬季学生公寓安全卫生管理“雷霆行动”暨迎接标准化公寓达标验收工作动员会召开》</a></p>
+<p>（2）党委宣传部、党委学生工作部、保卫处、校团委、校医院、后勤集团和各学院，通过报纸、广播、网络、宣传栏、宣传册、黑板报等多种形式，面向全体学生广泛开展安全知识宣传普及工作，如：公寓内消防安全、用电安全、卫生防疫、禁烟控烟等方面的宣传，并就迎接北京市学生公寓标准化达标验收工作进行动员。特别要加强对公寓楼内禁烟控烟工作的宣传。</p>
+<p>（3）各学院学生工作负责人牵头召开本学院宣传动员会，制定详细工作方案，充分动员学生全面整改宿舍内不规范的用电行为、清理宿舍杂物、消除安全隐患和卫生死角。各班级开展以宿舍生活为主题的班会或其它活动，认真学习《消防安全“四个能力”建设》（附件2）和标准化公寓建设知识 （详见《学生公寓标准化建设应知应会手册》），制定各宿舍安全卫生管理方案，班主任和班级辅导员应参与班会或活动。</p>
+<p>（二）自查整改</p>
+<p>1、时间：11月26日—12月2日</p>
+<p>2、内容：</p>
+<p>（1）学院按照《中国人民大学学生宿舍安全卫生文明评比细则（试行）》（附件3）各项要求，组织宿舍学生开展安全卫生情况自查，大力整改不规范的用电行为、清理宿舍杂物、消除安全隐患和卫生死角。在宿舍自查基础上，学院组织对所有宿舍进行检查，特别是对10月份例行检查不合格的宿舍进行重点检查，检查后将相关材料报至学生公寓管理委员会办公室。（详见附件1）</p>
+<p>（2）保卫处和后勤集团负责对公寓消防安全设施进行重点检查，后勤集团组织公寓内公共区域设施维修和公共环境治理维护工作。</p>
+<p>（3）学生工作部组织公寓辅导员和自管会开展宿舍环境秩序维护和标准化公寓建设的宣传工作，开展走访和调查活动，及时了解、收集和整理同学们的需求和建议。</p>
+<p>（4）学生工作部、后勤集团组织召开公寓事务恳谈会，介绍我校公寓建设和标准化公寓创建相关情况，听取学生意见和建议。</p>
+<p><a href="/__local/0/57/F3/A569EC35DD09DC215088956436C_48AF740E_40200.doc?e=.doc">《我校召开公寓事务师生恳谈会》</a></p>
+<p>（5）重点工作是对品园一楼和品园六楼按照北京市学生公寓标准化建设要求进行自查和整改。</p>
+<p><a href="/__local/6/7B/F0/E9C3AF2C47591BAAE2DCBC866FC_833466BB_14B800.doc?e=.doc"></a><a href="/__local/2/8E/68/5608302DA042BA90C80F17D5A98_19026127_7F0BD9.rar?e=.rar">《我校积极推进标准化学生公寓达标验收筹备工作》</a></p>
+<p>（三）隐患集中清理</p>
+<p>1、时间：12月3日（星期六）—4日（星期日）</p>
+<p>12月3日全天（品园楼群）</p>
+<p>12月4日上午（知行楼群）</p>
+<p>12月4日下午（东风楼群）</p>
+<p>2、内容：</p>
+<p>（1）各学院学生工作负责人、班主任、班级辅导员，须带队开展宿舍安全隐患和卫生死角的集中清理工作，对自查整改阶段仍存在问题的宿舍逐一复查整改。</p>
+<p>（2）后勤集团组织人员在学生有需求时，进入学生宿舍帮助清理屋内杂物，消除卫生死角。</p>
+<p>（3）后勤集团组织人员上门对寝室内不合理的网线、电线等进行统一调整，消除安全隐患。</p>
+<p>（4）学生工作部组织自管会开展“同心衣慰”闲置衣物、书籍收集捐赠活动；后勤集团组织人员在公寓楼下设点收购旧报刊、空饮料瓶等废弃物。</p>
+<p>（5）学生工作部、保卫处、后勤集团、各学院组织对学生宿舍进行逐间检查，确保不留死角。</p>
+<p>（四）迎接公寓标准化达标验收检查</p>
+<p>1、时间：12月5日—9日</p>
+<p>2、内容：由后勤集团和学生工作部牵头，统筹学生公寓标准化达标验收各项工作，协助北京市学生公寓专业化委员会对品园一楼和品园六楼进行标准化建设检查。</p>
+<p>（五）消防疏散和灭火演练</p>
+<p>1、时间：11月29日16:00时</p>
+<p>2、地点：品园六楼</p>
+<p>3、内容：</p>
+<p>（1）由保卫处牵头制定周密的演练方案，学生工作部、校医院、后勤集团等部门配合，在品园六楼开展火灾紧急疏散和灭火演练。（具体方案另发）</p>
+<p>（2）11月中下旬，保卫处对公寓管理员、公寓辅导员、自管会成员和消防安全志愿者进行消防知识专题培训。</p>
+<p><a href="/__local/9/65/C1/0B1017FB340959A37B242DF700C_0479127E_52A00.doc?e=.doc">《我校举行学生公寓消防应急疏散演习》</a></p>
+<p>（六）卫生防疫知识普及</p>
+<p>1、时间：11月下旬</p>
+<p>2、内容：由校医院牵头，制定卫生防疫知识进公寓宣传工作方案，学生工作部、后勤集团、各学院配合进行公共卫生知识宣传和学生卫生防疫教育。</p>
+<p>（七）总结表彰</p>
+<p>1、时间：12月中下旬</p>
+<p>2、内容：对“雷霆行动”和迎接标准化公寓达标验收工作开展情况、各学生宿舍安全卫生保持情况和学院、公寓组织工作情况进行综合评比，开展总结表彰活动。</p>
+<p>（八）建立学生公寓管理长效机制，提升管理服务水平</p>
+<p>1、学校逐步加大对学生公寓建设和生活服务的投入，加大对学生公寓安全管理和消防设施的投入，为广大学生提供更加优质的成长发展环境。</p>
+<p>2、学校相关部门齐抓共管，形成学生公寓管理与服务合力。不断推进公寓学生行为管理与思想教育体系建设，探索住宿辅导模式，拓展公寓学生生活学习空间；做好公寓管理员和公寓辅导员的培训和管理，为学生提供更优质服务；指导公寓学生自我管理委员会开展贴近学生、服务学生的文化活动。</p>
+<p>3、学院将住宿辅导列为学生工作的重要内容。主管领导牵头对宿舍管理进行专题研究，明确专人负责住宿辅导工作，加大对学生住宿生活的关怀和辅导投入；主管领导、学生工作负责老师和班主任、班级辅导员须定期走访宿舍，班主任和班级辅导员与相关公寓辅导员保持联络畅通；指导院学生会和院研究生会将促进公寓学生自我管理和开展宿舍文化活动作为重要工作内容，与公寓学生自我管理委员会保持经常性联系。</p>
+<p>4、加大安全管理和教育力度。每年学校均须对公寓管理服务人员和学生进行1次以上安全防范意识教育，并定期进行消防及安全演练。</p>
+<p>5、健全公寓事务恳谈会工作机制。建立宿舍管理相关部门与学生定期就公寓事务恳谈交流的工作机制，探讨公寓管理、服务和建设有关工作，广泛倾听同学意见和建议，及时帮助解决学生提出的住宿生活问题。</p>
+<p>6、继续做好月度宿舍督察工作。学生工作部、保卫处、后勤集团等部门每月开展宿舍督察工作。秋季学期为10月中下旬、11月中下旬和12月中下旬；春季学期为3月中下旬、4月中下旬和5月中下旬。其中，对本科生宿舍进行普查，对研究生宿舍进行抽查。</p>
+<p>7、开展优秀宿舍评选、奖励和表彰工作。学校制定优秀宿舍评比和奖励办法，根据每学年宿舍督察的整体情况和“雷霆行动”情况进行集中奖励和表彰。鼓励建设特色宿舍文化，对于在环境美化、创意活动和宿舍文明等方面表现突出的宿舍进行单独奖励和表彰。</p>
+<p>8、做好待改进宿舍的督促整改工作。学校制定相关制度，将每一学年的宿舍督察结果纳入“三班建设”评优、个人荣誉评选、奖学金评定和入党考评等工作体系中。对于破坏宿舍环境和公寓秩序，长期对宿舍安全卫生管理工作态度消极、不接受劝导，严重违反公寓住宿管理办法的行为将依照我校《学生违纪处理办法》进行处理。</p>
+<p>9、以学生公寓为平台，努力通过各种活动促进学生间的沟通和交流，营造健康向上、轻松活跃的公寓文化氛围，汇聚更多同学关注和支持公寓建设，增强学生对宿舍和公寓集体的认同度和归属感，促进学生自我管理、自我教育、自我服务意识的提高。</p>
+<p>各学院请于12月1日18:00时前，将有关总结和自查材料（详见附件1）报至学生工作部（学生事务楼502室），同时将电子版材料发至<a href="mailto:rucfdy@163.com">rucfdy@163.com</a>。</p>
+<p>附件：</p>
+<p><a href="/__local/9/46/67/861B7070F7293A11F4AE27DF2E4_62272BA5_17A00.doc?e=.doc"> 1、《中国人民大学2011年冬季学生公寓安全卫生管理“雷霆行动”总结评比办法》</a></p>
+<p><a href="/__local/B/96/3F/64566239C2D3EC1EB2ECA6B9C35_ED3D4CE3_34E0.docx?e=.docx"> 2、《消防安全“四个能力”建设》</a></p>
+<p><a href="/__local/1/4B/45/7FB05A6E1BB801795EAEA63442B_00EC8D1A_4162.docx?e=.docx">3、《中国人民大学学生宿舍安全卫生文明评比细则（试行）》</a></p>
+<p>中国人民大学学生公寓管理委员会</p>
+<p class="vsbcontent_end">2011年11月15日</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

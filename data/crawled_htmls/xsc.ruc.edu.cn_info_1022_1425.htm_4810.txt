@@ -1,0 +1,395 @@
+http://xsc.ruc.edu.cn/info/1022/1425.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学2015年度学生工作系统表彰会暨“厚重人才成长支持计划”启动仪式举行-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学2015年度学生工作系统表彰会暨“厚重人才成长支持计划”启动仪式举行" />
+<META Name="description" Content="12月23日下午，中国人民大学2015年度学生工作系统表彰会暨“厚重人才成长支持计划”启动仪式在八百人大教室举行。中国人民大学党委书记靳诺、校长刘伟、党委副书记吴付来出席活动并颁奖。学校学生工作系统全体专职辅..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1425,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学2015年度学生工作系统表彰会暨“厚重人才成长支持计划”启动仪式举行</h3>
+            <i>发布日期：2015-12-25　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">12月23日下午，中国人民大学2015年度学生工作系统表彰会暨“厚重人才成长支持计划”启动仪式在八百人大教室举行。中国人民大学党委书记靳诺、校长刘伟、党委副书记吴付来出席活动并颁奖。学校学生工作系统全体专职辅导员，本、硕、博班级班主任代表，2014、2015年“两年制骨干计划”成员、获奖学生、教师、集体代表及“厚重人才成长支持计划”项目师生代表等参加会议。党委副书记吴付来主持会议。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/sites/default/files/tu_pian_1.png" style="height: 333px"></p>
+<p>吴付来副书记首先介绍了过去一年人民大学学生工作系统的队伍建设以及学生奖励的有关情况，并就学校加强班主任待遇保障、评优奖励力度及选聘考核工作等一系列政策要求做了通报说明，表示学校将进一步加大对班主任工作的支持力度，鼓励促进班主任全方位、全过程做好学生的教育引导工作。会上，吴付来副书记宣读了2014-2015学年学生奖励暨“三班建设”表彰名单，与会领导向获得十佳班主任、吴玉章奖学金、国防奖学金的先进个人及获得先进班集体、十佳宿舍、标兵社团等荣誉的先进集体代表颁发了荣誉证书。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/4/39/58/C55D3470502C7C9874CC284B35E_008524B4_D851A.png?e=.png" style="height: 334px"> </p>
+<p>“十佳班主任”获奖代表外国语学院王建华老师、“吴玉章奖学金”获奖代表信息学院2012级本科生王依诺同学先后发言。王建华老师分享了班级管理的工作经验以及自己十年班主任历程的感想和收获，感谢班级同学为自己带来的快乐与成就；王依诺同学汇报了自己大学四年的进步与成长，感谢学校给予自己的培养与教导，表示将珍惜荣誉、不断奋进。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/D/8B/47/EA7DA8DD8C93EE48552CA6CF82C_2D5FADD1_D1A05.png?e=.png" style="height: 333px"> </p>
+<p class="vsbcontent_img"><img alt="" src="/__local/7/EA/8B/346CE2D13D42DBDC7B54C7AE596_3F9428CB_C4AF6.png?e=.png" style="height: 333px"></p>
+<p>“厚重人才成长支持计划”是人民大学学生工作系统以“立德树人”为理念，以本科人才路线图为导引，跨越专业界限、激发学生兴趣，着力打造的学生第二课堂学生综合发展项目的统领平台。会上，吴付来副书记介绍了“厚重人才成长支持计划”的创建背景和进展情况。指出 “厚重人才成长支持计划” 依托学校优势学科、结合五大学部专业特色，倡导学生多途径、多样化成长，推动学生资助体系由“经济资助”向“成长资助”转型，目前已试点开展“明德人文”项目和“明德中法”项目，即将分批次面向全校学生逐步组织开展。</p>
+<p>“明德中法”项目执行委员会主任，中法学院院长朱信凯教授介绍了“明德中法”项目开展情况，表示中法学院将在学校指导下积极推进“厚重人才成长支持计划”，探索具有国际化特色的厚重人才培养路径。文学院2014级本科生沈晖作为“明德人文”项目学生代表发言，表达了对学校的感谢及知行合一、努力成才的决心。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/2/6C/BD/F8DD5F4467CD8FE1BCC78D0E611_C87B7B8F_CF2F9.png?e=.png" style="height: 333px"> </p>
+<p class="vsbcontent_img"><img alt="" src="/__local/0/F3/23/70B6654C5C10252FDF33E370A97_661550F5_DBD95.png?e=.png" style="height: 333px"></p>
+<p>刘伟校长在会上对获奖集体与个人表示祝贺，并对学生工作系统过去一年取得的成绩表示肯定。刘伟校长表示，建设“人民满意、世界一流”大学的核心命题，在于能否以世界一流的教育培养出堪称世界一流的学生。人民大学最珍贵的历史作用和社会价值就在于，在中国共产党领导下为中国的革命、建设和改革开放事业培养出一批又一批的优秀人才。“立德树人”是教育的根本任务，人才培养是学校建设过程中任何时候都不能含糊、必须重视的根基。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/E/BC/FF/B0574D77A7F2E85B5750EB977B1_4693F9D9_D031F.png?e=.png" style="height: 333px"></p>
+<p>刘伟校长强调，学生工作无小事，牵一发而动全身，需要学校各个方面进行保障和支持。学工队伍能打敢拼，甘于奉献，全校学生的思想教育、成长辅导、学习实践、资助帮扶、心理健康、安全稳定等大量基础性工作的开展都有赖于学工系统队伍的辛勤付出与不懈努力。班主任和辅导员老师身处人才培养的最前沿和第一线，在学生工作队伍当中不可或缺，尤为重要。希望班主任、辅导员老师以崇高的使命责任扎根育人一线，实现教学、科研、育人相互促进；以赤诚的师者匠心凝聚爱生情怀，成为学生依赖信任的成长导师和知心朋友；以出色的修养学识实现榜样力量，做好学生思想引领和行为引导。同时，刘伟校长还以自身担任班主任的经历心得，鼓励班主任老师保持永远年轻的心态，与同学一同成长，为国家和社会培养更多优秀人才。</p>
+<p>靳诺书记代表学校向全体获奖师生表示热烈祝贺，对学生工作队伍过去一年的不懈努力与辛勤付出表示感谢，并就推进学生工作深化改革提出要求：一是要继续深入研究和把握学生工作所处环境的新变化，推进“互联网+思政”的工作创新。靳诺书记表示，互联网大数据生态的新形势为学生思想政治教育工作带来了机遇和挑战。教育工作者要不断创新，倡导“人人参与、人人尽力、人人享有”的工作理念，通过建设完善学生成长综合评价体系，引导学生主动规划、全面发展；二是要深入研究和把握学生群体的新变化，推进学生成长、发展、支持、辅导的创新。“厚重人才成长支持计划”正是适应了多样化成才的态势变化，强调对学生成长的综合性指导和对学生个性化发展需求的支持；三是要主动适应新形势，迎接新挑战，不断提高工作能力，致力于帮助学生积淀“厚重”底蕴，实现思想、学习、素质、能力的全面提升。</p>
+<p class="vsbcontent_img"><img alt="" src="/__local/0/34/CC/2201FB581B7EEFB578892D4439E_C40CB575_CFE39.png?e=.png" style="height: 333px"></p>
+<p>靳诺书记高度肯定了班主任、辅导员队伍在学校育人工作中的重要作用，并就深入做好基层学生工作提出了三点要求：第一是要沉下去，了解学生、关心学生、指导学生，以高度的责任心和使命感做好学生工作；第二是要钻进去，持续学习、深入研究，把握时代脉搏，不断提升学生工作的科学化、专业化水平；第三是要融进去，全局思考、加强协同，坚持“我们一起”的工作理念，推进全员育人新格局。靳诺书记表示，学校党委一直高度重视大学生思想政治教育工作，关心关注辅导员和班主任队伍建设。今后会从学校发展和人才培养的战略高度继续给予班主任和辅导员充分鼓励和大力支持。希望学生工作队伍不辱使命、不负重托，为学校改革创新和建设发展做出新的重要贡献。</p>
+<p>2015年人民大学共评选出各类奖学金获奖学生7030人次，合计奖励金额达1740.35万元，三好学生、优秀研究生、优秀学生兼职辅导员和优秀宿舍长荣誉称号3294人次；优秀辅导员31名、十佳班主任10名、优秀班主任147名；先进班集体151个、十佳宿舍10个、文明宿舍71个、标兵社团5个、优秀社团10个。学生工作系统将继续围绕人才培养这一主线，聚焦学生工作质量提升和内涵建设，全面提高学生工作科学化、专业化、精细化水平，为服务学生全面成长成才、建设“人民满意、世界一流”大学贡献力量。</p>
+<p class="vsbcontent_end">图/图片与视频中心 李璨</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1428.htm">“红船领航”新生党员开展诚信考试宣言活动</a></p>
+        <p>下一条：<a href="1418.htm">“追寻曾宪梓先生足迹（第二季）”宣讲会及公益运动会顺利举行</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

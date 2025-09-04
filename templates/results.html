@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"{{key}}"搜索结果 - 简易搜索</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 自定义Tailwind配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2D82B7',
+                        secondary: '#F0F4F8',
+                        accent: '#54BAB9',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .result-card {
+                transition: all 0.2s ease;
+            }
+            .result-card:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+            .search-input:focus {
+                box-shadow: 0 0 0 3px rgba(45, 130, 183, 0.2);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen font-sans">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <!-- 网站标志 -->
+                <div class="flex items-center mb-4 md:mb-0">
+                    <i class="fa fa-search text-primary text-2xl mr-2"></i>
+                    <h1 class="text-xl font-bold text-gray-800">简易搜索</h1>
+                </div>
+                
+               
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="container mx-auto px-4 py-8">
+                
+        <!-- 搜索结果列表 -->
+        <div class="space-y-6">
+            {% for result in results %}
+            <div class="result-card bg-white rounded-xl p-6 shadow-sm border border-gray-100">
+                
+                <div class="mb-2">
+                   
+                    <a href="{{ result }}" >
+                        {{ result }}
+                    </a>
+                </div>
+                
+                
+                
+             </div>
+            {% endfor %}
+        </div>
+        
+        {% if results.length == 0 %}
+        <!-- 无结果状态 -->
+        <div class="text-center py-16">
+            <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gray-100 mb-4">
+                <i class="fa fa-search text-2xl text-gray-400"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-2">未找到相关结果</h3>
+            <p class="text-gray-600 max-w-md mx-auto">
+                没有找到与 "{{ key }}" 相关的内容，请尝试其他关键词或检查拼写
+            </p>
+            <button onclick="window.location.href='./';" 
+   			 class="mt-6 px-6 py-2 bg-primary text-white rounded-lg hover:bg-primary/90 transition-colors">
+                返回首页
+            </button>
+        </div>
+        {% endif %}
+    </main>
+
+    
+    <!-- 简单的交互脚本 -->
+    <script>
+        // 页面加载动画
+        document.addEventListener('DOMContentLoaded', () => {
+            const results = document.querySelectorAll('.result-card');
+            results.forEach((result, index) => {
+                setTimeout(() => {
+                    result.style.opacity = '1';
+                    result.style.transform = 'translateY(0)';
+                }, 100 * index);
+            });
+        });
+    </script>
+</body>
+</html>

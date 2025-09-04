@@ -1,0 +1,410 @@
+http://xsc.ruc.edu.cn/info/1022/4718.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>一堂生动的党史大课丨中国人民大学1500名师生前往中国共产党历史展览馆参观学习-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,一堂,生动,党史,大课,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,1500,150,15,500,50,名师,师生,生前,前往,中国共产党,国共,共产党,共产,历史,史展,展览馆,展览,参观,学习" />
+<META Name="description" Content="为深入学习习近平总书记“七一”重要讲话精神，扎实推进党史学习教育，9月25日，中国人民大学党委学生工作部、学校党校组织1500名师生代表前往中国共产党历史展览馆进行参观学习，通过一堂生动的党史大课，共同重温建党百年的光辉岁月，领悟青年拼搏奋进的时代使命。中国共产党历史展览馆气势恢宏、庄严肃穆。展览馆整体为“工”字形建筑，寓意我们党是中国工人阶级的先锋队，同时是中国人民和中华民族的先锋队。西侧广场上，《..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4718,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>一堂生动的党史大课丨中国人民大学1500名师生前往中国共产党历史展览馆参观学习</h3>
+            <i>发布日期：2021-09-27　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;">为深入学习习近平总书记“七一”重要讲话精神，扎实推进党史学习教育，9月25日，中国人民大学党委学生工作部、学校党校组织1500名师生代表前往中国共产党历史展览馆进行参观学习，通过一堂生动的党史大课，共同重温建党百年的光辉岁月，领悟青年拼搏奋进的时代使命。</p>
+<p style="text-align: center">
+ <img src="/__local/9/B9/8A/AAAD16AC5C0FF5D895C369E19D5_7BB3B007_D283F.png" width="500" alt="D283F" vsbhref="vurl" vurl="/_vsl/9B98AAAAD16AC5C0FF5D895C369E19D5/7BB3B007/D283F" vheight="" vwidth="500" orisrc="/__local/9/B9/8A/AAAD16AC5C0FF5D895C369E19D5_7BB3B007_D283F.png" class="img_vsb_content">
+ <img src="/__local/E/F2/40/CA0E0FBF910E0343CBCB32BE6D2_15285421_14834.jpeg" width="500" alt="14834" vsbhref="vurl" vurl="/_vsl/EF240CA0E0FBF910E0343CBCB32BE6D2/15285421/14834" vheight="" vwidth="500" orisrc="/__local/E/F2/40/CA0E0FBF910E0343CBCB32BE6D2_15285421_14834.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">中国共产党历史展览馆气势恢宏、庄严肃穆。展览馆整体为“工”字形建筑，寓意我们党是中国工人阶级的先锋队，同时是中国人民和中华民族的先锋队。西侧广场上，《旗帜》《信仰》《伟业》《攻坚》《追梦》五大主题雕塑雄伟矗立，蔚然庄重。在展馆的东西两面，是自夹金山而来的汉白玉砌成的28根巨柱，象征着中国共产党经过28年浴血奋战建立新中国。夹金山是红军长征翻越的第一座大雪山，而如今它又化为梁柱基石托举起了中国共产党深沉厚重的历史。</p>
+<p style="text-align: center">
+ <img src="/__local/7/94/4A/414B2FD026CA917A6A2F7AFFD4C_A674F325_F3170.png" width="500" alt="F3170" vsbhref="vurl" vurl="/_vsl/7944A414B2FD026CA917A6A2F7AFFD4C/A674F325/F3170" vheight="" vwidth="500" orisrc="/__local/7/94/4A/414B2FD026CA917A6A2F7AFFD4C_A674F325_F3170.png" class="img_vsb_content">
+ <img src="/__local/3/8D/9E/911F0DA78A4E0243990486F201D_9097C970_503FD.png" width="500" alt="503FD" vsbhref="vurl" vurl="/_vsl/38D9E911F0DA78A4E0243990486F201D/9097C970/503FD" vheight="" vwidth="500" orisrc="/__local/3/8D/9E/911F0DA78A4E0243990486F201D_9097C970_503FD.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">“不忘初心，牢记使命”，步入展馆，恢弘壮阔的百年长卷徐徐展开。在展厅中，师生代表依次参观了“建立中国共产党 夺取新民主主义革命伟大胜利”“成立中华人民共和国 进行社会主义革命和建设”“实行改革开放 开创和发展中国特色社会主义”“推进中国特色社会主义进入新时代 全面建成小康社会 开启全面建设社会主义现代化国家新征程”四个部分。筚路蓝缕，以启山林，一代代中国共产党人发愤图强、接续奋斗。“为有牺牲多壮志，敢叫日月换新天”，他们带领中国实现了从站起来、富起来到强起来的伟大飞跃，推动了中华民族伟大复兴的历史进程。</p>
+<p style="text-align: center">
+ <img src="/__local/E/A5/D1/7B563CF80221866BBE814634D6A_B5E6D400_D8D62.png" width="500" vsbhref="vurl" vurl="/_vsl/EA5D17B563CF80221866BBE814634D6A/B5E6D400/D8D62" vheight="" vwidth="500" orisrc="/__local/E/A5/D1/7B563CF80221866BBE814634D6A_B5E6D400_D8D62.png" class="img_vsb_content">
+ <img src="/__local/3/DC/87/DC5E8BD4CA85BE0F2076BC7C8E2_83D1A18E_F90D3.png" width="500" alt="F90D3" vsbhref="vurl" vurl="/_vsl/3DC87DC5E8BD4CA85BE0F2076BC7C8E2/83D1A18E/F90D3" vheight="" vwidth="500" orisrc="/__local/3/DC/87/DC5E8BD4CA85BE0F2076BC7C8E2_83D1A18E_F90D3.png" class="img_vsb_content">
+ <img src="/__local/B/68/B8/DFD91C9A39134BF7DC9E632D799_DE56720D_1BF2A.png" width="500" alt="1BF2A" vsbhref="vurl" vurl="/_vsl/B68B8DFD91C9A39134BF7DC9E632D799/DE56720D/1BF2A" vheight="" vwidth="500" orisrc="/__local/4/1D/EA/65C62EEAC5223841E22C4A5BCE7_538708BC_11B02D.png" class="img_vsb_content">
+ <img src="/__local/E/3B/FE/33A14382663D3862B654A5FA815_2D305FED_D30F9.png" width="500" alt="D30F9" vsbhref="vurl" vurl="/_vsl/E3BFE33A14382663D3862B654A5FA815/2D305FED/D30F9" vheight="" vwidth="500" orisrc="/__local/E/3B/FE/33A14382663D3862B654A5FA815_2D305FED_D30F9.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">在展柜中，马克思笔记手稿、党的七大投票箱、开国大典影像、抗美援朝战争中使用过的武器、创办经济特区图片、脱贫攻坚数据图表、火神山雷神山医院模型等珍贵藏品一一陈列。2600余幅图片、3500多件套文物实物，从革命、建设、改革开放到进入新时代4个部分，全方位、全过程、全景式、史诗般展现中国共产党波澜壮阔的百年历程，从庞杂的历史中标识了出中国共产党与中国特色社会主义发展壮大的主线。</p>
+<p style="text-align: center">
+ <img src="/__local/4/DE/EA/3D776A31B6D7966FF6B6B46DB4C_A0E4B8C7_15AAB.png" width="500" alt="15AAB" vsbhref="vurl" vurl="/_vsl/4DEEA3D776A31B6D7966FF6B6B46DB4C/A0E4B8C7/15AAB" vheight="" vwidth="500" orisrc="/__local/E/65/A6/F7DF1E64B6A42CC2224D78BAEC2_2140D460_13D1E6.png" class="img_vsb_content">
+ <img src="/__local/C/35/14/E80441286F230DD3A9D61BE2B39_9B60ACD9_1532B.png" width="500" alt="1532B" vsbhref="vurl" vurl="/_vsl/C3514E80441286F230DD3A9D61BE2B39/9B60ACD9/1532B" vheight="" vwidth="500" orisrc="/__local/5/BE/EE/D07627809D974070559CA53BE86_B8FE39F3_11E6DC.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">在一个半小时的参观中，师生代表认真聆听，用心感悟，全身心投入这场沉浸式的党史学习教育大课堂，一同回顾中国共产党从最初的点点星火到今日的辉煌伟业，回顾中国共产党的百年壮阔历程，深深为这一伟大历程所震撼与感动。师生们在展柜前久久驻足、交流讨论，分享参观学习的感悟。</p>
+<p style="text-align: center">
+ <img src="/__local/E/F6/F5/4C963B7EA8F97ADE945EF2B230C_9763E1ED_1C4D9.jpeg" width="500" alt="1C4D9" vsbhref="vurl" vurl="/_vsl/EF6F54C963B7EA8F97ADE945EF2B230C/9763E1ED/1C4D9" vheight="" vwidth="500" orisrc="/__local/E/F6/F5/4C963B7EA8F97ADE945EF2B230C_9763E1ED_1C4D9.jpeg" class="img_vsb_content">
+ <img src="/__local/D/E9/E8/069E3D2F4FA15BF7168CFFE2549_CAF2E55A_18413.png" width="500" alt="18413" vsbhref="vurl" vurl="/_vsl/DE9E8069E3D2F4FA15BF7168CFFE2549/CAF2E55A/18413" vheight="" vwidth="500" orisrc="/__local/9/8A/3B/760712EF624A767D32D85AED297_9A63A579_11888F.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">听，师生们这样说：</p>
+<p style="text-indent: 2em;">经济学院王晋斌老师：今天有幸和众多老师同学们一起参观中国共产党历史展览馆，我心潮澎湃。展览有许多丰富的资料图片和文物实物，通过这种全方位、全过程、全景式的展现，史诗般展现了中国共产党波澜壮阔的百年历程。中国共产党人筚路蓝缕、顽强奋斗的伟大历程，彰显了中国共产党为中国人民谋幸福、为中华民族谋复兴的初心和使命。党的历史是一部党带领人民争取解放、人民全面脱贫、进入新时代逐步走向共同富裕的历史。不忘初心，以人民为中心是党的底色，牢记使命，为人民谋福利是党永葆青春的秘诀。只有通过对党史的原原本本学、用心学，才能真真正正明白红色政权来之不易、新中国来之不易、中国特色社会主义来之不易，才能深刻认识到中国共产党为什么能、马克思主义为什么行、中国特色社会主义为什么好。作为新时代党员，我们要继续弘扬光荣传统，赓续红色血脉，把“坚持真理、坚守理想，践行初心、担当使命，不怕牺牲、英勇斗争，对党忠诚、不负人民”的伟大建党精神永远继承下去，发扬光大！</p>
+<p style="text-indent: 2em;">教育学院张家玮老师：怀着激动的心情，我第一次踏入了中国共产党历史展览馆。展馆内，是波澜壮阔的中国共产党历史，是红色精神的血脉传承。我站在那些慷慨就义的英烈照片前，仿佛走过一个个历史瞬间，我不由得动容、百感交集，油然生起再接再厉、奋力拼搏的斗志和勇气。面对领袖先辈、面对恢宏历史，我们唯有不忘初心、牢记使命，才能继承革命精神、继往开来。这次参观是一次生动的党史实践课，我们全体师生都能从中汲取奋进力量，未来我们一定会主动担当，进一步引领青年学子感受人大人的红色血脉，感受百年奋斗的磅礴力量，继续为国家发展贡献力量。</p>
+<p style="text-indent: 2em;">马克思主义学院2019级博士生杨林：非常荣幸能够到中国共产党历史展览馆参观学习。这是一堂深受震撼、深受鼓舞的党史学习教育课、党性实践教育课，更加坚定了我加入中国共产党的决心和信心。置身展馆，穿越历史长廊，一张张照片、一段段影像、一件件实物、一场场实景，都浓缩着我们党百年砥砺奋进的峥嵘岁月，见证着我们党百年矢志践行初心使命的庄严承诺。在时空转换中，从黑白走向彩色，我体验着中华民族一步步从站起来到富起来再到强起来的壮阔历程，感悟着伟大建党精神在各个时期的传承弘扬。作为一名新时代的青年，我们必将以青春之姿态担当时代重任，以青春之精神赓续红色血脉，以青春之力量圆梦百年目标。道阻且长，行则将至。请党放心，强国有我！</p>
+<p style="text-indent: 2em;">理学院2019级硕士生韩悦：今天我们怀着无比激动的心情参观了中国共产党历史展览馆，展览馆以党史为主线、全方位向我们展示了党波澜壮阔的历史。漫步在展馆中，我们仿佛看到了曾经那一幕幕恢宏的历史画面，也更加体会到了那无数不怕牺牲、为人民幸福而奋斗的革命先烈的英勇与伟大，我也再一次深刻认识到如今美好生活的来之不易。作为新时代青年，我一定会从百年党史中汲取精神力量，不负党和国家的重托，不忘初心，牢记使命，继承和弘扬革命前辈的优秀品质，为建设社会主义现代化强国贡献力量。</p>
+<p style="text-indent: 2em;">经济学院2019级本科生李新雨：我们党走过的这一百年，是风雨兼程的一百年，也是不断开拓进取的一百年。沿着展览馆的路线，我看到了见证中国共产党成立的南湖红船，看到了南昌起义胜利后迎风飘扬的那面红旗，更是看到了我们党带领人民取得新民主主义革命胜利，社会主义革命胜利，直到如今迈入了全面建设现代化强国新时期的一幕幕壮举。回望历史，铭记奋斗征程，我们应该学会以史为鉴，传承好、发扬好这一路积攒下的宝贵经验和优秀品质，以更加坚韧的意志，继续创造更大的辉煌！</p>
+<p style="text-indent: 2em;">文学院2019级本科生吕志磊：参观中国共产党历史展览馆于我而言是一次十分宝贵的学习党史的机会。我直观地感受到了中国共产党人一路走来的艰辛，也深刻地认识到了“岁月静好，国泰民安”的不易与“居安思危，改易更化”的意义。驻足于淮海战役的小推车前，我自然地回忆起“人民就是江山，江山就是人民”的慷慨宣言；默读着毛泽东同志题写的“实事求是”，人大精神在我的心胸中愈发清晰，指引着我继续前行。作为一名预备党员，我一定把党的历史学习好、总结好，把党的成功经验传承好、发扬好，不忘初心，牢记使命，为把我国建设成为社会主义现代化强国，实现中华民族伟大复兴的中国梦努力奋斗。</p>
+<p style="text-indent: 2em;">历史是最好的教科书，历史是现在的镜鉴，是未来的指引。中国人民大学作为中国共产党亲手创办的第一所新型正规大学，有着与生俱来的红色基因，人大学子肩负着党和人民所赋予的责任与使命。薪火相继，精神传承，我们将继续深刻学习领悟百年党史中的思想精髓，完善自身、汲取力量，让青春在不懈奋斗中绽放绚丽之花。</p>
+<p style="text-align: center">
+ <img src="/__local/6/1D/52/1559F113C5CDB3B39223BF62AB7_AD3899A5_F0AC1.png" width="500" alt="F0AC1" vsbhref="vurl" vurl="/_vsl/61D521559F113C5CDB3B39223BF62AB7/AD3899A5/F0AC1" vheight="" vwidth="500" orisrc="/__local/6/1D/52/1559F113C5CDB3B39223BF62AB7_AD3899A5_F0AC1.png" class="img_vsb_content">
+ <img src="/__local/2/C3/D3/2614125A94F32A2DD7BE36941FC_9584BCFB_1D38F.png" width="500" alt="1D38F" vsbhref="vurl" vurl="/_vsl/2C3D32614125A94F32A2DD7BE36941FC/9584BCFB/1D38F" vheight="" vwidth="500" orisrc="/__local/B/A3/0B/B29FB0745930EFFC3EED36B0BF8_360864F8_12505C.png" class="img_vsb_content">
+ <img src="/__local/F/07/E2/DB605AF98F0FB4481DC524735C5_6A7F9AD3_16695.png" width="500" alt="16695" vsbhref="vurl" vurl="/_vsl/F07E2DB605AF98F0FB4481DC524735C5/6A7F9AD3/16695" vheight="" vwidth="500" orisrc="/__local/9/E9/53/1986A9725CCCBB9CAEDEF810B54_54C80376_12D0FE.png" class="img_vsb_content"></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4719.htm">北京高校2021级新生学习习近平总书记“七一”重要讲话精神宣讲会在中国人民大学举行</a></p>
+        <p>下一条：<a href="4717.htm">逐梦兵营绘芳华—她，光荣入伍！</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

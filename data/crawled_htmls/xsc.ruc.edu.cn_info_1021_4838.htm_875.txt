@@ -1,0 +1,506 @@
+http://xsc.ruc.edu.cn/info/1021/4838.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>@人大有志青年请报名 | 身披戎装，做保卫河山的先锋队！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,人大,大有,有志,青年,报名,身披,戎装,做保,保卫,河山,先锋队,先锋" />
+<META Name="description" Content="强军有我，不负青春！强军的号角已经奏响梦想的大门已经敞开奋斗的青春最美丽火热的军营最砺人来吧，同学们参军入伍，献身国防立志民族复兴不负韶华，不负时代，不负人民在青春的赛道上跑出当代青年的最好成绩！一代人有一代人的使命一代人有一代人的担当2022年应征入伍火热报名中我国宪法规定保卫祖国抵抗侵略是中华人民共和国每一个公民的神圣职责依照法律服兵役和参加民兵组织是中华人民共和国公民的光荣义务让我们听从祖国..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',4838,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>@人大有志青年请报名 | 身披戎装，做保卫河山的先锋队！</h3>
+            <i>发布日期：2022-05-13　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center;"><strong>强军有我，不负青春！<br /></strong></p>
+<p><br /></p>
+<p style="text-align: center;">强军的号角已经奏响</p>
+<p style="text-align: center;">梦想的大门已经敞开</p>
+<p style="text-align: center;">奋斗的青春最美丽</p>
+<p style="text-align: center;">火热的军营最砺人</p>
+<p style="text-align: center;">来吧，同学们</p>
+<p style="text-align: center;">参军入伍，献身国防</p>
+<p style="text-align: center;">立志民族复兴</p>
+<p style="text-align: center;">不负韶华，不负时代，不负人民</p>
+<p style="text-align: center;">在青春的赛道上</p>
+<p style="text-align: center;">跑出当代青年的最好成绩！</p>
+<p style="text-align: center;">
+ <img src="/__local/D/7E/42/D819A6766BC46F231AD208EE651_011FE981_19629.png" width="500" vsbhref="vurl" vurl="/_vsl/D7E42D819A6766BC46F231AD208EE651/011FE981/19629" vheight="" vwidth="500" orisrc="/__local/5/CB/0F/E1670400398067AD121F8CD99BE_D9BEB488_11A169.png" class="img_vsb_content" style="text-align: center; white-space: normal;"></p>
+<p style="text-align: center;">一代人有一代人的使命</p>
+<p style="text-align: center;">一代人有一代人的担当</p>
+<p style="text-align: center;">2022年应征入伍火热报名中</p>
+<p style="text-align: center;">我国宪法规定</p>
+<p style="text-align: center;">保卫祖国抵抗侵略</p>
+<p style="text-align: center;">是中华人民共和国每一个公民的神圣职责</p>
+<p style="text-align: center;">依照法律服兵役和参加民兵组织</p>
+<p style="text-align: center;">是中华人民共和国公民的光荣义务</p>
+<p style="text-align: center;">让我们听从祖国召唤</p>
+<p style="text-align: center;">传承红色基因 助力强军事业</p>
+<p style="text-align: center;">身披戎装 捍卫河山</p>
+<p><br /></p>
+<p style="text-align: center;">大学生应征入伍条件及优待政策有哪些&nbsp;</p>
+<p style="text-align: center;">让我们一起看看吧！</p>
+<p><br /></p>
+<p><strong>征集范围：</strong></p>
+<p style="text-indent: 2em;">全日制在校本科生、研究生；</p>
+<p style="text-indent: 2em;">全日制应届本科毕业生、研究生毕业生。</p>
+<p><br /></p>
+<p><strong>应征条件：</strong></p>
+<p style="text-indent: 2em;">（一）政治条件</p>
+<p style="text-indent: 2em;">热爱中国共产党，热爱社会主义祖国，热爱人民军队，遵纪守法，品德优良，决心为抵抗侵略、保卫祖国、保卫人民的和平劳动而英勇奋斗。</p>
+<p style="text-indent: 2em;">（二）年龄条件</p>
+<p style="text-indent: 2em;">男 生</p>
+<p style="text-indent: 2em;">1.本科非应届毕业生：年满18至22周岁（2000年1月1日-2004年12月31日期间出生)；</p>
+<p style="text-indent: 2em;">2.本科应届毕业生：年满18至24周岁（1998年1月1日-2004年12月31日期间出生)；</p>
+<p style="text-indent: 2em;">3.研究生非应届毕业生：年满18至24周岁（1998年1月1日-2004年12月31日期间出生)；</p>
+<p style="text-indent: 2em;">4.研究生应届毕业生：年满18至26周岁（1996年1月1日-2004年12月31日期间出生）。</p>
+<p style="text-indent: 2em;">女 生</p>
+<p style="text-indent: 2em;">1.本科生（含应届毕业生）：年满 18 至 22 周岁（2000年1月1日-2004年12月31日期间出生）；</p>
+<p style="text-indent: 2em;">2.研究生（含应届毕业生）：年龄放宽至 26 周岁（1996年1月1日-2004年12月31日期间出生）。</p>
+<p style="text-indent: 2em;">（三）身体条件</p>
+<p style="text-indent: 2em;">公民应征入伍要符合国防部颁布的《应征公民体格检查标准》和有关规定。</p>
+<p style="text-indent: 2em;">其中，有几项基本条件：</p>
+<p style="text-indent: 2em;">1.身高：</p>
+<p style="text-indent: 2em;">男性160cm以上，女性158cm以上。</p>
+<p style="text-indent: 2em;">2.体重：</p>
+<p style="text-indent: 2em;">男性：17.5≤BMI&lt;30,其中：17.5≤男性身体条件兵BMI&lt;27；</p>
+<p style="text-indent: 2em;">女性：17≤BMI&lt;24。</p>
+<p style="text-indent: 2em;">注：BMI=体重（千克）除以身高（米）的平方</p>
+<p style="text-indent: 2em;">3.视力：任何一眼裸眼视力不低于4.5。屈光不正，准分子激光手术后半年以上，无并发症，视力达到相应标准的视为合格。</p>
+<p style="text-indent: 2em;">4.具体身体条件应符合2015年颁发的《应征公民体格检查标准》和《应征公民体格检查办法》及有关规定。</p>
+<p><br /></p>
+<p><strong>时间安排：</strong></p>
+<p style="text-indent: 2em;">1.男兵：</p>
+<p style="text-indent: 2em;">即日起可登录全国征兵网（https://www.gfbzb.gov.cn/）报名，学校报名截至2022年6月下旬。</p>
+<p style="text-indent: 2em;">2.女兵：</p>
+<p style="text-indent: 2em;">2022年7月1日至 2022年8月10日24时。</p>
+<p style="text-indent: 2em;">9月初学校举行送兵大会</p>
+<p style="text-indent: 2em;">9月上旬起运新兵</p>
+<p style="text-indent: 2em;">（根据疫情形势，相关流程及时间以实际通知为准）</p>
+<p><br /></p>
+<p><strong>优待政策：</strong></p>
+<p style="text-indent: 2em;">高校生应征入伍服义务兵役，除享有优先报名应征、优先体检政审、优先审批定兵、优先安排使用“四个优先”政策，家庭按规定享受军属待遇外，还享受优先选拔使用、学费补偿和国家助学贷款代偿、退役后考学升学优惠、就业服务等政策。</p>
+<p style="text-indent: 2em;">（一）学业方面</p>
+<p style="text-indent: 2em;">1.已获得研究生录取资格的学生可保留入学资格，退役后2年内允许入学。</p>
+<p style="text-indent: 2em;">2.学生退役复学后，如提出调整专业申请，并基本符合条件的，学校将根据学生在部队服役情况，优先审批。</p>
+<p style="text-indent: 2em;">3.在校本科学生退役复学后，学分绩不低于2.8的，有资格申请推荐免试攻读硕士研究生；服役期间立功、获奖、有突出表现或做出特别贡献的学生，可适当放宽，原则上不低于2.5。</p>
+<p style="text-indent: 2em;">4.大学生士兵退役后三年以内参加硕士研究生考试的，初试总分加10分。</p>
+<p style="text-indent: 2em;">（二）经济方面</p>
+<p style="text-indent: 2em;">1.根据国家、北京市、海淀区和我校政策，服两年兵役可获得义务兵优待金、补偿学费和代偿国家助学贷款、自主就业经济补助、部队津贴和退役金、国防奖学金等。往年标准累计金额可达31万元以上。</p>
+<p style="text-indent: 2em;">2.对从本市入伍的应征义务兵，市退役军人事务局（市双拥办）、市征兵办将按照本人自愿原则，为其父母购买为期2年的医疗补充保险和综合意外保险（自区征兵办批准入伍之日起至服满2年兵役义务之日止）。</p>
+<p style="text-indent: 2em;">具体参见《高等学校学生应征入伍服义务兵役国家资助办法》：https://www.gfbzb.gov.cn/ssts/querybyid.action?item=ZCFG_DXSRW&amp;artid=857810603</p>
+<p style="text-indent: 2em;">（三）就业方面</p>
+<p style="text-indent: 2em;">1.从北京市入伍、非京籍退役复学后完成学业的在校大学生或应届毕业生，被本市用人单位接收的，可办理进京落户手续。</p>
+<p style="text-indent: 2em;">2.北京市每年拿出一定数量的公务员、事业单位、国有企业、非公经济组织岗位，定向考录退役大学生士兵。考录聘数量总数不低于当年列入人员范围退役大学生士兵人数的50%，退役大学生士兵可视同为普通高等学校毕业生办理招录用手续。</p>
+<p style="text-indent: 2em;">3.毕业生士兵退役后一年内，可视同当年的应届毕业生，凭用人单位录（聘）用手续，回学校再次申请办理就业报到手续。</p>
+<p><br /></p>
+<p style="text-align: center;"><strong>征兵季</strong></p>
+<p style="text-align: center;">2022年应征入伍报名已火热开启</p>
+<p style="text-align: center;">参军报国，无上光荣</p>
+<p style="text-align: center;">愿大家能够</p>
+<p style="text-align: center;">在军队这个大舞台上施展才华</p>
+<p style="text-align: center;">在军营这个大熔炉里淬炼成钢</p>
+<p style="text-align: center;">书写绚烂、无悔的青春篇章！</p>
+<p><br /></p>
+<p><strong>征兵信息咨询方式：</strong></p>
+<p style="text-indent: 2em;">咨询电话：62515500 周老师；13401177254。</p>
+<p style="text-indent: 2em;">咨询qq号：1819094509（名称：人大征兵咨询）</p>
+<p style="text-indent: 2em;">咨询微信：扫描二维码，添加好友后即可咨询</p>
+<p style="text-align: center">
+ <img src="/__local/5/6F/22/EFEC898B0CDD28989CC96F5E0B6_5E00DE7A_44A64.png" width="500" vsbhref="vurl" vurl="/_vsl/56F22EFEC898B0CDD28989CC96F5E0B6/5E00DE7A/44A64" vheight="" vwidth="500" orisrc="/__local/5/6F/22/EFEC898B0CDD28989CC96F5E0B6_5E00DE7A_44A64.png" class="img_vsb_content"></p>
+<p style="text-align: center;">去军营，练就一身过硬的本领；</p>
+<p style="text-align: center;">去军营，塑造一颗坚韧的心灵；</p>
+<p style="text-align: center;">去军营，享受一段无悔的青春！</p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

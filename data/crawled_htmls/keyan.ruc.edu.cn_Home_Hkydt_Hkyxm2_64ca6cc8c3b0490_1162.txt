@@ -1,0 +1,876 @@
+http://keyan.ruc.edu.cn/Home/Hkydt/Hkyxm2/64ca6cc8c3b04904b3f958617b174f38.blk.htm
+<!doctype html>
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"> 
+<meta content="IE=11,10,9,edge" http-equiv="X-UA-Compatible"> 
+<meta content="IE=edge,Chrome=1" http-equiv="X-UA-Compatible"> 
+<title>
+            中国人民大学科研处
+        </title> 
+<meta name="Keywords" content="中国人民大学科研处"> 
+<meta name="Description" content="中国人民大学科研处"> 
+<link href="../../../css/swiper-4.1.6.min.css" rel="stylesheet"> 
+<link href="../../../css/global.css" rel="stylesheet"> 
+<link href="../../../css/style.css" rel="stylesheet"> 
+<link href="../../../css/share_style0_16.css" rel="stylesheet"> 
+<script src="../../../js/share.js"></script> 
+<style>
+					.Crumbs_r>ul a:nth-of-type(2){
+		     display:none;
+		}
+		
+		.Crumbs_r>ul a+a+a+a::before {
+			content: '/';
+			height: 20px;
+			line-height: 20px;
+			font-weight: 400;
+		}
+				</style><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="科研项目" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="科研项目" /><meta name="author" content="null" /><meta name="description" content="null" /><meta name="keywords" content="null" /><meta name="ArticleTitle" content="国家社科基金重大项目“完善中央生态环境保护督察制度研究”开题报告会顺利举办" /><meta name="PubDate" content="2021-06-22 09:23:00" /><meta name="ContentSource" content="null" /><meta name="Image" content="null" /><meta name="Url" content="null" /><script type='text/javascript' src='/publish/gPublic/all.js'></script><link rel='shortcut icon' href=''></head><body >
+
+    
+        <!-- 头部 -->
+
+<div class="header w">
+            <div class="header_wrapper clearfix">
+                <h1 class="header_wrapper_left">
+                    <a class="logo" href="../../index.blk.htm">
+                        <img alt="" src="../../../images/logo.png" title="中国人民大学"/>
+                    </a>
+                </h1>
+                <div class="header_wrapper_right clearfix">
+                    <div class="login">
+                        <a href="../../index.blk.htm" >
+                            登陆内网
+                        </a>
+                       
+                    <a href="http://research.ruc.edu.cn">科研系统</a>
+                    </div>
+                    <div class="search">
+                        <form action="/cms/web/search/index.jsp" id="form" method="post">
+                            <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                                <input class="search_icon" name="" type="submit" value="" >
+                                <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                            </input>
+                            
+                        </form>
+
+                    </div>
+                    <script>
+                        function submit(){
+                            $('#form').submit();
+                        }
+                        function submit1(){
+                            $('#form1').submit();
+                        }
+                    </script>
+                </div>
+                <div class="phone_header_right">
+                    <span class="phone_header_right_nav">
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                    </span>
+                    <span class="phone_header_right_btn">
+                    </span>
+                </div>
+                <div "="" class="psoogee" style="display:none;">
+                    <a href="../../index.blk.htm" style="font-size:12px; color:#9d9d9d;  ">
+                        登陆内网
+                    </a>
+                    
+                 <a href="http://research.ruc.edu.cn">科研系统</a>
+                </div>
+            </div>
+        </div>
+        <!-- 手机端浏览下搜索框 -->
+        <div class="phone_search">
+            <div class="phone_search_conment clearfix">
+                <div class="form_input">
+                    <form action="/cms/web/search/index.jsp" id="form1" method="post">
+                        <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                            <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                        </input>
+
+                    </form>
+                </div>
+                <div class="btn">
+                    <span onclick="submit1()">
+                        搜索
+                    </span>
+                </div>
+            </div>
+        </div>
+        <!-- 导航 -->
+        <div class="nav">
+            <ul class="clearfix w">
+                <li class="home">
+                    <a href="../../index.blk.htm">
+                        首页
+                    </a>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hzhjs/index.blk.htm">
+                        关于我们
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                           部门简介
+                        </a>
+                        <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                           人员分工
+                        </a>
+                        <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                           科研秘书通讯录
+                        </a>
+                        <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                           综合信息
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                        科研项目
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                           国家级
+                        </a>
+                        <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                           省部级
+                        </a>
+                        <a href="../../Hkyxm/Hqt/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../rdzs/index.blk.htm">
+                        人大指数
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../rdzs/fbhxw2/index.blk.htm">
+                           发布会新闻
+                        </a>
+                        <a href="../../rdzs/zsbg2/index.blk.htm">
+                           指数报告
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kyjx2/index.blk.htm">
+                        科研奖项
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                           高等学校科学研究优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                           国家社会科学基金项目优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                           北京市哲学社会科学优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                           北京市科学技术奖
+                        </a>
+                        <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                           吴玉章人文社会科学终身成就奖
+                        </a>
+                        <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                           中国人民大学科学研究优秀成果奖
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyjg/index.blk.htm">
+                        科研机构
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                           高端智库
+                        </a>
+                        <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                           教育部人文社会科学重点研究基地
+                        </a>
+                        <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                           北京高校高精尖创新中心
+                        </a>
+                        <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                           北京市哲学社会科学研究基地
+                        </a>
+                        <a href="../../Hkyjg/cxgd/index.blk.htm">
+                           创新高地
+                        </a>
+                        <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                           跨学院研究机构
+                        </a>
+                        <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                           院属研究机构
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kygjh/index.blk.htm">
+                        合作拓展
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kygjh/gnhztz/index.blk.htm">
+                           国内合作拓展
+                        </a>
+                        <a href="../../kygjh/gjhztz/index.blk.htm">
+                           国际合作拓展
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hgzzd/index.blk.htm">
+                        规章制度
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                           全国哲学社会科学工作办公室
+                        </a>
+                        <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                           全国教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                           国家自然科学基金委员会
+                        </a>
+                        <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                           教育部（社科类）
+                        </a>
+                        <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                           教育部（科技类）
+                        </a>
+                        <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                           科技部
+                        </a>
+                        <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                           北京市哲学社会科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                           北京市教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                           北京市社科联
+                        </a>
+                        <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                           北京市科委
+                        </a>
+                        <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                           中国人民大学
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                           北京市教育委员会
+                        </a>
+                        <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                           科研活动与经费管理规范
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hdqgz/index.blk.htm">
+                        党群工作
+                    </a>
+                    <div class="nav-down">
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hcyxz/index.blk.htm">
+                        常用下载
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                           科研项目
+                        </a>
+                        <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                           研究成果
+                        </a>
+                        <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                           科研机构
+                        </a>
+                        <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                           科研系统
+                        </a>
+                        <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                           科研日历
+                        </a>
+                        <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                           科研队伍
+                        </a>
+                        <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+        <!-- 手机端导航 -->
+        <div class="phone_nav">
+            <div class="fl">
+                <ul>
+                    <li>
+                        <a href="../../index.blk.htm">
+                            <em>
+                                首页
+                            </em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../../Hzhjs/index.blk.htm">
+                            <em>
+                                关于我们
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                                  部门简介
+                               </a>
+                               <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                                  人员分工
+                               </a>
+                               <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                                  科研秘书通讯录
+                               </a>
+                               <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                                  综合信息
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/index.blk.htm">
+                            <em>
+                                科研项目
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                                  国家级
+                               </a>
+                               <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                                  省部级
+                               </a>
+                               <a href="../../Hkyxm/Hqt/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                            <em>
+                                人大指数
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../rdzs/fbhxw2/index.blk.htm">
+                                  发布会新闻
+                               </a>
+                               <a href="../../rdzs/zsbg2/index.blk.htm">
+                                  指数报告
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    
+                    <li>
+                        <a href="../../kyjx2/index.blk.htm">
+                            <em>
+                                科研奖项
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                                  高等学校科学研究优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                                  国家社会科学基金项目优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                                  北京市哲学社会科学优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                                  北京市科学技术奖
+                               </a>
+                               <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                                  吴玉章人文社会科学终身成就奖
+                               </a>
+                               <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                                  中国人民大学科学研究优秀成果奖
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyjg/index.blk.htm">
+                            <em>
+                                科研机构
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                                  高端智库
+                               </a>
+                               <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                                  教育部人文社会科学重点研究基地
+                               </a>
+                               <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                                  北京高校高精尖创新中心
+                               </a>
+                               <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                                  北京市哲学社会科学研究基地
+                               </a>
+                               <a href="../../Hkyjg/cxgd/index.blk.htm">
+                                  创新高地
+                               </a>
+                               <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                                  跨学院研究机构
+                               </a>
+                               <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                                  院属研究机构
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../kygjh/index.blk.htm">
+                            <em>
+                                合作拓展
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kygjh/gnhztz/index.blk.htm">
+                                  国内合作拓展
+                               </a>
+                               <a href="../../kygjh/gjhztz/index.blk.htm">
+                                  国际合作拓展
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hgzzd/index.blk.htm">
+                            <em>
+                                规章制度
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                                  全国哲学社会科学工作办公室
+                               </a>
+                               <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                                  全国教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                                  国家自然科学基金委员会
+                               </a>
+                               <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                                  教育部（社科类）
+                               </a>
+                               <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                                  教育部（科技类）
+                               </a>
+                               <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                                  科技部
+                               </a>
+                               <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                                  北京市哲学社会科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                                  北京市教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                                  北京市社科联
+                               </a>
+                               <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                                  北京市科委
+                               </a>
+                               <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                                  中国人民大学
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                                  北京市教育委员会
+                               </a>
+                               <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                                  科研活动与经费管理规范
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hdqgz/index.blk.htm">
+                            <em>
+                                党群工作
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hcyxz/index.blk.htm">
+                            <em>
+                                常用下载
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                                  科研项目
+                               </a>
+                               <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                                  研究成果
+                               </a>
+                               <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                                  科研机构
+                               </a>
+                               <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                                  科研系统
+                               </a>
+                               <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                                  科研日历
+                               </a>
+                               <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                                  科研队伍
+                               </a>
+                               <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div class="masking">
+        </div>        <!-- 部门概况中间区域内容 -->
+        <div class="RUC_DepartmentProfile clearfix">
+            <div class="w ">
+                <!-- 左边区域 -->
+                <div class="RUC_DepartmentProfile_l"></div>
+                <!-- 右边区域 -->
+                <div class="RUC_DepartmentProfile_r" style="margin:0 auto;float:none;">
+                    <div class="Crumbs">
+                        <h6>
+                           科研项目
+                        </h6>
+                        <div class="Crumbs_r">
+                            <ul>
+                               <a href="../../../index.htm">首页</a>
+                               <a href="../../index.blk.htm">内网首页</a>
+                               <a href="../index.blk.htm">科研动态</a>
+                               <a href="index.blk.htm">科研项目</a>
+                              
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text_conment">
+                        <h3 class="xs_tile">
+                           国家社科基金重大项目“完善中央生态环境保护督察制度研究”开题报告会顺利举办
+                        </h3>
+                        <p class="xs_data">
+                            发布时间：2021.06.22 
+                        </p>
+                        <p>
+                        </p>
+                        <meta http-equiv="Content-Type" content="text/html; charset=gbk"/><meta http-equiv="Content-Style-Type" content="text/css"/><meta name="generator" content="Aspose.Words for Java 18.9"/><title></title><div><p style="margin-top:0pt; margin-bottom:0pt; text-align:center; widows:0; orphans:0; font-size:16pt"><span style="font-family:方正小标宋简体; -aw-import:ignore"> </span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:24pt; text-align:justify; widows:0; orphans:0; font-size:12pt"><span style="font-family:仿宋">2021年</span><span style="font-family:仿宋">6</span><span style="font-family:仿宋">月1</span><span style="font-family:仿宋">9</span><span style="font-family:仿宋">日，由中国人</span><span style="font-family:仿宋">民</span><span style="font-family:仿宋">大学</span><span style="font-family:仿宋">环境</span><span style="font-family:仿宋">学院副院长、</span><span style="font-family:仿宋">法学院</span><span style="font-family:仿宋">教授</span><span style="font-family:仿宋">竺效</span><span style="font-family:仿宋">主持的国家社科基金重大项目“完善中央生态环境保护督察制度研究”开题报告会在中国人</span><span style="font-family:仿宋">民</span><span style="font-family:仿宋">大学明德</span><span style="font-family:仿宋">法学楼601国际报告厅</span><span style="font-family:仿宋">顺利</span><span style="font-family:仿宋">举办。中国人民大学科研处副处长</span><span style="font-family:仿宋">林晨</span><span style="font-family:仿宋">教授</span><span style="font-family:仿宋">，中国人民大学法学院常务副书记兼副院长杜焕芳</span><span style="font-family:仿宋">教授</span><span style="font-family:仿宋">出席会议并致辞。中国环境监测总站陈传忠研究员</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">生态环境部环境规划院董战峰研究员</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">中国人民大学马克思主义学院杨德山教授</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">中国人民大学法学院杨建顺教授和李艳芳教授、</span><span style="font-family:仿宋">中国人民大学环境学院</span><span style="font-family:仿宋">李岩</span><span style="font-family:仿宋">教授</span><span style="font-family:仿宋">出席并</span><span style="font-family:仿宋">担任开题会</span><span style="font-family:仿宋">评审</span><span style="font-family:仿宋">专家</span><span style="font-family:仿宋">。</span><span style="font-family:仿宋">项目首席专家和各子课题负责人、课题组研究人员</span><span style="font-family:仿宋">代表</span><span style="font-family:仿宋">等参加了开题会</span><span style="font-family:仿宋">。</span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:24pt; text-align:justify; widows:0; orphans:0; font-size:12pt"><span style="font-family:仿宋">会议致辞环节由竺效教授主持。林晨</span><span style="font-family:仿宋">副处长</span><span style="font-family:仿宋">在致辞中表示，本课题具有高度的学科交叉性，</span><span style="font-family:仿宋">旨在</span><span style="font-family:仿宋">对中国的环保督察制度进行系统性研究，符合国家高质量发展的战略</span><span style="font-family:仿宋">，学校科研处将继续支持和指导课题组圆满完成各项研究任务</span><span style="font-family:仿宋">。</span><span style="font-family:仿宋">杜焕芳</span><span style="font-family:仿宋">副院长表示，本话题具有重大的现实意义，体现了习近平总书记生态文明思想和法治思想的结合，是国家重大且急需的</span><span style="font-family:仿宋">研究议题，</span><span style="font-family:仿宋">科研是立院之本，法学院将大力支持本课题的</span><span style="font-family:仿宋">实施</span><span style="font-family:仿宋">。</span></p><p style="margin-top:0pt; margin-bottom:0pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/35235c71dfa749309c448e6effbd4367.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="369" height="246"/><span style="font-family:宋体; -aw-import:spaces"> </span><img src="../../../images/2021-06/bf406aa2dabf493fb90c5ea0b1b37513.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="371" height="247"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:12pt"><span style="font-family:仿宋">项目</span><span style="font-family:仿宋">开题</span><span style="font-family:仿宋">报告环节和专家评议环节，由</span><span style="font-family:仿宋">专家组组长</span><span style="font-family:仿宋">李岩教授主持。项目首席专家竺效教授对课题整体情况进行了汇报。本课题聚焦于如何实现中央生态环境保护督察制度的法治完善，以中央生态环保督察制度发展运行的全过程、中央生态环保督察制度实施中的各个主体、中央生态环保督察制度实施的作用机理、中央生态环保督察制度的实施效果为研究对象。包含“中央生态环境保护督察制度的完善路径与法治化基础”“完善中央生态环境保护督察的督政机制研究”“完善中央生态环境保护督察的督企机制研究”“完善中央生态环境保护督察的社会参与机制研究”“中央生态环境保护督察制度的完善实验与法治方案”五个子课题。五个子课题是总分总的结构</span><span style="font-family:仿宋">，</span><span style="font-family:仿宋">相互关联</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">互为支撑</span><span style="font-family:仿宋">。</span><span style="font-family:仿宋">竺效教授还就本课题研究的技术路线、重难点问题、时间安排、实施分工及预期成果等问题进行了总体汇报。</span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/d416b7da5a2c4feea99f1afe49e4a435.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="327" height="218"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/56c5e735d84a4419bf50481fe24fd558.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="328" height="219"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><span style="font-family:宋体; -aw-import:ignore"> </span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:12pt"><span style="font-family:仿宋">受子课题负责人的委托，</span><span style="font-family:仿宋">子课题一“中央生态环境保护督察制度的完善路径与法治化基础”</span><span style="font-family:仿宋">，由子课题</span><span style="font-family:仿宋">牵头执行人</span><span style="font-family:仿宋">中国人民大学国际关系学院</span><span style="font-family:仿宋">冉冉副教授汇报</span><span style="font-family:仿宋">。</span><span style="font-family:仿宋">子课题一的主要研究内容为完善中央生态环境保护督察制度的理论基础，要回答的根本问题是为什么中央在十八大之后推出中央环保督察制度</span><span style="font-family:仿宋">，</span><span style="font-family:仿宋">该制度完善选择法治化路径的合理性</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">必要性与可行性问题。子课题一执行秘书</span><span style="font-family:仿宋">中国人民大学环境学院</span><span style="font-family:仿宋">丁霖博士就该子课题的实施计划与思路、研究方法、时间安排和实施分工进行了</span><span style="font-family:仿宋">补充</span><span style="font-family:仿宋">汇报。</span></p><p style="margin-top:0pt; margin-bottom:0pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/043e29e5938f46b1a394de7aa9c9e4e7.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="330" height="220"/><img src="../../../images/2021-06/89a965ee379f49dc80a200cc28214582.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="345" height="230"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:12pt"><span style="font-family:仿宋">子课题二“完善中央生态环境保护督察的督政机制研究”</span><span style="font-family:仿宋">，由子课题</span><span style="font-family:仿宋">负责人</span><span style="font-family:仿宋">浙江工商大学公管学院</span><span style="font-family:仿宋">毛益民副教授汇报</span><span style="font-family:仿宋">。他介绍，</span><span style="font-family:仿宋">子课题二的研究对象为政府，核心问题是如何优化督政机制、提升督政效果。研究团队将聚焦于以下四个关键性问题：第一，在中央环保督察的督政实施过程中，该如何实现党内法规与国家法律之间的有效衔接？第二，中央环保督察能否弥补环境政策的执行鸿沟？它是如何影响地方政府的政策执行力的？第三，中央环保督察如何推动跨部门的协作治理？哪些因素影响了中央环保督察的赋能效应？第四，在中央环保督察中，实施督政有哪些政策工具？这些政策工具之间存在何种关系，与已有其他政策工具如何才能形成合力？对这些问题的回答，需要充分把握党与政的关系、中央与地方的关系以及党内法规与国家法律之间的关系，更需要在此基础上完善中央环保督察的实施机制与内部管理，从而保障这项制度的合法性、有效性。</span></p><p style="margin-top:0pt; margin-bottom:0pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/b8f347e67e6b4e90ae8e253afcba1847.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="347" height="231"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:10.5pt"><span style="font-family:宋体; -aw-import:ignore"> </span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:12pt"><span style="font-family:仿宋">子课题三“完善中央生态环境保护督察的督企机制研究”</span><span style="font-family:仿宋">由牵头子课题实施的中国人民大学环境学院</span><span style="font-family:仿宋">龚亚珍副教授</span><span style="font-family:仿宋">代表子课题负责人进行</span><span style="font-family:仿宋">汇报</span><span style="font-family:仿宋">。</span><span style="font-family:仿宋">子课题</span><span style="font-family:仿宋">三将</span><span style="font-family:仿宋">研究中央环保督察督企机制的运行现状与现存问题，并运行经济学方法分析中央生态环境保护督察对央企影响、分析中央生态环境保护督察对非央企影响、提出中央生态环境保护督察的督企制度法治化完善建议，</span><span style="font-family:仿宋">也将</span><span style="font-family:仿宋">探讨如何通过制度化、法治化的方式完善中央环保督察之督企机制。</span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/a854bea4509b4e05a38c4e47b221e6f1.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="380" height="253"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:12pt"><span style="font-family:仿宋">子课题四“完善中央生态环境保护督察的社会参与机制研究”</span><span style="font-family:仿宋">，有子课题</span><span style="font-family:仿宋">负责人</span><span style="font-family:仿宋">浙江工商大学人文与传播学院副院长</span><span style="font-family:仿宋">李蓉教授</span><span style="font-family:仿宋">进行汇报。她介绍，</span><span style="font-family:仿宋">完善中央生态环境保护督察的社会参与机制主要包括公众参与机制、大众传媒参与机制以及自媒体参与机制，这三者之间既有区别又相互融合。在公众参与机制中，需要构建全过程的公众参与机制并利用公众参与的环保大数据来提高督察的效率。大众传媒机制中需要探查其原因和方法，并对路径进行总结，使大众媒体可以起到社会安全阀的作用。自媒体参与机制中，要着重于提升自媒体的公信力，并且促使自媒体和大众媒体形成合力。这三种参与机制合力形成自下而上的监督机制，从而服务于中央环保督察的进行与发展。中央环保督察中公众参与的法治化将从为什么要法治化、现存问题及如何实现法治化三个方面展开。</span></p><p style="margin-top:0pt; margin-bottom:0pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/1558f04343a24349b0a18257531d9282.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="397" height="265"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:12pt"><span style="font-family:仿宋">子课题五“中央生态环境保护督察制度的完善实验与法治方案”</span><span style="font-family:仿宋">由</span><span style="font-family:仿宋">负责人</span><span style="font-family:仿宋">生态环境部环境经济与政策研究中心的</span><span style="font-family:仿宋">贺蓉</span><span style="font-family:仿宋">副</span><span style="font-family:仿宋">研究员</span><span style="font-family:仿宋">进行了</span><span style="font-family:仿宋">汇报</span><span style="font-family:仿宋">。她介绍，</span><span style="font-family:仿宋">子课题</span><span style="font-family:仿宋">五</span><span style="font-family:仿宋">是本</span><span style="font-family:仿宋">项目</span><span style="font-family:仿宋">所有研究的集成，</span><span style="font-family:仿宋">起到</span><span style="font-family:仿宋">组织协调前四个子课题工作</span><span style="font-family:仿宋">的作用</span><span style="font-family:仿宋">。</span><span style="font-family:仿宋">主要承担政策实验的统筹</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">实施与总结的工作</span><span style="font-family:仿宋">。</span><span style="font-family:仿宋">具体而言</span><span style="font-family:仿宋">，</span><span style="font-family:仿宋">本课题将着重探讨地方生态环境保护督察如何建章立制</span><span style="font-family:仿宋">；</span><span style="font-family:仿宋">生态环境保护督察中地方党政部门如何进行协作</span><span style="font-family:仿宋">；</span><span style="font-family:仿宋">生态环境保护督察对不同类型的企业应如何开展督察活动</span><span style="font-family:仿宋">；</span><span style="font-family:仿宋">如何发挥不同媒体在生态环境保护督察中的作用等问题</span><span style="font-family:仿宋">，</span><span style="font-family:仿宋">并通过政策实验验证理论研究的可行性</span><span style="font-family:仿宋">，</span><span style="font-family:仿宋">并最终提出中央生态环境保护督察制度完善的法治方案</span><span style="font-family:仿宋">。</span></p><p style="margin-top:0pt; margin-bottom:0pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/5caf355c28864d18851686a4d4dba9fa.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="344" height="230"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:12pt"><span style="font-family:仿宋">专家组成员</span><span style="font-family:仿宋">杨建顺教授</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">陈传忠</span><span style="font-family:仿宋">研究员、</span><span style="font-family:仿宋">李艳芳教授</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">杨德山教授</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">董战锋</span><span style="font-family:仿宋">研究员先后对本课题的汇报情况进行了评议与研讨</span><span style="font-family:仿宋">。</span><span style="font-family:仿宋">专家组成员</span><span style="font-family:仿宋">们</span><span style="font-family:仿宋">认为，本课题的</span><span style="font-family:仿宋">选题具有很强的现实意义，</span><span style="font-family:仿宋">总体研究思路清晰，立意高、有眼界、有气魄</span><span style="font-family:仿宋">，</span><span style="font-family:仿宋">研究思路和技术路线明确</span><span style="font-family:仿宋">。</span><span style="font-family:仿宋">课题</span><span style="font-family:仿宋">组成员</span><span style="font-family:仿宋">具备交叉学科的力量，与多部门进行合作，为研究提供了有力的人力资源保障</span><span style="font-family:仿宋">。研究</span><span style="font-family:仿宋">预期成果具有很强的可期待性。</span><span style="font-family:仿宋">专家组成员还对本课题的研究范围、研究内容及重点问题提出了相关建议，强调本课题在研究中需要厘清</span><span style="font-family:仿宋">中央生态环境保护督察的现状</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">完善路径，做到还政于行政</span><span style="font-family:仿宋">。应当注重应用性成果的产出，</span><span style="font-family:仿宋">最终应当确立各级政府负总责的、切实可行的、可持续发展的</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">生态环境保护的、合法规范运营的机制。</span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/954a130c58bd46ab884a61b3e9405d2d.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="328" height="219"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/7a1d766ef91a4327a8bada06a9c0318e.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="327" height="218"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/79862c4deb074b16b62f7a7770fb6d28.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="325" height="217"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/b206d703a2e248a4a25f3c95784c097c.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="332" height="221"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/868efca068354b2da5a254df6308dd73.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="336" height="224"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:10.5pt"><span style="font-family:宋体; -aw-import:ignore"> </span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/c05aa245ebbd4e45a166b44a2e13ae48.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="334" height="223"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><span style="font-family:宋体; -aw-import:ignore"> </span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:10.5pt"><span style="font-family:宋体; -aw-import:ignore"> </span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:12pt"><span style="font-family:仿宋">当天下午</span><span style="font-family:仿宋">，</span><span style="font-family:仿宋">课题组负责人竺效主持各子课题负责人及所有到会的课题组师生进行了实施方案完善和细化讨论</span><span style="font-family:仿宋">。</span><span style="font-family:仿宋">会上</span><span style="font-family:仿宋">，</span><span style="font-family:仿宋">课题组研究人员就研究方案调整</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">政策实验方案设计</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">调研方案设计</span><span style="font-family:仿宋">、</span><span style="font-family:仿宋">案例库建设方式与方法</span><span style="font-family:仿宋">，</span><span style="font-family:仿宋">以及课题内部运行机制建设进行了研讨</span><span style="font-family:仿宋">。</span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/9ffcfe58cb894e6d81017d378c43e25b.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="326" height="217"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:10.5pt"><span style="font-family:宋体; -aw-import:ignore"> </span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:10.5pt"><span style="font-family:宋体; -aw-import:ignore"> </span></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:center; widows:0; orphans:0; font-size:10.5pt"><img src="../../../images/2021-06/1b52b8ec0060490f83717cb2fc1784ac.jpeg" style="-aw-left-pos:0pt; -aw-rel-hpos:column; -aw-rel-vpos:paragraph; -aw-top-pos:0pt; -aw-wrap-type:inline" width="335" height="223"/></p><p style="margin-top:0pt; margin-bottom:0pt; text-indent:21pt; text-align:justify; widows:0; orphans:0; font-size:10.5pt"><span style="font-family:宋体; -aw-import:ignore"> </span></p></div> 
+                        <p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 底部 -->
+
+        <div class="footer">
+            <div class="footer-wrapper">
+                <div class="footer_wrapper_l">
+                    <div class="comprehensive">
+                        <div class="all_management">
+                            <h6>
+                                综合管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1108
+                            </p>
+                            <span>
+                                82509386
+                            </span>
+                        </div>
+                        <div class="project">
+                            <h6>
+                                项目管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1109
+                            </p>
+                            <span>
+                                62511037
+                            </span>
+                        </div>
+                        <div class="Research">
+                            <h6>
+                                研究机构与智库管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1101
+                            </p>
+                            <span>
+                                82509381
+                            </span>
+                        </div>
+                        <div class="Achievements">
+                            <h6>
+                                成果管理办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p class="p1">
+                                明德主楼1107
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62513695
+                            </span>
+                        </div>
+                        <div class="Scientific">
+                            <h6>
+                                科研服务平台办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p>
+                                学校综合服务中心
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62515625/82501759
+                            </span>
+                        </div>
+                        <div class="cooperation">
+                            <h6>
+                                合作拓展办公室
+                            </h6>
+                            <p>
+                                明德主楼1107
+                            </p>
+                            <span>
+                                82504518
+                            </span>
+                        </div>
+                    </div>
+                    <div class="Support">
+                        <p class="text">
+                            Copyright ©2018中国人民大学科学研究处
+                            <a herf="http://www.soogee.com/">
+                                升星时代提供服务
+                            </a>
+                        </p>
+                        <div class="join">
+                            <div class="bdsharebuttonbox bdshare-button-style0-16" data-bd-bind="1598883181765">
+                                <a class="bds_more" data-cmd="more" href="http://keyan.ruc.edu.cn/#">
+                                </a>
+                                <a class="bds_tsina" data-cmd="tsina" href="http://keyan.ruc.edu.cn/#" title="分享到新浪微博">
+                                </a>
+                                <a class="bds_weixin" data-cmd="weixin" href="http://keyan.ruc.edu.cn/#" title="分享到微信">
+                                </a>
+                                <a class="bds_qzone" data-cmd="qzone" href="http://keyan.ruc.edu.cn/#" title="分享到QQ空间">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_wrapper_r">
+                    <p class="pic">
+                        <img alt="" height="100" src="../../../images/erweima.jpeg" width="100">
+                            <span>
+                                官方微信
+                            </span>
+                        </img>
+                    </p>
+                    <!-- pc隐藏友情连接 -->
+                    <div class="hide_join">
+                        <div class="form_box">
+                            <p>
+                                友情链接
+                                <span>
+                                </span>
+                            </p>
+                        </div>
+                        <ul style="display: none;">
+ 
+                            <li>
+                                <a href="http://www.nopss.gov.cn/">
+                                    全国哲学社会科学工作办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.nsfc.gov.cn/">
+                                    国家自然科学基金委员会
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://onsgep.moe.edu.cn/">
+                                    全国教育科学规划领导小组
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A13/">
+                                    教育部社会科学司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A16/">
+                                    教育部科学技术司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.sinoss.net/">
+                                    中国高校人文社会科学信息网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://shekzx.moe.edu.cn/">
+                                    教育部高校社科发展研究中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://cssrac.nju.edu.cn/index.html">
+                                    中国社会科学研究评价中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.bjsk.org.cn/">
+                                    北京市社会科学界联合会   北京市哲学社会科学规划办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.gh.bjedu.cn/">
+                                    北京教育科学规划网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.ruc.edu.cn">
+                                    中国人民大学官网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://fo.ruc.edu.cn/">
+                                    中国人民大学财务处
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://v.ruc.edu.cn/">
+                                    微人大
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        		<script src="../../../js/jquery.min.js">
+        </script>
+        <script src="../../../js/swiper-4.1.6.min.js">
+        </script>
+        <script src="../../../js/jquery.SuperSlide.2.1.1.js" type="text/javascript">
+        </script>
+        <script type="text/javascript">
+            jQuery(".slideTxtBox").slide();
+        </script>
+        <script src="../../../js/moment.js">
+        </script>
+        <script>
+            $(function(){
+        $(".text_conment table").attr('align','center');
+
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".nav_list>ul>li>a").click(function(){
+        $(this).parent().find(">ul").toggle(500);
+     })
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".text_conment img").css("height","auto")
+ })
+        </script>
+        <script>
+            window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];
+        </script>
+    <script type="text/javascript">
+    jQuery.ajax({
+        url: '/wm/api/visit/write/article',
+        type: 'get',
+        data: {
+            siteID: 'a60122d9dfa94581ac8ef87e99a1803c',
+            articleID:'64ca6cc8c3b04904b3f958617b174f38 ',
+            articleName:encodeURIComponent("国家社科基金重大项目“完善中央生态环境保护督察制度研究”开题报告会顺利举办")
+        }
+    })
+</script><script type='text/javascript' src='../../../g_style/g_article.js'></script><link rel='stylesheet' href='/publish/gPublic/all.css'><script src='/cms/web/writeLog.jsp?siteID=0adfa1438c26494f90483faf3432a121&channelID=a2f99f6b658a4cef85a0e665619131ad&contentID=64ca6cc8c3b04904b3f958617b174f38' async='async'></script><style type="text/css">
+    .divPlayerImgResponsive{max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2{text-align:center;max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2 video{width:100%;height: auto;}
+    .article i.iconfont{font-style: normal;}
+</style>
+<script type="text/javascript">
+    //2024-08-30 21:12:34
+    if (typeof jQuery == 'undefined') {
+        var myScript= document.createElement("script");
+        myScript.type = "text/javascript";
+        myScript.src="/publish/gpowersoft/js/jquery-3.5.1.min.js";
+        document.head.appendChild(myScript);
+    }
+</script>
+<script src="/publish/gpowersoft/js/videojs-ie8.min.js"></script>
+<script src="/publish/gpowersoft/js/video.js"></script>
+<script src="/publish/gpowersoft/js/videojs-flash.min.js"></script>
+<script src="/publish/gpowersoft/js/share-video-player.js"></script>
+<link href="/publish/gpowersoft/css/video-js-default.css" rel="stylesheet" type="text/css"/><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

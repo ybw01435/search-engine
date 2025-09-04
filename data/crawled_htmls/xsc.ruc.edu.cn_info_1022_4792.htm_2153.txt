@@ -1,0 +1,399 @@
+http://xsc.ruc.edu.cn/info/1022/4792.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>一起向未来 | 北京冬奥会、冬残奥会总结表彰大会引发人大学子热议-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,一起,未来,北京,冬奥会,冬奥,奥会,残奥会,总结,表彰大会,表彰,大会,引发,发人,人大,大学,学子" />
+<META Name="description" Content="4月8日上午，北京冬奥会、冬残奥会总结表彰大会在人民大会堂隆重举行。中共中央总书记、国家主席、中央军委主席习近平出席大会并发表重要讲话。大会对北京冬奥会、冬残奥会突出贡献集体和突出贡献个人进行表彰。大会上，习近平总书记总结北京冬奥会、冬残奥会的经验，给予参与冬奥会筹办的广大工作者高度赞扬。习近平总书记指出，广大冬奥建设者、工作者、志愿者以强烈的责任感、使命感、荣誉感，出色完成了各项工作任务，创造..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4792,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>一起向未来 | 北京冬奥会、冬残奥会总结表彰大会引发人大学子热议</h3>
+            <i>发布日期：2022-04-09　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-indent: 2em;">4月8日上午，北京冬奥会、冬残奥会总结表彰大会在人民大会堂隆重举行。中共中央总书记、国家主席、中央军委主席习近平出席大会并发表重要讲话。大会对北京冬奥会、冬残奥会突出贡献集体和突出贡献个人进行表彰。</p>
+<p style="text-indent: 2em;">大会上，习近平总书记总结北京冬奥会、冬残奥会的经验，给予参与冬奥会筹办的广大工作者高度赞扬。习近平总书记指出，广大冬奥建设者、工作者、志愿者以强烈的责任感、使命感、荣誉感，出色完成了各项工作任务，创造了无愧于祖国、无愧于人民、无愧于时代的光辉业绩，成就了胸怀大局、自信开放、迎难而上、追求卓越、共创未来的北京冬奥精神。</p>
+<p style="text-indent: 2em;">为弘扬北京冬奥会、冬残奥会筹办举办过程中培育的崇高精神，中国人民大学组织学生共同收看北京冬奥会、冬残奥会总结表彰大会。同学们在学习总书记的讲话后对北京冬奥精神的内涵有了更深刻的感悟。</p>
+<p style="text-indent: 0em;"><span style="text-indent: 2em;"> 新闻学院2017级博士生周晓辉</span></p>
+<p style="text-indent: 2em;">盛世办盛会，大国成大事，北京冬奥会、冬残奥会的成功举办，凝结着各条战线人们的辛勤付出和智慧汗水。七年艰辛，铸就辉煌，这是新时代的新“长征”，回头看，冬奥也是宣言书，是宣传队，是播种机。正如习近平总书记所说，“我们不仅在奋斗中收获了成功的喜悦，也在奋斗中收获了丰厚的精神财富，收获了弥足珍贵的经验，值得我们倍加珍惜、发扬光大”。我很荣幸作为北京冬奥会和冬残奥会近1800名火炬手中的一员，有机会深度参与这场盛会之中，成为双奥之城的近距离见证者，也成为冬奥精神的传承者，心怀“国之大者”，一起向未来！</p>
+<p style="text-indent: 0em;"><span style="text-indent: 2em;"> 文学院2019级本科生吕志磊</span></p>
+<p style="text-indent: 2em;">习近平总书记在北京冬奥会、冬残奥会总结表彰大会上指出，“事实再次证明，中国人民有意愿、有决心为促进奥林匹克运动发展、促进世界人民团结友谊作出贡献，而且有能力、有热情继续作出新的更大的贡献！”2008年的夏奥圣火，穿越华夏的山陵沃野，点亮我的鸟巢畅想。2022年的冬奥圣火，见证北京“双奥之城”的无上荣光。我幸运地成为人大冬奥会城市志愿者团队的一员，参与首都体育馆外围的群众引导工作，与千万朵“燃烧的雪花”一道，为新时代中国的冰雪盛事发热发光。冬奥会、冬残奥会已然胜利闭幕，我会将服务冬奥期间坚守岗位的决心、服务观众的耐心、完成任务的信心继续贯彻到今后的学习工作中，不负“双奥青年”的荣光与梦想，为新时代中国一起走向世界、拥抱未来，继续贡献自己的青春力量。</p>
+<p style="text-indent: 0em;">经济学院2019级本科生周殷旨</p>
+<p style="text-indent: 2em;">“历经7年艰辛努力，北京冬奥会、冬残奥会胜利举办，举国关注，举世瞩目。”在今日的北京冬奥会、冬残奥会总结表彰大会上听到习近平总书记这句话，我不禁心潮澎湃，感慨万千。在世界新冠肺炎疫情形势仍不容乐观的今天，中国举办冬奥会、冬残奥会，向全世界展示了大国魅力、大国气派，更是展示了世界第二大经济体和负责任大国的崭新形象，这一切的背后是无数人的辛勤付出和努力奋斗。我曾作为冬奥志愿者，服务于张家口山地新闻中心。在那里，尽管不能亲眼见证，但是我也在工作间隙紧紧地关注运动员们的各项赛事。我曾为谷爱凌的的腾空一跃而紧张得不敢呼吸，也曾为短道速滑比赛中胜利的冲线而激动欢呼。而在今天我看到运动员们在习近平总书记面前接受表彰时，我更感到一种难以言说的自豪心情。我们作为新时代的青年，更要像这些先进人物学习，学习他们坚忍不拔的精神，学习他们为祖国争光的志气，为中国的发展贡献自己的力量。</p>
+<p style="text-indent: 0em;">马克思主义学院2020级硕士生李素琴</p>
+<p style="text-indent: 2em;">习近平总书记在北京冬奥会、冬残奥会总结表彰大会上的讲话中指出：“中国人民同各国人民一道，克服各种困难挑战，再一次共创了一场载入史册的奥运盛会，再一次共享奥林匹克的荣光。”这令我感慨万千，本次的冬奥会、冬残奥会必将是一次载入史册的历史盛会，一定会在奥林匹克史上留下浓墨重彩的一笔。在全球疫情仍旧不容乐观的情况之下举办冬奥会、冬残奥会，其难度之大可想而知，但是大国办大事，大担当就有大作为，中国信守承诺，如期举办，向世界展现了一个可靠、担当、意气风发的大国形象，我们有着十足的信心办好这次冬奥会、冬残奥会，而现在也证明了，中国给世界交出了一份满意的答卷，更向世界传递了中国的大国风范，生于华夏，让人无比自豪和骄傲。</p>
+<p style="text-indent: 0em;">外国语学院2019级本科生宋一达</p>
+<p style="text-indent: 2em;">观看总结表彰大会后我心中久久不能平静。冬奥会、冬残奥会的成功举办使北京成为首个同时举办过冬夏奥运会的城市，更使我国得到世界的赞誉，如此巨大的成就，让我们不禁由衷自豪。涓涓细流汇成江海，无数双手挽作长城，今日之成就离不开广大工作人员的辛勤劳作，离不开十四亿中国人民的无私奉献和世界人民的大力支持。习近平总书记在讲话中指出，“北京冬奥会、冬残奥会的成功举办，促进了不同文明交流互鉴，为推动全球团结合作、共克时艰发挥了重要作用，也为动荡不安的世界带来了信心和希望，向世界发出了“一起向未来”的时代强音！”冬奥会的举办不仅仅是让世界了解冰雪，更是让世界认识中国：气势磅礴的开幕式，雕梁画栋的场馆，设施完备的奥运村，无不向世界展示了蓬勃向上、奋发图强的大国气象，发出了“一起向未来”的时代强音。双奥的巨大成功，彰显着中华民族伟大复兴已经成为不可扭转的时代潮流。在百年未有之大变局之际，我们完全有理由相信，中国必将继续经受住一次又一次考验，取得一个又一个辉煌成就，以更加和平、可亲、文明的形象站在世界舞台的中央，为人类的和平与发展做出更大的贡献！</p>
+<p style="text-indent: 0em;"><span style="text-indent: 2em;"> 艺术学院2020级本科生黄昕</span></p>
+<p style="text-indent: 2em;">今天，我在班集体的组织下观看了北京冬奥会、冬残奥会总结表彰大会，内心充斥着自豪与感动。在后疫情时代背景下，我们国家举办冬奥会、冬残奥会仍能取得这样的成绩充分展现了我国的大国自信与责任担当，让我十分自豪。习近平总书记指出，“广大冬奥会、冬残奥会的参与者们，用辛勤付出、坚强毅力、巨大勇气，以强烈的责任感、使命感、荣誉感，出色完成了各项工作任务，创造了无愧于祖国、无愧于人民、无愧于时代的光辉业绩！”这样的盛会顺利举行的背后，离不开一个又一个的个体——不论是主办方、参赛运动员们、演出人员，还是每一个背后默默支持关注的中国人的付出与无私奉献。我的身边就有很多朋友直接或间接地参与了冬奥，所以当他们中的代表受表彰时，我也真真切切地感受到众人拾柴火焰高的温暖。同时，我们的冬奥不仅有气势，更有人文关怀，整个赛会期间的许多细节都体现出对于本场比赛参赛主体的温情和关怀，也使我的感动之情油然而生。</p>
+<p style="text-indent: 0em;">马克思主义学院2021级博士生王菀渟</p>
+<p style="text-indent: 2em;">北京举办2022年冬奥运会、冬残奥会，成为了世界首个“双奥之城”，这一切好像还就在昨天。我还记得“鸟巢”、“水立方”等场馆华丽变身重新焕发光彩，精彩的开幕式利用现代科技实现绝美的光影变化，颁奖时用永不凋谢的绒花代替鲜花等等，让简约、安全、精彩的理念真正成为现实。聆听习近平总书记的讲话，我更是热血沸腾，激动万分。习近平总书记表示，“北京冬奥会、冬残奥会广大参与者珍惜伟大时代赋予的机遇，在冬奥申办、筹办、举办的过程中，共同创造了胸怀大局、自信开放、迎难而上、追求卓越、共创未来的北京冬奥精神。”这十六个字的冬奥精神更是我们新时代青年今后前行的指向标，借着冰雪运动的盛会，希望我们全体青年人在今后的学习、工作、生活中发扬北京冬奥精神，向着实现第二个百年奋斗目标奋勇前进，向着实现中华民族伟大复兴的中国梦奋勇前进，也希望全世界人民共同携手，心怀暖意，驱散严寒，“一起向未来”！</p>
+<p style="text-indent: 0em;">环境学院2019级本科生黄昊杨</p>
+<p style="text-indent: 2em;">2022北京冬奥会、冬残奥会的成功举办，赢得了全世界的赞誉，向全世界展示了中国友好、包容的大国形象。冬奥会、冬残奥会的成功举办离不开党的领导，更离不开每一个人的支持，无论是场所的建设者、运动员还是赛会的工作者和志愿者，有他们的付出，才会有这次盛会的圆满落幕。北京冬奥会已落下帷幕，我们参与其中，感受到了中国作为一个大国的使命与担当，感受到了冰雪运动的激情与挑战。特别是我感受到了每一位奥运健儿的拼搏精神，谷爱凌、苏翊鸣、武大靖、隋文静等运动员团结、拼搏、向上的精神感染了我，让我也能无惧困难，奋勇向前。正如习近平总书记在总结表彰大会上说到的，“我国广大运动员、教练员以实际行动落实拿道德金牌、风格金牌、干净金牌的要求，诠释了奥林匹克精神和中华体育精神，实现了运动成绩和精神文明双丰收，为党和人民赢得了荣誉！”此次2022北京冬奥会、冬残奥会的成功举办，向世界展示了一个繁荣强大的中国和优秀的中国健儿们，为此我感到无比的自豪。</p>
+<p style="text-indent: 0em;"><span style="text-indent: 2em;"> 法学院2021级硕士生张水茵</span></p>
+<p style="text-indent: 2em;">习近平总书记表示，“冬奥7年艰辛，奋斗铸就辉煌。北京冬奥会、冬残奥会筹办举办是在异常困难的情况下推进的，全部参与者坚持‘一刻也不能停，一步也不能错，一天也误不起’，付出了艰苦卓绝的努力。”冬奥会、冬残奥会的成功举办，凝结着各部门、各领域的辛勤付出和努力，是疫情时代举办的一场特殊盛会，它简约而不简单。盛会顺利举办的背后凝聚者多方的努力和坚守，对内展现了中华儿女的凝聚力和爱国心，对外向世界展现了中国人民的热情好客与细心周到。冬奥会、冬残奥会期间，运动员们拼搏的身影，志愿者们踏实的付出、开幕式上兼具中国元素和大国风范的表演，无疑是对中华民族精神和优秀传统文化的传承和彰显，也是向世界人民呼唤团结与共进的窗口与桥梁。</p>
+<p style="text-indent: 2em;">圆梦冬奥会，一起向未来。北京冬奥会、冬残奥会是在全党全国各族人民向第二个百年奋斗目标迈进的关键时期举办的重大标志性活动。中国人民大学学子将延续北京冬奥精神，从冬奥盛会凝聚奋进力量，坚定理想、勇于担当，为实现第二个百年奋斗目标、实现中华民族伟大复兴的中国梦而努力奋斗！</p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4791.htm">国家安全教育日 | 维护国家安全，你我皆是主角</a></p>
+        <p>下一条：<a href="4787.htm">中国人民大学举办学生心理健康教育现场专题会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

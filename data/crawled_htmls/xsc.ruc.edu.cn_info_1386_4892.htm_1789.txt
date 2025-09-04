@@ -1,0 +1,438 @@
+http://xsc.ruc.edu.cn/info/1386/4892.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>[光明日报]张东刚、刘伟：党办的大学让党放心 人民的大学不负人民 -党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,光明日报,光明,明日,日报,张东,刘伟,党办,大学,放心,人民,不负" />
+<META Name="description" Content=" 《光明日报》整版聚焦！高举信仰之炬，“扎根中国大地办大学”4月25日，在五四青年节即将到来之际，习近平总书记来到中国人民大学考察，对师生殷殷嘱托：“要坚持党的领导，坚持马克思主义指导地位，坚持为党和人民事业服务，落实立德树人根本任务，传承红色基因，扎根中国大地办大学，走出一条建设中国特色、世界一流大学的新路。”作为中国共产党创办的第一所新型正规大学，中国人民大学自诞生之日起，就始终与党和国家同呼..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1386,'/content.jsp',4892,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1386" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1386" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/banner.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+学讲话·闯新路·当先锋</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../xjh_cxl_dxf.htm">学讲话·闯新路·当先锋</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>[光明日报]张东刚、刘伟：党办的大学让党放心 人民的大学不负人民</h3>
+            <i>发布日期：2022-04-29　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center">
+ <img src="/__local/4/AB/8A/ED12A922DF2B90D0F1EE1445F73_3270FBEA_C2FF.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/4AB8AED12A922DF2B90D0F1EE1445F73/3270FBEA/C2FF" vheight="" vwidth="500" orisrc="/__local/4/AB/8A/ED12A922DF2B90D0F1EE1445F73_3270FBEA_C2FF.jpeg" class="img_vsb_content"><br /></p>
+<p style="text-align: center;">《光明日报》整版聚焦！</p>
+<p style="text-align: center;">高举信仰之炬，“扎根中国大地办大学”</p>
+<p style="text-align: center;">
+ <img src="/__local/C/85/A7/971000FDE0E5F1DDA31FF2DD877_C08704A1_53408.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/C85A7971000FDE0E5F1DDA31FF2DD877/C08704A1/53408" vheight="" vwidth="500" orisrc="/__local/C/85/A7/971000FDE0E5F1DDA31FF2DD877_C08704A1_53408.jpeg" class="img_vsb_content" style="text-align: center; white-space: normal;"></p>
+<p style="text-indent: 2em;">4月25日，在五四青年节即将到来之际，习近平总书记来到中国人民大学考察，对师生殷殷嘱托：“要坚持党的领导，坚持马克思主义指导地位，坚持为党和人民事业服务，落实立德树人根本任务，传承红色基因，扎根中国大地办大学，走出一条建设中国特色、世界一流大学的新路。”</p>
+<p style="text-indent: 2em;">作为中国共产党创办的第一所新型正规大学，中国人民大学自诞生之日起，就始终与党和国家同呼吸、共命运。一代代教师秉持光荣的革命传统，传承鲜明的红色基因，为党的教育事业付出巨大心血、作出重要贡献；一届届学子踔厉奋发、勇毅前进，在青春的赛道上奋力奔跑，展现出爱国奉献的卓越风貌。</p>
+<p style="text-indent: 2em;">面对总书记的深切期待与教导，中国人民大学将怎样为党育人、为国育才，更好落实立德树人根本任务？广大学生将如何青春向党、不负人民，努力成长为堪当民族复兴重任的时代新人？今天，《光明日报》整版聚焦，邀请师生代表畅谈心声，并请校领导讲述对总书记重要指示精神的深刻学习体会、贯彻落实计划。</p>
+<p style="text-indent: 2em; text-align: center;">
+ <img src="/__local/F/91/25/3272F9BB7D1F91604E586D22D77_5ED7E139_1CD0D.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/F91253272F9BB7D1F91604E586D22D77/5ED7E139/1CD0D" vheight="" vwidth="500" orisrc="/__local/F/91/25/3272F9BB7D1F91604E586D22D77_5ED7E139_1CD0D.jpeg" class="img_vsb_content" style="text-align: center; white-space: normal;"></p>
+<p style="text-indent: 2em; text-align: center;">党办的大学让党放心 人民的大学不负人民</p>
+<p style="text-indent: 2em; text-align: center;">张东刚 刘伟</p>
+<p style="text-indent: 2em;">五四青年节前夕，习近平总书记来到中国人民大学考察调研并发表重要讲话，充分体现了总书记对中国人民大学建设发展的高度重视、亲切关怀，对我国高等教育事业高质量发展、哲学社会科学创新发展、优秀教师队伍建设、时代新人培育的深邃思考、殷切希望，为我们在新时代建设“让党放心、人民满意、世界一流”大学注入了信念之魂，开掘了奋进之源，擘画了发展之路。</p>
+<p style="text-indent: 2em;">中国人民大学诞生于抗日烽火中，在党的关怀下发展壮大，具有光荣的红色血脉和鲜明的红色基因。85年来，中国人民大学始终坚持“为党育人、为国育才”的初心使命，为我国革命、建设、改革事业培养输送了一批批优秀人才，被誉为“我国人文社会科学高等教育领域的一面旗帜”。以吴玉章、成仿吾、宋涛、卫兴华、高铭暄等为代表的、忠诚于党和人民的教育家辛勤耕耘、无私奉献，近37万名热血青年怀着对光明和真理的追求来到这里，又怀着对人民事业的崇高使命奔向党和人民需要的地方。中国人民大学85年的探索发展历程，正是中国共产党创办新型高等教育历史进程的生动缩影。</p>
+<p style="text-indent: 2em;">进入新时代，学校锚定“五位一体”总体布局、“四个全面”战略布局，聚焦“独树一帜”，扎根中国大地，回答中国问题，将自身使命与中华民族伟大复兴紧密结合，着眼“四个服务”，紧扣国家重大战略，提供高质量智力支持，为建设让党放心、人民满意、世界一流的中国特色社会主义大学积累了人大经验。</p>
+<p style="text-indent: 2em;">习近平总书记始终深情牵挂中国人民大学的建设发展。2017年10月3日，在学校80周年校庆之际，习近平总书记发来贺信，对学校表示热烈祝贺、提出殷切希望。</p>
+<p style="text-indent: 2em;">我们要深刻学习体会习近平总书记对中国人民大学的关心厚爱、深切期盼，以总书记重要讲话精神为前进之魂、办学之基、目标之要、信心之源，从政治方向、历史纵向、时代定向、价值取向角度深刻领会“中国特色世界一流大学新路”之新，把学校特色优势转化为培养社会主义建设者和接班人的强大能力，使听党话、跟党走成为人大师生的自觉追求。</p>
+<p style="text-indent: 2em;">扎根中国大地，坚决做到“党办的大学让党放心，人民的大学不负人民”。党的领导是中国特色世界一流大学最本质的特征、最显著的优势。我们要始终坚持党的领导这个最高政治原则，以习近平新时代中国特色社会主义思想为指导，深刻认识“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，着眼中华民族伟大复兴战略全局和世界百年未有之大变局，勇担新时代党和人民赋予的新使命，把红色基因融入加快推进新一轮“双一流”特色建设、内涵建设、高质量建设全过程，理直气壮地向世界宣示中国高等教育“举什么旗、走什么路”，闯出一条建设中国特色世界一流大学的新路。</p>
+<p style="text-indent: 2em;">聚焦“独树一帜”，加快构建中国特色哲学社会科学学科体系、学术体系和话语体系。中国人民大学将进一步发挥人文社会科学独树一帜的优势，坚持把马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合，为加快构建中国特色哲学社会科学学科体系、学术体系和话语体系提供人大方案、发出人大声音，以回答中国之问、世界之问、人民之问、时代之问为学术己任，以彰显中国之路、中国之治、中国之理为思想追求，深刻把握人类文明新形态的重大意义，使中国特色哲学社会科学真正屹立于世界学术之林。</p>
+<p style="text-indent: 2em;">坚守人民立场，弘扬红色教育家、人民教育家精神。面对当前高校人才工作的新形势新要求，中国人民大学将以造就教育家的标准构建高质量教师发展体系，持续深化新时代教师队伍建设改革，紧抓师德师风建设，引导教师始终坚定对马克思主义的信仰、对中国特色社会主义的信念、对实现中华民族伟大复兴中国梦的信心，实现新时代精通专业的“经师”与涵养德行的“人师”的统一。</p>
+<p style="text-indent: 2em;">坚持立德树人，培养造就大批“复兴栋梁、强国先锋”。中国人民大学将立足立德树人根本任务，以“大思政”体系塑造青年，全方面、立体化推进课程思政体系建设工程，坚持大中小学思政课一体化，用社会主义核心价值观塑造人，实现专业教育与思政教育深度融合育人。坚持不断深化思想政治教育事业改革创新，把思政课的道理讲准、讲深、讲透、讲活，帮助青年学生深入了解党情、国情、社情、民情、校情，增强青年学生的中国特色社会主义道路自信、理论自信、制度自信、文化自信，号召广大青年在全面建设社会主义现代化国家新征程中勇当开路先锋、争当事业闯将。</p>
+<p style="text-indent: 2em;">坚持党的领导，传承红色基因，扎根中国大地，跻身世界一流。中国人民大学将全面贯彻落实习近平总书记重要讲话精神，坚持为党和人民事业服务，落实立德树人根本任务，走出一条建设中国特色世界一流大学的新路，为构建高质量教育体系、全面建设社会主义现代化国家、实现中华民族伟大复兴不断作出新的更大贡献。</p>
+<p style="text-indent: 2em; text-align: center;">
+ <img src="/__local/D/32/1A/749760021E2F92EE30BD8A7AB7C_FC47C4A5_1FCB8.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/D321A749760021E2F92EE30BD8A7AB7C/FC47C4A5/1FCB8" vheight="" vwidth="500" orisrc="/__local/D/32/1A/749760021E2F92EE30BD8A7AB7C_FC47C4A5_1FCB8.jpeg" class="img_vsb_content" style="text-align: center; white-space: normal;"></p>
+<p style="text-indent: 2em; text-align: center;">上好思政课，让学生终身受益</p>
+<p style="text-indent: 2em; text-align: center;">讲述人：中国人民大学马克思主义学院</p>
+<p style="text-indent: 2em; text-align: center;">党委书记兼常务副院长、思政课教师 王易</p>
+<p style="text-indent: 2em;">思政课是落实立德树人根本任务的关键课程，习近平总书记高度重视、非常关心。总书记到中国人民大学考察的第一站便来到立德楼，观摩思政课智慧教室现场教学并发表重要讲话，为我们指明了前进方向。我们要深入贯彻落实总书记重要讲话精神，推动新时代思政课改革创新。</p>
+<p style="text-indent: 2em;">把重视思政课建设的优良传统发扬好。作为我们党创办的第一所新型正规大学，传承红色基因，注重发挥思政课培根固本、铸魂育人的重要作用，是中国人民大学一以贯之的光荣传统。近年来，学校党委压紧压实思政课建设主体责任，成立由学校党委书记和校长担任组长的思政课建设领导小组；先后制定《新时代中国人民大学思政课改革创新实施方案》和《新时代中国人民大学思政课教师队伍建设方案》，单独成立马克思主义理论与思政课教师专业技术职务（职称）评审委员会，优化评价考核及奖励机制；学校党委书记、校长带头讲思政课，带头听思政课，带头联系思政课教师，并在校、院两级设立教学督导组，将思政课建设纳入学校党建工作考核、政治巡察、办学质量和学科建设评估标准体系中，凝聚起举全校之力建好思政课的共识。</p>
+<p style="text-indent: 2em;">把思政课教学的鲜明特色发挥好。中国人民大学思政课建设始终坚持教学与研究相辅相成、温度与深度有机融合，讲准、讲深、讲透、讲活。思政课教师既要研究党和国家的重大方针政策及重大理论创新，又要研究马克思主义理论及相关学科的基础理论、基本观点；既要研究思政课的教材体系、教学内容、教学方法，又要研究大学生的思想特点和成长成才需要。只有把教学重点、理论难点、社会热点和学生特点的研究结合起来，才能让同学们既兴奋、又信服。</p>
+<p style="text-indent: 2em;">把同频共振的育人格局建设好。近年来，在教育部、北京市委教工委指导下，中国人民大学举全校之力建设了北京高校思想政治理论课高精尖创新中心和全国高校思想政治理论课教师网络集体备课平台，先后推出“习近平新时代中国特色社会主义思想概论”课程一体化教学资源、“周末理论大讲堂”、疫情防控系列公开课、“名师大家讲党史”系列网络公开课；推动大中小思政课教师“同备一堂课”，百万师生“同上一堂课”。今后，我们将继续秉持共建共享原则，为全国思政课教师提供全方位、立体化、多层次服务。</p>
+<p style="text-align: center;">
+ <img src="/__local/6/80/AE/FB82A939A71360AB8B20CFD789B_C85AE724_1EB5D.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/680AEFB82A939A71360AB8B20CFD789B/C85AE724/1EB5D" vheight="" vwidth="500" orisrc="/__local/6/80/AE/FB82A939A71360AB8B20CFD789B_C85AE724_1EB5D.jpeg" class="img_vsb_content" style="text-align: center; white-space: normal;"></p>
+<p style="text-indent: 2em; text-align: center;">培养青年，<span style="text-indent: 2em;">从“扣好人生第一粒扣子”开始</span></p>
+<p style="text-indent: 2em; text-align: center;">讲述人：中国人民大学明理书院<span style="text-indent: 2em;">院长 杜小勇</span></p>
+<p style="text-indent: 2em;">有幸在现场聆听习近平总书记重要讲话，深受鼓舞。总书记的殷切嘱托，为新时代高校人才培养工作指明了前进方向。</p>
+<p style="text-indent: 2em;">成立明理书院是中国人民大学本科人才培养改革的重要举措之一，旨在打造既不同于西方住宿制书院，又与传统学工系统有机衔接的人才培养新模式，培养对象为理工学科本科一年级学生。如何让新生通过书院教育得到全面发展，是我们一直思考的问题，总书记的重要讲话让我们豁然开朗。</p>
+<p style="text-indent: 2em;">新时代青年，要有鲜明的政治标准和精神底色。书院从同学们踏进学校的第一步起，就引导他们树立为中华民族伟大复兴中国梦而奋斗的责任意识、担当精神，帮助他们“扣好人生第一粒扣子”。回顾中国人民大学历史，“听党话跟党走”早已成为全体师生的思想自觉、行动自觉。明理书院将充分发挥党史、校史的育人作用，塑造新时代青年的政治标准和精神底色。</p>
+<p style="text-indent: 2em;">新时代青年，要以立足中国实际、解决中国问题为目标，在全面建设社会主义现代化国家新征程中“勇当开路先锋、争当事业闯将”。明理书院要注重学生创新意识和创新精神的培养，让同学们从解决身边事、帮助身边人做起，培养家国情怀、担当精神、创新能力。</p>
+<p style="text-indent: 2em;">培养新时代青年，要把“德智体美劳全面发展”作为学生成长的质量标准，积极探索建设中国特色、世界一流大学的新路。书院近年来在美学教育、体育教育、劳动教育等方面探索创新，取得了一定成绩。今后，我们会把人才培养任务内化到教育教学管理全过程、全领域，为培养德智体美劳全面发展的社会主义建设者和接班人奠定坚实基础。</p>
+<p style="text-align: center;">
+ <img src="/__local/9/0B/AF/94E1D2A7DB03244EEF9FD358061_459F0D58_36234.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/90BAF94E1D2A7DB03244EEF9FD358061/459F0D58/36234" vheight="" vwidth="500" orisrc="/__local/9/0B/AF/94E1D2A7DB03244EEF9FD358061_459F0D58_36234.jpeg" class="img_vsb_content" style="text-align: center; white-space: normal;"></p>
+<p style="text-indent: 2em; text-align: center;">善于提出中国特色哲学社科领域<span style="text-indent: 2em;">“真问题”</span></p>
+<p style="text-indent: 2em; text-align: center;">讲述人：中国人民大学经济学院<span style="text-indent: 2em;">教授 赵峰</span></p>
+<p style="text-indent: 2em;">4月25日，习近平总书记来到中国人民大学考察调研并发表重要讲话。我有幸作为青年教师代表参加座谈，向总书记作了汇报，心中非常激动。</p>
+<p style="text-indent: 2em;">中国人民大学从抗日烽火中走来，在党的关怀下成长壮大、与时俱进。伴随着中国特色社会主义伟大事业不断前行，人大人要勇担新时代“复兴栋梁、强国先锋”重任，做听党话、跟党走的高素质高技能专业人才。</p>
+<p style="text-indent: 2em;">在中国人民大学的光辉历史上，以“人民教育家”国家荣誉称号获得者卫兴华、高铭暄等为代表的一大批专家学者，坚持把马克思主义与我国社会主义建设具体实践紧密结合，为中国特色哲学社会科学体系的构建打下了坚实基础、树立了良好学风。我所在的经济学院政治经济学教研室成立七十余年来，在宋涛、卫兴华等老一辈马克思主义政治经济学学者的带领下，始终坚守理论阵地，坚持中国特色、中国风格、中国气派，为新中国培养了大批人才。进入新时代，教研室把马克思主义政治经济学一般原理和中国特色社会主义经济建设实践相结合，坚持以习近平新时代中国特色社会主义思想为指导，引领中国特色社会主义政治经济学创新发展。</p>
+<p style="text-indent: 2em;">作为政治经济学专业的青年教师和理论工作者，我将牢记总书记殷切嘱托，继承发扬前辈的优良传统，在教学中，力争做“经师”和“人师”的统一者，做到“严爱相济、润己泽人”，以学术积淀启迪学生智慧；善于提出中国特色哲学社会科学领域的“真问题”，交出彰显中国之路、中国之治、中国之理的“好答案”。</p>
+<p style="white-space: normal; text-align: center;">
+ <img src="/__local/8/20/B0/44BF4F1AD1D7BD68676C621EE0A_911D2795_2CC11.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/820B044BF4F1AD1D7BD68676C621EE0A/911D2795/2CC11" vheight="" vwidth="500" orisrc="/__local/8/20/B0/44BF4F1AD1D7BD68676C621EE0A_911D2795_2CC11.jpeg" class="img_vsb_content"></p>
+<p style="text-indent: 2em; text-align: center;">我以青春赴远征</p>
+<p style="text-indent: 2em; text-align: center;">讲述人：中国人民大学新闻学院</p>
+<p style="text-indent: 2em; text-align: center;">博士研究生 周晓辉</p>
+<p style="text-indent: 2em;">我是一名博士生，也是一名光荣的退役大学生士兵。4月25日，习近平总书记在中国人民大学考察并和师生代表座谈，我很荣幸作为学生代表向总书记作了现场汇报，认真聆听了总书记对新时代青年的殷切嘱托。</p>
+<p style="text-indent: 2em;">85年前，中国人民大学的前身——陕北公学诞生在抗日烽火之中，全国各地热血青年奔赴陕北，迅速成为挽救民族危亡的“革命的先锋队”；85年后的今天，我们新时代青年为民族复兴踔厉奋发、勇毅前进，把个人成长融入国家命运之中，不负时代重托、不负人民期盼。</p>
+<p style="text-indent: 2em;">红色基因代代相传，红色血脉永远赓续。我在中国人民大学读本科三年级时，选择携笔从戎，服役于武警黑龙江总队，在东北的冰天雪地里摸爬滚打、淬炼成钢。2013年8月，黑龙江流域发生洪水灾害，我们紧急集合奔赴抗洪前线，连续奋战20多天。一个深夜，为了堵住一个即将决堤的口子，我和战友们义无反顾地跳进了江水里，最终战胜洪灾，我也因此荣立三等功。</p>
+<p style="text-indent: 2em;">退役回到学校后，我的军旅情怀并未终结。我总在想，怎样让更多同辈人了解军营，告诉他们青春有“诗和远方”，还有家国与边关。于是，我运用所学的新闻传播专业知识创办了新媒体平台“一号哨位”，讲述军人故事、传播军旅文化。我还积极组织拥军爱军志愿活动，致力于新时代国防教育，继续在互联网上“站岗放哨”。现在，“一号哨位”已有1000多万名关注者，很多青年通过我们了解军营，了解军人，进而走进军营。</p>
+<p style="text-indent: 2em;">新时代的长征路已经在我们眼前铺展，脚下的长路和远方的高峰是我们必赴的远征。我们唯有牢记总书记殷殷嘱托，“用脚步丈量祖国大地，用眼睛发现中国精神，用耳朵倾听人民呼声，用内心感应时代脉搏”，以青春之勇，奔赴民族复兴的远征，用实际行动争做复兴栋梁、强国先锋。</p>
+<p style="text-align: center;">
+ <img src="/__local/7/BA/12/EC7FE41DDD51ADC81B9B99BA2CD_A7B68047_18DE5.jpeg" width="500" vsbhref="vurl" vurl="/_vsl/7BA12EC7FE41DDD51ADC81B9B99BA2CD/A7B68047/18DE5" vheight="" vwidth="500" orisrc="/__local/7/BA/12/EC7FE41DDD51ADC81B9B99BA2CD_A7B68047_18DE5.jpeg" class="img_vsb_content" style="text-align: center; white-space: normal;"></p>
+<p><br /></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4891.htm">学习进行时 | 学工研工战线热议习近平总书记来校考察重要讲话精神</a></p>
+        <p>下一条：<a href="4893.htm">青春向党 不负人民</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

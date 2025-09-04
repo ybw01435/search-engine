@@ -1,0 +1,414 @@
+http://xsc.ruc.edu.cn/info/1022/4272.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>“青春战‘疫’——青年班级辅导员在行动” 线上分享交流会成功举办-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,青春,青年,班级,辅导员,辅导,在行,行动,线上,分享,交流会,交流,流会,会成,成功,举办" />
+<META Name="description" Content="5月7日晚，由党委学生工作部主办的“青春战‘疫’——青年班级辅导员在行动”线上分享交流会在腾讯会议平台成功举办。20名在疫情期间工作表现突出的班级辅导员受邀做主题分享，党委学生工作部高梅红、黄彦菲、陆瑶等指导老师参加分享会并总结发言，150余名班级辅导员线上参加了交流会。分享会分两组进行，包括主题分享、交流答疑和总结发言三个环节。会议伊始，各组主持人和与会人员一起观看了一则短视频，该视频记录了自新冠肺..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4272,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>“青春战‘疫’——青年班级辅导员在行动” 线上分享交流会成功举办</h3>
+            <i>发布日期：2020-05-13　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">5月7日晚，由党委学生工作部主办的“青春战‘疫’——青年班级辅导员在行动”线上分享交流会在腾讯会议平台成功举办。20名在疫情期间工作表现突出的班级辅导员受邀做主题分享，党委学生工作部高梅红、黄彦菲、陆瑶等指导老师参加分享会并总结发言，150余名班级辅导员线上参加了交流会。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/B/07/72/D2FA77EB781D87D3D25F900D0C8_41D2F0D1_6337F.png" vwidth="500" vheight="" vurl="/_vsl/B0772D2FA77EB781D87D3D25F900D0C8/41D2F0D1/6337F" vsbhref="vurl" orisrc="/__local/B/07/72/D2FA77EB781D87D3D25F900D0C8_41D2F0D1_6337F.png" class="img_vsb_content"></p>
+ <p>分享会分两组进行，包括主题分享、交流答疑和总结发言三个环节。会议伊始，各组主持人和与会人员一起观看了一则短视频，该视频记录了自新冠肺炎疫情发生以来班级辅导员们坚守岗位、履职尽责的时刻。</p>
+ <p>在第一个环节，两个小组既有共同的分享主题，比如“习近平总书记在五四青年节到来之际向全国各族青年深情寄语，作为一名新时代青年，你有什么感受或启发”，又有关于如何做好班级辅导工作的差异化分享，比如“怎样提高班级辅导员的综合能力素质、线上线下工作如何协同联动、学业辅导和心理疏导怎样开展更有实效”等话题。随后，20名班级辅导员代表结合自己的专业知识和实践经历逐一分享了自己的心得体会。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/9/27/00/14F0E6E9E8DE45628D0C1A3C744_0AC71468_5159.jpg" vwidth="500" vheight="" vurl="/_vsl/9270014F0E6E9E8DE45628D0C1A3C744/0AC71468/5159" vsbhref="vurl" orisrc="/__local/9/27/00/14F0E6E9E8DE45628D0C1A3C744_0AC71468_5159.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/BC/B3/51B3589B2FABC048ED5686B7935_7C8EF116_4486.jpg" vwidth="500" vheight="" vurl="/_vsl/ABCB351B3589B2FABC048ED5686B7935/7C8EF116/4486" vsbhref="vurl" orisrc="/__local/A/BC/B3/51B3589B2FABC048ED5686B7935_7C8EF116_4486.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/5/3A/CC/32C623BDD176007A25ED200CD33_3D82D210_5EB6.jpg" vwidth="500" vheight="" vurl="/_vsl/53ACC32C623BDD176007A25ED200CD33/3D82D210/5EB6" vsbhref="vurl" orisrc="/__local/5/3A/CC/32C623BDD176007A25ED200CD33_3D82D210_5EB6.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/9/25/1E/821CE88E2F8FAF063C39D251ABD_33C1F43D_CED6.jpg" vwidth="500" vheight="" vurl="/_vsl/9251E821CE88E2F8FAF063C39D251ABD/33C1F43D/CED6" vsbhref="vurl" orisrc="/__local/9/25/1E/821CE88E2F8FAF063C39D251ABD_33C1F43D_CED6.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/2A/5D/09C8E3C1DB840FBA2E1084723E3_D7AC04BA_4CFD.jpg" vwidth="500" vheight="" vurl="/_vsl/C2A5D09C8E3C1DB840FBA2E1084723E3/D7AC04BA/4CFD" vsbhref="vurl" orisrc="/__local/C/2A/5D/09C8E3C1DB840FBA2E1084723E3_D7AC04BA_4CFD.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/C9/6E/72A6EFA1DE461B1B071D4634F4F_6D1B794C_4B8A.jpg" vwidth="500" vheight="" vurl="/_vsl/AC96E72A6EFA1DE461B1B071D4634F4F/6D1B794C/4B8A" vsbhref="vurl" orisrc="/__local/A/C9/6E/72A6EFA1DE461B1B071D4634F4F_6D1B794C_4B8A.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/8B/DC/CD9BE19B7F640307FAEA24B082D_25D36203_45A1.jpg" vwidth="500" vheight="" vurl="/_vsl/A8BDCCD9BE19B7F640307FAEA24B082D/25D36203/45A1" vsbhref="vurl" orisrc="/__local/A/8B/DC/CD9BE19B7F640307FAEA24B082D_25D36203_45A1.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">第一组会议设置的主题一览</span></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/5/99/AC/FBE76DA1F9DA99323D50EC9965B_6FC3B8ED_5ACD.jpg" vwidth="500" vheight="" vurl="/_vsl/599ACFBE76DA1F9DA99323D50EC9965B/6FC3B8ED/5ACD" vsbhref="vurl" orisrc="/__local/5/99/AC/FBE76DA1F9DA99323D50EC9965B_6FC3B8ED_5ACD.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/F/83/D3/BE5854AE56D6D01C6058405C9DB_B0149024_614F.jpg" vwidth="500" vheight="" vurl="/_vsl/F83D3BE5854AE56D6D01C6058405C9DB/B0149024/614F" vsbhref="vurl" orisrc="/__local/F/83/D3/BE5854AE56D6D01C6058405C9DB_B0149024_614F.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/4/40/67/3822725032C7DB90F4D5FC7152A_DB9A59F0_5218.jpg" vwidth="500" vheight="" vurl="/_vsl/440673822725032C7DB90F4D5FC7152A/DB9A59F0/5218" vsbhref="vurl" orisrc="/__local/4/40/67/3822725032C7DB90F4D5FC7152A_DB9A59F0_5218.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/B/60/BE/35C5C3C640A191E0B706A39EC39_71693163_4DB5.jpg" vwidth="500" vheight="" vurl="/_vsl/B60BE35C5C3C640A191E0B706A39EC39/71693163/4DB5" vsbhref="vurl" orisrc="/__local/B/60/BE/35C5C3C640A191E0B706A39EC39_71693163_4DB5.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/8/B7/76/63903CA30B10E55B08076811C88_94B458A5_719A.png" vwidth="500" vheight="" vurl="/_vsl/8B77663903CA30B10E55B08076811C88/94B458A5/719A" vsbhref="vurl" orisrc="/__local/8/B7/76/63903CA30B10E55B08076811C88_94B458A5_719A.png" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/1/9B/43/8D58D68B050A0043BB9B900C7DF_2810A245_5ABF.jpg" vwidth="500" vheight="" vurl="/_vsl/19B438D58D68B050A0043BB9B900C7DF/2810A245/5ABF" vsbhref="vurl" orisrc="/__local/1/9B/43/8D58D68B050A0043BB9B900C7DF_2810A245_5ABF.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/3/0A/07/039711E9E61EF417E0C27252CDB_4C0ADCC9_6297.jpg" vwidth="500" vheight="" vurl="/_vsl/30A07039711E9E61EF417E0C27252CDB/4C0ADCC9/6297" vsbhref="vurl" orisrc="/__local/3/0A/07/039711E9E61EF417E0C27252CDB_4C0ADCC9_6297.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">第二组会议设置的主题一览</span></p>
+ <p>例如，在学习“习总书记在五四青年节来临之际对全国各族青年的寄语”后，经济学院2019级本科2班的班级辅导员门路同学分享了自己的感悟。他表示，习总书记始终关注着青年人的成长、成才。习总书记的寄语饱含深情与期待——“青年人应不负嘱托，勇担时代使命”。门路同学认为青年应做到三点：一是扎根中国大地，关注中国发展，投身于中国特色社会主义建设的伟大实践，做实践泥土中的向日葵；二是珍惜韶华、练就真本领，研究真问题，做理论天空中的翱翔者；三是响应党的号召，踊跃投身疫情防控人民战争、总体战、阻击战，不畏艰险、冲锋在前、真情奉献，做历史海洋中的弄潮儿。马克思主义学院2018级马克思主义理论本科班班级辅导员林凡力则表示，作为具有“红色基因”的人大学子，我们要树立远大理想，练就过硬本领，与时代同步伐、与人民共命运，以实现中华民族伟大复兴为己任，不辜负党的期望、人民期待、民族重托，不辜负前辈的期望，真正担起“新青年”的称号。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/48/B4/8958A924570060B060C2C1C88EA_7B67AE69_9298.jpg" vwidth="500" vheight="" vurl="/_vsl/248B48958A924570060B060C2C1C88EA/7B67AE69/9298" vsbhref="vurl" orisrc="/__local/2/48/B4/8958A924570060B060C2C1C88EA_7B67AE69_9298.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">门路同学分享PPT的部分截图</span></p>
+ <p>再如，在谈到“如何有效利用新媒体技术来开展班级学生工作”时，辅导员代表们均分享了自己的经验。财政金融学院2018级金融2班班级辅导员李佳宝同学表示要善于利用新媒体技术。她以班级媒体小组长期运营的公众号“F2-RECORD”举例，分享了公众号在日常运营和疫情期间发挥的不同作用。疫情期间，她和班委一起组织了“同心战疫，共克时艰”特色活动，鼓励同学们通过创作视频、音频、绘画、文字书法、寄语等方式，表达内心的祝福，收集整理后在公众号中推出。除此之外，艺术学院2018级设计系（景观+视传）班级辅导员吴立格、商学院2018级本科6班班级辅导员占烁、公共管理学院2018级土地资源管理本科班班级辅导员胡依洁等同学都做了充分的交流。微信群、问卷星、金山在线文档、学校学院官方微信公众号、腾讯会议、学习强国、艺术类自媒体平台等新媒体，均可以用于班级建设的方方面面。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/E/73/3A/A3A8D83EE0FB22DFAF3A512D581_453692A1_734D.jpg" vwidth="500" vheight="" vurl="/_vsl/E733AA3A8D83EE0FB22DFAF3A512D581/453692A1/734D" vsbhref="vurl" orisrc="/__local/E/73/3A/A3A8D83EE0FB22DFAF3A512D581_453692A1_734D.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">李佳宝同学作分享</span></p>
+ <p>又如，围绕“班级辅导员在疫情防控中应着重给班级学生传递哪些正确的理念、认识？”，艺术学院2018级创意传播实验班班级辅导员赵宏伊分享了自己的心得。一是要密切关注与疫情相关的官方防控知识，并及时在班级群中转发《疫情防控指南》；二是引导学生理性看待疫情、缓解焦虑心理，正如心理健康教育与咨询中心所鼓励的，大家可以通过听音乐、锻炼身体、调整作息等方式缓解心理上的焦虑及压力。三是提高同学们对网络信息的分辨力，对网上难以证实或未经证实的信息保持理性，提高对网络谣言的识别力和免疫力，做到不信谣、不传谣，同时还要加强对新型网络诈骗的防范意识；四是引导学生疫情期间健康生活、科学利用时间。其他辅导员代表也就此问题发表了许多富有见地的看法。</p>
+ <p>在交流答疑环节，旁听的班级辅导员们也积极踊跃提问，就如何做好班级辅导工作展开了热烈的讨论。</p>
+ <p>学工部辅导员发展中心的黄彦菲和陆瑶两位老师在第二组会议中分享了自己的感悟。黄彦菲老师表示，疫情防控阻击战是一场“大考”，班级辅导员在“大考”中边学习边实践，运用新媒体技术创新工作模式，既给同学们传递了战胜疫情的温暖和信心，也充分展现了人大班级辅导员的责任与担当；她希望大家继续在班级中讲好“中国故事”，做好学业辅导、心理疏导等工作，同时珍惜韶华、抓紧学习、坚持锻炼，全面提升自己的综合能力素质。陆瑶老师表示，在这段特殊时期里，我们的班级辅导员既要忙于自己的学业，又要帮助同学们解决学业、心理和生活中的一些困惑，十分辛苦，付出很多；但是担任班级辅导员这段经历，也是人生中的一笔宝贵财富，希望大家能带着这份情怀，继续努力做好班级辅导工作。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/26/DE/91DA5FDB6581336250A2C14C161_C5E8BA5A_36F67.png" vwidth="500" vheight="" vurl="/_vsl/226DE91DA5FDB6581336250A2C14C161/C5E8BA5A/36F67" vsbhref="vurl" orisrc="/__local/2/26/DE/91DA5FDB6581336250A2C14C161_C5E8BA5A_36F67.png" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">两组会议合照</span></p>
+ <p>党委学生工作部副部长高梅红老师在第一组会议结尾作了总结发言。她首先代表学工部，向自新冠肺炎疫情发生以来，用心用情、履职尽责、勇挑重担的班级辅导员们表示衷心的感谢和崇高的敬意。</p>
+ <p>高老师表示，要想做一名合格的班级辅导员，首先要在政治上过硬，坚定理想信念，把正确的政治方向、价值导向贯穿到班级建设的全过程；其次，要积极主动调整自己的服务内容和方式，灵活应对形势和学生需求的变化；最后，要牢记自己选择成为一名班级辅导员的“初心”，要在引领、服务和帮助同学们适应大学生活、成长成才的过程中实现自己的价值。希望大家不负习近平总书记的殷切期盼，继承和发扬五四精神，坚定理想信念，站稳人民立场，练就过硬本领，继续投身班级辅导工作，为全面推进学校“三全育人”综合改革试点建设贡献自己的青春力量。</p>
+ <p style="text-indent: 0em;">附辅导员代表名单：</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/7/6E/B4/FFEC007122766F1B3BBBB0E6489_16D4B6DC_36FFC.png" vwidth="500" vheight="" vurl="/_vsl/76EB4FFEC007122766F1B3BBBB0E6489/16D4B6DC/36FFC" vsbhref="vurl" orisrc="/__local/7/6E/B4/FFEC007122766F1B3BBBB0E6489_16D4B6DC_36FFC.png" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/5/D7/6D/596A340EA2123F1385605886871_3A8D9E45_195EA.jpg" vwidth="500" vheight="" vurl="/_vsl/5D76D596A340EA2123F1385605886871/3A8D9E45/195EA" vsbhref="vurl" orisrc="/__local/5/D7/6D/596A340EA2123F1385605886871_3A8D9E45_195EA.jpg" class="img_vsb_content"></p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4273.htm">习书记180余字寄语闽东大学生</a></p>
+        <p>下一条：<a href="4269.htm">“何处春风不暖阳”—— 心理健康中心为留校学生发放减压礼包</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

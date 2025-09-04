@@ -1,0 +1,475 @@
+http://xsc.ruc.edu.cn/info/1022/5183.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>山海相依 壮美广西！“大国边疆”实践团行走在路上！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,山海,海相,相依,壮美,广西,大国,边疆,实践,行走,走在,路上" />
+<META Name="description" Content="近日，中国人民大学党委书记张东刚率“大国边疆”师生实践团赴广西壮族自治区南宁市、防城港市等地调研。自治区党委常委、组织部部长王维平会见张东刚一行。中国人民大学副校长郑新业，自治区团区委书记蒙启鹏、区党委组织部副部长廖葵，防城港市委副书记陈荣茂、团区委副书记荣丽伟等参加相关活动。走访“陆海第一线”致敬“国门第一连”参观“壮族第一馆”调研“临界第一校”五彩八桂心连心  民族团结一家亲广西民族博物馆位..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5183,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>山海相依 壮美广西！“大国边疆”实践团行走在路上！</h3>
+            <i>发布日期：2024-01-27　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center"><img src="/__local/9/8B/16/AEC3391A822258FE35623D9D07D_E011B825_E93C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/98B16AEC3391A822258FE35623D9D07D/E011B825/E93C" vheight="" vwidth="500" orisrc="/__local/9/8B/16/AEC3391A822258FE35623D9D07D_E011B825_E93C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/17/7F/1DC0913231F0CC01254E9C4EF02_45221BDE_AB86.png" width="500" vsbhref="vurl" vurl="/_vsl/0177F1DC0913231F0CC01254E9C4EF02/45221BDE/AB86" vheight="" vwidth="500" orisrc="/__local/0/17/7F/1DC0913231F0CC01254E9C4EF02_45221BDE_AB86.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/BB/2A/61D96837D6343E936728165B7DC_69100C08_19587.png" width="500" vsbhref="vurl" vurl="/_vsl/FBB2A61D96837D6343E936728165B7DC/69100C08/19587" vheight="" vwidth="500" orisrc="/__local/5/5E/82/42920646288031E1F84A3F537E3_53479AFF_15257E.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">近日，中国人民大学党委书记张东刚率“大国边疆”师生实践团赴广西壮族自治区南宁市、防城港市等地调研。自治区党委常委、组织部部长王维平会见张东刚一行。中国人民大学副校长郑新业，自治区团区委书记蒙启鹏、区党委组织部副部长廖葵，防城港市委副书记陈荣茂、团区委副书记荣丽伟等参加相关活动。</p>
+<p>走访“陆海第一线”</p>
+<p style="text-align: center"><img src="/__local/7/A2/A6/4190834C05767ED6335CC4C8145_81634B7E_1C5F0.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7A2A64190834C05767ED6335CC4C8145/81634B7E/1C5F0" vheight="" vwidth="500" orisrc="/__local/7/A2/A6/4190834C05767ED6335CC4C8145_81634B7E_1C5F0.jpg" class="img_vsb_content"></p>
+<p>致敬“国门第一连”</p>
+<p style="text-align: center"><img src="/__local/5/C3/9F/F90CF071FF29C3640F2E9A40626_3554FE45_168AC.jpg" width="500" vsbhref="vurl" vurl="/_vsl/5C39FF90CF071FF29C3640F2E9A40626/3554FE45/168AC" vheight="" vwidth="500" orisrc="/__local/5/C3/9F/F90CF071FF29C3640F2E9A40626_3554FE45_168AC.jpg" class="img_vsb_content"></p>
+<p>参观“壮族第一馆”</p>
+<p style="text-align: center"><img src="/__local/D/B4/13/9BDE0983AD1AB92A8598637F7ED_18F73650_1904F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/DB4139BDE0983AD1AB92A8598637F7ED/18F73650/1904F" vheight="" vwidth="500" orisrc="/__local/D/B4/13/9BDE0983AD1AB92A8598637F7ED_18F73650_1904F.jpg" class="img_vsb_content"></p>
+<p>调研“临界第一校”</p>
+<p style="text-align: center"><img src="/__local/F/CC/E6/6254F3AE6F2D5449EBDC9965C2F_4DD6121D_2521C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/FCCE66254F3AE6F2D5449EBDC9965C2F/4DD6121D/2521C" vheight="" vwidth="500" orisrc="/__local/F/CC/E6/6254F3AE6F2D5449EBDC9965C2F_4DD6121D_2521C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/4F/C9/99B5A39C85A8630CA4B368DA916_B60C08FB_8055.png" width="500" vsbhref="vurl" vurl="/_vsl/E4FC999B5A39C85A8630CA4B368DA916/B60C08FB/8055" vheight="" vwidth="500" orisrc="/__local/E/4F/C9/99B5A39C85A8630CA4B368DA916_B60C08FB_8055.png" class="img_vsb_content"></p>
+<p>五彩八桂心连心 &nbsp;民族团结一家亲</p>
+<p style="text-indent: 2em;">广西民族博物馆位于邕江之畔，是广西民族文化保护与传承的重要单位、中国-东盟对外交流与合作的重要平台。2021年4月27日，习近平总书记来到广西民族博物馆，参观壮族文化展，观看三月三“歌圩节”壮族对歌等民族文化活动展示，了解促进民族团结进步和民族文化保护传承等情况。</p>
+<p style="text-align: center"><img src="/__local/B/DD/AB/4125C2C35456C179B1DF56C7D6E_20FB777F_28EB3.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BDDAB4125C2C35456C179B1DF56C7D6E/20FB777F/28EB3" vheight="" vwidth="500" orisrc="/__local/B/DD/AB/4125C2C35456C179B1DF56C7D6E_20FB777F_28EB3.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/3A/F8/743827A4099A1985201ACCC9CF5_54F07950_1B380.jpg" width="500" vsbhref="vurl" vurl="/_vsl/03AF8743827A4099A1985201ACCC9CF5/54F07950/1B380" vheight="" vwidth="500" orisrc="/__local/0/3A/F8/743827A4099A1985201ACCC9CF5_54F07950_1B380.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="text-indent: 2em;">实践团师生循着习近平总书记的足迹，详细了解全国人口最多的少数民族——壮族的多彩文化，认真学习一件件珍贵馆藏代表的中华民族共同体形成发展的历史，深刻理解休戚与共、荣辱与共、生死与共、命运与共的中华民族共同体理念。</span></p>
+<p><span style="text-indent: 2em;"></span></p>
+<p style="text-align: center"><img src="/__local/0/85/CB/F1325F8AE9884627FBADA9BB4FC_A1AF914A_22E7F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/085CBF1325F8AE9884627FBADA9BB4FC/A1AF914A/22E7F" vheight="" vwidth="500" orisrc="/__local/0/85/CB/F1325F8AE9884627FBADA9BB4FC_A1AF914A_22E7F.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="text-indent: 2em;">张东刚、广西民族博物馆馆长陶少艺等与学生代表共同为中国人民大学“大国边疆”育人工程学生综合实践基地揭牌。双方将紧紧围绕铸牢中华民族共同体意识主线，深入开展校馆合作，共同讲好新时代民族团结进步事业的“广西经验”，携手培育新时代民族</span><span style="text-indent: 2em;">团结事业的“先锋闯将”。</span></p>
+<p style="text-align: center"><img src="/__local/0/FE/AC/6D3A3795F6A74183EF35A00B3F1_13BB21B3_1B651.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0FEAC6D3A3795F6A74183EF35A00B3F1/13BB21B3/1B651" vheight="" vwidth="500" orisrc="/__local/0/FE/AC/6D3A3795F6A74183EF35A00B3F1_13BB21B3_1B651.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/9/F0/8A/B667705FF37088E9F3764D46DDB_433C4989_1AC1A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/9F08AB667705FF37088E9F3764D46DDB/433C4989/1AC1A" vheight="" vwidth="500" orisrc="/__local/9/F0/8A/B667705FF37088E9F3764D46DDB_433C4989_1AC1A.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/84/44/7D08FD30EAC5B5B93119C712E6B_32BF08C9_12983.jpg" width="500" vsbhref="vurl" vurl="/_vsl/484447D08FD30EAC5B5B93119C712E6B/32BF08C9/12983" vheight="" vwidth="500" orisrc="/__local/4/84/44/7D08FD30EAC5B5B93119C712E6B_32BF08C9_12983.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">京族是我国56个民族大家庭中唯一一个海洋民族，主要分布在防城港江平镇的澫尾、山心、巫头等“京族三岛”上。东兴市京族博物馆就是一座收藏、保护、展示京族文化遗产的专题性民族博物馆，是走近京族生活、了解京族文化的一部鲜活教科书。</p>
+<p style="text-align: center"><img src="/__local/B/3D/09/B0DD2CC2795D18A4EF1833BB9CC_6C0E9917_113D7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B3D09B0DD2CC2795D18A4EF1833BB9CC/6C0E9917/113D7" vheight="" vwidth="500" orisrc="/__local/B/3D/09/B0DD2CC2795D18A4EF1833BB9CC_6C0E9917_113D7.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/D0/BD/097B3536349B7B1A09EEFA1B0A4_341BDF38_1BCEF.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7D0BD097B3536349B7B1A09EEFA1B0A4/341BDF38/1BCEF" vheight="" vwidth="500" orisrc="/__local/7/D0/BD/097B3536349B7B1A09EEFA1B0A4_341BDF38_1BCEF.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">师生实践团步入展厅，详细了解京族人民从因海而贫到向海而兴的历史发展，调研民族服饰、居住环境、生活礼俗等情况，京族朋友们还热情展示了国家级非物质文化遗产——京族独弦琴艺术，让实践团感受到京族人民蒸蒸日上的美丽新生活。</p>
+<p style="text-align: center"><img src="/__local/6/2D/02/1D477571646020FBB9973755A43_C1C75D69_2867C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/62D021D477571646020FBB9973755A43/C1C75D69/2867C" vheight="" vwidth="500" orisrc="/__local/6/2D/02/1D477571646020FBB9973755A43_C1C75D69_2867C.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/54/F5/2552CECB80B6D04FF6D98EB1A01_DA9D8D17_250E4.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D54F52552CECB80B6D04FF6D98EB1A01/DA9D8D17/250E4" vheight="" vwidth="500" orisrc="/__local/D/54/F5/2552CECB80B6D04FF6D98EB1A01_DA9D8D17_250E4.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/08/91/81CE68A45B2CA120D71D3388BCC_D2A385BE_21AD5.jpg" width="500" vsbhref="vurl" vurl="/_vsl/C089181CE68A45B2CA120D71D3388BCC/D2A385BE/21AD5" vheight="" vwidth="500" orisrc="/__local/C/08/91/81CE68A45B2CA120D71D3388BCC_D2A385BE_21AD5.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">调研期间，实践团师生还在邕州古城、三街两巷历史文化街区等地走访。</p>
+<p>山海相连碑矗立 &nbsp;戍守边关歌声扬</p>
+<p style="text-indent: 2em;">在中越界河北仑河入海口，群山绵绵与沧海茫茫交相辉映，“大清国一号界碑”就矗立在这海陆交界的竹山港旧码头旁。以史鉴今，它是祖国母亲曾经历经沧桑的象征，凝聚着寸土不让的爱国英魂，是开展爱国主义教育的重要点位。实践团师生共同思忆那段屈辱中抗争的历史，更加深刻理解了守边固防的重要意义。</p>
+<p style="text-align: center"><img src="/__local/E/52/13/694316250085C95C31672314B1F_1B777980_11F7A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E5213694316250085C95C31672314B1F/1B777980/11F7A" vheight="" vwidth="500" orisrc="/__local/E/52/13/694316250085C95C31672314B1F_1B777980_11F7A.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><span style="text-indent: 2em;">界碑不远处，就是广西沿边公路起点纪念坛。这是连接新疆喀纳斯和广西东兴的219国道的起点。这条国道不仅成为了边境线上的国防路、致富路，更在广西架构了一幅“青山、绿水、山村、人家、 界碑”的中越山水长廊。</span></p>
+<p style="text-indent: 2em;"><span style="text-indent: 2em;"></span></p>
+<p style="text-align: center"><img src="/__local/7/E2/38/B18C07CDAB28ED8811E8618165A_7692C149_11484.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7E238B18C07CDAB28ED8811E8618165A/7692C149/11484" vheight="" vwidth="500" orisrc="/__local/7/E2/38/B18C07CDAB28ED8811E8618165A_7692C149_11484.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/E2/52/408B36EDB26FB3BACDE4600A9F6_E0E6A10A_1C7A8.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1E252408B36EDB26FB3BACDE4600A9F6/E0E6A10A/1C7A8" vheight="" vwidth="500" orisrc="/__local/1/E2/52/408B36EDB26FB3BACDE4600A9F6_E0E6A10A_1C7A8.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">一旁的山海相连地标广场矗立着高35米的雕塑。这里与越南隔海相望，雕塑外观红蓝相间，寓意山海相连。雕塑的纽带部分寓意中越两国人民两手相握，世代友好，友谊长青。与此同时，雕塑外形也像一把利剑，寓意着如果有敌人觊觎侵犯中国，我们也将亮出利剑坚决维护国家利益。</p>
+<p style="text-indent: 2em;"><span style="text-indent: 2em;"></span></p>
+<p style="text-align: center"><img src="/__local/4/DB/B4/4E4AB06616654EB7E5120BC40F7_811E9905_146F9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/4DBB44E4AB06616654EB7E5120BC40F7/811E9905/146F9" vheight="" vwidth="500" orisrc="/__local/4/DB/B4/4E4AB06616654EB7E5120BC40F7_811E9905_146F9.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">走出广场，实践团师生首先来到了驻守在此的南部战区陆军某边防旅巡逻艇队。站在艇队码头，穿过浮雕墙，登上观察楼，艇队官兵介绍守边巡海的基本情况。宽阔的水面上，执行任务的巡逻艇破浪疾驰，划出一道道优美的尾迹。远处北仑河出海口中间点的横石沙洲上，1378号界碑标定了中国陆地边境线的终点和海岸线的起点，见证了曾经荒芜的沙湾苇滩如今变成了繁忙的“黄金水道”。<span style="text-indent: 2em;"></span><br></p>
+<p style="text-align: center"><img src="/__local/A/B4/49/38E8262707325F927BE5CE6C838_94B25B71_1D8E2.jpg" width="500" vsbhref="vurl" vurl="/_vsl/AB44938E8262707325F927BE5CE6C838/94B25B71/1D8E2" vheight="" vwidth="500" orisrc="/__local/A/B4/49/38E8262707325F927BE5CE6C838_94B25B71_1D8E2.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">从艇队出发抵达“国门第一连”参观荣誉室。连队的历史，就是用热血和忠诚铸就的历史画卷、是用青春和奉献谱写的不朽诗篇。大家在珍贵史料和生动讲解中感悟“为人民甘愿吃亏，乐于吃苦，勇于献身”的崇高精神。在“国门第一连”刻字石前，同学们和连队官兵齐唱《强军战歌》，飞扬的歌声、铿锵的话语，激发师生爱党爱国爱军的真挚情怀。</p>
+<p style="text-align: center"><img src="/__local/D/EE/8C/0A53A4F6B6816D152E88CC5DE11_BE4C282C_16445.jpg" width="500" vsbhref="vurl" vurl="/_vsl/DEE8C0A53A4F6B6816D152E88CC5DE11/BE4C282C/16445" vheight="" vwidth="500" orisrc="/__local/D/EE/8C/0A53A4F6B6816D152E88CC5DE11_BE4C282C_16445.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/DD/42/7B95CBF0E514F0220AC0BF19E7E_31294D29_1F39B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BDD427B95CBF0E514F0220AC0BF19E7E/31294D29/1F39B" vheight="" vwidth="500" orisrc="/__local/B/DD/42/7B95CBF0E514F0220AC0BF19E7E_31294D29_1F39B.jpg" class="img_vsb_content"></p>
+<p>创新开放谋发展 &nbsp;兴边富民走在先</p>
+<p style="text-indent: 2em;">2019年6月14日，习近平总书记在上海合作组织成员国元首理事会第十九次会议上明确提出“支持在中国广西防城港市建立国际医学开放试验区，继续推动上海合作组织医学创新合作。”实践团师生在防城港国际医学试验区赋能中心调研，了解试验区建设在医学、医疗、医药三大领域的丰硕成果。</p>
+<p style="text-align: center"><img src="/__local/2/47/A7/B797F0936840044DBB3BA9796B0_6FD25DAF_23A2D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/247A7B797F0936840044DBB3BA9796B0/6FD25DAF/23A2D" vheight="" vwidth="500" orisrc="/__local/2/47/A7/B797F0936840044DBB3BA9796B0_6FD25DAF_23A2D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/43/FB/7610C813A072370003405D80233_679CAA43_19C29.jpg" width="500" vsbhref="vurl" vurl="/_vsl/743FB7610C813A072370003405D80233/679CAA43/19C29" vheight="" vwidth="500" orisrc="/__local/7/43/FB/7610C813A072370003405D80233_679CAA43_19C29.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">作为深度参与“一带一路”建设的边海国际大通道的主要出海口和陆路门户，防城港已建成多个20万吨级码头，不断展现北部湾港广阔的发展空间，不断深化“向海图强”的发展理念。实践团师生在防城港20万吨级码头调研，了解港口及临港产业发展、口岸建设及跨境贸易等方面情况。</p>
+<p style="text-align: center"><img src="/__local/C/F3/A7/E089952564D3D4072CB555832D9_FB91EC10_1883D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/CF3A7E089952564D3D4072CB555832D9/FB91EC10/1883D" vheight="" vwidth="500" orisrc="/__local/C/F3/A7/E089952564D3D4072CB555832D9_FB91EC10_1883D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/E1/14/D7545E4B2AEE8BDA588DBC90145_984ECD04_27050.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3E114D7545E4B2AEE8BDA588DBC90145/984ECD04/27050" vheight="" vwidth="500" orisrc="/__local/3/E1/14/D7545E4B2AEE8BDA588DBC90145_984ECD04_27050.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/88/B0/8E2DA1F5816EDBAE2EA2DC36F57_FC0FCCA8_1F9B9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D88B08E2DA1F5816EDBAE2EA2DC36F57/FC0FCCA8/1F9B9" vheight="" vwidth="500" orisrc="/__local/D/88/B0/8E2DA1F5816EDBAE2EA2DC36F57_FC0FCCA8_1F9B9.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">东兴市与越南北方最大经济特区芒街市仅一河之隔，是我国通往越南乃至东盟国家最便捷的海陆通道。作为国家一类口岸，东兴口岸也是中国陆路边境最活跃的口岸之一。2023年全年，东兴口岸累计验放出入境旅客510万余人次，成为“一带一路”建设最直接的见证者、参与者和受益者。伫立在东兴口岸一桥的1369号界碑见证着中越两国的繁荣边贸，客商穿梭、游客交织，格外热闹。</p>
+<p style="text-align: center"><img src="/__local/F/5C/B9/8EBDD82C7FFAF6854CEAA728723_7620F08C_18D81.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F5CB98EBDD82C7FFAF6854CEAA728723/7620F08C/18D81" vheight="" vwidth="500" orisrc="/__local/F/5C/B9/8EBDD82C7FFAF6854CEAA728723_7620F08C_18D81.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">调研期间，实践团师生还以“铸牢中华民族共同体意识，推动边疆民族地区高质量发展”为主题，与当地干部召开边疆治理调研会，与青年代表座谈，了解当地落实习近平总书记关于高质量发展、民族团结、对外开放、乡村振兴、稳边戍边等方面重要指示精神的经验做法。</p>
+<p style="text-align: center"><img src="/__local/F/BB/29/CAAC44FDFC23F2C1B75349001D0_6F970E6A_183A9.jpg" width="500" vsbhref="vurl" vurl="/_vsl/FBB29CAAC44FDFC23F2C1B75349001D0/6F970E6A/183A9" vheight="" vwidth="500" orisrc="/__local/F/BB/29/CAAC44FDFC23F2C1B75349001D0_6F970E6A_183A9.jpg" class="img_vsb_content"></p>
+<p>边海人文有特色 &nbsp;一体共建育新人</p>
+<p style="text-indent: 2em;">实践团师生还走进北仑河畔的东兴中学。东兴中学创建于1938年，1960年定名为东兴中学，校址由老一辈革命家陶铸同志亲自选定。学校坐落在雄奇的十万大山南麓下，秀丽的中越界河——北仑河畔，是我国唯一一所临界河的普通高中，始终坚持“发展边海人文教育 培育国门特色人才”办学理念，注重弘扬“进德修业 立塞兴边”校训精神。</p>
+<p style="text-align: center"><img src="/__local/F/CC/E6/6254F3AE6F2D5449EBDC9965C2F_4DD6121D_2521C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/FCCE66254F3AE6F2D5449EBDC9965C2F/4DD6121D/2521C" vheight="" vwidth="500" orisrc="/__local/F/CC/E6/6254F3AE6F2D5449EBDC9965C2F_4DD6121D_2521C.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">张东刚、陈荣茂、荣丽伟以及东兴中学党总支书记杜益伟、学生代表，共同为“中国人民大学—边疆县域中学”思想政治教育一体化建设基地揭牌。</p>
+<p style="text-indent: 2em;">商学院2022级本科生赵熙萌同学为东兴中学同学们送来了一封跨越2500公里山河的信，邀请弟弟妹妹们加入到行走大国边疆、丈量祖国大地的行列中，让北仑河畔的青春故事更多成为大中小学思想政治教育一体化的生动案例和鲜活教材。国际关系学院2020级本科生徐华泽代表实践团，向东兴中学学生代表赠送了1937年毛泽东同志为陕北公学成立时题词的集字牌。两校同学互换礼物，许下再见的约定。</p>
+<p style="text-align: center"><img src="/__local/0/96/C1/985ECC3DCA19EC276E9D738C00B_5E14D6BD_21687.jpg" width="500" vsbhref="vurl" vurl="/_vsl/096C1985ECC3DCA19EC276E9D738C00B/5E14D6BD/21687" vheight="" vwidth="500" orisrc="/__local/0/96/C1/985ECC3DCA19EC276E9D738C00B_5E14D6BD_21687.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/19/97/38764EBA91875561F23418DE19A_20B281FA_1F02D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F199738764EBA91875561F23418DE19A/20B281FA/1F02D" vheight="" vwidth="500" orisrc="/__local/F/19/97/38764EBA91875561F23418DE19A_20B281FA_1F02D.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/17/E5/C4F1D17D4FE4184D638C2EC52E1_6B232585_1D991.png" width="500" vsbhref="vurl" vurl="/_vsl/F17E5C4F1D17D4FE4184D638C2EC52E1/6B232585/1D991" vheight="" vwidth="500" orisrc="/__local/5/50/F8/160B83FE909FF7B7141C2995442_878E0833_14B72E.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">调研期间，张东刚一行还与在桂选调生和校友代表座谈，勉励他们牢记殷切嘱托，建设壮美广西；密切联系沟通，不忘人大本色；搭建合作平台，汇聚奋进力量；为奋力谱写中国式现代化广西篇章增添更亮丽的人大色彩。</p>
+<p style="text-align: center"><img src="/__local/1/30/B2/4C9BAA8C39843FC3C6E527DC19A_94480A2D_1F133.jpg" width="500" vsbhref="vurl" vurl="/_vsl/130B24C9BAA8C39843FC3C6E527DC19A/94480A2D/1F133" vheight="" vwidth="500" orisrc="/__local/1/30/B2/4C9BAA8C39843FC3C6E527DC19A_94480A2D_1F133.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">学校党政办、党委宣传部、党委学生工作部（处）、招生就业处、人事处、科研处、国际交流处、国际关系学院、新闻学院、中共党史党建学院等单位负责人及教师代表参加调研活动。</p>
+<p style="text-align: center"><img src="/__local/4/5A/9F/1897B2F90B652B1F71838E46B3B_B7067D15_2FF09.jpg" width="500" vsbhref="vurl" vurl="/_vsl/45A9F1897B2F90B652B1F71838E46B3B/B7067D15/2FF09" vheight="" vwidth="500" orisrc="/__local/4/5A/9F/1897B2F90B652B1F71838E46B3B_B7067D15_2FF09.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/FA/7B/1372CA1E00FE0406B329636D58D_ED0B4C8B_10EB1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7FA7B1372CA1E00FE0406B329636D58D/ED0B4C8B/10EB1" vheight="" vwidth="500" orisrc="/__local/7/FA/7B/1372CA1E00FE0406B329636D58D_ED0B4C8B_10EB1.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/7F/10/9F96E4F6FBF3846D8EBB4E9D8B3_75099F4F_1B6B4.png" width="500" vsbhref="vurl" vurl="/_vsl/C7F109F96E4F6FBF3846D8EBB4E9D8B3/75099F4F/1B6B4" vheight="" vwidth="500" orisrc="/__local/0/CA/F7/635996C728D3402E2C8AF9E7943_5358090C_13655F.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/52/39/93C24C35FC283C0F5E5FB8F079D_64ABF5BB_133CB.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3523993C24C35FC283C0F5E5FB8F079D/64ABF5BB/133CB" vheight="" vwidth="500" orisrc="/__local/3/52/39/93C24C35FC283C0F5E5FB8F079D_64ABF5BB_133CB.jpg" class="img_vsb_content"></p>
+<p>调研感悟</p>
+<p>李海涛</p>
+<p>中共党史党建学院讲师</p>
+<p style="text-indent: 2em;">在祖国南方的广西边疆，有戍边一生的坚毅战士，有坚持扎根乡村的优秀教师，有常年驻村帮扶的第一书记；有热闹精彩的边民联欢，有车水马龙的国际化口岸，有科技赋能的自贸区典范；有脱贫致富的成就，有乡村振兴的画卷，有走向世界的蓝图。红色党建风采与多元民族文化在这里交相辉映，绿水青山乡野与繁荣创新都市在这里逐步融合。边疆是一片文化的沃土，一片发展的热土，也是一片学术的厚土。</p>
+<p style="text-align: center"><img src="/__local/D/21/BF/80E6EACB9FE2AED4B54B2FB16B0_1C22ED88_20F3C.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D21BF80E6EACB9FE2AED4B54B2FB16B0/1C22ED88/20F3C" vheight="" vwidth="500" orisrc="/__local/D/21/BF/80E6EACB9FE2AED4B54B2FB16B0_1C22ED88_20F3C.jpg" class="img_vsb_content"></p>
+<p>孙选聪</p>
+<p>经济学院博士研究生</p>
+<p style="text-indent: 2em;">在这次边疆之行中，我们来到了习近平总书记曾两次亲临考察调研的南南铝集团。过去，宽幅铝合金板材无法自主生产，给我国重大工程建设带来严重制约。南南铝集团勇于创新创造，先后破解了航天用铝合金超宽幅板材等关键技术难题，实现高端铝材“上天下海入地”。科技赋能发展、创新决定未来，关键核心技术是要不来、买不来、讨不来的。新时代新征程，我们必将以科技创新的主动赢得国家发展的主动，把发展的命运牢牢掌握在自己手中。</p>
+<p style="text-align: center"><img src="/__local/8/6C/96/633E3DE55DC27F36AC4F9955774_C4D352C8_1FF09.jpg" width="500" vsbhref="vurl" vurl="/_vsl/86C96633E3DE55DC27F36AC4F9955774/C4D352C8/1FF09" vheight="" vwidth="500" orisrc="/__local/8/6C/96/633E3DE55DC27F36AC4F9955774_C4D352C8_1FF09.jpg" class="img_vsb_content"></p>
+<p>曹世祥</p>
+<p>财政金融学院博士研究生</p>
+<p style="text-indent: 2em;">我们实地考察跨境电商进出口业务、广西-东盟跨境产业链协作、粤港澳大湾区腹地建设、贸易和通关便利化、跨境人民币支付与流通等高水平对外开放热点问题，总结了广西高水平对内对外开放的“五大合作模式”，希望能为“向海而兴、向海图强”的战略部署贡献更多的人大智慧、人大方案、人大力量。</p>
+<p style="text-align: center"><img src="/__local/D/A6/CB/F08D9A33060FE2D6821DEA6FDA6_6C836AD7_24A33.jpg" width="500" vsbhref="vurl" vurl="/_vsl/DA6CBF08D9A33060FE2D6821DEA6FDA6/6C836AD7/24A33" vheight="" vwidth="500" orisrc="/__local/D/A6/CB/F08D9A33060FE2D6821DEA6FDA6_6C836AD7_24A33.jpg" class="img_vsb_content"></p>
+<p>许龄艺</p>
+<p>艺术学院本科生</p>
+<p style="text-indent: 2em;">“西南门户、边陲明珠”，防城港市依港而建，因港得名，在这里居住着我国唯一一个海洋少数民族——京族，在领略山海非遗文化艺术魅力的同时，更惊叹于优秀传统文化在当今社会发展中迸发出的澎湃活力。“唱哈”“竹杠舞”“独弦琴”等边海民俗文化成为了当地发展特色旅游的“致富法宝”，帮助京族群众率先迈入全面小康。</p>
+<p style="text-align: center"><img src="/__local/3/33/89/78E668156220A7F496748B609CA_E8307F2A_2371D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3338978E668156220A7F496748B609CA/E8307F2A/2371D" vheight="" vwidth="500" orisrc="/__local/3/33/89/78E668156220A7F496748B609CA_E8307F2A_2371D.jpg" class="img_vsb_content"></p>
+<p>王睿歆</p>
+<p>新闻学院本科生</p>
+<p style="text-indent: 2em;">在“国门第一连”刻字石前，我们和连队官兵齐唱《强军战歌》，与激昂歌声一同向远方眺去，是一片壮丽山川，一道绿色屏障。繁荣离不开安全，离不开我身边这些经受住了生与死、苦与乐、得与失考验的同龄人！看着他们，舍生忘死、英勇顽强、艰苦创业、励精图治......战士们的身影渐渐重合成“一大批人”的先锋群像。听吧！新征程号角吹响了！让我们一起，一步接着一步走，以平凡之身作出不平凡的贡献。</p>
+<p style="text-align: center"><img src="/__local/F/62/8E/0F3D6F37DEF41D36B97C8737F64_3CCD9F4B_28467.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F628E0F3D6F37DEF41D36B97C8737F64/3CCD9F4B/28467" vheight="" vwidth="500" orisrc="/__local/F/62/8E/0F3D6F37DEF41D36B97C8737F64_3CCD9F4B_28467.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">此次“大国边疆”广西壮族自治区寒假调研活动还将前往崇左市、百色市等陆地边境线所在地市。实践团将围绕民族团结、经济发展、对外开放、国家安全等兴边富民、稳边固边重点问题，持续构建“大国边疆”数据库、案例库、影像库，用学术语言讲好新时代广西解放思想、创新求变，向海图强、开放发展的新故事新气象，在强国建设、民族复兴康庄大道上引领广大学子坚持正确的中华民族历史观，铸牢中国心、中华魂，构筑中华民族共有精神家园，用心上好这堂行走在祖国边疆的“大思政课”！</p>
+<p style="text-align: center"><img src="/__local/3/6F/7B/26F8E0EF9083D6455DE6C3F9158_72F28FCA_9F9BB.png" width="500" vsbhref="vurl" vurl="/_vsl/36F7B26F8E0EF9083D6455DE6C3F9158/72F28FCA/9F9BB" vheight="" vwidth="500" orisrc="/__local/3/6F/7B/26F8E0EF9083D6455DE6C3F9158_72F28FCA_9F9BB.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/4E/61/B3EF0CF7BBB07B5F8FC28E4CEA9_38AA290F_4F64.png" width="500" vsbhref="vurl" vurl="/_vsl/F4E61B3EF0CF7BBB07B5F8FC28E4CEA9/38AA290F/4F64" vheight="" vwidth="500" orisrc="/__local/F/4E/61/B3EF0CF7BBB07B5F8FC28E4CEA9_38AA290F_4F64.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5182.htm">“大国边疆”进行时 | 广西崇左：边陲重镇兴鸿业，友谊雄关守平安</a></p>
+        <p>下一条：<a href="5180.htm">央视报道“大国边疆”实践团广西调研活动</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

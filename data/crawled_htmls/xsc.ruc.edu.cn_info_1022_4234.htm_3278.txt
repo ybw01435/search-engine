@@ -1,0 +1,439 @@
+http://xsc.ruc.edu.cn/info/1022/4234.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>共克时艰、共盼春来 ——各学院党组织书记的战“疫”宣言-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,时艰,各学,学院,党组织,党组,组织,书记,宣言" />
+<META Name="description" Content="这次新冠肺炎疫情是新中国成立以来在我国发生的传播速度最快、感染范围最广、防控难度最大的一次重大突发公共卫生事件。党中央和习近平总书记第一时间作出指示、发出号召，要求各级党组织和广大党员干部必须牢记人民利益高于一切，不忘初心、牢记使命，团结带领广大人民群众坚决贯彻落实党中央决策部署，全面贯彻坚定信心、同舟共济、科学防治、精准施策的要求，让党旗在防控疫情斗争第一线高高飘扬。中国人民大学各学院党组织..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4234,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>共克时艰、共盼春来 ——各学院党组织书记的战“疫”宣言</h3>
+            <i>发布日期：2020-03-11　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/8F/39/8ED0B4E3C026EB0B4AD572183E6_D698E365_FDB6.jpg" vsbhref="vurl" vurl="/_vsl/28F398ED0B4E3C026EB0B4AD572183E6/D698E365/FDB6" vheight="" vwidth="500" orisrc="/__local/2/8F/39/8ED0B4E3C026EB0B4AD572183E6_D698E365_FDB6.jpg" class="img_vsb_content"></p>
+ <p>这次新冠肺炎疫情是新中国成立以来在我国发生的传播速度最快、感染范围最广、防控难度最大的一次重大突发公共卫生事件。党中央和习近平总书记第一时间作出指示、发出号召，要求各级党组织和广大党员干部必须牢记人民利益高于一切，不忘初心、牢记使命，团结带领广大人民群众坚决贯彻落实党中央决策部署，全面贯彻坚定信心、同舟共济、科学防治、精准施策的要求，让党旗在防控疫情斗争第一线高高飘扬。</p>
+ <p>中国人民大学各学院党组织书记闻令而动、听令而行，站在“疫情就是命令、防控就是责任”的政治高度，坚决贯彻党中央、教育部党组、北京市委以及学校党委决策部署，认真履行一手抓疫情防控、一手抓党建引领的重要职责，将学院师生的生命安全和身体健康放在首位，着力抓实师生思想政治与身心健康防护网、筑牢校园疫情防控安全线、建强讲政治讲党性讲担当的战斗堡垒，为打赢这场人民战争、总体战、阻击战提供了坚强有力的政治保证、思想保证和组织保证。</p>
+ <p><strong>本期战“疫”宣言，我们邀请了学校部分学院的党委（党总支）书记，聆听他们对战胜疫情的坚定信心和对同学们的殷切期许。</strong></p>
+ <p style="text-align: center;"><strong>黄兴涛</strong></p>
+ <p style="text-align: center;"><strong>历史学院党委书记、院长</strong></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/E/5B/3C/C3CEA417E9F50582073D6E565FD_2DE6C3D1_19465.jpg" vsbhref="vurl" vurl="/_vsl/E5B3CC3CEA417E9F50582073D6E565FD/2DE6C3D1/19465" vheight="" vwidth="500" orisrc="/__local/E/5B/3C/C3CEA417E9F50582073D6E565FD_2DE6C3D1_19465.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>新冠肺炎疾疫是残酷的。它带来灾难，带来教训，也让我们在抗击之中感受到人间的温情、组织的力量与努力的方向。今天，我们越来越深刻地认识到，在寻求发展之道时，切不可忽视与自然的和睦相处，这是人类未来生存的根基与命脉所在。在这次突如其来的疫情中，人大的学子们经受了考验，显示出自己应有的担当和品格。眼下，疫情还在防控关口，同学们仍不可掉以轻心，需要继续保持清明的理性、沉着的心态、青春的活力，去踏踏实实、一丝不苟地完成自己未竟的“功课”，做一个有信心、守纪律、有尊严的防疫人与抗疫士，同时还要努力学会去做一个善反思、有理想、肯奉献的建设者。</p>
+ <p style="text-align: center;"><strong>汪永红</strong></p>
+ <p style="text-align: center;"><strong>国学院党委书记</strong></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/5C/28/CACA9A12BDF0AA8EC0F76B7955F_44DE7992_17ABE.jpg" vsbhref="vurl" vurl="/_vsl/25C28CACA9A12BDF0AA8EC0F76B7955F/44DE7992/17ABE" vheight="" vwidth="500" orisrc="/__local/2/5C/28/CACA9A12BDF0AA8EC0F76B7955F_44DE7992_17ABE.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>新冠肺炎发展之快、影响之广、冲击之深，让所有人始料未及。疫情发生以来，全院师生积极落实北京市及学校的各项工作部署，快速响应、积极应对；各尽其责、勇于担当；守望相助、共克时艰。感谢老师们悉心的教诲与引导；感谢同学们的承担与成长。新冠无情人有情，一方有难，八方支援。致敬逆行而上的白衣天使，致敬全国人民的众志成城、团结奋战。守护师生的健康，守护我们宁静的校园，待到春暖花开之时，我们再聚首。</p>
+ <p style="text-align: center;"><strong>孙华玲</strong></p>
+ <p style="text-align: center;"><strong>财政金融学院党委书记</strong></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/00/A4/6322AE66B05B5AFCF91C7D9E05C_BFE32389_7E93.jpg" vsbhref="vurl" vurl="/_vsl/200A46322AE66B05B5AFCF91C7D9E05C/BFE32389/7E93" vheight="" vwidth="500" orisrc="/__local/2/00/A4/6322AE66B05B5AFCF91C7D9E05C_BFE32389_7E93.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>疫情是一场大考，抗疫一线、学校、社区都是考场，这场考试不仅是对我们每个人的考验，也是对“不忘初心、牢记使命”主题教育成果的一次实战检验。在这张答卷上，无数党员干部冲锋在前，有被人们亲切称为“最美逆行者”的一线防护人员，有“三过家门而不入”的基层党员干部，还有身体力行甘为“疫期活雷锋”的防疫志愿者，他们书写了一个个践行初心使命的感人战“疫”故事，让党旗在疫情防控斗争第一线高高飘扬。</p>
+ <p>行百里者半九十，疫情防控已到了最吃劲的时候。疫情就是命令，防控就是责任。让我们向英雄榜样学习，牢记初心和使命，展现担当和作为，继续保持“千磨万击还坚劲”的韧性，“不破楼兰终不还”的决心，凝心聚力，共克时艰，画好共抗疫情的同心圆，书写无愧于这个时代的答卷！</p>
+ <p style="text-align: center;"><strong>吕捷</strong></p>
+ <p style="text-align: center;"><strong>农业与农村发展学院党委常务副书记</strong></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/F/86/81/0F669BA7E7494C5779F409C1294_B2E8A4BF_11AD0.jpg" vsbhref="vurl" vurl="/_vsl/F86810F669BA7E7494C5779F409C1294/B2E8A4BF/11AD0" vheight="" vwidth="500" orisrc="/__local/F/86/81/0F669BA7E7494C5779F409C1294_B2E8A4BF_11AD0.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>在历史的时间轴中，此刻的艰难只是一个瞬间。在这样一个特殊的瞬间，让我们都沉下心来去思考，去重新看待人与自然、生与死的关系，重新回归对自然、对生命的敬畏。</p>
+ <p>在这个瞬间，我们感伤因疫情造成的种种悲戚和无助的同时，也可以去感受无数默默奉献的普通人身上所闪现的最光辉的人性，感受那些面对生死险境所表现出的泰然和无畏，那些人世间永存的真爱。</p>
+ <p>历史的瞬间终将过去，每一次磨难都会使我们的民族更加坚韧、更加自信，让我们一起守护这份坚韧与自信，迎接春天的到来。</p>
+ <p style="text-align: center;"><strong>蒲国良</strong></p>
+ <p style="text-align: center;"><strong>国际关系学院党委常务副书记兼副院长</strong></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/14/3D/49C60FDCA71CB37D5F6F72B2319_A592417B_F28D.jpg" vsbhref="vurl" vurl="/_vsl/C143D49C60FDCA71CB37D5F6F72B2319/A592417B/F28D" vheight="" vwidth="500" orisrc="/__local/C/14/3D/49C60FDCA71CB37D5F6F72B2319_A592417B_F28D.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>这场突如其来的疫情对每一个人都是一场大考。在这一特殊而艰难的时刻，每一个人的担当都至关重要。无论是在一线奋力战斗，还是在后方默默参与，抑或是在家苦苦坚守，所有的付出都是贡献。劫波过后，相信我们每一位国关学子都能扪心无愧地说一句：作为国家公民，我始终在岗！不仅如此，人类的每一次磨难都会伴随政治学的省思。所以，劫波过后，相信我们每一位国关学子也都能扪心无愧地说一句：作为政治学人，我始终在场！恩格斯说过：没有哪一次巨大的历史灾难不是以历史的进步为补偿的。只要我们戮力同心，共克时艰，相信这个“历史的进步”一定会早日到来！</p>
+ <p style="text-align: center;"><strong>张淳</strong></p>
+ <p style="text-align: center;"><strong>艺术学院党总支书记</strong></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/B/FD/DA/78294E1BBEF3926372775509851_99CC418F_132A2.jpg" vsbhref="vurl" vurl="/_vsl/BFDDA78294E1BBEF3926372775509851/99CC418F/132A2" vheight="" vwidth="500" orisrc="/__local/B/FD/DA/78294E1BBEF3926372775509851_99CC418F_132A2.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>在疫情防控的关键时期，疫情就是命令，防控就是责任。在全国上下齐力攻坚克难、打好疫情防控阻击战的紧要关头，人大艺术人用画笔、音符、设计凸显出“为人民而艺术”的理念，组织全院师生“艺起战疫”，“为人民画”、“为人民歌”、“为人民设计”……为武汉加油、向医护工作者致敬，宣传防疫知识，不断巩固拓展“不忘初心、牢记使命”主题教育成果，在防控疫情斗争中砥砺政治品格、彰显使命担当。希望广大师生可以从大局出发，服从安排、积极应对，以实际行动保护好自己、保持好心态，从每个细节做起，坚决遏制疫情蔓延。</p>
+ <p>“广阔天地、大有作为”，期待更多有志青年可以广泛参与到这样一次社会大考之中，共同接受时代的考验，将自己的青春与汗水抛洒在防控疫情的战场之上。我们相信，众志成城，向阳而生，疫情过后，定是春暖花开！让我们一起行动起来，为打赢疫情防控阻击战贡献自己的一份力量！</p>
+ <p style="text-align: center;"><strong>李霞</strong></p>
+ <p style="text-align: center;"><strong>外国语学院党委书记</strong></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/D/21/BA/F5564C22CDC8F89AB2171849623_D11CED4D_1E220.jpg" vsbhref="vurl" vurl="/_vsl/D21BAF5564C22CDC8F89AB2171849623/D11CED4D/1E220" vheight="" vwidth="500" orisrc="/__local/D/21/BA/F5564C22CDC8F89AB2171849623_D11CED4D_1E220.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>这个冬春，疫情肆虐，人大师生没有扮演“局外人”。虽不在抗疫一线，但大家用自己的思想与理论、知识与技能，积极支持抗疫、服务社会；“停课不停学”，面对疫情带来的重重困难，教师用心用情，学生聚精会神，守正创新、砥砺前行。有这样的师生群体，令人欣慰！疫情防控还在继续，相信在学校党委的正确领导下，我们能用爱心、耐心、责任心，共克时艰，取得胜利！</p>
+ <p style="text-align: center;"><strong>陈红</strong></p>
+ <p style="text-align: center;"><strong>信息学院党委书记兼副院长</strong></p>
+ <p class="vsbcontent_img"><img width="148" src="/__local/4/70/85/0B016CD0EFD8BBBE9A55E6CEBB9_8A68F1C1_1A79.jpg" vsbhref="vurl" vurl="/_vsl/470850B016CD0EFD8BBBE9A55E6CEBB9/8A68F1C1/1A79" vheight="" vwidth="148" orisrc="/__local/4/70/85/0B016CD0EFD8BBBE9A55E6CEBB9_8A68F1C1_1A79.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>当前抗击疫情处在关键时期，看到疫情的快速好转，相信大家都对党和国家抗疫斗争充满信心，也都想为抗击疫情做贡献。我们安心宅家，遵守学校和社区要求，注意防护，不让自己和家人冒险，不为社会和学校添乱，这就是在以实际行动支持抗疫。同时也希望同学们利用好在家的时间，以网课、研讨、读论文、写论文等多种形式，为自己积累知识，积累成果。在这段难得的宅家时间里，我们可以多陪家人，多做家务，感受亲情，奉献孝心。让我们共同期待着返校的那一天！</p>
+ <p style="text-align: center;"><strong>旋天颖</strong></p>
+ <p style="text-align: center;"><strong>数学学院党总支书记</strong></p>
+ <p></p>
+ <p>&nbsp;</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/E/3E/D4/CB8AA01E6FFD3CBE32966FFD2D6_DE5E6909_D14D.jpg" vsbhref="vurl" vurl="/_vsl/E3ED4CB8AA01E6FFD3CBE32966FFD2D6/DE5E6909/D14D" vheight="" vwidth="500" orisrc="/__local/E/3E/D4/CB8AA01E6FFD3CBE32966FFD2D6_DE5E6909_D14D.jpg" class="img_vsb_content"></p>
+ <p></p>
+ <p>&nbsp;</p>
+ <p><strong>战“疫”宣言：</strong>疫情打乱了整个社会原有的节奏。没有旁观者，战疫全胜需要我们每个人全力以赴。战疫过程中，一个个故事、一个个人物，甚至是一个数字、一张图片，一再具体鲜活地诠释着生命、价值、责任、担当、奉献的内涵与意义，当我们为之感动、感叹的同时，作为人大学子，我们更应该沉淀和思考，清楚自己应该做什么、能做什么、如何做，以实际行动证明自己无愧于“国表社栋”的称号。希望每个人能踏着自己在这场不寻常经历中留下的印迹，迈出更坚实的步伐，找到正确的方向。期待我们早日在人大校园相聚！</p>
+ <p style="text-align: center;"><strong>臧虹</strong></p>
+ <p style="text-align: center;"><strong>理学院党委书记</strong></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/5B/E1/6D3F87291F86509E26EE09E792D_FCD9A476_175CF.jpg" vsbhref="vurl" vurl="/_vsl/A5BE16D3F87291F86509E26EE09E792D/FCD9A476/175CF" vheight="" vwidth="500" orisrc="/__local/A/5B/E1/6D3F87291F86509E26EE09E792D_FCD9A476_175CF.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>新冠肺炎疫情牵动着全国人民的心，在这场无硝烟之战中，疫情就是命令，防控就是责任。我们人民大学的师生始终保持着与党和国家一脉相连的使命感，无论是从春节一直坚持工作的老师，还是志愿服务中的师生，还是响应号召在家学习的同学，大家戮力同心，尽己所能，人大故事温暖和鼓舞着人大人。疫情下的我们坚持工作学习，并承担起社会责任，在关键时刻体现出党员、团员的政治自觉和责任担当。我们在众志成城中已经激发出更强的勇气与信心，迎着病毒之战继续前行，迎接春天里的胜利与相聚！</p>
+ <p style="text-align: center;"><strong>李家福</strong></p>
+ <p style="text-align: center;"><strong>公共管理学院党委书记兼副院长</strong></p>
+ <p class="vsbcontent_img"><img width="224" src="/__local/A/CC/AB/A311105FCA628C66786B16A5762_3A74DEA4_224E.jpg" vsbhref="vurl" vurl="/_vsl/ACCABA311105FCA628C66786B16A5762/3A74DEA4/224E" vheight="" vwidth="224" orisrc="/__local/A/CC/AB/A311105FCA628C66786B16A5762_3A74DEA4_224E.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>岁末年初，大疫席卷，病毒骤起，一场传播速度快、感染范围广、防控难度大的重大突发公共卫生事件不期而至，大江南北严考当前，全国上下众志战疫。疫情就是命令，防控就是试金石，需要你我同舟共济，同频共振，携手协力，共克时艰。身为人大公管师生，当下更须恪守“国民表率、社会栋梁”信条，践行“立学为民、治学报国”理念，涵养家国情怀，弘扬公共精神，以公共之心，行公共之力，为战胜疫情贡献“公管人”的智慧和力量。天下没有拨不开的阴霾，地上没有跨不过的沟坎，冬天已经逝去，春天就在眼前，只要我们慎终如始，担当作为，玉兰花开之时，海棠绽放之际，你我一定会相聚在求是楼前！</p>
+ <p style="text-align: center;"><strong>张斌</strong></p>
+ <p style="text-align: center;"><strong>信息资源管理学院党委书记、院长</strong></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/C/77/98/F3283108CD0B002509221075B17_03A2341F_BE09.jpg" vsbhref="vurl" vurl="/_vsl/C7798F3283108CD0B002509221075B17/03A2341F/BE09" vheight="" vwidth="500" orisrc="/__local/C/77/98/F3283108CD0B002509221075B17_03A2341F_BE09.jpg" class="img_vsb_content"></p>
+ <p><strong>战“疫”宣言：</strong>新冠肺炎疫情发生以来，我们全体师生都加入到疫情防控阻击战中，按照党中央的总体部署，在学校党委的坚强领导下，确保校园一方净土，保持着“零确诊、零疑似”的良好局面。习近平总书记指出，“经过全国上下艰苦努力，当前已初步呈现疫情防控形势持续向好、生产生活秩序加快恢复的态势”，这给所有人吃下了一颗“定心丸”，注入了一针“强心剂”，也更激励着我们要稳住神、屏住气，一往无前抗“疫”到底！我们基层党组织始终将师生的生命安全和身体健康置于首位，学院的每一位教职员工都悉心关爱学生，引导同学们停课不停学，安居不虚度。我相信，在春暖花开的不久将来，这方精致的校园中定能恢复朗朗读书声，也会看到大家青春跃动的身影。希望同学们将战“疫”经历作为学习成长的“实践课”和“试金石”，按照学校和学院的整体安排，振奋精神、抓好学习、毫不松懈、坚持到底，就像我们的校歌中唱到的那样：“昂首看那边，胜利就在前面！”</p>
+ <p class="vsbcontent_end">我们坚信，在以习近平同志为核心的党中央坚强领导下，在学校党委以及各级党组织的统筹部署下，人大师生一定能够坚定信心，迎难而上，夺取疫情防控斗争的全面胜利。让我们共同期盼春暖花开时，在一勺池畔的久别重逢！</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4231.htm">同心抗疫情，青春不留白——抗击疫情，人大学子在行动</a></p>
+        <p>下一条：<a href="4233.htm">最可爱的人|人大辅导员的战“疫”故事（四）</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

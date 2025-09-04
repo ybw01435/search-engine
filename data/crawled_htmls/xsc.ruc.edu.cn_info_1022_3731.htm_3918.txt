@@ -1,0 +1,405 @@
+http://xsc.ruc.edu.cn/info/1022/3731.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学举行学习贯彻习近平总书记在庆祝改革开放40周年大会上的重要讲话精神学生座谈会-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学,举行,学习,贯彻,习近平,总书记,书记,记在,庆祝,改革开放,改革,开放,40,周年,大会上,大会,会上,重要讲话,重要,要讲,讲话,精神,神学生,神学,学生,座谈会,座谈" />
+<META Name="description" Content="​12月20日上午，中国人民大学“学习习近平总书记在庆祝改革开放40周年大会上重要讲话精神”学生座谈会在明德主楼第二会议室举办，习近平总书记在庆祝改革开放40周年大会上的重要讲话在人大学子中引发热烈反响。中国人民大学党委书记靳诺出席座谈会并发表讲话，副校长朱信凯主持会议。党委学生工作部部长罗建晖等相关单位负责人以及各学院学生代表参加座谈。           靳诺表示，深入学习习近平总书记在庆祝改革开放40周年大会..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',3731,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学举行学习贯彻习近平总书记在庆祝改革开放40周年大会上的重要讲话精神学生座谈会</h3>
+            <i>发布日期：2018-12-24　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<style>@font-face{ font-family:"Times New Roman";} @font-face{ font-family:"宋体";} @font-face{ font-family:"等线";} @font-face{ font-family:"等线";} @font-face{ font-family:"Wingdings";} @font-face{ font-family:"华文中宋";} @font-face{ font-family:"华文仿宋";} p.MsoNormal{ mso-style-name:正文; mso-style-parent:""; margin:0pt; margin-bottom:.0001pt; mso-pagination:none; text-align:justify; text-justify:inter-ideograph; font-family:等线; mso-bidi-font-family:'Times New Roman'; font-size:10.5000pt; mso-font-kerning:1.0000pt;} span.10{ font-family:等线;} span.15{ font-family:等线; font-size:9.0000pt;} span.16{ font-family:等线; font-size:9.0000pt;} span.17{ font-family:等线; font-size:9.0000pt;} p.MsoAcetate{ mso-style-name:批注框文本; mso-style-noshow:yes; margin:0pt; margin-bottom:.0001pt; mso-pagination:none; text-align:justify; text-justify:inter-ideograph; font-family:等线; mso-bidi-font-family:'Times New Roman'; font-size:9.0000pt; mso-font-kerning:1.0000pt;} p.MsoHeader{ mso-style-name:页眉; mso-style-noshow:yes; margin:0pt; margin-bottom:.0001pt; border-bottom:1.0000pt solid #000; mso-border-bottom-alt:0.7500pt solid #000; padding:0pt 0pt 1pt 0pt ; vsb_temp-mode:char; mso-pagination:none; text-align:center; font-family:等线; mso-bidi-font-family:'Times New Roman'; font-size:9.0000pt; mso-font-kerning:1.0000pt;} p.MsoFooter{ mso-style-name:页脚; mso-style-noshow:yes; margin:0pt; margin-bottom:.0001pt; vsb_temp-mode:char; mso-pagination:none; text-align:left; font-family:等线; mso-bidi-font-family:'Times New Roman'; font-size:9.0000pt; mso-font-kerning:1.0000pt;} span.msoIns{ mso-style-type:export-only; mso-style-name:""; text-decoration:underline; text-underline:single; color:blue;} span.msoDel{ mso-style-type:export-only; mso-style-name:""; text-decoration:line-through; color:red;} table.MsoNormalTable{ mso-style-name:普通表格; mso-style-parent:""; mso-style-noshow:yes; mso-tstyle-rowband-size:0; mso-tstyle-colband-size:0; mso-padding-alt:0.0000pt 5.4000pt 0.0000pt 5.4000pt; mso-para-margin:0pt; mso-para-margin-bottom:.0001pt; mso-pagination:widow-orphan; font-family:'Times New Roman'; font-size:10.0000pt; mso-ansi-language:#0400; mso-fareast-language:#0400; mso-bidi-language:#0400;} @page{mso-page-border-surround-header:no; mso-page-border-surround-footer:no;}@page Section0{ margin-top:72.0000pt; margin-bottom:72.0000pt; margin-left:90.0000pt; margin-right:90.0000pt; size:595.0000pt 842.0000pt; vsb_temp:15.6000pt;} div.Section0{page:Section0;}</style>
+<!--StartFragment-->
+<div class="Section0" style="vsb_temp:15.6000pt;">
+ <p class="MsoNormal" style="text-align:center;"><br></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">1</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">2</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">月</span>2</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">0</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">日上午，</span><span style="font-family:华文仿宋">中国人民大学</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">“学习习近平总书记在庆祝改革开放40周年大会上重要讲话精神”学生座谈会</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">在明德主楼第二会议室举办，习近平总书记在庆祝改革开放</span>4</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">0</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">周年大会上的重要讲话在人大学子中引发热烈反响。中国人民大学党委书记靳诺出席座谈会并发表讲话，副校长朱信凯主持会议。党委学生工作部部长罗建晖等相关单位负责人以及各学院学生代表参加座谈。</span></span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<img width="554" height="369" src="/__local/A/52/A8/B0AE85F2DB7C38AE4CF487076BB_3F22887C_C811E.png" vsbhref="vurl" vurl="/_vsl/A52A8B0AE85F2DB7C38AE4CF487076BB/3F22887C/C811E" vheight="369" vwidth="554" orisrc="/__local/A/52/A8/B0AE85F2DB7C38AE4CF487076BB_3F22887C_C811E.png" class="img_vsb_content"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">&nbsp;</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">靳诺表示，深入学习习近平总书记在庆祝改革开放</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">40周年大会上的重要讲话精神，</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">共同</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">回顾</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">我国</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">改革开放</span>40年来波澜壮阔的历史进程，展望</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">新时代</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">光荣而</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">又</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">艰巨的复兴伟业</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">，充分彰显出每一位人大学子强烈的家国情怀和时代担当。在庆祝改革开放</span>4</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">0</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">周年大会上，何载、胡福明、许崇德等数位人大人获评</span>“改革先锋”荣誉称号，这值得每一位人大师生为之骄傲。</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<img width="554" height="369" src="/__local/8/55/D2/B42AF1C7E72A06ABE6574ACFD39_68752832_C811E.png" vsbhref="vurl" vurl="/_vsl/855D2B42AF1C7E72A06ABE6574ACFD39/68752832/C811E" vheight="369" vwidth="554" orisrc="/__local/8/55/D2/B42AF1C7E72A06ABE6574ACFD39_68752832_C811E.png" class="img_vsb_content"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">&nbsp;</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">&nbsp; &nbsp; &nbsp;&nbsp;</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">靳诺对人大学子深入学习领会习近平总书记在庆祝改革开放4</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">0</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">周年大会上的讲话精神提出三点要求。她指出，第一，同学们要深刻洞察历史大势、把握历史方位、读懂历史内涵。站在改革开放</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">40年</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">这一</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">历史节点上，</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">人大学子应牢牢把握住新时代的历史方位</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">，</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">奋发向上，</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">赶上时代</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">、</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">融入时代</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">、</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">超越时代。</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">第二，同学们</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">要</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">清醒认识当前所处的位置，自觉传承与弘扬人民大学实事求是的精神底色。</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">人民大学</span><span style="text-indent: 24pt; font-family: 华文仿宋; font-size: 12pt;">的历史血脉中流淌着深厚的红色基因，人大学子应始终不忘初心来路，坚持以人民为中心的价值取向，立足主流，聚焦时代，完成新时代赋予的新任务、新要求。第三同学们要做靠得住、有本事的人。在新的时代征程中，最关键的问题是“为谁用情”、“何以用心”。同学们不仅将是新时代的见证者、亲历者，也更应成为新时代的奉献者、受益者，要坚定信仰，深入基层，志在四方，在更广阔的时代舞台上更好地展现人大风采，彰显人大力量。</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">朱信凯与同学们分享了</span>“奋进在时代前列”的人大人——“中国农村改革之父”杜润生始终聚焦“三农”、扎根中国农村做研究的光辉事迹，他表示，希望同学们接下来能够结合所学专业<span style="font-family:华文仿宋">进一步深入学习领会习近平总书记在庆祝改革开</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">40周年大会</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">上的讲话</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">精神</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">，深入体悟改革开放</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">40年来光辉历程宝贵经验，</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">深刻认识在改革开放新征程中的行动方向和责任使命。身处这个大变革、大发展的时代，每一位人大学子都要有勇立时代潮流、引领时代发展的信心，自觉传承人民大学</span>8</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">0</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">多年来的光荣传统和红色血脉，始终奋进在时代前列。</span></span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<img width="554" height="369" src="/__local/3/98/9D/6373E0BAB78FCDD5E351F63099D_311EAD70_C811E.png" vsbhref="vurl" vurl="/_vsl/3989D6373E0BAB78FCDD5E351F63099D/311EAD70/C811E" vheight="369" vwidth="554" orisrc="/__local/3/98/9D/6373E0BAB78FCDD5E351F63099D_311EAD70_C811E.png" class="img_vsb_content"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">&nbsp;</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">与会同学畅所欲言，结合自身学习和生活分享交流了学习习近平总书记在庆祝改革开放</span>4</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">0</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">周年大会上的重要讲话精神的学习体会和心得收获。</span></span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">法学院</span>2</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">015</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">级本科生姚璐说，大会表彰了</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">100位改革开放杰出贡献人员，其中就有法学院的老教授许崇德先生，这位“改革先锋”将一生奉献给了新中国的法治事业。</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">他为所有</span>“人大法律人”树立了榜样，作为新时代国家培养的法学人才，我们应将许老师的爱国心与责任感牢记于心，不忘初心来路，勇做时代的弄潮儿，努力为全面推进依法治国贡献自己的青春力量。</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<img width="554" height="368" src="/__local/7/F5/55/68640860DE77AA6413C7E3672D1_C0EAE6A0_C7875.png" vsbhref="vurl" vurl="/_vsl/7F55568640860DE77AA6413C7E3672D1/C0EAE6A0/C7875" vheight="368" vwidth="554" orisrc="/__local/7/F5/55/68640860DE77AA6413C7E3672D1_C0EAE6A0_C7875.png" class="img_vsb_content"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">&nbsp;</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">公共管理学院</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">2015级本科生朱凯雄</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">结合所学专业，分享了自己的学习体会。他说，习近平总书记在大会上的重要讲话，鼓舞人心，催人奋进。其中，有关改革开放</span>4</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">0</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">年来民生问题的相关表述，让人印象深刻。踏上新时代的伟大征程，这一代人大人更应成为建设者和奉献者，与国家同呼吸、共命运，让我们的青春在改革开放的伟大征程中绽放、闪光。</span></span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<img width="554" height="369" src="/__local/5/24/1C/69F93A14F63693B41D04B5A3315_E3786B00_C811E.png" vsbhref="vurl" vurl="/_vsl/5241C69F93A14F63693B41D04B5A3315/E3786B00/C811E" vheight="369" vwidth="554" orisrc="/__local/5/24/1C/69F93A14F63693B41D04B5A3315_E3786B00_C811E.png" class="img_vsb_content"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">&nbsp;</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">国际关系学院</span>2017本科生陈炳旭</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">结合自己的专业说，从</span>“中国向世界开放”到“世界向我开放”，改革开放四十年来，中国的地位和视角都发生了深刻变革。这一代的人大学子更应把学科理论学习和当今世界局势的具体实践结合起来，接好祖国的接力棒，在改革开放的道路上不断开拓、不断前行。</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<img width="554" height="369" src="/__local/D/6C/6A/DCCE0516702C3196622D1E07FB0_094BB3CE_C811E.png" vsbhref="vurl" vurl="/_vsl/D6C6ADCCE0516702C3196622D1E07FB0/094BB3CE/C811E" vheight="369" vwidth="554" orisrc="/__local/D/6C/6A/DCCE0516702C3196622D1E07FB0_094BB3CE_C811E.png" class="img_vsb_content"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">&nbsp;</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">经济学院</span>2</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">018</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">级博士生</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">田佳禾</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">说，习近平总书记在讲话中指出，</span>“</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">伟大梦想不是等着来的，喊得来的，而是拼出来干出来的</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">”，十分鼓舞人心。回顾改革开放的伟大成就，我们党和我们国家建立起来的“四个自信”不是凭空产生的，而是从经历的漫长而曲折的道路中走出来的。对于个人成长同样如此。新时代，我们这一代人大人更要投身实践，相信时间的力量，书写新时代专属于人大人的奋斗故事。</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<img width="554" height="369" src="/__local/0/89/90/6DF581631BEE695877AAFC97CB0_7A8529AB_C811E.png" vsbhref="vurl" vurl="/_vsl/089906DF581631BEE695877AAFC97CB0/7A8529AB/C811E" vheight="369" vwidth="554" orisrc="/__local/0/89/90/6DF581631BEE695877AAFC97CB0_7A8529AB_C811E.png" class="img_vsb_content"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">&nbsp;</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">马克思主义学院</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">2017级硕士生陈雨萌分享了自己对马克思主义</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">学科青年学子如何接好理论建设</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">与</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">发展的接力棒</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">问题的思考</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">。</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">她说，作为理论工作者，要认清理论工作者的历史贡献，勇担新时代理论建设重任，脚踏实地深耕理论阵地，掌握好马克思主义的方法，站稳马克思主义的立场，在实践中将理论融会贯通，新时代大幕拉开，青年学子大有可为。</span></span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<img width="554" height="369" src="/__local/0/68/21/62FE4091FE31924E1AF19258ACC_59A5B8A6_C811E.png" vsbhref="vurl" vurl="/_vsl/0682162FE4091FE31924E1AF19258ACC/59A5B8A6/C811E" vheight="369" vwidth="554" orisrc="/__local/0/68/21/62FE4091FE31924E1AF19258ACC_59A5B8A6_C811E.png" class="img_vsb_content"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">&nbsp;</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">新闻学院</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">2017级硕士研究生</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">李洪满说，在观看大会直播时看到新闻学院校友胡福明获评</span>“改革先锋”荣誉称号，自己由衷地对人大新闻人这一身份倍感骄傲与自豪。胡福明校友次日回到新闻学院，寄语人大新闻学子，要和人民交朋友，要多了解他们，要代表他们的利益，要为他们讲话。这为我们传承改革开放的伟大精神，在人民的大学，书写动人的故事、树立为民的信仰指明了方向。</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<img width="554" height="369" src="/__local/1/72/FC/76AF0BEEB8180B4E7C85E78D7E5_461F13BB_C811E.png" vsbhref="vurl" vurl="/_vsl/172FC76AF0BEEB8180B4E7C85E78D7E5/461F13BB/C811E" vheight="369" vwidth="554" orisrc="/__local/1/72/FC/76AF0BEEB8180B4E7C85E78D7E5_461F13BB_C811E.png" class="img_vsb_content"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">&nbsp;</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;text-indent:24.0000pt;mso-char-indent-count:2.0000;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">座谈会上，</span>2</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">2</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">位学生代表先后畅谈了自己学习和领会习近平总书记在庆祝改革开放</span>4</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">0</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">周年大会重要讲话精神的心得体会。同学们纷纷表示，在收看直播和学习的过程中，感受到了改革开放</span>4</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">0</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">年国家的沧海巨变和新时代赋予青年人的重任和使命。在新时代的今天，改革开放仍将继续深化，历史的接力棒也终将交到新一代青年人手中，面向未来，人大学子必将更加珍惜、传承并发扬伟大改革开放精神，用自己的青春理想点燃青春激情，焕发青春力量，与时代同奋进，在新的历史起点共同书写将改革开放进行到底的崭新篇章。</span></span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">文字</span>| 党委宣传部 刘晓阳 李艳</span></p>
+ <p class="MsoNormal" style="margin-bottom:5.0000pt;mso-margin-bottom-alt:auto;"><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">图片</span></span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;">|</span><span style="mso-spacerun:'yes';font-family:华文仿宋;mso-bidi-font-family:'Times New Roman';font-size:12.0000pt;mso-font-kerning:1.0000pt;"><span style="font-family:华文仿宋">图片视频中心</span> <span style="font-family:华文仿宋">袁源</span></span></p>
+</div>
+<!--EndFragment-->
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="3732.htm">高学敏将军为“石榴花开”项目师生作学习雷锋精神主题报告</a></p>
+        <p>下一条：<a href="3727.htm">我校学工系统组织师生收看庆祝改革开放四十周年大会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

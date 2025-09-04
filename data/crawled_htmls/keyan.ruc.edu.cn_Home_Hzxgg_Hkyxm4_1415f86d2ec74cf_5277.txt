@@ -1,0 +1,876 @@
+http://keyan.ruc.edu.cn/Home/Hzxgg/Hkyxm4/1415f86d2ec74cf58cbb7ed8282b2e8c.blk.htm
+<!doctype html>
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"> 
+<meta content="IE=11,10,9,edge" http-equiv="X-UA-Compatible"> 
+<meta content="IE=edge,Chrome=1" http-equiv="X-UA-Compatible"> 
+<title>
+            中国人民大学科研处
+        </title> 
+<meta name="Keywords" content="中国人民大学科研处"> 
+<meta name="Description" content="中国人民大学科研处"> 
+<link href="../../../css/swiper-4.1.6.min.css" rel="stylesheet"> 
+<link href="../../../css/global.css" rel="stylesheet"> 
+<link href="../../../css/style.css" rel="stylesheet"> 
+<link href="../../../css/share_style0_16.css" rel="stylesheet"> 
+<script src="../../../js/share.js"></script> 
+<style>
+					.Crumbs_r>ul a:nth-of-type(2){
+		     display:none;
+		}
+		
+		.Crumbs_r>ul a+a+a+a::before {
+			content: '/';
+			height: 20px;
+			line-height: 20px;
+			font-weight: 400;
+		}
+				</style><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="科研项目" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="科研项目" /><meta name="author" content="kyfw" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ArticleTitle" content="转发《自然资源部不动产登记中心2020年度外协项目协作单位遴选第一次通知》" /><meta name="PubDate" content="2020-04-23 11:41:15" /><meta name="ContentSource" content="" /><meta name="Image" content="null" /><meta name="Url" content="null" /><script type='text/javascript' src='/publish/gPublic/all.js'></script><link rel='shortcut icon' href=''></head><body >
+
+    
+        <!-- 头部 -->
+
+<div class="header w">
+            <div class="header_wrapper clearfix">
+                <h1 class="header_wrapper_left">
+                    <a class="logo" href="../../index.blk.htm">
+                        <img alt="" src="../../../images/logo.png" title="中国人民大学"/>
+                    </a>
+                </h1>
+                <div class="header_wrapper_right clearfix">
+                    <div class="login">
+                        <a href="../../index.blk.htm" >
+                            登陆内网
+                        </a>
+                       
+                    <a href="http://research.ruc.edu.cn">科研系统</a>
+                    </div>
+                    <div class="search">
+                        <form action="/cms/web/search/index.jsp" id="form" method="post">
+                            <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                                <input class="search_icon" name="" type="submit" value="" >
+                                <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                            </input>
+                            
+                        </form>
+
+                    </div>
+                    <script>
+                        function submit(){
+                            $('#form').submit();
+                        }
+                        function submit1(){
+                            $('#form1').submit();
+                        }
+                    </script>
+                </div>
+                <div class="phone_header_right">
+                    <span class="phone_header_right_nav">
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                    </span>
+                    <span class="phone_header_right_btn">
+                    </span>
+                </div>
+                <div "="" class="psoogee" style="display:none;">
+                    <a href="../../index.blk.htm" style="font-size:12px; color:#9d9d9d;  ">
+                        登陆内网
+                    </a>
+                    
+                 <a href="http://research.ruc.edu.cn">科研系统</a>
+                </div>
+            </div>
+        </div>
+        <!-- 手机端浏览下搜索框 -->
+        <div class="phone_search">
+            <div class="phone_search_conment clearfix">
+                <div class="form_input">
+                    <form action="/cms/web/search/index.jsp" id="form1" method="post">
+                        <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                            <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                        </input>
+
+                    </form>
+                </div>
+                <div class="btn">
+                    <span onclick="submit1()">
+                        搜索
+                    </span>
+                </div>
+            </div>
+        </div>
+        <!-- 导航 -->
+        <div class="nav">
+            <ul class="clearfix w">
+                <li class="home">
+                    <a href="../../index.blk.htm">
+                        首页
+                    </a>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hzhjs/index.blk.htm">
+                        关于我们
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                           部门简介
+                        </a>
+                        <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                           人员分工
+                        </a>
+                        <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                           科研秘书通讯录
+                        </a>
+                        <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                           综合信息
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                        科研项目
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                           国家级
+                        </a>
+                        <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                           省部级
+                        </a>
+                        <a href="../../Hkyxm/Hqt/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../rdzs/index.blk.htm">
+                        人大指数
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../rdzs/fbhxw2/index.blk.htm">
+                           发布会新闻
+                        </a>
+                        <a href="../../rdzs/zsbg2/index.blk.htm">
+                           指数报告
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kyjx2/index.blk.htm">
+                        科研奖项
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                           高等学校科学研究优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                           国家社会科学基金项目优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                           北京市哲学社会科学优秀成果奖
+                        </a>
+                        <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                           北京市科学技术奖
+                        </a>
+                        <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                           吴玉章人文社会科学终身成就奖
+                        </a>
+                        <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                           中国人民大学科学研究优秀成果奖
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hkyjg/index.blk.htm">
+                        科研机构
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                           高端智库
+                        </a>
+                        <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                           教育部人文社会科学重点研究基地
+                        </a>
+                        <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                           北京高校高精尖创新中心
+                        </a>
+                        <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                           北京市哲学社会科学研究基地
+                        </a>
+                        <a href="../../Hkyjg/cxgd/index.blk.htm">
+                           创新高地
+                        </a>
+                        <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                           校级科研机构
+                        </a>
+                        <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                           院级科研机构
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../kygjh/index.blk.htm">
+                        合作拓展
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../kygjh/gnhztz/index.blk.htm">
+                           国内合作拓展
+                        </a>
+                        <a href="../../kygjh/gjhztz/index.blk.htm">
+                           国际合作拓展
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hgzzd/index.blk.htm">
+                        规章制度
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                           全国哲学社会科学工作办公室
+                        </a>
+                        <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                           全国教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                           国家自然科学基金委员会
+                        </a>
+                        <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                           教育部（社科类）
+                        </a>
+                        <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                           教育部（科技类）
+                        </a>
+                        <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                           科技部
+                        </a>
+                        <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                           北京市哲学社会科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                           北京市教育科学规划办公室
+                        </a>
+                        <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                           北京市社科联
+                        </a>
+                        <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                           北京市科委
+                        </a>
+                        <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                           中国人民大学
+                        </a>
+                        <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                           北京市教育委员会
+                        </a>
+                        <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                           科研活动与经费管理规范
+                        </a>
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hdqgz/index.blk.htm">
+                        党群工作
+                    </a>
+                    <div class="nav-down">
+                    </div>
+                </li>
+                <li class="li-goto">
+                    <a href="../../Hcyxz/index.blk.htm">
+                        常用下载
+                    </a>
+                    <div class="nav-down">
+                        <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                           科研项目
+                        </a>
+                        <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                           研究成果
+                        </a>
+                        <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                           科研机构
+                        </a>
+                        <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                           科研系统
+                        </a>
+                        <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                           科研日历
+                        </a>
+                        <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                           科研队伍
+                        </a>
+                        <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                           其他
+                        </a>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+        <!-- 手机端导航 -->
+        <div class="phone_nav">
+            <div class="fl">
+                <ul>
+                    <li>
+                        <a href="../../index.blk.htm">
+                            <em>
+                                首页
+                            </em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../../Hzhjs/index.blk.htm">
+                            <em>
+                                关于我们
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hzhjs/Hbmjj/index.blk.htm">
+                                  部门简介
+                               </a>
+                               <a href="../../Hzhjs/Hryfg/index.blk.htm">
+                                  人员分工
+                               </a>
+                               <a href="../../Hzhjs/Hkymstxl/index.blk.htm">
+                                  科研秘书通讯录
+                               </a>
+                               <a href="../../Hzhjs/HNzhxx/index.blk.htm">
+                                  综合信息
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/index.blk.htm">
+                            <em>
+                                科研项目
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyxm/Hgjj/index.blk.htm">
+                                  国家级
+                               </a>
+                               <a href="../../Hkyxm/Hsbj/index.blk.htm">
+                                  省部级
+                               </a>
+                               <a href="../../Hkyxm/Hqt/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyxm/Hgjj/Hgjskhjyysdlxk/index.blk.htm">
+                            <em>
+                                人大指数
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../rdzs/fbhxw2/index.blk.htm">
+                                  发布会新闻
+                               </a>
+                               <a href="../../rdzs/zsbg2/index.blk.htm">
+                                  指数报告
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    
+                    <li>
+                        <a href="../../kyjx2/index.blk.htm">
+                            <em>
+                                科研奖项
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kyjx2/gdxxkxyjyxcgj2/index.blk.htm">
+                                  高等学校科学研究优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/gjshkxjjxmyxcgj2/index.blk.htm">
+                                  国家社会科学基金项目优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjszxshkxyjyxcgj2/index.blk.htm">
+                                  北京市哲学社会科学优秀成果奖
+                               </a>
+                               <a href="../../kyjx2/bjskxjsj2/index.blk.htm">
+                                  北京市科学技术奖
+                               </a>
+                               <a href="../../kyjx2/wyzrwshkxzscjj2/index.blk.htm">
+                                  吴玉章人文社会科学终身成就奖
+                               </a>
+                               <a href="../../kyjx2/zgrmdxkxyjyxcgj2/index.blk.htm">
+                                  中国人民大学科学研究优秀成果奖
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hkyjg/index.blk.htm">
+                            <em>
+                                科研机构
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hkyjg/Hgxxxzk/index.blk.htm">
+                                  高端智库
+                               </a>
+                               <a href="../../Hkyjg/Hjybrwskzdyjjd/index.blk.htm">
+                                  教育部人文社会科学重点研究基地
+                               </a>
+                               <a href="../../Hkyjg/Hbjgxgjjcxzx/index.blk.htm">
+                                  北京高校高精尖创新中心
+                               </a>
+                               <a href="../../Hkyjg/Hbjszxshkxyjjd/index.blk.htm">
+                                  北京市哲学社会科学研究基地
+                               </a>
+                               <a href="../../Hkyjg/cxgd/index.blk.htm">
+                                  创新高地
+                               </a>
+                               <a href="../../Hkyjg/Hkxyyjjg/index.blk.htm">
+                                  校级科研机构
+                               </a>
+                               <a href="../../Hkyjg/Hysyjjg/index.blk.htm">
+                                  院级科研机构
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../kygjh/index.blk.htm">
+                            <em>
+                                合作拓展
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../kygjh/gnhztz/index.blk.htm">
+                                  国内合作拓展
+                               </a>
+                               <a href="../../kygjh/gjhztz/index.blk.htm">
+                                  国际合作拓展
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hgzzd/index.blk.htm">
+                            <em>
+                                规章制度
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hgzzd/Hqgzxshkxgzbgs/index.blk.htm">
+                                  全国哲学社会科学工作办公室
+                               </a>
+                               <a href="../../Hgzzd/Hqgjykxghbgs/index.blk.htm">
+                                  全国教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hgjzrkxjjwyh/index.blk.htm">
+                                  国家自然科学基金委员会
+                               </a>
+                               <a href="../../Hgzzd/Hjybskl/index.blk.htm">
+                                  教育部（社科类）
+                               </a>
+                               <a href="../../Hgzzd/Hjybkjl/index.blk.htm">
+                                  教育部（科技类）
+                               </a>
+                               <a href="../../Hgzzd/Hkjb/index.blk.htm">
+                                  科技部
+                               </a>
+                               <a href="../../Hgzzd/Hbjszxshkxghbgs/index.blk.htm">
+                                  北京市哲学社会科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjykxghbgs/index.blk.htm">
+                                  北京市教育科学规划办公室
+                               </a>
+                               <a href="../../Hgzzd/Hbjsskl/index.blk.htm">
+                                  北京市社科联
+                               </a>
+                               <a href="../../Hgzzd/Hbjskw/index.blk.htm">
+                                  北京市科委
+                               </a>
+                               <a href="../../Hgzzd/Hzgrmdx/index.blk.htm">
+                                  中国人民大学
+                               </a>
+                               <a href="../../Hgzzd/Hbjsjywyh/index.blk.htm">
+                                  北京市教育委员会
+                               </a>
+                               <a href="../../Hgzzd/Hkyhdyjfglgf/index.blk.htm">
+                                  科研活动与经费管理规范
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hdqgz/index.blk.htm">
+                            <em>
+                                党群工作
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="../../Hcyxz/index.blk.htm">
+                            <em>
+                                常用下载
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../../Hcyxz/Hkyxm3/index.blk.htm">
+                                  科研项目
+                               </a>
+                               <a href="../../Hcyxz/Hyjcg/index.blk.htm">
+                                  研究成果
+                               </a>
+                               <a href="../../Hcyxz/Hkyjg1/index.blk.htm">
+                                  科研机构
+                               </a>
+                               <a href="../../Hcyxz/Hkyxt/index.blk.htm">
+                                  科研系统
+                               </a>
+                               <a href="../../Hcyxz/Hkyrl/index.blk.htm">
+                                  科研日历
+                               </a>
+                               <a href="../../Hcyxz/Hkydw/index.blk.htm">
+                                  科研队伍
+                               </a>
+                               <a href="../../Hcyxz/Hqt1/index.blk.htm">
+                                  其他
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div class="masking">
+        </div>        <!-- 部门概况中间区域内容 -->
+        <div class="RUC_DepartmentProfile clearfix">
+            <div class="w ">
+                <!-- 左边区域 -->
+                <div class="RUC_DepartmentProfile_l"></div>
+                <!-- 右边区域 -->
+                <div class="RUC_DepartmentProfile_r" style="margin:0 auto;float:none;">
+                    <div class="Crumbs">
+                        <h6>
+                           科研项目
+                        </h6>
+                        <div class="Crumbs_r">
+                            <ul>
+                               <a href="../../../index.htm">首页</a>
+                               <a href="../../index.blk.htm">内网首页</a>
+                               <a href="../index.blk.htm">最新公告</a>
+                               <a href="index.blk.htm">科研项目</a>
+                              
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text_conment">
+                        <h3 class="xs_tile">
+                           转发《自然资源部不动产登记中心2020年度外协项目协作单位遴选第一次通知》
+                        </h3>
+                        <p class="xs_data">
+                            发布时间：2020.04.23 
+                        </p>
+                        <p>
+                        </p>
+                        <p><span style="font-family: 仿宋; font-size: 18px;">各院、系：</span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">转发的是《自然资源部不动产登记中心2020年度外协项目协作单位遴选第一次通知》。</span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">链接如下：</span><a href="http://www.rerc.com.cn/News.asp?ID=16239" target="_self" style="font-size: 18px; text-decoration: underline;"><span style="font-size: 18px;">http://www.rerc.com.cn/News.asp?ID=16239</span></a></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">请有关院系关注申报通知，如有意向申报的教师请按<a href="http://keyan.ruc.edu.cn/index.php?s=/Index/news_cont/id/3670.html" target="_self">《中国人民大学科研服务平台项目在线管理流程》</a>要求进行申报，请关注项目截止时间尽量提前办理各项校内手续。</span></p><p><span style="font-size:16px;font-family:仿宋">&nbsp;</span></p><p style="text-align:center"><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">自然资源部不动产登记中心2020年度外协项目协作单位遴选第一次通知</span></strong></span></p><p style="text-indent:24px"><span style="font-family: 仿宋; font-size: 18px;">&nbsp;根据自然资源部不动产登记中心2020年重点工作安排，按照《自然资源部不动产登记中心外协项目管理办法》有关要求，我中心拟开展自然资源部不动产登记中心2020年度外协项目协作单位遴选工作，现将外协需求发布如下。</span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">受疫情影响，本年度外协项目任务（或经费）有可能调整（或取消）。有意申报的单位可按本通知内容提前做好准备，具体要求以第二次通知为准。</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">一、申请材料递交要求</span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">截止时间：2020年5月，自第二次通知发出次日起7日内。</span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">材料纸质版邮寄地址：北京市西城区羊肉胡同17号自然资源部不动产登记中心222室，邮编100034。</span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">材料电子版收件邮箱：kjwsc222@163.com。</span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">请同时提交纸质版和电子版，纸质版提交时间以寄出邮戳为准。逾期送达或未按要求递交的申请材料恕不接收。</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">二、联系方式</span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">联系人：叶逸雯 朱繁&nbsp; </span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">电&nbsp;&nbsp; 话：010-66557051&nbsp;&nbsp; 66558847</span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">传&nbsp;&nbsp; 真：010-66558844</span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">中心门户网站：<a href="http://www.rerc.com.cn/">http://www.rerc.com.cn</a></span><span style="font-family: 仿宋; font-size: 18px;">&nbsp;</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">附件：</span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p style="text-align:center"><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">自然资源部不动产登记中心年度外协项目遴选文件</span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">一、申请条件</span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">（一）申请单位资质</span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">拥护中国共产党的领导。在中华人民共和国境内注册，能够独立承担民事责任，具备独立法人资格。具备相关工作业绩、业务能力、装备水平、组织管理等方面的条件，能够独立完成项目任务，能够接受项目经费拨付。</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">（二）项目申请人资格</span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">拥护中国共产党的领导，品德良好、遵纪守法。具有中华人民共和国国籍。具备硕士及以上学位或中级及以上技术职称（包括直接攻读博士学位的在读博士研究生）。</span></p><p><span style="font-family: 仿宋; font-size: 18px;">按照我中心相关规定，同一项目负责人在同一年内承担我中心外协项目不得超过3项。</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">二、申请方式</span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">（一）编制申请书</span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">申请单位应当按要求填写《自然资源部不动产登记中心外协项目申请书》（见附件1）。申请书用A4纸双面打印并在规定处加盖公章，一式8份；报价测算部分单独装订1份并密封。</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">（二）递交申请材料</span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">具体时间以第二次正式通知为准。申请单位应按要求递交申请书的纸质版和电子版，缺一不可，逾期送达或未按要求递交的申请材料恕不接收。</span></p><p><span style="font-family: 仿宋; font-size: 18px;">申请书纸质版邮寄至我中心。地址：自然资源部不动产登记中心222房间（北京市西城区羊肉胡同17号）。邮编：100034。联系方式：010-66557051。邮寄材料截止时间以寄出邮戳为准。</span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">申请书（除报价测算部分外）电子版（PDF格式）、封面页盖章扫描件（PDF格式）、函页盖章扫描件（PDF格式）打包发送至邮箱：kjwsc222@163.com。邮件主题请注明“项目序号+申请单位”。邮件截止时间以发件时间为准。</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">（三）参加遴选会议</span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">会议时间、地点、方式另行通知。如项目需陈述的，项目申请人需进行陈述或委托项目组内成员进行陈述，否则视为申请单位放弃资格。</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">（四）评审</span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">采用综合评分方式确定，从单位资质、任务解决方案、报价测算三个方面进行评价（见附件2）。</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">（五）公示</span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p style="text-indent:32px"><span style="font-family: 仿宋; font-size: 18px;">遴选结果将在我中心门户网站公示。</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">三、注意事项</span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><p><span style="font-family: 仿宋; font-size: 18px;">（一）本遴选文件中所有项目已列入我中心2020年度部门预算。如上级主管部门进行项目任务（或经费）调整，该项目任务（或经费）有可能做具体的调整，直至取消；如发生此类情况，我中心将与申请单位进行协商，确定项目任务（或经费），甚至取消该项任务。</span></p><p><span style="font-family: 仿宋; font-size: 18px;">（二）请务必按照规定格式和要求提交申请材料，材料不全或不符合要求视为无效。</span></p><p><span style="font-family: 仿宋; font-size: 18px;">（三）若在截至日期和时间内申请外协项目的单位不足3家，中心将终止该外协项目的遴选程序，并通知已经申请该外协项目的单位。</span></p><p><span style="font-family: 仿宋; font-size: 18px;">（四）经遴选确定的单位，与后续合同签订单位和收款单位应当一致，且项目申请人与后续合同签订时项目负责人应当一致，否则不予签订合同。</span></p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">四、外协项目需求</span></strong><strong><span style="font-family: 仿宋;"></span></strong><strong><span style="font-family: 仿宋;"></span></strong></span></p><table width="568"><tbody><tr style=";height:33px" class="firstRow"><td width="568" colspan="3" style="padding: 0px 7px;"><p style="text-align:center"><strong><span style="font-size:16px;font-family:   仿宋">自然资源部不动产登记中心外协项目需求汇总</span></strong></p><p style="text-align:center"><span style="font-family: 仿宋, SimSun;"><strong>(</strong><strong>外协项目需求说明详见附件3</strong><strong>相对应的序号)</strong></span></p></td></tr><tr style=";height:18px"><td width="48" style="border: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:center"><strong><span style="font-size:15px;font-family:宋体;color:black">序号</span></strong></p></td><td width="444" style="border-top: 1px solid windowtext; border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-image: initial; border-left: none; padding: 0px 7px;"><p style="text-align:center"><strong><span style="font-size:15px;font-family:宋体;color:black">项目名称</span></strong></p></td><td width="50" style="border-top: 1px solid windowtext; border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-image: initial; border-left: none; padding: 0px 7px;"><p style="text-align:center"><strong><span style="font-size:15px;font-family:宋体;color:black">经费预算</span></strong></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">1</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">不动产统一登记制度实施评估研究</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">25万</span></p></td></tr><tr style=";height:19px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">2</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">不动产确权登记网升级维护</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">26.65万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">3</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">海域海岛不动产登记制度研究</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">15万</span></p></td></tr><tr style=";height:24px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">4</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">自然资源所有权登记成果公示系统数据更新维护</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">30.5万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">5</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">第三次全国土地调查国务院确定的重点国有林区土地权属数据集</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">15万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">6</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">自然资源权属争议行政裁决制度建设难点问题研究</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">10万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">7</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">自然资源智慧法治数据服务平台建设（2020年度）</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">80万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">8</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">矿产资源法立法重点问题研究</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">35万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">9</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">自然资源法律体系研究</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">30万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">10</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">国土空间规划立法重点问题研究</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">27万</span></p></td></tr><tr style=";height:21px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">11</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">2020年中国土地市场网维护和自然资源市场辅助决策分析系统改造</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">30万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">12</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">不动产抵押数据分析研究</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">25万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">13</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">自然资源市场热点难点问题研究</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">30万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">14</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">自然资源分等定级重点问题研究</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">30万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">15</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">自然资源政府公示价格重点问题研究</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">30万</span></p></td></tr><tr style=";height:18px"><td width="48" style="border-right: 1px solid windowtext; border-bottom: 1px solid windowtext; border-left: 1px solid windowtext; border-image: initial; border-top: none; padding: 0px 7px;"><p style="text-align:center"><span style="font-size:16px;font-family:仿宋;color:black">16</span></p></td><td width="444" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">12336动漫宣传片制作</span></p></td><td width="50" style="border-top: none; border-left: none; border-bottom: 1px solid windowtext; border-right: 1px solid windowtext; padding: 0px 7px;"><p style="text-align:left"><span style="font-size:16px;font-family:仿宋;color:black">30万</span></p></td></tr></tbody></table><p>&nbsp;</p><p><span style="font-size: 18px;"><strong><span style="font-family: 仿宋;">附件：</span></strong></span></p><p><span style="font-family: 仿宋; font-size: 18px;">1.</span><a href="../../../Uploads/file/20200423/自然资源部不动产登记中心外协项目申请书.doc" title="自然资源部不动产登记中心外协项目申请书.doc" style="color: rgb(0, 102, 204); font-size: 18px; text-decoration: underline;"><span style="font-size: 18px;">自然资源部不动产登记中心外协项目申请书</span></a></p><p><span style="font-family: 仿宋; font-size: 18px;">2.</span><a href="../../../Uploads/file/20200423/自然资源部不动产登记中心外协单位评分标准.docx" title="自然资源部不动产登记中心外协单位评分标准.docx" style="color: rgb(0, 102, 204); font-size: 18px; text-decoration: underline;"><span style="font-size: 18px;">自然资源部不动产登记中心外协单位评分标准</span></a></p><p><span style="font-family: 仿宋; font-size: 18px;">3.</span><a href="../../../Uploads/file/20200423/自然资源部不动产登记中心外协项目需求汇总.docx" title="自然资源部不动产登记中心外协项目需求汇总.docx" style="color: rgb(0, 102, 204); font-size: 18px; text-decoration: underline;"><span style="font-size: 18px;">自然资源部不动产登记中心外协项目需求汇总</span></a></p><p><a href="../../../Uploads/file/20200423/自然资源部不动产登记中心外协单位评分标准.docx" title="自然资源部不动产登记中心外协单位评分标准.docx" style="font-size: 12px; color: rgb(0, 102, 204);"></a><br/></p><p><br/><span style="font-size:16px;font-family:仿宋"></span></p><p><span style="font-size:16px;font-family:仿宋">&nbsp;</span></p><p style="text-indent:304px"><span style="font-family: 仿宋; font-size: 18px;">自然资源部不动产登记中心&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p><p style="text-indent:344px"><span style="font-family: 仿宋; font-size: 18px;">2020年4月14日&nbsp;&nbsp;&nbsp;</span><span style="font-size:16px;font-family:仿宋"> </span></p><p><br/></p> 
+                        <p>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 底部 -->
+
+        <div class="footer">
+            <div class="footer-wrapper">
+                <div class="footer_wrapper_l">
+                    <div class="comprehensive">
+                        <div class="all_management">
+                            <h6>
+                                综合管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1108
+                            </p>
+                            <span>
+                                82509386
+                            </span>
+                        </div>
+                        <div class="project">
+                            <h6>
+                                项目管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1109
+                            </p>
+                            <span>
+                                62511037
+                            </span>
+                        </div>
+                        <div class="Research">
+                            <h6>
+                                研究机构与智库管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1101
+                            </p>
+                            <span>
+                                82509381
+                            </span>
+                        </div>
+                        <div class="Achievements">
+                            <h6>
+                                成果管理办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p class="p1">
+                                明德主楼1107
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62513695
+                            </span>
+                        </div>
+                        <div class="Scientific">
+                            <h6>
+                                科研服务平台办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p>
+                                学校综合服务中心
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62515625/82501759
+                            </span>
+                        </div>
+                        <div class="cooperation">
+                            <h6>
+                                合作拓展办公室
+                            </h6>
+                            <p>
+                                明德主楼1107
+                            </p>
+                            <span>
+                                82504518
+                            </span>
+                        </div>
+                    </div>
+                    <div class="Support">
+                        <p class="text">
+                            Copyright ©2018中国人民大学科学研究处
+                            <a herf="http://www.soogee.com/">
+                                升星时代提供服务
+                            </a>
+                        </p>
+                        <div class="join">
+                            <div class="bdsharebuttonbox bdshare-button-style0-16" data-bd-bind="1598883181765">
+                                <a class="bds_more" data-cmd="more" href="http://keyan.ruc.edu.cn/#">
+                                </a>
+                                <a class="bds_tsina" data-cmd="tsina" href="http://keyan.ruc.edu.cn/#" title="分享到新浪微博">
+                                </a>
+                                <a class="bds_weixin" data-cmd="weixin" href="http://keyan.ruc.edu.cn/#" title="分享到微信">
+                                </a>
+                                <a class="bds_qzone" data-cmd="qzone" href="http://keyan.ruc.edu.cn/#" title="分享到QQ空间">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_wrapper_r">
+                    <p class="pic">
+                        <img alt="" height="100" src="../../../images/erweima.jpeg" width="100">
+                            <span>
+                                官方微信
+                            </span>
+                        </img>
+                    </p>
+                    <!-- pc隐藏友情连接 -->
+                    <div class="hide_join">
+                        <div class="form_box">
+                            <p>
+                                友情链接
+                                <span>
+                                </span>
+                            </p>
+                        </div>
+                        <ul style="display: none;">
+ 
+                            <li>
+                                <a href="http://www.nopss.gov.cn/">
+                                    全国哲学社会科学工作办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.nsfc.gov.cn/">
+                                    国家自然科学基金委员会
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://onsgep.moe.edu.cn/">
+                                    全国教育科学规划领导小组
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A13/">
+                                    教育部社会科学司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A16/">
+                                    教育部科学技术司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.sinoss.net/">
+                                    中国高校人文社会科学信息网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://shekzx.moe.edu.cn/">
+                                    教育部高校社科发展研究中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://cssrac.nju.edu.cn/index.html">
+                                    中国社会科学研究评价中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.bjsk.org.cn/">
+                                    北京市社会科学界联合会   北京市哲学社会科学规划办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.gh.bjedu.cn/">
+                                    北京教育科学规划网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.ruc.edu.cn">
+                                    中国人民大学官网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://fo.ruc.edu.cn/">
+                                    中国人民大学财务处
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://v.ruc.edu.cn/">
+                                    微人大
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        		<script src="../../../js/jquery.min.js">
+        </script>
+        <script src="../../../js/swiper-4.1.6.min.js">
+        </script>
+        <script src="../../../js/jquery.SuperSlide.2.1.1.js" type="text/javascript">
+        </script>
+        <script type="text/javascript">
+            jQuery(".slideTxtBox").slide();
+        </script>
+        <script src="../../../js/moment.js">
+        </script>
+        <script>
+            $(function(){
+        $(".text_conment table").attr('align','center');
+
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".nav_list>ul>li>a").click(function(){
+        $(this).parent().find(">ul").toggle(500);
+     })
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".text_conment img").css("height","auto")
+ })
+        </script>
+        <script>
+            window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];
+        </script>
+    <script type="text/javascript">
+    jQuery.ajax({
+        url: '/wm/api/visit/write/article',
+        type: 'get',
+        data: {
+            siteID: 'a60122d9dfa94581ac8ef87e99a1803c',
+            articleID:'1415f86d2ec74cf58cbb7ed8282b2e8c ',
+            articleName:encodeURIComponent("转发《自然资源部不动产登记中心2020年度外协项目协作单位遴选第一次通知》")
+        }
+    })
+</script><script type='text/javascript' src='../../../g_style/g_article.js'></script><link rel='stylesheet' href='/publish/gPublic/all.css'><script src='/cms/web/writeLog.jsp?siteID=0adfa1438c26494f90483faf3432a121&channelID=cd071679418e4159932701d034537d62&contentID=1415f86d2ec74cf58cbb7ed8282b2e8c' async='async'></script><style type="text/css">
+    .divPlayerImgResponsive{max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2{text-align:center;max-width: 480px;overflow: hidden;position: relative;margin: 15px auto;}
+    .divPlayerResponsive2 video{width:100%;height: auto;}
+    .article i.iconfont{font-style: normal;}
+</style>
+<script type="text/javascript">
+    //2025-07-02 21:11:50
+    if (typeof jQuery == 'undefined') {
+        var myScript= document.createElement("script");
+        myScript.type = "text/javascript";
+        myScript.src="/publish/gpowersoft/js/jquery-3.5.1.min.js";
+        document.head.appendChild(myScript);
+    }
+</script>
+<script src="/publish/gpowersoft/js/videojs-ie8.min.js"></script>
+<script src="/publish/gpowersoft/js/video.js"></script>
+<script src="/publish/gpowersoft/js/videojs-flash.min.js"></script>
+<script src="/publish/gpowersoft/js/share-video-player.js"></script>
+<link href="/publish/gpowersoft/css/video-js-default.css" rel="stylesheet" type="text/css"/><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

@@ -1,0 +1,417 @@
+http://xsc.ruc.edu.cn/info/1022/4264.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>人大人从军记 | 邓远豪：吴钩走马，艺笔生花-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,人大,大人,从军记,从军,走马" />
+<META Name="description" Content="​若有战，召必回——邓远豪人物简介邓远豪男，汉族，中共党员，中国人民大学艺术学院2013级本科生、2019级硕士研究生。曾获2019年北京市优秀毕业生、北京市优秀在校退役大学生士兵、人大毕业十星奉献之星等荣誉，2019年入围第十四届中国大学生年度人物，入选北京市征兵宣讲团。品学兼优，学分绩始终保持班级第一名，其中两个学期绩点满分。立项并结项大学生创新创业训练计划国家级项目，荣获国家奖学金、学习优秀特等奖学金、..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4264,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>人大人从军记 | 邓远豪：吴钩走马，艺笔生花</h3>
+            <i>发布日期：2020-04-28　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start" style="text-align: center;"><strong>若有战，召必回</strong></p>
+ <p style="text-align: right;"><strong>——</strong><strong>邓远豪</strong></p>
+ <p style="text-align: center; text-indent: 0em;"><strong>人物简介</strong></p>
+ <p style="text-align: center; text-indent: 0em;"><strong>邓远豪</strong></p>
+ <p>男，汉族，中共党员，中国人民大学艺术学院2013级本科生、2019级硕士研究生。曾获2019年北京市优秀毕业生、北京市优秀在校退役大学生士兵、人大毕业十星奉献之星等荣誉，2019年入围第十四届中国大学生年度人物，入选北京市征兵宣讲团。品学兼优，学分绩始终保持班级第一名，其中两个学期绩点满分。立项并结项大学生创新创业训练计划国家级项目，荣获国家奖学金、学习优秀特等奖学金、校三好学生、优秀团员等多项奖励。奉献担当，积极投身党建、学生工作及志愿服务，担任2019级新生班级辅导员、校党校辅导员、院学生会常务副主席、艺心书画社社长等职务，长期参与征兵工作、朋辈辅导等志愿服务，荣获社会实践与志愿服务一等奖学金。2016年参军入伍，服役于中国人民解放军火箭军某部，期间表现突出，参加两项全军比武，在央媒及全军发表稿件320余篇，并充分发挥绘画特长丰富部队文化生活，被誉为“军营马良”，事迹得到《解放军生活杂志》、《火箭军报》等媒体报道。服役期间加入中国共产党，荣立个人三等功。</p>
+ <p style="text-align: center; text-indent: 0em;"><strong>前言</strong></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/E/60/2E/9CD74949417925A92A262F7EF92_59A9043B_1F0BB.jpg" vwidth="500" vheight="" vurl="/_vsl/E602E9CD74949417925A92A262F7EF92/59A9043B/1F0BB" vsbhref="vurl" orisrc="/__local/E/60/2E/9CD74949417925A92A262F7EF92_59A9043B_1F0BB.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;">四年前，他满腔热血，化身宝剑入军营锻造淬火，</p>
+ <p style="text-align: center;">两年前，他纯钧入鞘，赓续作风返校园续写辉煌。</p>
+ <p style="text-align: center;">今天，“人大人从军记”带大家一起了解邓远豪的故事。</p>
+ <p style="text-align: center;"><strong>初入军营，部队就是我的家</strong></p>
+ <p style="text-align: center;"><img width="500" src="/__local/1/25/A9/11998A563D9AE138A97B701FDC4_5583386F_1E501.jpg" vwidth="500" vheight="" vurl="/_vsl/125A911998A563D9AE138A97B701FDC4/5583386F/1E501" vsbhref="vurl" orisrc="/__local/1/25/A9/11998A563D9AE138A97B701FDC4_5583386F_1E501.jpg" class="img_vsb_content"></p>
+ <p>2016年，经过严格的征兵选拔，邓远豪终于披上了那身向往已久的军装，从一名中国人民大学的学生，变成了一名光荣的中国人民解放军战士。如果要问他为什么会做出参军的选择，这位阳光而又带着同龄人少有成熟的大男孩一定会不假思索的回答你：“一句话，就是想去参军！如果说非得说原因的话，首先我觉得军营不仅是个大熔炉，更是个大学校，在部队可以学到很多在学校学不到的本领；还有一点，从小我就对部队有一种向往，长大后也想着通过自己的专业为部队做一些事情，为国家的强军梦强国梦做出一些贡献。”</p>
+ <p>正是怀着锻炼自己、奉献祖国的使命感与责任感，邓远豪从熟悉的校园走进了陌生的军营。进入军营之后，这里的一切给这个一直就心向军营的新兵，带来了不一样的认识。在他的认识里，部队的生活可能比较平淡，训练也很辛苦，每天都重复着一样的事情。然而，到了部队以后，他发现部队更像是一个大家庭，生活也是丰富多彩的，逢年过节，战友们就会聚在一起举办联欢会，一起唱卡拉OK、一起参加各种比赛项目，比在家里过年还要热闹。生活中，战士们在训练之余，休息时间可以做些自己喜欢的事情。作为一名艺术学院中国画专业的大学生士兵，在空闲时间里，他用画笔记录了自己部队里的生活，不仅没有丢掉自己的专业，反而在部队过得更加有滋有味， “军营马良”的称呼也伴随了他两年的军旅生涯。</p>
+ <p style="text-align: center;"><strong>发挥特长，“军营马良”的风花雪月</strong></p>
+ <p>与其他战士相比，因为有了大学生士兵这个身份，邓远豪认为自己应该自觉承担更多责任。“我觉得必须要把自己的成长经验，加上在大学学到的一些专业素养和实践能力，发挥在部队建设中，才能让你在这两年或者更长时间军旅中收获更多，为部队建设奉献更多价值”。正如自己所说，两年军旅生活中，他充分结合自己的专业，为部队做出了很多贡献。在新兵营里，他利用短暂的休息时间画了很多战友的速写，用自己的画笔记录了战友们一块馒头分着吃、一根木头一起扛这些宝贵画面，新训结束时，军队领导给这些速写和国画作品举办了个人书画展。</p>
+ <p>邓远豪眼中的军营不仅是绿色的，更是“五彩”的。在一次重装五公里考核中，一名即将退役的四级军士长重装五公里带头冲、战备拉动枪上肩的故事深深感染了他，他拿起画笔，利用休息时间将这样的故事搜集起来，绘制了《强军路上的那些事儿》系列国画作品，让更多的战友知道强军路上的那些感动的人和事。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/B/9E/5F/A29AF86EC8CDD074E0098BDFDB1_808A09B7_67305.png" vwidth="500" vheight="" vurl="/_vsl/B9E5FA29AF86EC8CDD074E0098BDFDB1/808A09B7/67305" vsbhref="vurl" orisrc="/__local/B/9E/5F/A29AF86EC8CDD074E0098BDFDB1_808A09B7_67305.png" class="img_vsb_content"></p>
+ <p>“教员讲着难，战士听着困”一直是部队教育中的难题，邓远豪想到用漫画这一更生动活泼的方式来试试。于是，他利用两个多星期晚间休息时间，创作100多张草稿，终于绘制出了《关于十二幅重大是非问题》的讽刺漫画，战士们都说漫画既形象又深刻，一看就懂了。这组漫画参加全军主题教育先行活动，受到火箭军直至中央军委首长的褒奖和宣传。</p>
+ <p>离开部队前的一个月，他窝在一个小仓库里，利用周末为部队创作了巨幅国画作品，记录部队战士在四季艰苦训练的场景，也寄托了自己对部队深厚的情感，这一作品被军史馆永久收藏展出。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/7/21/51/4330BD4C011225AA7741C8E96F6_4208DDF2_19938.jpg" vwidth="500" vheight="" vurl="/_vsl/721514330BD4C011225AA7741C8E96F6/4208DDF2/19938" vsbhref="vurl" orisrc="/__local/7/21/51/4330BD4C011225AA7741C8E96F6_4208DDF2_19938.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><strong>不忘初心，熔炉里面炼真金</strong></p>
+ <p>当兵就要当好兵，退伍也要不褪色。作为一名曾经身着戎装，保家卫国的战士，部队让他收获了战士独有的沉稳与坚毅。在两年的部队生活中，邓远豪学会了克服困难的决心和勇气，他讲到：“做什么事情都没有那么难，只要你坚持下去，攻破了这个难题，下一次再遇到同样难的或者更难的问题，都会有信心去把它解决掉。”</p>
+ <p>他曾任学院艺心书画社社长，为了能让更多有兴趣的同学和校友了解中国传统文化，就带领十几个干事自学微信平台运营，推新闻、搞策划，自己志愿担任两年“手拉手”书画讲师，克服诸多阻力，把一个不知名的小社团发展到有1200名会员的大团队。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/F/4C/A5/FBAEFA03684AC8217C74D146A54_0BA051A8_157C5.jpg" vwidth="500" vheight="" vurl="/_vsl/F4CA5FBAEFA03684AC8217C74D146A54/0BA051A8/157C5" vsbhref="vurl" orisrc="/__local/F/4C/A5/FBAEFA03684AC8217C74D146A54_0BA051A8_157C5.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/1/EE/92/B1CDBA455058B2B997D40A2CB8E_114D5EB4_17242.jpg" vwidth="500" vheight="" vurl="/_vsl/1EE92B1CDBA455058B2B997D40A2CB8E/114D5EB4/17242" vsbhref="vurl" orisrc="/__local/1/EE/92/B1CDBA455058B2B997D40A2CB8E_114D5EB4_17242.jpg" class="img_vsb_content"></p>
+ <p>在部队，他曾经作为唯一一名义务兵参加全军优秀“四会”政治教员比武。比赛第一天抽到的题目是以“三个维护”为主题撰写3000字的教案，由于比赛是全封闭的，一点儿材料没有，这可让这个“新兵”有点为难。八小时的赛程，前两个小时他几乎什么也没写出来，考官都劝他放弃，但他还是坚持在寻找思路。当他回过头从一名大学生士兵的角度思考来看这个问题，自问：基层战士如何做到这“三个维护”？在这一想法的引领下很快地找到了写题思路，顺利完成了撰写，并取得优秀成绩。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/1/44/BA/0CD1FCAC8C8BBD8F9ECA2F3918B_2637D2E1_ABBA.jpg" vwidth="500" vheight="" vurl="/_vsl/144BA0CD1FCAC8C8BBD8F9ECA2F3918B/2637D2E1/ABBA" vsbhref="vurl" orisrc="/__local/1/44/BA/0CD1FCAC8C8BBD8F9ECA2F3918B_2637D2E1_ABBA.jpg" class="img_vsb_content"></p>
+ <p>在部队的一次野外拉练中，邓远豪与战友开车走到山区环山路时车抛锚了，但是上级命令是当天夜里必须赶到指定地点。由于演练保密，他们不能寻找外界帮助，只能用另外一辆拉练车拖着这辆车缓慢前行。而当时所处地形又非常险峻，车辆在环山路上行驶的时候，旁边悬崖不断有石头坠落。车里的战友只能紧紧握住彼此的手互相打气，“感觉好像上了战场旁边子弹就在耳边飞过的感觉”。邓远豪回忆，“这种感觉就像历经生与死”。也正是这一次的经历，让他知道人生没有翻不过的山、趟不过的河。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/1/28/5F/9A3FA1C6C4A66640C81F7B42B3A_8D94699E_16734.jpg" vwidth="500" vheight="" vurl="/_vsl/1285F9A3FA1C6C4A66640C81F7B42B3A/8D94699E/16734" vsbhref="vurl" orisrc="/__local/1/28/5F/9A3FA1C6C4A66640C81F7B42B3A_8D94699E_16734.jpg" class="img_vsb_content"></p>
+ <p>正是在部队经历过这么多的难事险事，并且靠着坚韧的意志都挺了过来，他觉得“什么事都不再是难事”，只要勇敢面对，勇敢去做，就都会得到解决。</p>
+ <p>回到学校后，他也遇到了很多困难，可军营的经历一直激励着他砥砺前行。他走上党校辅导员、新生辅导员、军理课助教、征兵宣传员等多个岗位，成为2019年北京市优秀在校退役大学生士兵宣讲团成员，到十几所高校进行征兵宣讲，用自己的作品、经历和故事，向师弟师妹们积极传递正能量，继续散播着自己的光和热。</p>
+ <p>“我们有一句话，这句话也是我们人民大学当兵的师兄师姐一直流传下来的一句话：‘你们要记得，白天你是一个兵，晚上睡觉的时候就要记得自己是名人大人。’军营是我们有热血的青年人所向往的地方，虽然去到部队，会离开自己亲近的家人老师同学，但学校赋予我们的优秀品质会一直陪伴我们去面对各种未知和挑战，希望大家能怀揣报国之志，不怕吃苦，为实现强军梦奉献自己的力量，用实际行动报效祖国！”</p>
+ <p style="text-align: center;"><strong>征兵季</strong></p>
+ <p style="text-align: center;">去军营，练就一身过硬的本领；</p>
+ <p style="text-align: center;">去军营，塑造一颗坚韧的心灵；</p>
+ <p style="text-align: center;">去军营，享受一段无悔的青春！</p>
+ <p style="text-align: left;">2020年征兵已经开始，参军报国，无上光荣。愿大家能够“在军队这个大舞台上施展才华，在军营这个大熔炉里淬炼成钢，书写绚烂、无悔的青春篇章”！</p>
+ <p class="vsbcontent_end" style="text-align: right;">征兵信息咨询可添加qq号1819094509（名称：人大征兵咨询）</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4265.htm">王孝松教授主讲中国人民大学“形势与政策”线上讲座</a></p>
+        <p>下一条：<a href="4258.htm">人大人从军记|周晓辉：大三那年 我去当兵</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

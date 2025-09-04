@@ -1,0 +1,398 @@
+http://xsc.ruc.edu.cn/info/1022/4287.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>学工部组织“石榴花开”项目学员开展“我为家乡代言”线上主题教育活动-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,学工部,学工,工部,组织,石榴花,石榴,榴花,花开,项目,学员,开展,家乡,代言,线上,主题,教育,活动" />
+<META Name="description" Content="近日，学工部“石榴花开”优秀学生培养计划项目组在腾讯会议平台组织开展“我为家乡代言”的线上主题分享会。“石榴花开”项目组师生前期为本次主题教育活动顺利举办做了精心策划准备，同学们利用半个多月时间完成了对各自家乡的实地调研，他们带着一份赤子情怀关心家乡的建设发展，以当代大学生的视角和使命感完成了调研活动报告的整理、撰写等工作。本次主题分享会共有8位同学代表发言，他们分别是项目组学员张育慧、聂子琼、..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4287,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>学工部组织“石榴花开”项目学员开展“我为家乡代言”线上主题教育活动</h3>
+            <i>发布日期：2020-06-09　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">近日，学工部“石榴花开”优秀学生培养计划项目组在腾讯会议平台组织开展“我为家乡代言”的线上主题分享会。“石榴花开”项目组师生前期为本次主题教育活动顺利举办做了精心策划准备，同学们利用半个多月时间完成了对各自家乡的实地调研，他们带着一份赤子情怀关心家乡的建设发展，以当代大学生的视角和使命感完成了调研活动报告的整理、撰写等工作。</p>
+ <p>本次主题分享会共有8位同学代表发言，他们分别是项目组学员张育慧、聂子琼、张小蕊、梁力军、金洪洋和徐朵朵同学，以及项目组学生辅导员沈毓航和褚梦真同学，他们围绕家乡地理风貌、历史人文、风土特产以及现代化建设发展等方面精心制作图文视频，以云“直播”形式为家乡“代言”，给大家带来了一场来自祖国五湖四海、充满民族风情的“视听盛宴”。</p>
+ <p>张育慧同学为美丽的云南大理代言，她向大家详细介绍了大理古城的自然风光、历史人文等。在她生动的讲解中,大家如亲临灵秀明媚的洱海，感受着大理“风”“花”“雪”“月”的美好，心生向往。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/B/45/80/3A3B9BDAE6BF1894AF0B6C78E93_159BEE3D_101B8.jpg" vsbhref="vurl" vurl="/_vsl/B45803A3B9BDAE6BF1894AF0B6C78E93/159BEE3D/101B8" vheight="" vwidth="500" orisrc="/__local/B/45/80/3A3B9BDAE6BF1894AF0B6C78E93_159BEE3D_101B8.jpg" class="img_vsb_content"></p>
+ <p>聂子琼同学为家乡新疆代言，她热情洋溢地介绍了具有家乡特色的风土人情和当地城市发展风貌。大家跟随她展示的电子地图，一起欣赏了美丽的赛里木湖，品尝了美味的新疆大盘鸡，共同见证了新疆在现代化建设中的富饶繁荣。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/8/45/55/CF6A3274700165F7D8C25C73A2E_EB2E2D03_A481.jpg" vsbhref="vurl" vurl="/_vsl/84555CF6A3274700165F7D8C25C73A2E/EB2E2D03/A481" vheight="" vwidth="500" orisrc="/__local/8/45/55/CF6A3274700165F7D8C25C73A2E_EB2E2D03_A481.jpg" class="img_vsb_content"></p>
+ <p>张小蕊同学为家乡重庆石柱的特色产品代言。她向大家娓娓道来享誉中外的当地名牌农产品——“石柱黄连”，解读了特色黄连的药用价值和经济价值，生动形象地展示了当地农业发展和乡村振兴的新成果。她还介绍了家乡当地丰富多样的土家文化民俗，让同学们大饱眼福，纷纷赞叹祖国大家庭灿烂多姿的民族文化。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/8F/5C/14B30017B7003A7DA31B3D62567_41D97AD4_E338.jpg" vsbhref="vurl" vurl="/_vsl/A8F5C14B30017B7003A7DA31B3D62567/41D97AD4/E338" vheight="" vwidth="500" orisrc="/__local/A/8F/5C/14B30017B7003A7DA31B3D62567_41D97AD4_E338.jpg" class="img_vsb_content"></p>
+ <p>梁力军同学为家乡广西南宁代言，他播放了一段视频纪录片——“大美广西”，声情并茂地为大家直播了以“甲天下”著称的桂林山水、广西特色小吃螺狮粉、广西特产“柑橘皇后”沃柑和特色民族节日“三月三”。同学们跟随他如置身于大美广西的画卷中，欣赏独具魅力的山清水秀，感受广西人民的热情好客。更值得欣喜的是，近年当地推出了一系列科技助农、惠农增收的好政策、好办法，多措并举助推“脱贫攻坚”。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/8/AB/2B/E7E08D6CA3D8999BFD0AB764242_0AD978BB_16B87.jpg" vsbhref="vurl" vurl="/_vsl/8AB2BE7E08D6CA3D8999BFD0AB764242/0AD978BB/16B87" vheight="" vwidth="500" orisrc="/__local/8/AB/2B/E7E08D6CA3D8999BFD0AB764242_0AD978BB_16B87.jpg" class="img_vsb_content"></p>
+ <p>金洪洋同学为四川攀枝花代言，他非常自豪地向大家介绍了闻名遐迩的中国彩砚——“苴却砚”，详细讲述了攀枝花这座城市的历史人文和现代化发展现状，让大家感受到了这座被誉为“钒钛之都”的城市所具有的无限发展潜力。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/8/42/31/699CBB0AF6FF86D5EBAF080D445_B5937E02_143B6.jpg" vsbhref="vurl" vurl="/_vsl/84231699CBB0AF6FF86D5EBAF080D445/B5937E02/143B6" vheight="" vwidth="500" orisrc="/__local/8/42/31/699CBB0AF6FF86D5EBAF080D445_B5937E02_143B6.jpg" class="img_vsb_content"></p>
+ <p>沈毓航同学为家乡特产“龙海杨梅”代言，她精心制作了一段记录杨梅采摘时的视频，向大家讲述了家乡丰富多彩的杨梅文化活动，分享了当地以“杨梅文化节”为契机，助力龙海旅游产业升级的经验做法。同学们跟随她生动形象的图文讲解，在赏独具闽南诗情画意的杨梅园的同时，还对龙海城市科学发展的新模式展开了热烈讨论。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/61/55/B21423AEF6E4D97F1266BD3D91F_8BC4C200_10478.jpg" vsbhref="vurl" vurl="/_vsl/A6155B21423AEF6E4D97F1266BD3D91F/8BC4C200/10478" vheight="" vwidth="500" orisrc="/__local/A/61/55/B21423AEF6E4D97F1266BD3D91F_8BC4C200_10478.jpg" class="img_vsb_content"></p>
+ <p>褚梦真同学代言山东沂蒙，她向大家重点介绍了家乡特产——沂蒙印花布，这种蓝底白花的布料图案美观雅致，富有浓厚的地方色彩。“一针一线总关情”，这承载着革命精神的沂蒙印花布饱含着老区人民的满腔热血和千缕柔情。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/3/A2/FC/AF09568F4038428CC27CD24360E_5BB17D17_140D9.jpg" vsbhref="vurl" vurl="/_vsl/3A2FCAF09568F4038428CC27CD24360E/5BB17D17/140D9" vheight="" vwidth="500" orisrc="/__local/3/A2/FC/AF09568F4038428CC27CD24360E_5BB17D17_140D9.jpg" class="img_vsb_content"></p>
+ <p>徐朵朵同学为西藏的国家级非物质文化遗产尼木藏香代言，她向大家详细了介绍藏香的制作技艺以及其宝贵的药用价值。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/5/66/4A/8FD12D6B9337447A7063E12D395_073245D2_BDCD.jpg" vsbhref="vurl" vurl="/_vsl/5664A8FD12D6B9337447A7063E12D395/073245D2/BDCD" vheight="" vwidth="500" orisrc="/__local/5/66/4A/8FD12D6B9337447A7063E12D395_073245D2_BDCD.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_end">“石榴花开”项目组指导教师陆瑶对本次活动作了总结。她表示，举办“石榴花开”项目的初心是希望通过多领域、全方位的培养，引领来自各民族的人大学子在知行合一的实践中丰富对国家、社会的认识理解，期待培养出更多有理想信念、有家国情怀的新时代青年英才。这次“我为家乡代言”的线上主题教育很精彩，感谢同学们的积极参与和精心准备。她鼓励同学们要继续发奋学习、掌握真才实学，在“读万卷书、行万里路”的实践中，发展与新时代相适应的素质能力，为中华民族伟大复兴努力奋进。在“石榴花开”项目组全体师生的共同努力下，本次 “我为家乡代言”的主题活动圆满结束，所有参会人员线上合影留念。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/1/14/84/4D7558E207CCD04C52A1D7DF219_2F775A61_124BF.jpg" vsbhref="vurl" vurl="/_vsl/114844D7558E207CCD04C52A1D7DF219/2F775A61/124BF" vheight="" vwidth="500" orisrc="/__local/1/14/84/4D7558E207CCD04C52A1D7DF219_2F775A61_124BF.jpg" class="img_vsb_content"></p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4288.htm">现场直击|中国人民大学毕业年级学生志愿者返校</a></p>
+        <p>下一条：<a href="4286.htm">毕业返校小贴士 ｜ 你关心的问题，答案都在这儿！</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

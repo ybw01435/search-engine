@@ -1,0 +1,451 @@
+http://xsc.ruc.edu.cn/info/1022/5182.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>“大国边疆”进行时 | 广西崇左：边陲重镇兴鸿业，友谊雄关守平安-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,大国,边疆,进行,行时,广西,崇左,边陲,重镇,鸿业,友谊,雄关,平安" />
+<META Name="description" Content="1月22日至24日，“大国边疆”实践团前往广西壮族自治区崇左市开展调研学习。崇左市地处祖国南疆，西与越南接壤，是广西陆地边境线最长的地级市，具有沿边境、邻首府、近机场、靠海港、连东盟的区位优势和地缘优势。在这里，高质量发展蹄疾步稳，对外开放全面拓展，稳边固边统筹推进，民族文化生机盎然。党建引领展活力，电商搭建开放桥大新县堪圩乡明仕村坐落于中越边境附近，依山傍水、风景秀丽，具有得天独厚的区位优势。实践..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5182,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>“大国边疆”进行时 | 广西崇左：边陲重镇兴鸿业，友谊雄关守平安</h3>
+            <i>发布日期：2024-01-29　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center"><img src="/__local/B/28/C7/C7DBE3516A179E3C951B7BB60E7_4290ECB0_E73E8.png" width="500" vsbhref="vurl" vurl="/_vsl/B28C7C7DBE3516A179E3C951B7BB60E7/4290ECB0/E73E8" vheight="" vwidth="500" orisrc="/__local/B/28/C7/C7DBE3516A179E3C951B7BB60E7_4290ECB0_E73E8.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/59/53/64D4A5086F6C4EC6EA88F6CF3B0_C4BC6E80_677F.png" width="500" vsbhref="vurl" vurl="/_vsl/A595364D4A5086F6C4EC6EA88F6CF3B0/C4BC6E80/677F" vheight="" vwidth="500" orisrc="/__local/A/59/53/64D4A5086F6C4EC6EA88F6CF3B0_C4BC6E80_677F.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/BB/2A/61D96837D6343E936728165B7DC_69100C08_19587.png" width="500" vsbhref="vurl" vurl="/_vsl/FBB2A61D96837D6343E936728165B7DC/69100C08/19587" vheight="" vwidth="500" orisrc="/__local/5/5E/82/42920646288031E1F84A3F537E3_53479AFF_15257E.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">1月22日至24日，“大国边疆”实践团前往广西壮族自治区崇左市开展调研学习。崇左市地处祖国南疆，西与越南接壤，是广西陆地边境线最长的地级市，具有沿边境、邻首府、近机场、靠海港、连东盟的区位优势和地缘优势。在这里，高质量发展蹄疾步稳，对外开放全面拓展，稳边固边统筹推进，民族文化生机盎然。</p>
+<p>党建引领展活力，电商搭建开放桥</p>
+<p style="text-indent: 2em;">大新县堪圩乡明仕村坐落于中越边境附近，依山傍水、风景秀丽，具有得天独厚的区位优势。实践团师生走进明仕村，深入考察其依托绿色经济新模式，实现兴边富民的生动实践。近年来，明仕村积极推行“支部+协会+企业+集体经济”的产业发展模式，注重吸收优秀人才入党，以高质量党建推动乡村经济高质量发展，持续对接重点企业投资，大力发展乡村度假服务。现在明仕村有85家“农家乐”餐厅，乡村环境大大改善，村民们在家门口就能实现高质量就业。通过党组织引领联农带农，明仕村守住了“好风景”、吃上了“旅游饭”、走上了“致富路”。</p>
+<p style="text-align: center"><img src="/__local/7/A2/B6/9473C58705BBEFAAEBEC81C2757_19847C11_2BC65.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7A2B69473C58705BBEFAAEBEC81C2757/19847C11/2BC65" vheight="" vwidth="500" orisrc="/__local/7/A2/B6/9473C58705BBEFAAEBEC81C2757_19847C11_2BC65.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/C0/97/158E5F62F5C43045EF93432046C_BFF7A75C_1EE9A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/1C097158E5F62F5C43045EF93432046C/BFF7A75C/1EE9A" vheight="" vwidth="500" orisrc="/__local/1/C0/97/158E5F62F5C43045EF93432046C_BFF7A75C_1EE9A.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">广西发展的潜力在开放，后劲也在开放。实践团来到凭祥市跨境电商直播基地，探索借助互联网平台实现跨境贸易互通与文化交流的新经验。</p>
+<p style="text-align: center"><img src="/__local/4/DB/CA/0E4D4A981D1EB6D792101A8E9F6_B394183C_B0666.png" width="500" vsbhref="vurl" vurl="/_vsl/4DBCA0E4D4A981D1EB6D792101A8E9F6/B394183C/B0666" vheight="" vwidth="500" orisrc="/__local/4/DB/CA/0E4D4A981D1EB6D792101A8E9F6_B394183C_B0666.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/C1/80/076342101DA792FEE5877A46B3C_BA6EB1BF_71303.png" width="500" vsbhref="vurl" vurl="/_vsl/3C180076342101DA792FEE5877A46B3C/BA6EB1BF/71303" vheight="" vwidth="500" orisrc="/__local/3/C1/80/076342101DA792FEE5877A46B3C_BA6EB1BF_71303.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">实践团了解到，凭祥跨境电商直播基地将小语种直播与东南亚跨境电商相结合，致力于打造新型销售模式。同时，在凭祥团市委指导下，凭祥跨境电商直播基地与凭祥市东南亚外语学校等单位建立校企合作机制，为各大高校提供跨境直播产教融合实训基地，为中越跨境电商青年人才的文化交流提供便利条件。实践团成员深入考察了跨境电商物流供应链条、销售流程质量控制以及中越青年文化交流等情况，深切感受到跨境电商与直播销售正为我国边境货物出口带来强大的推动力。</p>
+<p style="text-align: center"><img src="/__local/0/48/DA/D8F9CB00D2FA604234C04BA2003_4DE7CEED_15D72.jpg" width="500" vsbhref="vurl" vurl="/_vsl/048DAD8F9CB00D2FA604234C04BA2003/4DE7CEED/15D72" vheight="" vwidth="500" orisrc="/__local/0/48/DA/D8F9CB00D2FA604234C04BA2003_4DE7CEED_15D72.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/B/22/3B/039DC74AA15A2D4A009B2EF2CB9_BB04E872_151BA.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B223B039DC74AA15A2D4A009B2EF2CB9/BB04E872/151BA" vheight="" vwidth="500" orisrc="/__local/B/22/3B/039DC74AA15A2D4A009B2EF2CB9_BB04E872_151BA.jpg" class="img_vsb_content"></p>
+<p>传统友谊比金坚，跨境合作开新篇</p>
+<p style="text-indent: 2em;">南疆国门第一关——友谊关是连接中国与越南进出口贸易的主要口岸之一，有着厚重的历史底蕴，在促进我国同东南亚国家的经济、文化交流方面发挥了重要作用。友谊关原名镇南关，解放后在毛主席的建议下改名为睦南关，1965年再次改名为友谊关，体现了中越“同志加兄弟”的深厚友谊。如今，昔日只扮演政治军事重要角色的友谊关焕发新生，成为我国发展口岸经济、扩大对外开放、加深中越友谊的重镇要地。</p>
+<p style="text-align: center"><img src="/__local/D/9D/8C/726E19DD19C5F7C25F7D27803FE_D3D9257C_68049.png" width="500" vsbhref="vurl" vurl="/_vsl/D9D8C726E19DD19C5F7C25F7D27803FE/D3D9257C/68049" vheight="" vwidth="500" orisrc="/__local/D/9D/8C/726E19DD19C5F7C25F7D27803FE_D3D9257C_68049.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/83/3F/06A6EE92DBBD6C25C9F59F60ADE_1E3627FF_8A344.png" width="500" vsbhref="vurl" vurl="/_vsl/E833F06A6EE92DBBD6C25C9F59F60ADE/1E3627FF/8A344" vheight="" vwidth="500" orisrc="/__local/E/83/3F/06A6EE92DBBD6C25C9F59F60ADE_1E3627FF_8A344.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/83/DE/2132591C6DF6F5C694FEB02FFBA_A367DA8B_16F43.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F83DE2132591C6DF6F5C694FEB02FFBA/A367DA8B/16F43" vheight="" vwidth="500" orisrc="/__local/F/83/DE/2132591C6DF6F5C694FEB02FFBA_A367DA8B_16F43.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">中越德天（板约）瀑布由中国和越南两国共同所有，是亚洲第一、世界第四大跨国瀑布。实践团来到中越德天（板约）瀑布跨境合作区，深入调研中越合作的新模式、新做法。持身份证仅用时五分钟，就能在中越（板约）跨境合作区出入境办证大厅办理好通行证。“一日游两国”的跨境出行方式，为推动共建“一带一路”倡议树立了合作典范。</p>
+<p style="text-align: center"><img src="/__local/8/8A/45/E10A3DE20156433540FF2814FAE_68D5E461_FBAF8.png" width="500" vsbhref="vurl" vurl="/_vsl/88A45E10A3DE20156433540FF2814FAE/68D5E461/FBAF8" vheight="" vwidth="500" orisrc="/__local/8/8A/45/E10A3DE20156433540FF2814FAE_68D5E461_FBAF8.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/6/87/E8/9D3E367AF7864B5B3C9F56C346F_8288CDFD_DA2FD.png" width="500" vsbhref="vurl" vurl="/_vsl/687E89D3E367AF7864B5B3C9F56C346F/8288CDFD/DA2FD" vheight="" vwidth="500" orisrc="/__local/6/87/E8/9D3E367AF7864B5B3C9F56C346F_8288CDFD_DA2FD.png" class="img_vsb_content"></p>
+<p>卫国戍边护平安，犁剑和鸣边疆固</p>
+<p style="text-indent: 2em;">边防是维护祖国边境安全的重要屏障，一代代边防官兵用青春和热血筑起无形的界碑。金鸡山边防连组建于1969年，驻防金鸡山，扼守友谊关要塞。自成立以来，边防连坚守边关，屡建功勋，2011年被中央军委授予“卫国戍边模范连”荣誉称号。调研团首先来到连队荣誉室，学习连队光荣历史，一份份史料、一面面奖状、一个个故事背后，都是砥砺血性胆气、锻造优良作风的鲜活教材。</p>
+<p style="text-align: center"><img src="/__local/3/4F/1D/38467E59EFF77A8FAEFCAED007E_583B6FEB_1F5E5.jpg" width="500" vsbhref="vurl" vurl="/_vsl/34F1D38467E59EFF77A8FAEFCAED007E/583B6FEB/1F5E5" vheight="" vwidth="500" orisrc="/__local/3/4F/1D/38467E59EFF77A8FAEFCAED007E_583B6FEB_1F5E5.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/D3/F7/A31FCAAB66F462869A992799AB6_BA50B637_1F2FA.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3D3F7A31FCAAB66F462869A992799AB6/BA50B637/1F2FA" vheight="" vwidth="500" orisrc="/__local/3/D3/F7/A31FCAAB66F462869A992799AB6_BA50B637_1F2FA.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">在镇南关南炮台遗址，实践团的党员师生与连队官兵一起面向党旗庄严宣誓，重温入党誓词，回望初心使命，是对红色血脉的赓续传承，也是对接续奋进的宣示。</p>
+<p style="text-align: center"><img src="/__local/C/89/93/8AD42C83F4AEA29FE80E168DF02_96454F7D_187AB.png" width="500" vsbhref="vurl" vurl="/_vsl/C89938AD42C83F4AEA29FE80E168DF02/96454F7D/187AB" vheight="" vwidth="500" orisrc="/__local/5/53/49/1E3C07EBF584781288D272A2BE2_8D8CC964_109140.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">实践团参观了连队“拓荒园”。40多年前连队进驻金鸡山，面对山上乱石丛生，一代代官兵接续奋斗，在石头缝里辟出了大大小小369块菜地，让荒山变菜园、菜园变花园、花园成乐园。如今的“拓荒园”里，栽种着来自全国各地的五十多种蔬菜、瓜果、花卉等，成为连队一道靓丽的风景线。</p>
+<p style="text-align: center"><img src="/__local/6/53/5E/4B67E67030F318CE555E065F9BA_A2D286B0_2A5BD.jpg" width="500" vsbhref="vurl" vurl="/_vsl/6535E4B67E67030F318CE555E065F9BA/A2D286B0/2A5BD" vheight="" vwidth="500" orisrc="/__local/6/53/5E/4B67E67030F318CE555E065F9BA_A2D286B0_2A5BD.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">德天国防民兵哨所位于广西崇左市大新县，哨所肩负835号界碑至840号界碑正面6公里的观察、值勤和警戒任务。民兵代表为实践团师生讲述了战士们为维护边疆和平安宁，四十六年来，在“大石山，路难行，三步就要停一停”的边境线上坚守岗位、为国护边的感人事迹。实践团向哨所赠送了1937年毛泽东同志为陕北公学成立时题词的集字牌，向忠诚履职、无私奉献、守护万家安宁的边防民兵致以崇高的敬意。</p>
+<p style="text-align: center"><img src="/__local/9/93/D4/C00594D53D7C1427D7EC961E529_2E64C113_15429.jpg" width="500" vsbhref="vurl" vurl="/_vsl/993D4C00594D53D7C1427D7EC961E529/2E64C113/15429" vheight="" vwidth="500" orisrc="/__local/9/93/D4/C00594D53D7C1427D7EC961E529_2E64C113_15429.jpg" class="img_vsb_content"></p>
+<p>骆越文化绽古今，协同育人树未来</p>
+<p style="text-indent: 2em;">崇左市是骆越文化的发源地。崇左壮族博物馆是全国首家地级市壮族博物馆，集中展示了崇左地方历史及民族文化发展脉络。实践团成员驻足在左江花山岩画，端详大唐浮雕《人杰地灵》，感受着翔鹭纹铜鼓的纹理，熠熠生辉的骆越文化从历史中走来，奏响古老神秘的曲调；走过色彩艳丽的壮锦、聆听对唱山歌的民俗，民族文化以及壮乡新时代新风貌向复兴中走去，焕发瑰丽的光彩。参观的最后，成员们拿起木槌敲响仿真铜鼓，陈旧纹饰的鼓面响起新的乐音，骆越文化穿过遥远的岩壁迎向今天和未来。在一件件精美的文物与展品中，调研团成员感受着骆越神工、壮家欢歌，认识久远绚烂的壮族文化。</p>
+<p style="text-align: center"><img src="/__local/B/8F/CD/53F8FFF33107134E0344470135C_5CBD0DDB_22914.jpg" width="500" vsbhref="vurl" vurl="/_vsl/B8FCD53F8FFF33107134E0344470135C/5CBD0DDB/22914" vheight="" vwidth="500" orisrc="/__local/B/8F/CD/53F8FFF33107134E0344470135C_5CBD0DDB_22914.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/AE/F5/0060534E6A674B3F21E7E0C31B5_02B2F093_19D0F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7AEF50060534E6A674B3F21E7E0C31B5/02B2F093/19D0F" vheight="" vwidth="500" orisrc="/__local/7/AE/F5/0060534E6A674B3F21E7E0C31B5_02B2F093_19D0F.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/6D/F3/0AFE0860A40DE210FBE52C65250_6AFF457B_17889.jpg" width="500" vsbhref="vurl" vurl="/_vsl/06DF30AFE0860A40DE210FBE52C65250/6AFF457B/17889" vheight="" vwidth="500" orisrc="/__local/0/6D/F3/0AFE0860A40DE210FBE52C65250_6AFF457B_17889.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">大新中学位于广西崇左市大新县，是全县第一所涵盖初中、高中的农村普通完全中学。在大新中学，实践团举行了“中国人民大学-边疆县域中学”思想政治教育一体化建设基地揭牌仪式。</p>
+<p style="text-align: center"><img src="/__local/7/45/8C/1ABD6A8FF3D5F6ABFF7878EA28C_6B4F01AA_D8A44.png" width="500" vsbhref="vurl" vurl="/_vsl/7458C1ABD6A8FF3D5F6ABFF7878EA28C/6B4F01AA/D8A44" vheight="" vwidth="500" orisrc="/__local/7/45/8C/1ABD6A8FF3D5F6ABFF7878EA28C_6B4F01AA_D8A44.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">随后，实践团成员与崇左市、大新县相关部门成员进行座谈。实践团深入学习了大新县在推动经济高质量发展、巩固国防、推动民族团结等方面的举措与成果，并围绕各小组调研主题与部门成员进行针对性交流。</p>
+<p style="text-align: center"><img src="/__local/1/80/94/126800448A082559DE51696CF60_A1686F2E_D79D1.png" width="500" vsbhref="vurl" vurl="/_vsl/18094126800448A082559DE51696CF60/A1686F2E/D79D1" vheight="" vwidth="500" orisrc="/__local/1/80/94/126800448A082559DE51696CF60_A1686F2E_D79D1.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">会后，实践团师生与大新中学的同学们互送礼物，同学们在交流中热情表达自己的高远理想与责任担当。未来，在思想政治教育一体化建设的新航道中，大新中学与中国人民大学师生将携手共进，让青春在强国建设和民族复兴的实践中绽放绚丽之花。</p>
+<p style="text-align: center"><img src="/__local/B/6A/67/7741C7E7A54D066E373F51187E4_FF2FB75A_F9FD5.png" width="500" vsbhref="vurl" vurl="/_vsl/B6A677741C7E7A54D066E373F51187E4/FF2FB75A/F9FD5" vheight="" vwidth="500" orisrc="/__local/B/6A/67/7741C7E7A54D066E373F51187E4_FF2FB75A_F9FD5.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/B1/37/B6CD618A4F857EEF67F81BEBC40_5DA0ADE9_E5626.png" width="500" vsbhref="vurl" vurl="/_vsl/FB137B6CD618A4F857EEF67F81BEBC40/5DA0ADE9/E5626" vheight="" vwidth="500" orisrc="/__local/F/B1/37/B6CD618A4F857EEF67F81BEBC40_5DA0ADE9_E5626.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/6/75/BA/59771FC4B764A2BA3D823C3516D_58325B2D_2E88B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/675BA59771FC4B764A2BA3D823C3516D/58325B2D/2E88B" vheight="" vwidth="500" orisrc="/__local/6/75/BA/59771FC4B764A2BA3D823C3516D_58325B2D_2E88B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/91/D8/AA4819094722E233778839700BD_7ABE5FD0_92843.png" width="500" vsbhref="vurl" vurl="/_vsl/391D8AA4819094722E233778839700BD/7ABE5FD0/92843" vheight="" vwidth="500" orisrc="/__local/3/91/D8/AA4819094722E233778839700BD_7ABE5FD0_92843.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/0E/A5/F59C821F9114686D80F64E08A19_2578F3BA_E1A72.png" width="500" vsbhref="vurl" vurl="/_vsl/70EA5F59C821F9114686D80F64E08A19/2578F3BA/E1A72" vheight="" vwidth="500" orisrc="/__local/7/0E/A5/F59C821F9114686D80F64E08A19_2578F3BA_E1A72.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/2/7D/6C/30BA730B29874B9566EF80AA49B_47D6B832_1C6F1.jpg" width="500" vsbhref="vurl" vurl="/_vsl/27D6C30BA730B29874B9566EF80AA49B/47D6B832/1C6F1" vheight="" vwidth="500" orisrc="/__local/2/7D/6C/30BA730B29874B9566EF80AA49B_47D6B832_1C6F1.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/C6/32/AC2AD2CB0BA23D588A83797CE9D_7D9A08CA_99A3.png" width="500" vsbhref="vurl" vurl="/_vsl/3C632AC2AD2CB0BA23D588A83797CE9D/7D9A08CA/99A3" vheight="" vwidth="500" orisrc="/__local/3/C6/32/AC2AD2CB0BA23D588A83797CE9D_7D9A08CA_99A3.png" class="img_vsb_content"></p>
+<p>调研感悟</p>
+<p>孙选聪</p>
+<p>经济学院博士研究生</p>
+<p style="text-indent: 2em;">读懂边疆的过程也是在读懂中国。边疆地区是我国对外开放的最前沿，是展示民族团结进步的生动窗口，是确保国土安全的重要屏障。习近平总书记在党的二十大报告中强调，要支持革命老区、民族地区加快发展，加强边疆地区建设，推进兴边富民、稳边固边。在这次崇左调研中，我深深懂得了不能只在书本上了解中国，要在行走边疆的过程中用眼睛发现中国精神，感受祖国边疆热土的厚度和温度。</p>
+<p style="text-align: center"><img src="/__local/8/6C/96/633E3DE55DC27F36AC4F9955774_C4D352C8_1FF09.jpg" width="500" vsbhref="vurl" vurl="/_vsl/86C96633E3DE55DC27F36AC4F9955774/C4D352C8/1FF09" vheight="" vwidth="500" orisrc="/__local/8/6C/96/633E3DE55DC27F36AC4F9955774_C4D352C8_1FF09.jpg" class="img_vsb_content"></p>
+<p>莉娜</p>
+<p>新闻学院博士研究生</p>
+<p style="text-indent: 2em;">在行走中，重新发现中国，重新理解中国。通过此次调研实践，我对“行走广袤边疆，读懂辽阔中国”这句话有了具象的感知。令我印象最深刻的是“凭祥跨境电商直播基地”，它依托着独特的地理和平台优势，强力推进了当地跨境电商产业的发展，助力当地发展了新型营销模式——跨境电商+直播带货。售卖的商品均属于中国国产品牌，助力国货走出中国国门，销往越南、马来西亚等东盟国家，去年一年的跨境电商申报额就有近40亿元，跨境电商新模式、新业态，带动了当地和周边地区的发展，也为其它地区提供了可借鉴的发展经验。</p>
+<p style="text-align: center"><img src="/__local/9/18/72/8516ADFBDBE7F43CC740C81F69B_0C737432_1660D.jpg" width="500" vsbhref="vurl" vurl="/_vsl/918728516ADFBDBE7F43CC740C81F69B/0C737432/1660D" vheight="" vwidth="500" orisrc="/__local/9/18/72/8516ADFBDBE7F43CC740C81F69B_0C737432_1660D.jpg" class="img_vsb_content"></p>
+<p>彭椿庭</p>
+<p>新闻学院本科生</p>
+<p style="text-indent: 2em;">我作为宣传组的一员，跟随调研团队走过凭祥、大新等地，在祖国南疆留下自己的脚印。在崇左市大新中学的调研时，我与大新中学的同学们进行了深入的交流，深受触动。在他们的身上，我感受到青春的朝气蓬勃，还有对未来的憧憬与向往。在被问到“有没有参军报国的打算”时，一位小伙子毫不犹豫地答道：“我们广西青年，没有不想当兵的！”这句话令我感慨万千、肃然起敬。我们作为成长于新时代的年轻人，应当心怀报国之志，立志为国家发展、社会进步贡献自己的智慧与力量！</p>
+<p style="text-align: center"><img src="/__local/3/0C/4F/28B995080EE64C806814BFC0A21_3656EADE_29E44.jpg" width="500" vsbhref="vurl" vurl="/_vsl/30C4F28B995080EE64C806814BFC0A21/3656EADE/29E44" vheight="" vwidth="500" orisrc="/__local/3/0C/4F/28B995080EE64C806814BFC0A21_3656EADE_29E44.jpg" class="img_vsb_content"></p>
+<p>刘嘉宸</p>
+<p>财政金融学院本科生</p>
+<p style="text-indent: 2em;">行走在崇左的崇山峻岭之中，我了解到“镇南关”更名为“友谊关”的历史变迁，见证了协同育人的新起点，感到了跨境合作区良好的合作氛围，记录了明仕村党建引领推进乡村振兴、兴边富民的发展经验。我想，在祖国大地的“边境区”、国际合作的“交错带”里，蕴藏着我们国家边疆治理、民族团结、开放发展的成功密码。在“大国边疆”的调研之旅中，我要持续挖掘好典型事迹、成功案例，讲好新时代的边疆故事。</p>
+<p style="text-align: center"><img src="/__local/B/CD/65/655A702D6AA38FE13A216E1C4AB_6FD7980B_1CF99.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BCD65655A702D6AA38FE13A216E1C4AB/6FD7980B/1CF99" vheight="" vwidth="500" orisrc="/__local/B/CD/65/655A702D6AA38FE13A216E1C4AB_6FD7980B_1CF99.jpg" class="img_vsb_content"></p>
+<p>张泽宇</p>
+<p>统计学院本科生</p>
+<p style="text-indent: 2em;">此次广西之行，我在崇左市不仅遇见了十万大山，更是体会到了多元的民族文化，进一步理解我们璀璨而多元的中华优秀文化。突变的天气不能阻止我们齐聚在大国边疆，深入了解祖国南疆的发展，实地考察边疆教育的发展状况，寻找边境市县村发展建设的诀窍，纵深扎根，叩响基层的大门。希望我们在未来，能够做到胸中有丘壑，心中有山河，为祖国边疆治理贡献青春力量！</p>
+<p style="text-align: center"><img src="/__local/3/7D/57/F91ABDCA4AA06A744E02D09DF41_A0D3DAF9_1C034.jpg" width="500" vsbhref="vurl" vurl="/_vsl/37D57F91ABDCA4AA06A744E02D09DF41/A0D3DAF9/1C034" vheight="" vwidth="500" orisrc="/__local/3/7D/57/F91ABDCA4AA06A744E02D09DF41_A0D3DAF9_1C034.jpg" class="img_vsb_content"></p>
+<p>闫禾</p>
+<p>商学院本科生</p>
+<p style="text-indent: 2em;">走访在崇左，我真正贴近了祖国的边疆，第一次亲身感知边疆的呼唤与魅力。我看到支书在党员领导下开办民宿带领村民致富，看到边关哨所官兵无悔守边，看到跨境电商直播方兴未艾。同时，我也看到头部企业的阔步赶超，看到了国防边检的重任在肩，看到了石榴籽般的民族团结。祖国的边疆有无数的机遇等着我们把握，各色的问题等着我们回答，有无穷的远方等着我们抵达。</p>
+<p style="text-align: center"><img src="/__local/E/9E/FC/FB573790BDB85E342B8ED754DB3_1A3242F0_1C666.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E9EFCFB573790BDB85E342B8ED754DB3/1A3242F0/1C666" vheight="" vwidth="500" orisrc="/__local/E/9E/FC/FB573790BDB85E342B8ED754DB3_1A3242F0_1C666.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5181.htm">“大国边疆”进行时 | 广西百色：山河百色壮红城，十万青山铸忠魂</a></p>
+        <p>下一条：<a href="5183.htm">山海相依 壮美广西！“大国边疆”实践团行走在路上！</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

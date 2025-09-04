@@ -1,0 +1,397 @@
+http://xsc.ruc.edu.cn/info/1022/5267.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>好文推荐 | 乐读记-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,好文,推荐" />
+<META Name="description" Content="读书改变人生，却往往很难说是哪一本。当然某一本书也会对人生作用非凡，特别是经典，“辛苦遭逢起一经”“半部论语治天下”的道理古今相同，但更经常塑造人生的还是持续不断的广泛阅读，是不同年龄、不同境遇下的随缘涉猎。潜移默化，润物无声，在博览群书中反省经验、变换气质。所以古人特别主张“读万卷书”，主张“饱读”。不仅是读闲书才有乐趣，读有用的书也会意趣盎然。其实只要心志开阔，有对万事万物浓厚的兴趣，读“..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5267,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>好文推荐 | 乐读记</h3>
+            <i>发布日期：2023-03-22　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">读书改变人生，却往往很难说是哪一本。当然某一本书也会对人生作用非凡，特别是经典，“辛苦遭逢起一经”“半部论语治天下”的道理古今相同，但更经常塑造人生的还是持续不断的广泛阅读，是不同年龄、不同境遇下的随缘涉猎。潜移默化，润物无声，在博览群书中反省经验、变换气质。所以古人特别主张“读万卷书”，主张“饱读”。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">不仅是读闲书才有乐趣，读有用的书也会意趣盎然。其实只要心志开阔，有对万事万物浓厚的兴趣，读“闲书”也会很有用，读“有用的书”也可以不离性情。马克思的文字汪洋恣肆，恩格斯平实深厚，列宁神采飞扬，他们的理论都是可击节浮白的好文章。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">我还记得上初二时读《列宁选集》欣喜若狂的心情，列宁那种再三下定语的句式，那种极而言之的语气，那种斩钉截铁的设论，都使我羡赞不已。当时是在油灯下朗读列宁的文章，觉得这样的大好文章不朗读不足以表达热爱的心情。后来在大学上中国古代文论课，读到“元气淋漓”这个词，我一下子就联想起了列宁的文章。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">马克思的文章洋溢着一个伟大“先知”的豪迈，他的思辨与逻辑更血肉饱满。我其实特别喜欢封面是黑底红字的老版《马克思恩格斯全集》，这个版本的译笔很放得开，译得情采跳跃，我觉得是深得马克思的笔意。我把这套书放在书房门口的书架上，有时进书房随手抽一本来到书桌前，随便翻开读上几页，都会多有心得，感到莫大的满足。这套老书翻开来纸色黯淡，也觉格外亲切。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">我曾向中央编译局的专家建议，修改马恩著作的译文可否设定“能不改就不改”的原则，特别是对大家耳熟能详、出口可诵的语句，如果不是意思真错了，最好是不要改，可此可彼的译文最好是仍旧，不要轻作无谓的字词改动。改动那些早已入脑人心的警句真是让人痛惜，经典的严肃性、权威性很大程度上来自其稳定性。而且最好要特别注意保留马克思的文采、文气，因为马克思的著作不应是放在图书馆备查的文献，而应是在人间流布的火种，有文方可行远。我作此建议的心情特别强烈。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">中国的古书读来则很有亲近感。古书既是母语，也是“语母”：今天用的字能在古书中找到真切的出处，有时意思略同而又有微妙出入，一下子增加了对这个字的理解，有悠然心会之喜，这个字以后再看见也有了新的色彩。写文章时会不自觉地化用一个字词的古义，让现代汉语的文章中透出些异样的气氛，感到很自得。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">古书中的字词有时特别入骨，状述一个情景、一种情态特别贴切、准确，让人怦然心惊，对比之下我们今天的用词则常常涣散无力，达意而已，说不上传神。重温古人遣词让我们对母语有新的觉悟，于现代生活的匆忙中体会到古人的细察深思，也意识到我们守护语言的责任，应该经常淬火保持字词的锋利。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">读古书也是件轻松的事。古代的经史也不是高头讲章，多是故事，很好读。《论语》是一部回忆录，有情节，有场面，生动得很，所以孔子的话就能不知不觉地说到人心里去。学生记孔子言行也不搞“三突出”，很家常，仿佛是无心记下的见闻，一时不是很高大的形象也都不省略。“子见南子，子路不悦”，估计是嘀咕了一些难听的话，孔子脸上就挂不住了，赌咒发誓说自己没有别的心思，否则“天厌之”。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">这一个细节就让我感到《论语》是可信的，对孔子那些听来调子很高的夸奖大概也是写实的。《论语》笔调，平和自然，悠哉悠哉，一读就读进去了，两千多年之后也好像是在从夫子游，变成了他的学生。我是当年批林批孔时开始读《论语》的，那时读的是北京大学哲学系工农兵学员的“批注本”，从这样的本子入门肯定不会有对孔子的神化问题。惟其不神化才更能得其真义，才更能秉持素心体会其价值。那时都称孔子为“孔老二”；现在平心而论，“孔老二”虽然不敬但也不恶，不像称林彪为“林贼”那样狠，也使圣人有了些烟火气，不隔膜。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">《论语》还有个好处是一条一条地不连贯，这样随手翻开就能读下去，没有非得正襟危坐的压力。《孟子》可以说是一部游记，写孟子到了什么地方、见了什么人，当然主要是说了什么话、怎么说的。孟子说话很冲，滔滔不绝，是用食指点着人说话的样子，语调昂扬。他把一套道理说得很完整，算是有点理论性了，但因为语气充沛也不觉得枯燥。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">孔子对学生说话也大都和颜悦色，孟子对国王说话却经常疾言厉色，显得很可爱。孟子周游可以说是谋职也可以说是跑官，拔高点说是为了“行道”，不管怎么说都是有求于人，他却仍然用这样居高临下、势如破竹的语气，可见他所说的“浩然之气”是真的。《孟子》有青春气，少年时代读有同怀之感，现在读则有对少年的羡叹。本应是古人为老，我辈为少，但有时情景恰恰反转过来；从古人处汲取得少年精神，也是读古书的一种奇缘。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">虽说经史难分，但读史还是有读论孟所难有的体验。中国古史记载的多是货真价实的帝王将相，他们其实与孔、孟这样总是候补的士大夫看问题角度有别，行事也不同。史书记载的事更真实、更残酷无情，更反映惨淡的人生，也更能反映惨淡人生中的英雄与圣贤，是实践着的善恶，比单纯口说心怀的善恶更结实。大学时代读《通鉴纪事本末》，常感觉沉重得透不过气来，事件往往是沉痛的悲剧，事件的展开又环环相扣、密实压抑，真有“一篇读罢头飞雪”的慨伤。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">后来读《资治通鉴》本文就缓和了不少，一个大事件中又夹杂着许多不甚相关的小事情，可以冲淡一些，换换心情。今天说起“案例教学”我总想起《资治通鉴》，每一页都是大大小小的案例，一个事情是怎样发生的，当事人是什么态度，是怎样应对的，结果如何，都很完整，作政治训练是不可多得的好教材。我有时想这书取名叫“鉴”，比作镜子，真是再贴切不过了；虽然“以史为鉴”是老生常谈，但真正细想起来还是感叹比喻得真是好。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">读史难免是把自己放到里边的，读到险恶而内心悸栗，读到忠直而肃然起敬，参照之下忽然明白了许多事情，非“鉴”而何。纪传体史书要更活泼一些，不是以国家而是以个人为传主，有个人的命运，有更丰富的喜怒哀乐，更鲜明的面容。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">读史决不仅仅是学得经验，还增进对世界的理解，增进觉悟。说读史是修身一途，也不仅仅是指阅读中内心激浊扬清的是非判别，还指的是心智与境界的扩展。把世代沧桑、万千人物装在心里，会是怎样一种有容乃大的气象。高亨写毛泽东“掌上千秋史，胸中百万兵”，或许只有“掌上千秋史”，胸中才能有百万兵。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">日常读史会感到心胸开阔，放眼一千年、两千年的历史，不禁豁然开朗，身边的些小恩怨还算得了什么。读史也加深我们对自己国家和文化的了解，祖国每一片土地上发生过的一切都关系我心。自将磨洗认前朝，牧童拾得旧刀枪，茂密庄稼、新起楼群下的土地曾经历无数故事，步行走过生出无限的珍惜之情。我们今天还在延续祖国的历史，我们就是古人预言和期待中的人物，在履践并修正着从前的因果，我们要在今天的四海风云中把祖国引向光明。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">古人说“右史”“左图”，其实不仅仅历史，所有的学问都与地理相关。读地理著作别有喜悦，“游记”“风土记”“岁时记”，但看书名就让人心驰神往。《徐霞客游记》我有两个版本，一是上海古籍社的增订本，一是商务印书馆影印的民国时期丁文江编本，都字大行疏，无事读来特别休闲，徐霞客笔下的山川古道、桃花杨柳，仿佛就在我眼前伸展。地方史志也可以看作是地理文献，出差到陌生地方，夜晚在旅馆的灯下读当地的志书，挥笔圈点，也觉得乐莫大焉。</span></p>
+<p style="margin-top:10px;margin-bottom:10px;text-indent:32px"><br></p>
+<p style="margin-top:10px;margin-bottom:10px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">文章来源：《中国党政干部论坛》2010年第10期</span></p>
+<p style="margin-top:10px;margin-bottom:10px"><span style="color: rgb(51, 51, 51); font-size: 16px; font-family: 微软雅黑, &quot;Microsoft YaHei&quot;;">本文图片、文字版权归原作者所有。</span></p>
+<p><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="5086.htm">党委学生工作部（处）第一时间传达学校学习贯彻习近平新时代中国特色社会主义思想主题教育动员大会精神</a></p>
+        <p>下一条：<a href="5081.htm">新闻联播等报道大中小学思政课一体化共同体建设，“北京中轴线上的大思政课”开课！</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

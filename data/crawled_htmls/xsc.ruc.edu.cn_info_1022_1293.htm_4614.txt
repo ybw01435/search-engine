@@ -1,0 +1,401 @@
+http://xsc.ruc.edu.cn/info/1022/1293.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>2016年学生兼职辅导员专题培训会成功举办-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,2016年学生兼职辅导员专题培训会成功举办" />
+<META Name="description" Content="2016年5月，学生处组织开展了2016年学生兼职辅导员专题培训活动，面向新聘班级辅导员和公寓辅导员开展了辅导员基本技能、安全教育、卫生防疫、团体辅导等多个专题的培训。5月21日下午，安全教育专题培训会在公共教学..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',1293,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>2016年学生兼职辅导员专题培训会成功举办</h3>
+            <i>发布日期：2016-06-02　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<div><p class="vsbcontent_start">2016年5月，学生处组织开展了2016年学生兼职辅导员专题培训活动，面向新聘班级辅导员和公寓辅导员开展了辅导员基本技能、安全教育、卫生防疫、团体辅导等多个专题的培训。</p>
+</div><div><p>5月21日下午，安全教育专题培训会在公共教学楼二楼2101教室举行，我校保卫处田力老师通过录像资料和真实案例向参加培训的班级辅导员、公寓辅导员生动形象地展示了防范诈骗、盗窃，保障交通安全，预防火灾以及灾害逃生等相关安全知识。随后，参会的班级辅导员和公寓辅导员通过参加消防逃生演练活动，实践了浓烟环境下逃生的技巧。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/sites/default/files/1_11.png" style="width: 600px;"></p>
+</div><div><p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/sites/default/files/2_5.png" style="width: 600px;"></p>
+</div><div><p>5月28日，学生处组织开展了辅导员基本技能、卫生防疫、团体辅导等模块的专题培训。在上午的培训活动中，学生处任宪伟老师、金霞老师以及校医院的王晓杰老师分别就我校学生工作概况、学务中心操作技能、卫生防疫等内容开展专题辅导，为参加培训的学生兼职辅导员耐心传授相关知识与工作规范。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/0/BF/76/EF074859421BEDB464447668C2C_D56288D8_D4EA.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div><p>任宪伟老师从队伍建设、工作要求、重点任务等方面详细介绍了我校辅导员工作的总体建设情况，使辅导员进一步明确工作责任，熟悉工作标准，切实做好同学们的成长导师和知心朋友。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/5/D1/B8/205CAFDBF11F9129018C07E25D7_E119101F_15DA5.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div><p>学生处金霞老师详细介绍了我校学务中心组织管理平台使用方法，通过现场演示的形式向参训辅导员展示了班级群组、公共主页、工作手册填写流程。“学务中心”组织管理平台的应用，将进一步提升辅导工作实效、改进互联网思维下的学生管理服务工作，并将通过新的成长评价体系培养学生厚重底蕴、实现个人全面发展。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/C/BC/9A/217E38A9710B91F40A1FB3AE717_325F724F_16EEE.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div><div><p>校医院王晓杰老师为辅导员们介绍了防治传染病的基本知识，讲解了水痘、结核病、肠道炎、肝炎、艾滋病等传染病的相关病理知识和具体预防措施，并提醒辅导员要正确认识、及时发现、科学应对传染性疾病，切实保护同学们的身心健康。</p>
+</div><div><p>会上还为荣获2015年北京市“十佳示范班集体”以及2015年北京市“优秀基层组织”荣誉称号的班级代表颁发了证书。荣获2015年北京市“十佳班集体”称号的2012级新闻学院国防班班长李元昊同学现场与大家分享了班级建设经验与感悟。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/C/23/CE/ECD21F8B72DEF88AAEDF4CA90C4_B5C5AC0E_1C11A.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/C/0F/76/FFAB3F512E773F667561D6AEF1C_27D7C64D_1514E.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div><p>随后，15级外院日语班班级辅导员蔡雪雯、15级经济学班班级辅导员张凯宁、15级信息学院理科实验六班班级辅导员王奇结合自己的工作经历和心得体会与新聘班级辅导员们进行了分享与交流。三位优秀班级辅导员代表结合自己的带班经历，展示了在深度辅导、班级文化建设、集体情感培养等方面的经验。优秀公寓辅导员代表2014级公共管理学院硕士朱庆楠也现场分享了公寓辅导员工作素养培养与体会。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/0/9B/DD/607068CF17A8686A7B27086BBF3_B049CBA3_10A3A.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/3/F8/FE/6844E849FF0BDD341E584350405_97797E7C_123DE.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/2/75/5D/F6A1156055BB2267AABAF7E5B5E_FA98944C_128C3.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/B/F5/05/6CB0307AFA9A1C6C9B0C372BE90_13D79947_116DD.jpg?e=.jpg" style="width: 600px;"></p>
+</div></div><div><p>在下午的团体辅导模块中，学生处心理咨询中心徐紫薇老师及朋辈辅导团队通过分小组讨论的形式，以问题为导向，通过12个辅导员常见问题的现场讨论与经验交流，使辅导员们有效的学习了在班级辅导和住宿辅导中的必备知识与实用技巧。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/0/63/5F/FF09556A5E011B169FAA36F628E_B2667367_1F2B0.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div> </div><div><p class="vsbcontent_img"><img alt="" src="/__local/9/94/47/7A9569715F4BA7C22286E672926_5570C19B_13857.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div><div><p class="vsbcontent_end">学生处副处长李鹏老师在培训总结中进一步强调，班级辅导员和公寓辅导员要以学校学生工作队伍光荣一员的标准严格自我要求，做好学生成长路上的领路人；特别要把握好“关键第一年”，在新生入学伊始就要积极开展班级建设工作，树立班级集体意识与班风。李鹏老师指出，班级辅导员应做好班主任老师的“眼睛”、“耳朵”与“手臂”，要正确处理在开展班级工作中“个体与集体”、“日常与重大”的不同类型工作的关系，做好班主任老师的合格助手，成为班级同学们发自内心认可的“知心朋友”。</p>
+</div><div><p class="vsbcontent_img"><img alt="" src="/__local/1/CB/A3/CDEC0D6DC28B491A228F10A53EE_8096145F_1BEF3.jpg?e=.jpg" style="width: 600px;"></p>
+</div><div> </div></div><div> </div><div> </div><div> </div><div> </div><div> </div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="1300.htm">2015-2016学年住宿辅导总结会暨2016年宿舍美化大赛颁奖仪式举行</a></p>
+        <p>下一条：<a href="1300.htm">2015-2016学年住宿辅导总结会暨2016年宿舍美化大赛颁奖仪式举行</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

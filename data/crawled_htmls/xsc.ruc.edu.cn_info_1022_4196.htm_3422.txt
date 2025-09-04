@@ -1,0 +1,390 @@
+http://xsc.ruc.edu.cn/info/1022/4196.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>坚定信心，全力以赴——学工系统坚决打赢疫情防控阻击战-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,坚定信心,坚定,信心,全力以赴,全力,学工,系统,坚决,打赢,疫情,阻击战,阻击" />
+<META Name="description" Content="2020年的庚子新年，注定是一个载入史册的重要节点。自武汉新型冠状病毒肺炎疫情发生以来，疫情防控工作就牵动着每一个人大人的心。作为学校疫情防控工作的排头兵，学工系统坚决贯彻落实习总书记重要指示精神，认真落实学校部署要求，扎实开展疫情防控工作，引导广大学生正确认识疫情、积极配合防疫工作。截至目前学生中无确诊和疑似病例，各项工作任务完成顺利。1月22日，我校第一时间成立防控新型冠状病毒感染的肺炎疫情工作领..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4196,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>坚定信心，全力以赴——学工系统坚决打赢疫情防控阻击战</h3>
+            <i>发布日期：2020-02-04　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">2020年的庚子新年，注定是一个载入史册的重要节点。自武汉新型冠状病毒肺炎疫情发生以来，疫情防控工作就牵动着每一个人大人的心。作为学校疫情防控工作的排头兵，学工系统坚决贯彻落实习总书记重要指示精神，认真落实学校部署要求，扎实开展疫情防控工作，引导广大学生正确认识疫情、积极配合防疫工作。截至目前学生中无确诊和疑似病例，各项工作任务完成顺利。</p>
+ <p>1月22日，我校第一时间成立防控新型冠状病毒感染的肺炎疫情工作领导小组，党委书记靳诺、校长刘伟担任组长，在党委领导下协调各方资源，<strong>打响疫情防控保卫战</strong>。学工系统在第一时间建立应急工作机制，快速反应和处置，抓好任务落地和检查督促工作。26个二级学院迅速组建成立了由学院领导、春节值班干部、113名辅导员、702名班主任等组成的26个应急工作专班和信息员队伍。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/D7/82/D4A6618A60DABE438E3EC94A394_81C7C957_9830.jpg" vsbhref="vurl" vurl="/_vsl/2D782D4A6618A60DABE438E3EC94A394/81C7C957/9830" vheight="" vwidth="500" orisrc="/__local/2/D7/82/D4A6618A60DABE438E3EC94A394_81C7C957_9830.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/4/8B/FB/267CFC04CAEFD82B31901C57ADC_CF01BE29_11815.jpg" vsbhref="vurl" vurl="/_vsl/48BFB267CFC04CAEFD82B31901C57ADC/CF01BE29/11815" vheight="" vwidth="500" orisrc="/__local/4/8B/FB/267CFC04CAEFD82B31901C57ADC_CF01BE29_11815.jpg" class="img_vsb_content"></p>
+ <p><strong>疫情防控期间，学工系统全力以赴保障全校师生的身体健康</strong>，学工部第一时间制定疫情防控期间留校学生管理、校外学生回校管理办法，明确要求在校学生无特殊情况不出校，京外学生不返京，北京学生不返校。校团委制定疫情期间工作方案，暂停寒假社会实践，推迟举办“创新杯”学术竞赛、艺术特长生招考。学工系统以各条战线工作队伍为抓手，夯实领导干部、学工干部、辅导员、班主任等各支队伍的责任，及时掌握学生的思想状况、健康状况和位置信息，提醒学生按要求科学防疫，养成良好的生活卫生习惯，并及时帮助学生疏解焦虑情绪、解决实际困难，做到工作覆盖全体学生，并通过每日梳理留校学生台账，细致复核督促工作，防范“漏球”现象发生。</p>
+ <p><strong>学工系统始终关心关怀着每一位学生的生活和心理状况，多举并施开展相关帮扶工作。</strong>学工系统为隔离医学观察期间的学生、经济困难学生等群体提供专项支持，目前已经向109名湖北籍家庭经济困难学生每人发放特殊补助500元；学工系统安排专门人员做好进入医学观察学生的工作，给予细致入微关心，保障好学生隔离期间的上网、配餐等学习生活需求，学生所在学院的领导、辅导员、班主任主动关心隔离期间的学生；学工系统通过学校心理咨询、学业辅导平台，依托学校专兼职咨询师及朋辈咨询师队伍为广大同学提供线上心理咨询服务、学业辅导服务，把解决思想问题和解决实际问题有机结合，及时帮助同学们排忧解难，引导同学们利用假期勤奋学习，同时引导同学们开展网上班会、在线交流分享等班集体活动，促进朋辈关心和朋辈辅导，构建师生同心、朋辈助力共抗疫情的积极氛围。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/9/84/0F/1C7CA42C8218443DE8DA869C2D3_1583E7FC_1F198.jpg" vsbhref="vurl" vurl="/_vsl/9840F1C7CA42C8218443DE8DA869C2D3/1583E7FC/1F198" vheight="" vwidth="500" orisrc="/__local/9/84/0F/1C7CA42C8218443DE8DA869C2D3_1583E7FC_1F198.jpg" class="img_vsb_content"></p>
+ <p><strong>“停课不停学，养身亦修心”。</strong>学工系统把握利用防控疫情延迟开学的时间，广泛开展线上微讲座、读书沙龙等丰富多彩的文化活动，寓思想引领于学生喜闻乐见的文化活动中。学工部、校团委、各学院结合实际工作特点，组织开展在线学业辅导、好书推荐、读书报告征集评选等线上活动，并搜集相关网络学习资源，集结形成专题推送由官方微信公众号推出，服务学生更好开展自学。丰富多彩的线上学习资源以及充满集体关爱的团队活动，让学生在家防疫的生活变得紧凑有序有温度，有助于学生缓释心理压力，强化遵规守纪意识，加强自我防护，并合理利用假期时间提升学识。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/F4/58/2F53903BD2D2BE6444589C06063_ABFA8993_11C9F.jpg" vsbhref="vurl" vurl="/_vsl/2F4582F53903BD2D2BE6444589C06063/ABFA8993/11C9F" vheight="" vwidth="500" orisrc="/__local/2/F4/58/2F53903BD2D2BE6444589C06063_ABFA8993_11C9F.jpg" class="img_vsb_content"></p>
+ <p><strong>学工系统高度重视疫情防控宣传工作和思想教育工作。</strong>自1月23日开始，学工系统通过多种渠道加强疫情防控宣传，传递科学防控防护信息，通过微信公众号文章帮助同学们增强战胜疫情的信心，牢固树立起“疫情防控”观念并加强相关防护措施。以国庆群众游行“众志成城”方阵名义向前线医护人员致慰问信，表达全校师生对医护人员的诚挚问候和崇高敬意；20名参与国庆重大活动的湖北籍同学联名倡议发起“众志成城人大人,共战疫情心连心”征集活动，受到广泛好评。各学院也在党员群体、学生群体中广泛发起倡议，引导学生遵规守纪、加强防护，利用假期时间开展学习，传递网络正能量。此外，学工系统深入开展疫情期间思想教育工作，引领学生感悟抗击疫情一线的科学精神、人文精神、敬业精神、奉献精神，积极组织学生参与网上捐赠志愿服务，搭建平台传递师生爱心。校团委组织青年志愿者协会及时与北京市红十字会、湖北省红十字会联系，联合北京多所高校发起湖北疫情专项捐款倡议，为校内师生提供高效迅捷可靠的捐献渠道。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/9A/72/83F01769469BE220D52820FAE0B_0B88603D_147CA.jpg" vsbhref="vurl" vurl="/_vsl/A9A7283F01769469BE220D52820FAE0B/0B88603D/147CA" vheight="" vwidth="500" orisrc="/__local/A/9A/72/83F01769469BE220D52820FAE0B_0B88603D_147CA.jpg" class="img_vsb_content"></p>
+ <p class="vsbcontent_end"><strong>“疫情就是命令，防控就是责任”。</strong>未来学工系统还将继续完善相关学生帮扶措施，组织为身处疫区有困难的同学开展一对一心理关爱服务，并尝试通过远程视频方式，帮助到每一个需要帮助的同学；在学生思想教育引导方面持续发力，学工部设计录制的系列“九思微课”即将上线，王虎峰、胡邓等公共卫生、心理辅导领域专家名师均将出镜，针对当前学生普遍关注的问题为学生释疑解惑。面对疫情，学工系统将坚定信心，牢记以学生为本的使命与担当，全力写好“在突发公共事件紧急状态下做好学生教育引导”的特殊命题作文，齐心协力、积极作为，为夺取疫情防控战役的最后胜利做出贡献！</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4197.htm">和你在一起：学工系统战“疫”群像</a></p>
+        <p>下一条：<a href="4199.htm">励学相伴——朋辈学业云咨询启动</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

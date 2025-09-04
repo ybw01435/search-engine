@@ -1,0 +1,418 @@
+http://xsc.ruc.edu.cn/info/1022/3157.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>民族之园，缤纷花开——中国人民大学首届国情知识竞赛成功举办-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,民族之园,缤纷花开——中国人民大学首届国情知识竞赛成功举办" />
+<META Name="description" Content="“五十六个民族，五十六枝花，五十六个兄弟姐妹是是一家。”伴随着甜美悦耳的歌声，以“民族之园，缤纷花开”为主题的中国人民大学首届国情知识竞赛决赛于11月29日晚七点在明德主楼0307教室正式拉开帷幕。在初赛环节..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',3157,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>民族之园，缤纷花开——中国人民大学首届国情知识竞赛成功举办</h3>
+            <i>发布日期：2009-11-30　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">“五十六个民族，五十六枝花，五十六个兄弟姐妹是是一家。”伴随着甜美悦耳的歌声，以“民族之园，缤纷花开”为主题的中国人民大学首届国情知识竞赛决赛于11月29日晚七点在明德主楼0307教室正式拉开帷幕。在初赛环节脱颖而出的“希望之队”、“仙人锄头”队、“惊鸿一瞥”队、“不倒翁”队、“明德致知”队和“梦之帆”队六支队伍在决赛现场展开了激烈角逐。党委宣传部副部长郑晓辉、党委学生工作部副部长文书锋、外国语学院分团委书记商竞以及党委学生工作部思想教育科邓晖四位老师应邀担任嘉宾评委。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/2009113018165789121.jpg"></p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/200911301817271463.jpg"></p>
+<p>比赛在文书锋老师简短幽默的开场白后正式开始，与初赛不同的是，决赛在“必答题”、“抢答题”、“你来叙述我来猜”、“视听题”和“风险题”五个环节之外还增加了“小组展示”环节。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/2009113018180485044.jpg"></p>
+<p>在首先进行的“小组展示”中，参赛队伍各显神通，结合活动主题，以小品、朗诵、歌曲等多种形式表达团队心声，展示队伍风采，精彩风趣的表演赢得了现场评委和观众们的阵阵掌声。 </p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/2009113018182940177.jpg"></p>
+<p>其中“希望之队”用“吉祥三宝”一歌改编的对话式小短剧创意独到，得到现场观众和嘉宾评委的一致好评，在该环节获得满分。各队中少数民族同学以本民族语言表演的歌曲也让在场观众大开眼界。</p>
+<p>在随后进行的五个环节中，各队卯足了劲，展开了一场民族知识、反应速度和心理素质的大比拼，比赛过程高潮迭起，紧张而不乏趣味。每当一道高难题被一支队伍拿下，现场都爆发出阵阵惊叹和热烈的掌声。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/2009113018190681623.jpg"></p>
+<p>在难度较高的“视听题”环节，“梦之帆”队有勇有谋，在一道仅需答出三个即可得分的填空题中，自信而准确地答对全部四个答案，更赢得了嘉宾评委的额外五分奖励。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/2009113018200070069.jpg"></p>
+<p>此外，抢答环节以戳气球代替抢答器的形式颇受同学欢迎。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/20091130182038977.jpg"> </p>
+<p>“你来叙述我来猜”环节参赛选手的叙述表演妙趣横生，引来现场观众的阵阵欢笑和惊叹。“风险题”环节分数的大起大落更是让参赛队伍和嘉宾观众都屏住了呼吸。 </p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/200911301821343387.jpg"></p>
+<p>现场还设置了观众答题环节，给同学们提供更多参与机会。 </p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/2009113018221696348.jpg"></p>
+<p>经过六轮角逐，“明德致知” 队最终以沉稳的赛风和广博的民族历史文化知识技压群芳，获得本次国情知识竞赛的冠军。“希望之队”和“仙人锄头队”分获第二名和第三名，其余三支队伍和初赛小组出线的“云中山河”队与“育新园”队获得优胜奖。 </p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/2009113018225786979.jpg"></p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/20091130182330671.jpg"></p>
+<p>现场嘉宾为获奖队伍颁发了证书和奖品。 </p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/200911301824317461.jpg"> </p>
+<p>在赛后的点评中，党委宣传部副部长郑晓辉老师阐述了自己的“三点感受”和“两点启发”。他表示，此次知识竞赛以民族团结为主题非常有意义；兼顾知识性和趣味性的比赛形式让形式与政策学习不再枯燥，同学们出色的表现为本次活动频添亮点；赛场上的友谊团结也充分体现了各民族平等的精神。希望同学们能在比赛中体会到“知识来自于长期储备”，在今后的学习生活中多读书，注重知识的储备和知识面的扩展；同时也希望同学们的积极参与这类活动，增进交流，共同提高，上好“形势与政策”这大学里的重要一课。 </p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/2009113018250877815.jpg"></p>
+<p>颁奖结束后，在场嘉宾、参赛选手和观众共同唱响《中国人民大学之歌》，比赛在激昂的校歌声中圆满结束。</p>
+<p class="vsbcontent_img"><img alt="" src="http://xsc.ruc.edu.cn/UpFiles/Article/admin/200911/2009113018253390624.jpg"></p>
+<p>本次知识竞赛由校党委学生工作部主办，青年求是研究社和历史文化协会共同承办。竞赛内容涵盖党和国家的民族政策法规、理论原则、中国各少数民族人文风俗、地理地貌、历史现状等。活动旨在通过活泼有趣的活动形式，促进同学们对国家民族政策和少数民族风俗文化的了解，营造“民族大团结”的良好氛围。</p>
+<p>同时，为了配合本学期举办的“名师荐书”活动，引导同学们多读书，读好书，此次活动的奖品均为图书，党委学生工作部为同学们精心准备了《朱镕基答记者问》、《中国三十年：人类社会的一次伟大变迁》、《天线法则——解密你人生的黑匣子》、《沉思录》等几本老师们力荐的新书。只要小组出线，参赛队员均能获得一本《朱镕基答记者问》，获得一、二、三等奖的同学还能根据奖励等级获得其他多本图书。</p>
+<p>活动得到了我校各学院的鼎力支持和同学们的积极响应，共计六十支队伍报名参赛。活动还得到了同学们的广泛好评，“马到成功”队队员，马克思主义学院09级本科生王昆表示：“这次比赛办得太好了，非常有趣。虽然我们小组没有进入决赛，但我们真正看重的是比赛的过程，我们通过这次比赛学到了不少民族知识，同时也加强了不同民族同学之间的理解。希望以后能再次参加这样的比赛。”</p>
+<p>党委学生工作部副部长文书锋老师在赛后表示：“以学生为本，尊重学生主体意愿，激发学生主体意识，发挥学生主体作用是党委学生工作部近年来一直贯彻的工作思想。依托学生社团策划开展形势与政策教育今年是首次尝试，感到非常成功，此次的《时事》看片和知识竞赛都是由青年求是研究社与历史文化协会两个学生社团自己策划和组织的，办得非常好，自己在知识竞赛现场也被同学们的机智和创意所感染。今后还会继续推广这一工作思路，开展更多同学们喜闻乐见的思想政治教育活动。”</p>
+<p>获奖队伍名单及所在学院情况：</p>
+<p>奖项 队伍名称 学院 队员 </p>
+<p>第一名 明德致知 历史 徐聪、伍金菊、伍明月 </p>
+<p>第二名 希望之队 农发 赵青、谭鑫、毕研敏 </p>
+<p>第三名 仙人锄头 农发、社人、劳人 胡骁寰、王怡、马国栋 </p>
+<p>优胜奖 惊鸿一瞥 劳人 王多胜、徐飞、高翠婷 </p>
+<p>优胜奖 不倒翁 劳人 曾层、汤颖、李继萍 </p>
+<p>优胜奖 梦之帆 商院 蒋东霖、戴晓舟、程婧 </p>
+<p>优胜奖 云中山河 国关 彭春杨、张泽宇、秦彦洋 </p>
+<p>优胜奖 育新园 国关 刘露馨、汪喻晓、曹原 </p>
+<p class="vsbcontent_end">文/胡晓娟 顾鹏程 李盺临 图/金添 孟繁淳 傅斐</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="3156.htm">人大学子踊跃参加“复兴之路”大型展览</a></p>
+        <p>下一条：<a href="3156.htm">人大学子踊跃参加“复兴之路”大型展览</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

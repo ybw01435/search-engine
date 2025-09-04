@@ -1,0 +1,404 @@
+http://xsc.ruc.edu.cn/info/1022/4166.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学校外辅导员张黎明同志主讲“爱国奋斗 勇敢追梦”主题报告会-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,中国人民大学,中国人民,中国人,中国,国人,人民大学,人民,大学校,大学,学校,校外,辅导员,辅导,张黎明,张黎,黎明,同志,主讲,爱国,奋斗,勇敢,主题,报告会,报告" />
+<META Name="description" Content="12月14日，中国人民大学校外辅导员张黎明同志就“爱国奋斗、勇敢追梦”这一主题，向学校师生代表作专题报告。中国人民大学常务副校长王利明在报告会之前会见张黎明同志，对他受聘为我校校外辅导员，积极支持学校开展第二课堂育人工作表示感谢。学校党委学生工作部部长罗建晖主持报告会，国家电网党建部副主任王敬军出席报告会，全校二百余名师生代表参加活动。讲座伊始，张黎明同志以自己参加共和国勋章和国家荣誉称号颁授仪式..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4166,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>中国人民大学校外辅导员张黎明同志主讲“爱国奋斗 勇敢追梦”主题报告会</h3>
+            <i>发布日期：2019-12-15　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">12月14日，中国人民大学校外辅导员张黎明同志就“爱国奋斗、勇敢追梦”这一主题，向学校师生代表作专题报告。中国人民大学常务副校长王利明在报告会之前会见张黎明同志，对他受聘为我校校外辅导员，积极支持学校开展第二课堂育人工作表示感谢。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/9/7D/B4/03398142DC242E379B91F63E9B6_047FB453_12BE1.jpg" vwidth="500" vheight="" vurl="/_vsl/97DB403398142DC242E379B91F63E9B6/047FB453/12BE1" vsbhref="vurl" orisrc="/__local/9/7D/B4/03398142DC242E379B91F63E9B6_047FB453_12BE1.jpg" class="img_vsb_content"></p>
+ <p>学校党委学生工作部部长罗建晖主持报告会，国家电网党建部副主任王敬军出席报告会，全校二百余名师生代表参加活动。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/7/F1/5E/74838B145130BECBC790D4D24A6_2511B304_18873.jpg" vwidth="500" vheight="" vurl="/_vsl/7F15E74838B145130BECBC790D4D24A6/2511B304/18873" vsbhref="vurl" orisrc="/__local/7/F1/5E/74838B145130BECBC790D4D24A6_2511B304_18873.jpg" class="img_vsb_content"></p>
+ <p>讲座伊始，张黎明同志以自己参加共和国勋章和国家荣誉称号颁授仪式、庆祝中华人民共和国成立70周年文艺晚会、国庆招待会、庆祝中华人民共和国成立70周年大会和群众联欢等系列活动并在“不忘初心”彩车上接受检阅的亲身体验，与同学们分享了他立体感受“祖国万岁”的激动与自豪。他尤其提到自己与共和国勋章获得者、中国核潜艇之父黄旭华老先生的交往经历。他说，黄老“此生为祖国，此生无怨无悔”的崇高情怀、“隐姓埋名二十年”的无私奉献，激励着他奋勇前行。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/9/89/01/E5C50900333A25D32B02165DB78_32E13C60_D80A.jpg" vwidth="500" vheight="" vurl="/_vsl/98901E5C50900333A25D32B02165DB78/32E13C60/D80A" vsbhref="vurl" orisrc="/__local/9/89/01/E5C50900333A25D32B02165DB78_32E13C60_D80A.jpg" class="img_vsb_content"></p>
+ <p>围绕“爱国奋斗，甘于平凡”，张黎明同志与同学们分享了自己作为一名普通电力工人的奋斗历程。学生时代父亲教会他的道理——“国家哪里需要我们就到哪里去，我们是革命的一块砖，哪里需要哪里搬”，始终是他工作时不竭的动力。回忆起参加工作早期，师傅们以肩膀搭人桥送机器过河，他说，“英雄不在天边，英雄就在眼前”，这种英雄主义精神激励他不忘初心，在平凡的岗位上为民族复兴铺路架桥，为祖国建设添砖加瓦。提及自己在四川航空公司参观的经历和所了解的川航3U8633英雄机组事迹时，张黎明同志感慨：奇迹的时刻，专业在闪光，伟大出自平凡，英雄来自人民。</p>
+ <p>幸福都是奋斗出来的。张黎明同志向同学们分享了三点奋斗心得，一是万丈高楼平地起，扎根一线才能锤炼真功夫；二是事半功倍需思考，勤于动脑才能实现高效率；三是崇高追求不怕小，心中有民才能做到优服务。他通过想为、敢为、善为三个层面深入浅出地阐释了为人民服务的真谛。奋斗不仅是幸福的源泉，更是他生命中的主旋律。“自己坚持，身边的前辈、同事的坚守都是我们奋斗的不朽力量。时序更替，每一天、每一年，都有不同的故事。每一时都有每一时之忧，每一人都有每一人之苦，无人无处，可以例外，唯有奋斗才能帮助我实现无悔人生。”</p>
+ <p>在讲到创新时，作为“大国工匠”，张黎明同志感触格外深刻。他指出，伟大事业都始于梦想，基于创新，成于实干。没有创新就没有我们新中国70年所取得的辉煌成果，就没有我们大家正在享受的美好生活。就如何创新这个问题，他向同学们分享了自己的人生经验——立足岗位与开放包容，“热爱自己的行业，坚守自己的岗位，用心对待工作中的难题，创新无处不在”。今年1月17日，习近平总书记在津考察期间，张黎明同志向总书记汇报了开展带电作业机器人研发等创新工作，面对收获的诸多荣誉，他给总书记说了心里话：“总书记，我最喜欢党中央给予我的评语——创新型一线劳动者的优秀代表。”他深切地感受到，国家向前走需要自主创新，自己要继续努力，为电力事业发展以及祖国的繁荣富强贡献自己的一份力！</p>
+ <p>正是日复一日的平凡成就了不凡，也正是个人的不凡成就了国家的非凡。在报告会最后，张黎明同志动情地说：“这是一个有梦想就能为之奋斗，肯奋斗就能造就成功的新时代。”他激励同学们不忘初心、不负韶华，将自己的青春梦想融入到伟大的中国梦中，去奋斗、去拼搏，实现自己的人生价值！</p>
+ <p>报告会后，张黎明同志与现场同学们亲切互动交流，耐心回答同学们的提问。</p>
+ <p>罗建晖老师表示，张黎明同志的报告给了同学们近距离聆听受国家荣誉表彰的爱国者、奋斗者、创新者的难得机会，使我们感受到一位奋斗者的精神力量、一种劳动模范的感召力。哪有纯粹的岁月静好，万家灯火、城市安详的背后，是像张黎明同志一样千千万万奋战在工作岗位上的人们负重前行。中国人民大学诞生在抗日烽火的硝烟中，从她诞生之日起，就肩负着救亡图存的历史重任。人民的大学更应该有人民的情怀，人大的学生更要有这样的担当。罗建晖老师鼓励同学们沉下心练就过硬本领，打开窗关注天下事，把爱国者、奋斗者、创新者的精神化作学习的动力，行为精英，心为平民，争做国民表率、社会栋梁。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/2/B6/9C/0B1455E19FDA5D29A43A93680C2_F5E9F32C_675F.jpg" vwidth="500" vheight="" vurl="/_vsl/2B69C0B1455E19FDA5D29A43A93680C2/F5E9F32C/675F" vsbhref="vurl" orisrc="/__local/2/B6/9C/0B1455E19FDA5D29A43A93680C2_F5E9F32C_675F.jpg" class="img_vsb_content"></p>
+ <p>张黎明同志是国网天津滨海供电公司运维检修部配电抢修班班长兼滨海黎明共产党员服务队队长，天津市总工会兼职副主席，党的十九大代表。他30多年来扎根基层、埋头苦干、勇于探索、矢志创新，带领团队开展电力技术革新400多项，获国家专利168项，20余项成果填补智能电网建设空白。先后荣获全国优秀共产党员、全国劳动模范、时代楷模、改革先锋、第七届全国道德模范、最美奋斗者等诸多荣誉称号，被誉为“点亮万家的蓝领工匠”、“创新型一线劳动者的优秀代表”。今年1月17日，习近平总书记在津考察期间，张黎明向总书记汇报了开展带电作业机器人研发等创新工作，习近平总书记对他给予了亲切勉励。10月1日，作为全国优秀共产党员代表，在北京参加了庆祝中华人民共和国成立70周年系列活动，在“不忘初心”彩车上，接受以习近平同志为核心的党中央领导集体的检阅。</p>
+ <p>2019年5月8日，张黎明同志受聘担任中国人民大学校外辅导员。2019年6月，我校师生代表前往天津，在他的带领下参观张黎明创新工作室并开展座谈，近距离接触大国工匠，感悟“工匠精神”。</p>
+ <p class="vsbcontent_img"><img width="500" src="/__local/A/7E/78/826A74D28DF0F74AF71D407FDB8_18411622_1E12D.jpg" vwidth="500" vheight="" vurl="/_vsl/A7E78826A74D28DF0F74AF71D407FDB8/18411622/1E12D" vsbhref="vurl" orisrc="/__local/A/7E/78/826A74D28DF0F74AF71D407FDB8_18411622_1E12D.jpg" class="img_vsb_content"></p>
+ <p style="text-align: left;"><strong>2017级社会与人口学院本科生 杨瑶</strong></p>
+ <p>两小时的宣讲，给我留下最深刻的印象，便是张老师的拳拳爱国爱民之心和致力于实干的创新精神。</p>
+ <p>作为一名基层的配电抢修班班长，踏实肯干、不畏艰难是他的精神底色。30多年来，在工作之外的时间，他还坚持巡查电力线路，总里程达到了8万多公里，足足可绕地球两圈！他绘制线路地图1500多张，几乎能把每一个电线杆都印刻在他的脑海里，并且在工作中，他还尽心为人民服务，不断为人民提供优质的志愿服务，这样踏踏实实做事，全心全意为人的精神真的让我钦佩和动容。更加难得的是，他还坚持在工作中发扬创新精神，带头搞创新，提高了整个电力系统抢修的工作效率，切实地为保障人民用电需求做出了贡献。</p>
+ <p>与模范交流，更能够觉察出自己身上的不足，我决心向张老师学习，踏实做事，多多思考，争取在自己的工作岗位上发光出彩，用实际行动向张老师这样的模范人物学习！</p>
+ <p><strong>2018级理学院本科生 邹佳峻</strong></p>
+ <p>“黎明出发，点亮万家。”这是张黎明老师所带领的“滨海黎明共产党员服务队”的口号。张黎明老师是国家电网的一名普通一线工人，在他的工作岗位上创新创造，为国家电网事业作出突出贡献，同时他也是一名志愿者，带领更多人服务着社区的广大人民群众。他用看似平凡的工作和服务，给予人民群众幸福与温暖，成就了一番不平凡的事业。张老师的事迹值得我们每一个人大学子去思考、去学习。</p>
+ <p><strong>2019级艺术学院本科生 杨宁</strong></p>
+ <p>通过张黎明老师的分享，我明白了在平凡的岗位中也可以成就不平凡的人生。黎明老师虽然学历不高，岗位平凡，但是他对工作的热爱以及他细心钻研、努力创新的精神，让他成为了工作领域的行家里手，为大家指引创新前行的方向。张黎明老师说他的创新之路就好比爱迪生寻找钨丝，经历无数次失败后才终于成功，天下无难事，只怕有心人。他的发明为我国电力事业的发展做出了巨大的贡献。他从事电力工作31年，只要国家需要、人民需要，他一定第一时间赶到、全力以赴。同样，身为学生的我们，学习自己的专业也要不断在自己的专业领域中探索和创新，将国家的发展与自身的发展紧密结合起来，为实现中华民族伟大复兴的中国梦贡献自己的一份力量。</p>
+ <p><strong>2019级商学院本科生 鲁凡</strong></p>
+ <p class="vsbcontent_end">华诞祖国红烂漫，日月生辉，天上人间看。伟大的英雄铸就光辉的时代，如今祖国欣欣向荣的盛世景象，正是星罗棋布的角落里，无数平凡而伟大的人们奔跑追梦的成果，今天有幸听张黎明老师的报告，更加感慨幸福都是奋斗出来的，无论平凡与否，奋斗追梦，我们每个人都可以是最闪亮的那颗星，不必非得做些惊天动地的大事，把一项平凡的工作做好做深入就是不平凡。我们应该像张黎明老师一样，奋斗追梦，才能在回首往事的时候，不因虚度年华而悔恨，也不因碌碌无为而羞耻。我们，也可以平凡而伟大。</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4167.htm">2019年光华思源工程六校暑期实践分享交流会在中国人民大学举行</a></p>
+        <p>下一条：<a href="4164.htm">中国人民大学举行南京大屠杀死难者国家公祭日升旗仪式</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

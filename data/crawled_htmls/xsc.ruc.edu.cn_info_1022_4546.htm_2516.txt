@@ -1,0 +1,441 @@
+http://xsc.ruc.edu.cn/info/1022/4546.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>聚焦两会 | 人大学子积极观看两会开幕会并学习会议精神-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,聚焦,两会,人大,大学,学子,积极,观看,开幕会,开幕,学习,会议精神,会议,精神" />
+<META Name="description" Content="3月5日上午，十三届全国人大四次会议在京开幕，习近平等党和国家领导人出席十三届全国人大四次会议开幕会，国务院总理李克强作政府工作报告。近3000名全国人大代表齐聚北京，共商发展大计。十三届全国人大四次会议开幕现场政府工作报告极简版一、2020年工作回顾1.全年国内生产总值增长2.3%；2.全年为市场主体减负超过2.6万亿元，其中减免社保费1.7万亿元；3.年初剩余的551万农村贫困人口全部脱贫、52个贫困县全部摘帽；4.新冠肺..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',4546,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><link rel="stylesheet" Content-type="text/css" href="/system/resource/style/component/news/content/format2.css"><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>聚焦两会 | 人大学子积极观看两会开幕会并学习会议精神</h3>
+            <i>发布日期：2021-03-05　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content_2"><div class="v_news_content">
+<div>
+ <p class="vsbcontent_start">3月5日上午，十三届全国人大四次会议在京开幕，习近平等党和国家领导人出席十三届全国人大四次会议开幕会，国务院总理李克强作政府工作报告。近3000名全国人大代表齐聚北京，共商发展大计。</p>
+ <p style="text-align: center;"><img width="500" src="/__local/5/11/F4/40B8C77F91B44D1D91CCB8DD658_516A3BF0_27705.jpg" vwidth="500" vheight="" vurl="/_vsl/511F440B8C77F91B44D1D91CCB8DD658/516A3BF0/27705" vsbhref="vurl" orisrc="/__local/5/11/F4/40B8C77F91B44D1D91CCB8DD658_516A3BF0_27705.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><span style="font-size: 12px;">十三届全国人大四次会议开幕现场</span></p>
+ <p style="text-align: center;"><strong>政府工作报告极简版</strong></p>
+ <p><strong>一、</strong><strong>2020年工作回顾</strong></p>
+ <p>1.全年国内生产总值增长2.3%；</p>
+ <p>2.全年为市场主体减负超过2.6万亿元，其中减免社保费1.7万亿元；</p>
+ <p>3.年初剩余的551万农村贫困人口全部脱贫、52个贫困县全部摘帽；</p>
+ <p>4.新冠肺炎患者治疗费用全部由国家承担。</p>
+ <p><strong>二、</strong><strong>“十三五”时期主要成就</strong></p>
+ <p>1.国内生产总值从不到70万亿元增加到超过100万亿元；</p>
+ <p>2.在载人航天、探月工程、深海工程、超级计算、量子信息等领域取得一批重大科技成果；</p>
+ <p>3.消除绝对贫困；1亿农业转移人口和其他常住人口在城镇落户；建成世界上规模最大的社会保障体系。</p>
+ <p><strong>三、</strong><strong>“十四五”时期主要目标</strong></p>
+ <p>1.经济运行保持在合理区间，各年度视情提出经济增长预期目标；</p>
+ <p>2.城镇调查失业率控制在5.5%以内；</p>
+ <p>3.全社会研发经费投入年均增长7%以上；</p>
+ <p>4.常住人口城镇化率提高到65%；</p>
+ <p>5.森林覆盖率达到24.1%；</p>
+ <p>6.基本消除重污染天气和城市黑臭水体；</p>
+ <p>7.居民人均可支配收入增长与国内生产总值增长基本同步；</p>
+ <p>8.人均预期寿命再提高1岁；</p>
+ <p>9.基本养老保险参保率提高到95%。</p>
+ <p><strong>四、</strong><strong>2021年发展目标和重点工作</strong></p>
+ <p>1.国内生产总值增长6%以上；</p>
+ <p>2.坚持常态化防控和局部应急处置有机结合，严防出现聚集性疫情和散发病例传播扩散，有序推进疫苗研制和免费接种；</p>
+ <p>3.城镇新增就业1100万人以上；</p>
+ <p>4.今年赤字率拟按3.2%左右安排，不再发行抗疫特别国债；</p>
+ <p>5.将小规模纳税人增值税起征点从月销售额10万元提高到15万元；</p>
+ <p>6.对小微企业和个体工商户年应纳税所得额不到100万元的部分，在现行优惠政策基础上，再减半征收所得税；</p>
+ <p>7.引导银行扩大信用贷款、持续增加首贷户，推广随借随还贷款；</p>
+ <p>8.降低或取消部分准入类职业资格考试工作年限要求；</p>
+ <p>9.推动放开在就业地参加社会保险的户籍限制；</p>
+ <p>10.将行政许可事项全部纳入清单管理；</p>
+ <p>11.企业和群众经常办理的事项，今年要基本实现“跨省通办”；</p>
+ <p>12.中小企业宽带和专线平均资费再降10%；</p>
+ <p>13.取消港口建设费，将民航发展基金航空公司征收标准降低20%；</p>
+ <p>14.中央本级基础研究支出增长10.6%；</p>
+ <p>15.加大5G网络和千兆光网建设力度；</p>
+ <p>16.稳定增加汽车、家电等大宗消费，取消对二手车交易不合理限制；</p>
+ <p>17.增加停车场、充电桩、换电站等设施，加快建设动力电池回收利用体系；</p>
+ <p>18.新开工改造城镇老旧小区5.3万个；</p>
+ <p>19.居民医保和基本公共卫生服务经费人均财政补助标准分别再增加30元和5元；</p>
+ <p>20.把更多慢性病、常见病药品和高值医用耗材纳入集中带量采购；</p>
+ <p>21.降低租赁住房税费负担，尽最大努力帮助新市民、青年人等缓解住房困难；</p>
+ <p>22.提高退休人员基本养老金、优抚对象抚恤和生活补助标准。</p>
+ <p>2021年是中国共产党成立一百周年，也是“十四五”规划开局之年，中国正处在百年未有之大变局之中，处在新的历史交汇点上，人大学子通过各种方式收听收看两会，积极思考，充分了解代表委员提出的各项议案提案。“红船领航”计划党员先锋营组织开展两会学习活动，辅导员、教官和学员们以连为单位集中观看两会直播，学员们在课下也积极转发两会相关推送，学习会议精神。</p>
+ <p style="text-align: center;"><strong>“红船领航”计划党员先锋营集体观看两会直播</strong></p>
+ <p style="text-align: center;"><img width="500" src="/__local/7/47/17/67E558B357BBA730109ED1AE5D9_1760C4F5_1CD8C.jpg" vwidth="500" vheight="" vurl="/_vsl/7471767E558B357BBA730109ED1AE5D9/1760C4F5/1CD8C" vsbhref="vurl" orisrc="/__local/7/47/17/67E558B357BBA730109ED1AE5D9_1760C4F5_1CD8C.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/A/68/F7/D6A8AA45FEECF32547BAF6695DF_F57D521A_15BEA.jpg" vwidth="500" vheight="" vurl="/_vsl/A68F7D6A8AA45FEECF32547BAF6695DF/F57D521A/15BEA" vsbhref="vurl" orisrc="/__local/A/68/F7/D6A8AA45FEECF32547BAF6695DF_F57D521A_15BEA.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/7/C2/62/4FA9F4B3D61EE18DA3AB6FBA7EE_F0DD6D6A_1935C.jpg" vwidth="500" vheight="" vurl="/_vsl/7C2624FA9F4B3D61EE18DA3AB6FBA7EE/F0DD6D6A/1935C" vsbhref="vurl" orisrc="/__local/7/C2/62/4FA9F4B3D61EE18DA3AB6FBA7EE_F0DD6D6A_1935C.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><strong>人大学子积极开展两会学习</strong></p>
+ <p style="text-align: center;"><img width="500" src="/__local/F/83/28/35555CCF65F6BC0CD4D01237AC3_662102FC_EEB3.jpg" vwidth="500" vheight="" vurl="/_vsl/F832835555CCF65F6BC0CD4D01237AC3/662102FC/EEB3" vsbhref="vurl" orisrc="/__local/F/83/28/35555CCF65F6BC0CD4D01237AC3_662102FC_EEB3.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/3/93/E8/AEFC99ED750278F785FA9D8755B_1F792639_180C0.jpg" vwidth="500" vheight="" vurl="/_vsl/393E8AEFC99ED750278F785FA9D8755B/1F792639/180C0" vsbhref="vurl" orisrc="/__local/3/93/E8/AEFC99ED750278F785FA9D8755B_1F792639_180C0.jpg" class="img_vsb_content"></p>
+ <p style="text-align: center;"><img width="500" src="/__local/7/3F/80/8E6C7981DB6DE3939DE15210C3E_13D1AA09_17886.jpg" vwidth="500" vheight="" vurl="/_vsl/73F808E6C7981DB6DE3939DE15210C3E/13D1AA09/17886" vsbhref="vurl" orisrc="/__local/7/3F/80/8E6C7981DB6DE3939DE15210C3E_13D1AA09_17886.jpg" class="img_vsb_content"></p>
+ <p>新闻学院2020级本科生韦欣表示，2021年是“十四五”规划开局之年、全面建设社会主义现代化国家新征程开启之年。在这样的新起点、新征程下，今年的全国两会至关重要、意义特殊。作为当代大学生的一员，关注两会、积极关注国家大事，是我的义务和光荣。我诚挚地相信和期盼，在步入全面小康的第一年里，党和社会各界都重点关注的科技创新、乡村振兴、粮食安全、碳达峰和碳中和、民生保障、国家安全、老龄化和生育率等问题，都能得到更好的解决，人民的生活也必将更加美好。</p>
+ <p>马克思主义学院2019级博士生钟思雨表示，2021年的两会具有特别重要的意义，我也特别关注。因为今年正值中国“十四五”规划开局之年、中国共产党成立100周年，也是全面开启社会主义现代化国家建设新征程的重要战略机遇期。于我而言，今年两会我最为关注的是如何构建充满活力的国内循环空间，保证人民衣食住行等各方面条件能够满足人民物质生活需要，以及如何以国内循环带动国内国际双循环，形成国内国际空间互动，以推动国家发展，促进国际合作。此外，我也通过两会认识到了坚持创新在我国现代化建设全局中占有的核心地位，科技自立自强应该是我国国家发展的战略支撑。因此我也很关注未来将如何构建数字产业化与产业数字化的现代化产业体系，如何提升关键核心技术自主创新能力的问题。希望通过这次两会我国能进一步实现经济社会发展，也为实现美好生活提供关键着力点。</p>
+ <p>法学院2019级本科生郑槐泠表示，“十三五”期间经济社会发展可以说是稳而有序，进而有度。2021年两会的召开释放出了积极的经济信号，彰显出了中国的综合国力与战略定力。2021年是“十四五”开局、开启全面建设社会主义现代化国家新征程的第一年。“十三五”已圆满收官、三大攻坚战取得了决定性成就，我们的发展底色更加亮丽、发展前景更加光明。处在这样一个关键时期，两会的召开为新的“五年之约”开好局，为经济社会发展起好步，为全国各族人民的奋进实干凝心聚力。新时代指引方向，新征程催人奋进。期待中国在2021年取得更好的发展！</p>
+ <p>商学院2019级本科生史楠表示，随着两会的召开，2020年以及“十三五”期间经济社会发展的成就再一次真切地振奋了我们的内心。回眸过往，我国的经济实力实现了大幅跃升。经济社会的发展基础也不断巩固，5G、大数据、人工智能等技术的推广也极大地便利了人们的生活。尤其在2020年全球新冠肺炎疫情爆发的环境之下，我国仍然能够率先复工复产，实现经济正增长，并如期实现了5575万农村贫困人口脱贫，全面建成小康社会也取得了伟大历史性成就。每每细数这些成就，我就由衷地感慨，这些成就中体现出的是中国共产党带领人民实现中华民族伟大复兴中国梦的坚定信念。两会的召开将正式开启“十四五”新征程，我相信我国的经济社会发展将会在新的历史起点上迈向更光明的未来。</p>
+ <p>农业与农村发展学院2020级本科生汤志鹏表示，谋定而动，运筹帷幄，“十四五”规划为我国之后的发展画出了蓝图，是向第二个百年目标进军的重要里程碑。从过去的一苇以航，到如今千帆竞渡浩浩汤汤，中国伟大复兴之势势不可挡。回顾“十三五”时期，是工匠精神的矢志如一，是绿水青山就是金山银山的理念共识，是实现全面小康的伟大胜利。展望“十四五”，乡村振兴如何有效衔接，国民经济如何发展，科技创新如何突破都是我们的工作重点，可见未来依旧可期。作为一名中国青年，能够见证这个伟大的时代，能够成为国家经济社会建设的参与者，幸甚至哉，与有荣焉。作为一名人大学子，我也必将学好课业知识，用自己的专业知识和实践行动助力乡村振兴，推动经济社会发展。</p>
+ <p>汉青经济与金融高级研究院2019级博士生陈冬旭表示，今年两会上我们一同回望了“十三五”的五年，世界正经历“百年未有之大变局”，全球动荡源和风险隐患显著增多，但我们经受住了前所未有的挑战，攻坚克难、砥砺奋进。全面深化改革在重要领域和关键环节上势如破竹，决战脱贫、建设小康取得决定性成就，经济实力、科技实力、综合国力跃上新的大台阶，在新时代中国发展征程上绘下了一个又一个浓墨重彩的篇章。凡是过往，皆为序章，征途漫漫，惟有奋斗。“十四五“奋进的号角已经吹响，展望“十四五”，我们还要在继续巩固已经取得的成绩的同时追求突破，站在新起点上，我对国家的发展也有着更大的期待，愿我们都能保持永不懈怠的精神状态，以新的形象、新的成绩迎接新的征程。</p>
+ <p>“攻坚克难奋进路，凝心聚力再出发”。过去一年，全国各族人民在以习近平同志为核心的党中央的带领下战疫情、抗洪涝，促改革、推开放，抓脱贫、惠民生，保增长、稳大局，实现“十三五”规划圆满收官，交出了一份人民满意、世界瞩目、可以载入史册的答卷。展望未来，我们站在新的历史起点上，也即将开启全面建设社会主义现代化国家新征程。</p>
+ <p class="vsbcontent_end">两会的大幕已经拉开，人大学子也将持续关注两会热点，学习会议精神，不断加深对国计民生的了解，为中华民族伟大复兴的中国梦而努力奋斗！</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4547.htm">学雷锋纪念日 | 人大学子在行动</a></p>
+        <p>下一条：<a href="4545.htm">搭建意见建议交流平台 全心全意服务学生成长——学工部召开新学期学生座谈会</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

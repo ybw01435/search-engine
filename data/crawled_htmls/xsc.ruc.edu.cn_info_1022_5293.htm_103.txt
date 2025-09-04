@@ -1,0 +1,430 @@
+http://xsc.ruc.edu.cn/info/1022/5293.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>国际博物馆日 | 人大这堂课，荣获一等奖、登上《光明日报》！-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,新闻资讯,国际,博物馆,博物,人大,荣获,一等奖,一等,等奖,登上,光明日报,光明,明日,日报" />
+<META Name="description" Content="今天是第49个国际博物馆日。当千年古都走过时光轮转，古老的中轴线是承载壮美空间秩序的“金名片”，是感悟党的创新理论、实践伟力的“活教材”，更是开展文化体验、增强文化自信的“大课堂”。近日，“北京中轴线上的大思政课”荣获2024年北京市大中小学思想政治教育一体化主题活动案例征集一等奖，并作为优秀研究成果在2025年北京市大中小学思想政治教育一体化成果展示交流活动中获得表彰！《光明日报》专题报道“北京中轴线..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../content.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1022,'/content.jsp',5293,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1022" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+
+<div class="ban" style="background-image: url(../../images/ban8.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+新闻资讯</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>
+        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/xwzx.htm">新闻资讯</a>
+
+                 -&gt; 
+                正文
+
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+<div class="ny_right1">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><LINK href="/system/resource/js/photoswipe/3.0.5.1/photoswipe.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/js/photoswipe/3.0.5.1/klass.min.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+<div class="content">
+<div class="content-title">
+          <h3>国际博物馆日 | 人大这堂课，荣获一等奖、登上《光明日报》！</h3>
+            <i>发布日期：2025-05-18　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con">
+    <div id="vsb_content"><div class="v_news_content">
+<p style="text-align: center"><img src="/__local/E/59/27/B6677EC8E06ACD69E8F0D5DA178_6EC9C6B3_9EBB2.png" width="500" vsbhref="vurl" vurl="/_vsl/E5927B6677EC8E06ACD69E8F0D5DA178/6EC9C6B3/9EBB2" vheight="" vwidth="500" orisrc="/__local/E/59/27/B6677EC8E06ACD69E8F0D5DA178_6EC9C6B3_9EBB2.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;"><strong>今天是第49个国际博物馆日。</strong>当千年古都走过时光轮转，古老的中轴线是承载壮美空间秩序的<strong>“金名片”</strong>，是感悟党的创新理论、实践伟力的<strong>“活教材”</strong>，更是开展文化体验、增强文化自信的<strong>“大课堂”</strong>。</p>
+<p style="text-align: center"><img src="/__local/2/8D/89/5ADF14D4C99C10A4712016A14FA_59358DE0_29397.jpg" width="500" vsbhref="vurl" vurl="/_vsl/28D895ADF14D4C99C10A4712016A14FA/59358DE0/29397" vheight="" vwidth="500" orisrc="/__local/2/8D/89/5ADF14D4C99C10A4712016A14FA_59358DE0_29397.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/C0/6F/BC7AC0F82C40A2C8FB159963C0E_D9E628D1_1DFEB.jpg" width="500" vsbhref="vurl" vurl="/_vsl/AC06FBC7AC0F82C40A2C8FB159963C0E/D9E628D1/1DFEB" vheight="" vwidth="500" orisrc="/__local/A/C0/6F/BC7AC0F82C40A2C8FB159963C0E_D9E628D1_1DFEB.jpg" class="img_vsb_content"></p>
+<p><br></p>
+<p style="text-indent: 2em;">近日，“北京中轴线上的大思政课”荣获<strong>2024年北京市大中小学思想政治教育一体化主题活动案例征集一等奖</strong>，并作为优秀研究成果在2025年北京市大中小学思想政治教育一体化成果展示交流活动中获得表彰！<strong>《光明日报》专题报道“北京中轴线上的大思政课”项目，关注我校学子在行走中触摸历史脉搏，在实践中激活文化基因。</strong></p>
+<p style="text-align: center"><img src="/__local/E/5D/B1/8D623D07388589BB98EDB1E7C4D_A6FF04D7_5AADD.png" width="500" vsbhref="vurl" vurl="/_vsl/E5DB18D623D07388589BB98EDB1E7C4D/A6FF04D7/5AADD" vheight="" vwidth="500" orisrc="/__local/5/AC/90/B54991014BC4576487ED321711F_912B5085_2654D8.png" class="img_vsb_content"></p>
+<p><strong>《在历史中“穿行”，以传统文化之美浸润心灵》</strong></p>
+<p><strong>摘编</strong></p>
+<p style="text-indent: 2em;">在北京中轴线附近，中国人民大学学生走进一个个院落，实地体验文物普查工作，学习如何准确填写文物普查记录表，记录建筑特征。奔流不息的岁月长河中，矗立的建筑成为历史停留的驿站，也在同学们的观测下，成为让文化重现的课堂。</p>
+<p style="text-indent: 2em;">中国人民大学财政金融学院2023级硕士研究生李逸飞牵头开展了“北京中轴线上的大思政课”全国第四次文物普查志愿服务工作。“通过与居民和基层工作人员交流，我对中华优秀传统文化的现代传承有了更深的理解。我们是助力文物保护与利用的一份小小推动力，更是千百年来中华文明大河中不可或缺的一朵浪花。”李逸飞说。</p>
+<p style="text-indent: 2em;">从故宫的宏伟殿宇到正阳门的厚重城墙，从钟鼓楼的晨钟暮鼓到永定门的沧桑古韵，北京中轴线不仅是一条7.8公里的建筑轴线，更是一条贯通古今的“文化之轴”“精神之轴”“力量之轴”。中国人民大学以这条轴线为课堂，打造“北京中轴线上的大思政课”，让学生在行走中触摸历史脉搏，在实践中激活文化基因。</p>
+<p style="text-indent: 2em;">目前，中国人民大学已经以必修学分形式将“社会研究与创新训练”纳入本科人才培养方案，并开设“大思政”国情教育通识课和社会调查研究方法课，打造多维课堂、延伸教学触角。同时，依托信息技术构建“实践+智库”“实践+科研”的共建共享平台，集中发表、交流、研讨、表彰、转化学生社会实践活动中形成的思政学术作品。</p>
+<p><strong>国际博物馆日</strong></p>
+<p style="text-align: center"><img src="/__local/2/3D/14/9329B3CDB33C7C2DCA67A2D9078_B3E43D16_2ACC4.png" width="500" vsbhref="vurl" vurl="/_vsl/23D149329B3CDB33C7C2DCA67A2D9078/B3E43D16/2ACC4" vheight="" vwidth="500" orisrc="/__local/2/3D/14/9329B3CDB33C7C2DCA67A2D9078_B3E43D16_2ACC4.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">这个春天，我们启动了<strong>“走进北京中轴线上的博物馆”</strong><strong>青春社会行专项活动</strong>，号召同学们一同走进北京中轴线上的博物馆（纪念馆、展览馆等）。目前已有<strong>600多位人大青年</strong>走进古都中轴线上的<strong>20多家博物馆</strong>，以青年行动在传承创新中赓续中华文脉，让我们一起听听他们的故事！</p>
+<p style="text-align: center"><img src="/__local/0/4F/60/BCC6D2A179727EE6D55AD30CBE0_8088884F_1F9B9.png" width="500" vsbhref="vurl" vurl="/_vsl/04F60BCC6D2A179727EE6D55AD30CBE0/8088884F/1F9B9" vheight="" vwidth="500" orisrc="/__local/0/4F/60/BCC6D2A179727EE6D55AD30CBE0_8088884F_1F9B9.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/03/66/53241DCE272F9351575B81DAD85_34690770_19034.jpg" width="500" vsbhref="vurl" vurl="/_vsl/F036653241DCE272F9351575B81DAD85/34690770/19034" vheight="" vwidth="500" orisrc="/__local/F/03/66/53241DCE272F9351575B81DAD85_34690770_19034.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/CC/4E/1A5A643B448DD3EED27CD5D2183_EDCD0709_2FC13.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0CC4E1A5A643B448DD3EED27CD5D2183/EDCD0709/2FC13" vheight="" vwidth="500" orisrc="/__local/0/CC/4E/1A5A643B448DD3EED27CD5D2183_EDCD0709_2FC13.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/1/1D/EE/C19568E999808A3510930A89F35_FAEE50A4_167F2.jpg" width="500" vsbhref="vurl" vurl="/_vsl/11DEEC19568E999808A3510930A89F35/FAEE50A4/167F2" vheight="" vwidth="500" orisrc="/__local/1/1D/EE/C19568E999808A3510930A89F35_FAEE50A4_167F2.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/C/55/B4/09706973EFB9856260BF75E23A0_DD101831_10A86.jpg" width="500" vsbhref="vurl" vurl="/_vsl/C55B409706973EFB9856260BF75E23A0/DD101831/10A86" vheight="" vwidth="500" orisrc="/__local/C/55/B4/09706973EFB9856260BF75E23A0_DD101831_10A86.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/87/20/0361607D484A3D1EC0CFCC5FE25_E710C22D_1B6E7.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D87200361607D484A3D1EC0CFCC5FE25/E710C22D/1B6E7" vheight="" vwidth="500" orisrc="/__local/D/87/20/0361607D484A3D1EC0CFCC5FE25_E710C22D_1B6E7.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">走进故宫博物院，在“玉出昆冈——清代宫廷和田玉文化特展”展览区，看到那些被精心挑选出来的清代宫廷和田玉精品，文学院郭恒江同学感到“大开眼界”。有的文物造型庄重威严，承载着古代的礼制，诉说着古人对礼仪的重视；有的文物雕琢精巧，反映着当时的生活习俗与人文风情。和田玉仿佛保留着“千年前的温度”，“就好像能透过它们看到古人的日常”。郭同学感慨道：“不同民族的文化、技艺在这些玉石上融合，才有了如此精美的玉器。这不仅是玉石的魅力，更是民族融合的魅力。”<strong>“和田玉不只是美丽的石头，它们是文化的传承者，是民族融合的见证者。它们身上的温润、坚韧，就像我们中华民族的品格。”</strong></p>
+<p style="text-align: center"><img src="/__local/5/D9/BF/47951B03AC3696AB54014C18BC0_8E04EE66_20E1B.jpg" width="500" vsbhref="vurl" vurl="/_vsl/5D9BF47951B03AC3696AB54014C18BC0/8E04EE66/20E1B" vheight="" vwidth="500" orisrc="/__local/5/D9/BF/47951B03AC3696AB54014C18BC0_8E04EE66_20E1B.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/4/60/12/5F4B762FE1C94458854B20D1C31_107CD261_FD04.jpg" width="500" vsbhref="vurl" vurl="/_vsl/460125F4B762FE1C94458854B20D1C31/107CD261/FD04" vheight="" vwidth="500" orisrc="/__local/4/60/12/5F4B762FE1C94458854B20D1C31_107CD261_FD04.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/0/D0/E4/00AF1A0975F130E31682F8018CC_C16915BD_1191F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/0D0E400AF1A0975F130E31682F8018CC/C16915BD/1191F" vheight="" vwidth="500" orisrc="/__local/0/D0/E4/00AF1A0975F130E31682F8018CC_C16915BD_1191F.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/30/4B/9FF88B5ACEC7ECEC24FCE15AE18_5DCFEAF3_14A66.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7304B9FF88B5ACEC7ECEC24FCE15AE18/5DCFEAF3/14A66" vheight="" vwidth="500" orisrc="/__local/7/30/4B/9FF88B5ACEC7ECEC24FCE15AE18_5DCFEAF3_14A66.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">在中国国家博物馆，从人面鱼纹彩陶盆到后母戊鼎，从楚编钟到吴王夫差青铜剑，那些活跃在大中小学课本上的文物生动地展现在国际关系学院李家豪和同学们的眼前。在对中华上下五千年浩瀚壮阔的文明史赞叹之余，一件件文物也让他们回想起自己从小到大的求学时光，<strong>“这些文物不仅是过去的见证，更是我们青年一代活的记忆”。</strong></p>
+<p style="text-align: center"><img src="/__local/E/70/FB/6B26EDDAA19BFAC523242758055_79DCC7F9_DD2F.jpg" width="500" vsbhref="vurl" vurl="/_vsl/E70FB6B26EDDAA19BFAC523242758055/79DCC7F9/DD2F" vheight="" vwidth="500" orisrc="/__local/E/70/FB/6B26EDDAA19BFAC523242758055_79DCC7F9_DD2F.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/5/0E/FE/F407881786EB61B5CA3B93864DA_916CDDCB_13FD3.jpg" width="500" vsbhref="vurl" vurl="/_vsl/50EFEF407881786EB61B5CA3B93864DA/916CDDCB/13FD3" vheight="" vwidth="500" orisrc="/__local/5/0E/FE/F407881786EB61B5CA3B93864DA_916CDDCB_13FD3.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/7/60/03/7F28BBF13D9D6D17157CD57071E_318E36EA_1CEC6.jpg" width="500" vsbhref="vurl" vurl="/_vsl/760037F28BBF13D9D6D17157CD57071E/318E36EA/1CEC6" vheight="" vwidth="500" orisrc="/__local/7/60/03/7F28BBF13D9D6D17157CD57071E_318E36EA_1CEC6.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/D/44/80/A58E1BB8DB899BD6C954791305E_364E3F4D_A68A.jpg" width="500" vsbhref="vurl" vurl="/_vsl/D4480A58E1BB8DB899BD6C954791305E/364E3F4D/A68A" vheight="" vwidth="500" orisrc="/__local/D/44/80/A58E1BB8DB899BD6C954791305E_364E3F4D_A68A.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">公共管理学院肖嵛升同学走进北京古代建筑博物馆，久久驻足于古代民居展区，在斑驳的雕花门窗背后，他似乎看见了浮现出寻常百姓的生活烟火。<strong>“建筑不仅是权力的象征，更是生活温度的承载。那些挑檐、飞椽、马头墙的曲线，既是对自然的取法，也是对宇宙秩序的敬畏。”</strong>砖雕的花鸟、木雕的神话、彩绘的祥云开始让他重新思考：“在钢筋水泥的现代都市，我们如何从这些古建筑的智慧中汲取温度与灵感，让传统技艺与现代设计在当下发生新的碰撞？”<strong>“这些建筑不仅是历史的遗存，更是活的文化密码，等待着我们用当下的视角重新解读。”</strong></p>
+<p style="text-align: center"><img src="/__local/5/51/77/EDAA84BB5799DCA092F83B5B95E_07053985_4754E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/55177EDAA84BB5799DCA092F83B5B95E/07053985/4754E" vheight="" vwidth="500" orisrc="/__local/5/51/77/EDAA84BB5799DCA092F83B5B95E_07053985_4754E.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/F/E2/70/4E3FDDFFD0202FDA13D89E2D987_4E3C3894_47DD8.jpg" width="500" vsbhref="vurl" vurl="/_vsl/FE2704E3FDDFFD0202FDA13D89E2D987/4E3C3894/47DD8" vheight="" vwidth="500" orisrc="/__local/F/E2/70/4E3FDDFFD0202FDA13D89E2D987_4E3C3894_47DD8.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/80/59/528DC5A38209E26B6F13C1B3A55_D5CD6240_389C2.jpg" width="500" vsbhref="vurl" vurl="/_vsl/38059528DC5A38209E26B6F13C1B3A55/D5CD6240/389C2" vheight="" vwidth="500" orisrc="/__local/3/80/59/528DC5A38209E26B6F13C1B3A55_D5CD6240_389C2.jpg" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/56/38/238889FC435A52C489D3AF389BB_95A8271D_38F55.jpg" width="500" vsbhref="vurl" vurl="/_vsl/35638238889FC435A52C489D3AF389BB/95A8271D/38F55" vheight="" vwidth="500" orisrc="/__local/3/56/38/238889FC435A52C489D3AF389BB_95A8271D_38F55.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">此外，人大青年的足迹遍布中国考古博物馆、国家自然博物馆、中国美术馆、中国共产党早期北京革命活动纪念馆、中国大运河博物馆等北京中轴线上的场馆。同学们从历史人文、自然地理、美术工艺等角度，深入挖掘北京中轴线蕴含的思想观念、人文精神、道德规范，读懂其所承载的中华优秀传统文化与伟大民族精神。</p>
+<p style="text-align: center"><img src="/__local/D/AE/A0/6E3724D27D0D41B3A204D580737_C583AD88_12D11.png" width="500" vsbhref="vurl" vurl="/_vsl/DAEA06E3724D27D0D41B3A204D580737/C583AD88/12D11" vheight="" vwidth="500" orisrc="/__local/D/AE/A0/6E3724D27D0D41B3A204D580737_C583AD88_12D11.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/3/C2/63/DAA2D46064EA6E27E44A2BA92A7_062F4255_148CB.jpg" width="500" vsbhref="vurl" vurl="/_vsl/3C263DAA2D46064EA6E27E44A2BA92A7/062F4255/148CB" vheight="" vwidth="500" orisrc="/__local/3/C2/63/DAA2D46064EA6E27E44A2BA92A7_062F4255_148CB.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">外国语学院韩业平同学在行走中轴线的过程中，偶然看到了万宁桥上的镇水神兽，并被其憨萌可爱的姿态深深吸引，开始探究它的“前世今生”。查阅相关资料后，韩同学发现，万宁桥镇水石兽与元朝天文学家、水利专家郭守敬有很深的渊源。于是，他走进郭守敬纪念馆，深入了解了郭守敬对元大都水利系统的规划建设及历史贡献，并在此基础上，拿起画笔，自主设计出了<strong>郭守敬与镇水兽的IP形象</strong>。</p>
+<p style="text-align: center"><img src="/__local/1/3A/09/A9B98F70C412198A0C4BBB70320_D430AA2A_8FE5E.png" width="500" vsbhref="vurl" vurl="/_vsl/13A09A9B98F70C412198A0C4BBB70320/D430AA2A/8FE5E" vheight="" vwidth="500" orisrc="/__local/1/3A/09/A9B98F70C412198A0C4BBB70320_D430AA2A_8FE5E.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/A/2E/C8/6B0F9E66BFAD75C361AA8EE42F6_433CC5BE_437C2.png" width="500" vsbhref="vurl" vurl="/_vsl/A2EC86B0F9E66BFAD75C361AA8EE42F6/433CC5BE/437C2" vheight="" vwidth="500" orisrc="/__local/A/2E/C8/6B0F9E66BFAD75C361AA8EE42F6_433CC5BE_437C2.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/E/93/32/57EFBA9D52EE82B3C07B5581E63_E6AB43BF_4A1F5.png" width="500" vsbhref="vurl" vurl="/_vsl/E933257EFBA9D52EE82B3C07B5581E63/E6AB43BF/4A1F5" vheight="" vwidth="500" orisrc="/__local/E/93/32/57EFBA9D52EE82B3C07B5581E63_E6AB43BF_4A1F5.png" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">“我在行走中轴线、了解中轴线水利的历史过程中了解到，北京城可以说是寻水而居、寻水而建的，郭守敬指挥开通了通惠河，使积水潭成为大运河的终点码头，元大都的漕运问题因此得到解决。都城逐渐以积水潭为中心进行建设，确定出元大都的中轴线，明清时期中轴线也正是在此基础上继续发展。万宁桥边的镇水兽已经有七百多年的历史了，它们就这样安静守护在通惠河旁，守护大运河、中轴线两大世界文化遗产的交汇之处。我觉得<strong>关注中轴线上的“水”也是了解中轴线历史文化非常重要的一个部分，而了解水利专家郭守敬是了解北京之水、中轴线之水的重中之重。</strong>我将郭守敬形象与镇水兽（蚣蝮）相结合，设计出新的卡通IP形象，是想让更多人对这个略显“小众”的纪念馆产生兴趣，<strong>希望更多人关注中轴线之水，用另一个角度观察中轴线文化，感受古人的伟大智慧。</strong>”韩同学在他的设计笔记中这样写道。</p>
+<p style="text-align: center"><img src="/__local/E/0F/D1/58A8F15F847918B4E57F6917430_FF385F8E_1355F.png" width="500" vsbhref="vurl" vurl="/_vsl/E0FD158A8F15F847918B4E57F6917430/FF385F8E/1355F" vheight="" vwidth="500" orisrc="/__local/E/0F/D1/58A8F15F847918B4E57F6917430_FF385F8E_1355F.png" class="img_vsb_content"></p>
+<p style="text-align: center"><img src="/__local/8/08/78/E2FCC39F75F4239E6254ECF3005_CECFCDF2_2BB87.jpg" width="500" vsbhref="vurl" vurl="/_vsl/80878E2FCC39F75F4239E6254ECF3005/CECFCDF2/2BB87" vheight="" vwidth="500" orisrc="/__local/8/08/78/E2FCC39F75F4239E6254ECF3005_CECFCDF2_2BB87.jpg" class="img_vsb_content"></p>
+<p><br></p>
+<p style="text-indent: 2em;">带着如何更好建设“博物馆之城”这一问题，财政金融学院徐澜馨同学走进故宫博物院、中国国家博物馆等场馆，详细调研场馆的客流情况，发现中轴线上的场馆存在“头部虹吸效应”等现象。她向主管部门提交普及智能分时预约系统、“中轴线博物馆主题联票”计划等建议，助力首都“全域活态博物馆之城建设”目标。提交相关政策建议后，徐澜馨同学在博物馆的留言簿上写道：<strong>“青年学子不仅是博物馆的游览者、文物的欣赏者，通过一段视频、一场直播、一篇报告、一件文创，我们也可以成为博物馆之城的建设者！”</strong></p>
+<p style="text-align: center"><img src="/__local/7/67/2E/DD7A8F9CC3A29AE106B4C38D932_FE745B1A_6778E.jpg" width="500" vsbhref="vurl" vurl="/_vsl/7672EDD7A8F9CC3A29AE106B4C38D932/FE745B1A/6778E" vheight="" vwidth="500" orisrc="/__local/7/67/2E/DD7A8F9CC3A29AE106B4C38D932_FE745B1A_6778E.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">如何让博物馆从“文物库房”变身“城市客厅”，让历史文化资源与现代城市功能深度融合，让文物活起来、文化动起来、市民参与进来？为了回答好这一问题，法学院博士生薛子寒同学深入故宫周边街区、史家胡同博物馆、首都博物馆、万华镜科学馆等场馆及社区，对北京“博物馆之城”建设的实践路径展开深入调研。结合国际经验与本地实践经验，他提出，要以“文化基因解码、空间功能重构、市民需求响应”为核心逻辑，构建“以馆促城、以城兴馆、馆城共生”的发展格局，在空间规划、功能创新、机制变革、价值认同等维度展开系统性突破，让博物馆成为首都文化中心建设的动力源与城市生活的共情点。<strong>“馆城融合的本质是让文化真正成为城市发展的内生动力。当文物的价值不再局限于玻璃之内，当博物馆的展柜不再是文化的边界，北京这座千年古都才能在古今交融中续写博物馆之城的时代华章，让每一处空间都成为文化传承的载体，让每一次驻足都成为文明对话的契机。”</strong>薛同学在资政报告中写道。</p>
+<p style="text-align: center"><img src="/__local/B/E5/78/4B6FA94CF48E89DA8EC16FED0E0_E1AE060C_1B972.jpg" width="500" vsbhref="vurl" vurl="/_vsl/BE5784B6FA94CF48E89DA8EC16FED0E0/E1AE060C/1B972" vheight="" vwidth="500" orisrc="/__local/B/E5/78/4B6FA94CF48E89DA8EC16FED0E0_E1AE060C_1B972.jpg" class="img_vsb_content"></p>
+<p style="text-indent: 2em;">一条贯通古今的轴线，丈量千年文脉的厚重；一座守护文明的殿堂，彰显自信自强的力量。行走最美中轴线，走进古都博物馆，人大学子以自身实际行动，传承赓续、创新创造，做“博物馆之城”建设的见证者、参与者、贡献者！</p>
+<p><br></p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+  <div class="sxt">
+        <p>上一条：<a href="4794.htm">习近平在中国人民大学考察时强调 坚持党的领导传承红色基因扎根中国大地 走出一条建设中国特色世界一流大学新路</a></p>
+        <p>下一条：<a href="5292.htm">“人大红”与“海军蓝”：再续“向海图强”的青春之约</a></p>
+    </div>
+    
+   
+</div>
+</form>
+
+
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>      
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

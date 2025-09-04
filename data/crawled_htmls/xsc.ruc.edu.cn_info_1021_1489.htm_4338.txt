@@ -1,0 +1,463 @@
+http://xsc.ruc.edu.cn/info/1021/1489.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>中国人民大学朋辈心理咨询中心2014年秋季学期招新公告-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,中国人民大学朋辈心理咨询中心2014年秋季学期招新公告" />
+<META Name="description" Content="亲爱的同学们：对心理咨询充满兴趣？想体验斯坦福大学授课模式？渴望深入了解自己，尽心帮助他人？希望亲身参与策划Free Hugs、A Love Letter等温暖有爱的活动？ 现在，机会来了！朋辈心理咨询中心开始招新啦！..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',1489,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>中国人民大学朋辈心理咨询中心2014年秋季学期招新公告</h3>
+            <i>发布日期：2014-10-30　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<div><p class="vsbcontent_start">亲爱的同学们：</p>
+</div><div><p>对心理咨询充满兴趣？</p>
+</div><div><p>想体验斯坦福大学授课模式？</p>
+</div><div><p>渴望深入了解自己，尽心帮助他人？</p>
+</div><div><p>希望亲身参与策划Free Hugs、A Love Letter等温暖有爱的活动？ </p>
+</div><div><p>现在，机会来了！朋辈心理咨询中心开始招新啦！欢迎你加入我们的团队，成为朋辈心理咨询中心的一员！</p>
+</div><div><p><strong> 报名截止时间为11月8日（周六）晚24点。</strong></p>
+</div><div><p>本次招新与以往有所不同，通过报名和面试的同学将成为预备学员，参与到本学期朋辈的一系列体验活动当中，与我们一起维护朋辈中心的日常运营，并在这个过程中了解朋辈的运营方式。学期末，我们将根据预备学员的个人意愿和本学期对其的了解选出最终的学员。</p>
+</div><div><p>入选学员将修读朋辈心理咨询核心技巧培训和校园心理健康专题课程，获得发展指导类全校选修课4学分；并可能成为朋辈心理咨询师，在朋辈小屋中值班，用自己的力量帮助身边的同龄人摆脱烦恼；此外，学员还将有机会参与到各个学院的心理健康培训工作中，帮助更多的学生提高心理健康意识。</p>
+</div><div><p>1. 朋辈心理咨询中心招新报名方式</p>
+</div><div><p>报名时间</p>
+</div><div><p>报名截止时间为2014年11月8日（周六）晚24点。</p>
+</div><div><p>报名方式</p>
+</div><div><p><strong> 登陆<a href="http://www.huodongxing.com/go/rucpeerzhaoxin9">http://www.huodongxing.com/go/rucpeerzhaoxin9</a>进行报名，</strong></p>
+</div><div><p>如有疑问请邮件联系peerzhaoxinzu@163.com。</p>
+</div><div><p>录取方式</p>
+</div><div><p>11月9 - 10日：筛选报名表，通知面试（短信、邮件形式）</p>
+</div><div><p>11月11 - 15日：一轮面试</p>
+</div><div><p>11月16日：二轮面试</p>
+</div><div><p>在第一轮和第二轮面试中将分别由上岗的朋辈心理咨询师和督导老师进行面试。我们将按照对心理咨询有热请；有志愿者精神；工作认真负责；有较强的求知欲；可以付出一定的时间精力来投入到朋辈咨询工作的标准对报名者进行筛选，选拔出预备学员。</p>
+</div><div><p>期末：发布录取通知（短信、邮件形式）</p>
+</div><div><p>朋辈心理咨询中心将邀请新成员参加朋辈全员大会，与朋辈行政主管和心理咨询师进行交流，初步感受朋辈心理咨询中心的文化，了解朋辈行政和心理咨询方面的工作内容。</p>
+</div><div><p>2. 朋辈心理咨询中心招新选拔条件</p>
+</div><div><p>（1）学员必须为中国人民大学在校全日制学生，为了保障项目的传承与一致性，将优先考虑大一、大二等低年级学生；</p>
+</div><div><p>（2）理想的朋辈咨询课程学员将有较强的爱心、责任感、服务意识及奉献精神，有强烈的助人愿望。同时，学生的包容心和耐心也是我们重要的考虑因素；</p>
+</div><div><p>（3）学员必须有意愿加入朋辈心理咨询中心进行服务，并有充足的时间贡献给每周密集的课程学习及接下来的上岗心理咨询服务；</p>
+</div><div><p>（4）学员有意愿参与和承担各个学院的一部分心理健康培训工作，以工作坊、课程小组等的形式向学院学生介绍心理健康相关知识；</p>
+</div><div><p>（5）我们欢迎各专业、各地域、各文化背景的群体加入到我们的团队，不需要有心理学背景或经历。</p>
+</div><div> </div><div><p>加入朋辈，一起感受理解与互助的快乐！</p>
+</div><div><p><strong> 最懂你的人 talk as a friend</strong></p>
+</div><div><p>朋辈心理咨询中心是在中国人民大学心理健康教育与咨询中心的指导下，由学生独立运营的学生心理健康服务项目，旨在情感、学业、人际关系、就业、个人适应与发展等诸多方面为在校生提供支持与帮助，致力于解决大学生的心理困惑，使他们能够在同龄人中得到温暖和关怀，促进学生独立人格和良好心理适应能力的发展。</p>
+</div><div><p>"朋辈小屋”向所有在校学生开放，为大学生提供心理咨询服务。我们的团队由同龄的在校大学生组成，目前已有在岗工作的朋辈心理咨询师33人，均接受过专业的培训课程及大量的训练。</p>
+</div><div><p><strong> 最专业的帮助 help as a counselor</strong></p>
+</div><div><p>斯坦福的专业模式</p>
+</div><div><p>朋辈心理咨询中心的培养和运营模式来自美国斯坦福大学已有40多年历史的“桥”朋辈心理咨询项目（Stanford University “Bridge” Peer Counseling Center）。中国人民大学校心理健康教育与咨询中心的授课老师和上岗朋辈心理咨询师结合实践经验和来自人民大学的相关数据对课程内容进行了人大本土化的修订和补充，使其更符合人民大学的学生，更符合你和我。</p>
+</div><div><p>全方位的专业培训</p>
+</div><div><p>每周：咨询核心技巧培训（1.5h）+ 校园心理健康专题课程（1.5h）+ 小组讨论section（1.5h）+ 相互咨询练习co-counsel（2h）+ 一些阅读任务</p>
+</div><div><p>核心技巧课程主要教授朋辈心理咨询的基本伦理道德，咨询中的情绪处理、问题解决等基本技巧，如何完成完整的朋辈心理咨询，以及危机情况的处理方法。校园心理专题课程主要分专题教授朋辈心理咨询中将会遇到的主要问题的处理方法，例如抑郁、关系暴力、暴食倾向、自杀等。学员们将以全校选修课的形式参加培训，并将在校选发展指导类课程中获得4学分。</p>
+</div><div><p>通过这种知识讲授，团体咨询技巧训练，咨询技巧互助练习等学练结合的方式，学员能够培养起扎实的咨询能力与助人技术。学员在顺利通过两次笔试、两次面试的考核后，方能成为合格的朋辈心理咨询师，在中国人民大学朋辈心理咨询中心提供心理咨询。</p>
+</div><div><p>负责的专业咨询</p>
+</div><div><p>朋辈心理咨询师严格遵从受益、公正、忠诚、自主、不伤害五大心理咨询基本伦理原则，全心全意站在来访者的角度着想，对咨询内容严格保密。同时，我们坚信“每个人都有解决自己问题的能力”，希望通过倾听、关注你的内心，帮助你宣泄、处理情绪，然后陪伴你，学会用自己的力量找到适合自己的问题解决方法。</p>
+</div><div><p>朋辈心理咨询师在考核入职后，仍会和老师定期召开督导会对实际案例进行分析，和其他咨询师进行相互咨询练习，以保证上岗咨询师的咨询质量和尊重伦理原则的程度。</p>
+</div><div><p><strong> 贴心的专业指导</strong></p>
+</div><div><p>朋辈心理咨询中心积极与学校各个院系合作，致力于更加深入地开展高校心理健康活动，推动校园心理健康知识的普及与发展。通过朋辈课程学习与培训的学员，都将有机会参与到学院心理健康培训的工作中，通过工作坊、训练营和课程小组等形式，帮助在校学生了解心理健康知识以及校内外的心理健康资源，为学生的生活提供更加贴心的指导。</p>
+</div><div> </div><div><p>欢迎各位有兴趣加入的同学到朋辈小屋体验我们的咨询服务，以帮助大家更好地了解朋辈~~我们的服务时间如下：</p>
+</div><div><p>面对面心理咨询 朋辈心理咨询热线</p>
+</div><div><p>周一至周日晚 19:00-23:00 6251-6257</p>
+</div><div><p>品园6号楼 113房间 8250-0755（聆听我我）</p>
+</div><div><p>品园3号楼 105房间</p>
+</div><div> </div><div><p>联系我们！</p>
+</div><div><p>中国人民大学朋辈心理咨询中心官网：<a href="http://peer.ruc.edu.cn/">http://peer.ruc.edu.cn/</a></p>
+</div><div><p>人人&微博主页：“RUC朋辈小屋”</p>
+</div><div><p>另外，朋辈小屋的微信平台“RUC朋辈小屋”也上线啦！每周我们都会在平台上推送为大家精心准备的心理专题知识和朋辈小故事。</p>
+</div><div> </div><div> </div><div><p>中国人民大学心理健康教育与咨询中心</p>
+</div><div><p>中国人民大学朋辈心理咨询中心</p>
+</div><div><p class="vsbcontent_end">2014.10</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

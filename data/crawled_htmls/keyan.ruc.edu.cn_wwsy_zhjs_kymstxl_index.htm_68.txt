@@ -1,0 +1,1735 @@
+http://keyan.ruc.edu.cn/wwsy/zhjs/kymstxl/index.htm
+<!doctype html>
+<html lang="en"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"> 
+<meta content="IE=11,10,9,edge" http-equiv="X-UA-Compatible"> 
+<meta content="IE=edge,Chrome=1" http-equiv="X-UA-Compatible"> 
+<title>
+            中国人民大学科研处
+        </title> 
+<meta name="Keywords" content="中国人民大学科研处"> 
+<meta name="Description" content="中国人民大学科研处"> 
+<link href="../../../css/swiper-4.1.6.min.css" rel="stylesheet"> 
+<link href="../../../css/global.css" rel="stylesheet"> 
+<link href="../../../css/style.css" rel="stylesheet"> 
+<link href="../../../css/share_style0_16.css" rel="stylesheet"> 
+<script src="../../../js/share.js"></script> 
+<style type="text/css">
+			.Crumbs_r>ul a+a+a::before {
+				content: '>';
+				height: 20px;
+				line-height: 20px;
+				font-weight: 400;
+			}
+		</style><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="科研秘书通讯录" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="科研秘书通讯录" /><script type='text/javascript' src='/publish/gPublic/all.js'></script><link rel='shortcut icon' href=''></head><body >
+
+    
+        <!-- 头部 -->
+
+<div class="header w">
+            <div class="header_wrapper clearfix">
+                <h1 class="header_wrapper_left">
+                    <a class="logo" href="../../../index.htm">
+                        <img alt="" src="../../../images/logo.png" title="中国人民大学"/>
+                    </a>
+                </h1>
+                <div class="header_wrapper_right clearfix">
+                    <div class="login">
+                        <a href="../../../Home/index.blk.htm" >
+                            登陆内网
+                        </a>
+                        
+            <a href="http://research.ruc.edu.cn">科研系统</a>
+                    </div>
+                    <div class="search">
+            <form action="/cms/web/search/index.jsp" id="form" method="post">
+                <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+                    <input class="search_icon" name="" type="submit" value="" >
+                <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+                </input>
+              
+            </form>
+
+                    </div>
+                    <script>
+                        function submit(){
+                            $('#form').submit();
+                        }
+                        function submit1(){
+                            $('#form1').submit();
+                        }
+                    </script>
+                </div>
+                <div class="phone_header_right">
+                    <span class="phone_header_right_nav">
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                        <em>
+                        </em>
+                    </span>
+                    <span class="phone_header_right_btn">
+                    </span>
+                </div>
+                <div "="" class="psoogee" style="display:none;">
+                    <a href="../../../Home/index.blk.htm"  style="font-size:12px; color:#9d9d9d;  ">
+                        登陆内网
+                    </a>
+                   
+                 <a href="http://research.ruc.edu.cn">科研系统</a>
+                </div>
+            </div>
+        </div>
+        <!-- 手机端浏览下搜索框 -->
+        <div class="phone_search">
+            <div class="phone_search_conment clearfix">
+                <div class="form_input">
+          <form action="/cms/web/search/index.jsp" id="form1" method="post">
+              <input class="slit" name="query" placeholder="输入搜索内容" type="text" value="">
+              <input type="hidden" name="siteID" value="0adfa1438c26494f90483faf3432a121" />
+              </input>
+
+          </form>
+                </div>
+                <div class="btn">
+                    <span onclick="submit1()">
+                        搜索
+                    </span>
+                </div>
+            </div>
+        </div>
+        <!-- 导航 -->
+        <div class="nav">
+            <ul class="clearfix w">
+                <li class="home">
+                    <a href="../../index.htm">
+                        首页
+                    </a>
+                </li>
+                <li class="li-goto">
+                    <a href="../index.htm">
+                        关于我们
+                    </a>
+                    <div class="nav-down">
+                        <a href="../bmjj/index.htm">
+                           部门简介
+                        </a>
+                        <a href="../ryfg/index.htm">
+                           人员分工
+                        </a>
+                        <a href="index.htm">
+                           科研秘书通讯录
+                        </a>
+                        <a href="../NHNzhxx/index.htm">
+                           综合信息
+                        </a>
+                    </div>
+                </li>
+        <li class="li-goto">
+            <a href="../../kyxm2/gjj/gjskhjyysdlxk/index.htm">
+                科研项目
+            </a>
+            <div class="nav-down">
+                <a href="../../kyxm2/gjj/index.htm">
+                   国家级
+                </a>
+                <a href="../../kyxm2/sbj/index.htm">
+                   省部级
+                </a>
+                <a href="../../kyxm2/qt/index.htm">
+                   其他
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../../rdzs/index.htm">
+                人大指数
+            </a>
+            <div class="nav-down">
+                <a href="../../rdzs/fbhxw/index.htm">
+                   发布会新闻
+                </a>
+                <a href="../../rdzs/zsbg/index.htm">
+                   指数报告
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../../kyjx/index.htm">
+                科研奖项
+            </a>
+            <div class="nav-down">
+                <a href="../../kyjx/gdxxkxyjyxcgj/index.htm">
+                   高等学校科学研究优秀成果奖
+                </a>
+                <a href="../../kyjx/gjshkxjjxmyxcgj/index.htm">
+                   国家社会科学基金项目优秀成果奖
+                </a>
+                <a href="../../kyjx/bjszxshkxyjyxcgj/index.htm">
+                   北京市哲学社会科学优秀成果奖
+                </a>
+                <a href="../../kyjx/bjskxjsj/index.htm">
+                   北京市科学技术奖
+                </a>
+                <a href="../../kyjx/wyzrwshkxzscjj/index.htm">
+                   吴玉章人文社会科学终身成就奖
+                </a>
+                <a href="../../kyjx/zgrmdxkxyjyxcgj/index.htm">
+                   中国人民大学科学研究优秀成果奖
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../../kyjg/index.htm">
+                科研机构
+            </a>
+            <div class="nav-down">
+                <a href="../../kyjg/gxxxzk/index.htm">
+                   高端智库
+                </a>
+                <a href="../../kyjg/jybrwskzdyjjd/index.htm">
+                   教育部人文社会科学重点研究基地
+                </a>
+                <a href="../../kyjg/bjgxgjjcxzx/index.htm">
+                   北京高校高精尖创新中心
+                </a>
+                <a href="../../kyjg/bjszxshkxyjjd/index.htm">
+                   北京市哲学社会科学研究基地
+                </a>
+                <a href="../../kyjg/cxgd2/index.htm">
+                   创新高地
+                </a>
+                <a href="../../kyjg/kxyyjjg/index.htm">
+                   跨学院研究机构
+                </a>
+                <a href="../../kyjg/ysyjjg/index.htm">
+                   院属研究机构
+                </a>
+            </div>
+        </li>
+        <li class="li-goto">
+            <a href="../../dqgz/index.htm">
+                党群工作
+            </a>
+            <div class="nav-down">
+            </div>
+        </li>
+
+      </ul>
+        </div>
+        <!-- 手机端导航 -->
+        <div class="phone_nav">
+            <div class="fl">
+                <ul>
+                    <li>
+                        <a href="../../index.htm">
+                            <em>
+                                首页
+                            </em>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="../index.htm">
+                            <em>
+                                关于我们
+                            </em>
+                            <span>
+                            </span>
+                        </a>
+                        <ul>
+                            <li>
+                               <a href="../bmjj/index.htm">
+                                  部门简介
+                               </a>
+                               <a href="../ryfg/index.htm">
+                                  人员分工
+                               </a>
+                               <a href="index.htm">
+                                  科研秘书通讯录
+                               </a>
+                               <a href="../NHNzhxx/index.htm">
+                                  综合信息
+                               </a>
+                            </li>
+                          
+                        </ul>
+                    </li>
+          <li>
+              <a href="../../kyxm2/gjj/gjskhjyysdlxk/index.htm">
+                  <em>
+                      科研项目
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../../kyxm2/gjj/index.htm">
+                        国家级
+                     </a>
+                     <a href="../../kyxm2/sbj/index.htm">
+                        省部级
+                     </a>
+                     <a href="../../kyxm2/qt/index.htm">
+                        其他
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../../rdzs/index.htm">
+                  <em>
+                      人大指数
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../../rdzs/fbhxw/index.htm">
+                        发布会新闻
+                     </a>
+                     <a href="../../rdzs/zsbg/index.htm">
+                        指数报告
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../../kyjx/index.htm">
+                  <em>
+                      科研奖项
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../../kyjx/gdxxkxyjyxcgj/index.htm">
+                        高等学校科学研究优秀成果奖
+                     </a>
+                     <a href="../../kyjx/gjshkxjjxmyxcgj/index.htm">
+                        国家社会科学基金项目优秀成果奖
+                     </a>
+                     <a href="../../kyjx/bjszxshkxyjyxcgj/index.htm">
+                        北京市哲学社会科学优秀成果奖
+                     </a>
+                     <a href="../../kyjx/bjskxjsj/index.htm">
+                        北京市科学技术奖
+                     </a>
+                     <a href="../../kyjx/wyzrwshkxzscjj/index.htm">
+                        吴玉章人文社会科学终身成就奖
+                     </a>
+                     <a href="../../kyjx/zgrmdxkxyjyxcgj/index.htm">
+                        中国人民大学科学研究优秀成果奖
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../../kyjg/index.htm">
+                  <em>
+                      科研机构
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                     <a href="../../kyjg/gxxxzk/index.htm">
+                        高端智库
+                     </a>
+                     <a href="../../kyjg/jybrwskzdyjjd/index.htm">
+                        教育部人文社会科学重点研究基地
+                     </a>
+                     <a href="../../kyjg/bjgxgjjcxzx/index.htm">
+                        北京高校高精尖创新中心
+                     </a>
+                     <a href="../../kyjg/bjszxshkxyjjd/index.htm">
+                        北京市哲学社会科学研究基地
+                     </a>
+                     <a href="../../kyjg/cxgd2/index.htm">
+                        创新高地
+                     </a>
+                     <a href="../../kyjg/kxyyjjg/index.htm">
+                        跨学院研究机构
+                     </a>
+                     <a href="../../kyjg/ysyjjg/index.htm">
+                        院属研究机构
+                     </a>
+                  </li>
+                
+              </ul>
+          </li>
+          <li>
+              <a href="../../dqgz/index.htm">
+                  <em>
+                      党群工作
+                  </em>
+                  <span>
+                  </span>
+              </a>
+              <ul>
+                  <li>
+                  </li>
+                
+              </ul>
+          </li>
+        </ul>
+            </div>
+        </div>
+        <!-- 遮罩层 -->
+        <div class="masking">
+        </div>        <!-- 部门概况中间区域内容 -->
+        <div class="RUC_DepartmentProfile clearfix">
+            <div class="w ">
+                <!-- 左边区域 -->
+                <div class="RUC_DepartmentProfile_l">
+                   <div class="title">
+                        <h2>
+                           关于我们
+                        </h2>
+                    </div>
+                    <div class="nav_list">
+                       
+                       <ul>
+                           
+								<li>
+								    <a href="../bmjj/index.htm">
+								       部门简介
+								    </a>
+								</li>
+                           
+								<li>
+								    <a href="../ryfg/index.htm">
+								       人员分工
+								    </a>
+								</li>
+                           
+								<li class="curent">
+								    <a href="index.htm">
+								       科研秘书通讯录
+								    </a>
+								</li>
+                           
+								<li>
+								    <a href="../NHNzhxx/index.htm">
+								       综合信息
+								    </a>
+								</li>
+
+                        </ul>
+                    </div>
+					
+                </div>
+                <script>
+                    $(function(){
+						$(".nav_list>ul>li>a").click(function(
+							$(this).parent().find(">ul").toggle();
+						))
+					})
+                </script>
+                <!-- 右边区域 -->
+                <div class="RUC_DepartmentProfile_r">
+                    <div class="Crumbs">
+                        <h6>
+                           科研秘书通讯录
+                        </h6>
+                        <div class="Crumbs_r">
+                            <ul>
+								
+                            <a href="../../../index.htm">首页</a>
+                            <a href="../../index.htm">外网首页</a>
+                            <a href="../index.htm">关于我们</a>
+                            <a href="index.htm">科研秘书通讯录</a>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="text_conment" style="">
+                 
+						 <table cellpadding="0" cellspacing="0" width="864" class="gpTable"> 
+ <colgroup> 
+  <col width="46" style=";width:47px"> 
+  <col width="374" style=";width:375px"> 
+  <col width="78" style=";width:79px"> 
+  <col width="120" style=";width:120px"> 
+  <col width="244" style=";width:244px"> 
+ </colgroup> 
+ <tbody> 
+  <tr height="19" style=";height:19px" class="firstRow"> 
+   <td colspan="5" height="19" width="864" style="border-right-width: 1px; border-right-color: black;">校部机关、群团组织、校区管委会</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" width="47" style="border-top: none;">序号</td> 
+   <td width="375" style="border-top: none; border-left: none;">单位名称</td> 
+   <td width="79" style="border-top: none; border-left: none;">科研秘书</td> 
+   <td width="120" style="border-top: none; border-left: none;">电话</td> 
+   <td width="244" style="border-top: none; border-left: none;">E-mail</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">1</td> 
+   <td style="border-top:none;border-left:none">党政办公室、机关党委、政策研究室</td> 
+   <td style="border-top:none;border-left:none">赵志辉</td> 
+   <td style="border-top:none;border-left:none">82509505</td> 
+   <td style="border-top:none;border-left:none">zhaozhihui@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">2</td> 
+   <td style="border-top:none;border-left:none">党委组织部、党校、党委机构编制委员会办公室</td> 
+   <td style="border-top:none;border-left:none">毛一丞</td> 
+   <td style="border-top:none;border-left:none">62511406</td> 
+   <td style="border-top:none;border-left:none">zzb@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">3</td> 
+   <td style="border-top:none;border-left:none">党委宣传部（新闻中心）</td> 
+   <td style="border-top:none;border-left:none">刘晓阳</td> 
+   <td style="border-top:none;border-left:none">82509957</td> 
+   <td style="border-top:none;border-left:none">liuxiaoyang0116@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="">4</td> 
+   <td style="border-left:none">党委统战部</td> 
+   <td style="border-top:none;border-left:none">许征</td> 
+   <td style="border-top:none;border-left:none">62510350</td> 
+   <td style="border-top:none;border-left:none">xu_zheng001@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">5</td> 
+   <td style="border-top:none;border-left:none">学校纪检监察机构工作部门</td> 
+   <td style="border-top:none;border-left:none">冯帆</td> 
+   <td style="border-top:none;border-left:none">62511075</td> 
+   <td style="border-top:none;border-left:none">fengfan66@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">6</td> 
+   <td style="border-top:none;border-left:none">党委巡视工作领导小组办公室</td> 
+   <td style="border-top:none;border-left:none">张美晨</td> 
+   <td style="border-top:none;border-left:none">62515520</td> 
+   <td style="border-top:none;border-left:none">2018102049@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">7</td> 
+   <td style="border-top:none;border-left:none">党委教师工作部</td> 
+   <td style="border-top:none;border-left:none">许小成</td> 
+   <td style="border-top:none;border-left:none">18817837292</td> 
+   <td style="border-top:none;border-left:none">1219008753@qq.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">8</td> 
+   <td style="border-top:none;border-left:none">党委学生工作部（处）、党委人民武装部</td> 
+   <td style="border-top:none;border-left:none">王曈曈</td> 
+   <td style="border-top:none;border-left:none">18813071300</td> 
+   <td style="border-top:none;border-left:none">18813071300@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">9</td> 
+   <td style="border-top:none;border-left:none">党委研究生工作部</td> 
+   <td style="border-top:none;border-left:none">任瑾</td> 
+   <td style="border-top:none;border-left:none">62511720</td> 
+   <td style="border-top:none;border-left:none">renjin@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">10</td> 
+   <td style="border-top:none;border-left:none">党委保卫部（处）</td> 
+   <td style="border-top:none;border-left:none">朱鸿昌</td> 
+   <td style="border-top:none;border-left:none">62511074</td> 
+   <td style="border-top:none;border-left:none">zhc6757@126.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">11</td> 
+   <td style="border-top:none;border-left:none">研究生院</td> 
+   <td style="border-top:none;border-left:none">于小宁</td> 
+   <td style="border-top:none;border-left:none">18811769505</td> 
+   <td style="border-top:none;border-left:none">iyuxiaoning@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">12</td> 
+   <td style="border-top:none;border-left:none">发展规划处、学科规划与建设办公室</td> 
+   <td style="border-top:none;border-left:none">杨佳韵</td> 
+   <td style="border-top:none;border-left:none">62511425</td> 
+   <td style="border-top:none;border-left:none">yangjiayun0727@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">13</td> 
+   <td style="border-top:none;border-left:none">教务处（教师教学发展中心）、书院建设与管理中心</td> 
+   <td style="border-top:none;border-left:none">李迪</td> 
+   <td style="border-top:none;border-left:none">62511055</td> 
+   <td style="border-top:none;border-left:none">lidi9105@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">14</td> 
+   <td style="border-top:none;border-left:none">理工学科建设处</td> 
+   <td style="border-top:none;border-left:none">王璟琨</td> 
+   <td style="border-top:none;border-left:none">62514955</td> 
+   <td style="border-top:none;border-left:none">jkwang@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">15</td> 
+   <td style="border-top:none;border-left:none">人才工作领导小组办公室</td> 
+   <td style="border-top:none;border-left:none">孙荃</td> 
+   <td style="border-top:none;border-left:none">82501029</td> 
+   <td style="border-top:none;border-left:none">sunquan2149@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">16</td> 
+   <td style="border-top:none;border-left:none">人事处（学术委员会秘书处办公室）</td> 
+   <td style="border-top:none;border-left:none">李浩</td> 
+   <td style="border-top:none;border-left:none">62512807</td> 
+   <td style="border-top:none;border-left:none">&nbsp;rsc@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">17</td> 
+   <td style="border-top:none;border-left:none">招生就业处（创业学院）</td> 
+   <td style="border-top:none;border-left:none">李慧</td> 
+   <td style="border-top:none;border-left:none">62515432</td> 
+   <td style="border-top:none;border-left:none">zjc@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">18</td> 
+   <td style="border-top:none;border-left:none">国际合作与交流处、港澳台办公室（国际组织学院）</td> 
+   <td style="border-top:none;border-left:none">宋桥易</td> 
+   <td style="border-top:none;border-left:none">82509691</td> 
+   <td style="border-top:none;border-left:none">songqiaoyi@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">19</td> 
+   <td style="border-top:none;border-left:none">财务处</td> 
+   <td style="border-top:none;border-left:none">李久卫</td> 
+   <td style="border-top:none;border-left:none">62514550</td> 
+   <td style="border-top:none;border-left:none">lijiuwei99@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">20</td> 
+   <td style="border-top:none;border-left:none">审计处</td> 
+   <td style="border-top:none;border-left:none">张岱珍</td> 
+   <td style="border-top:none;border-left:none">62513019</td> 
+   <td style="border-top:none;border-left:none">zdz@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">21</td> 
+   <td style="border-top:none;border-left:none">综合保障部</td> 
+   <td style="border-top:none;border-left:none">孙安琪</td> 
+   <td style="border-top:none;border-left:none">82507098</td> 
+   <td style="border-top:none;border-left:none">psamberr@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">22</td> 
+   <td style="border-top:none;border-left:none">通州校区建设部</td> 
+   <td style="border-top:none;border-left:none">苗颖坤</td> 
+   <td style="border-top:none;border-left:none">89599926</td> 
+   <td style="border-top:none;border-left:none">miaoyingkun@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">23</td> 
+   <td style="border-top:none;border-left:none">实验室管理与教学条件保障处</td> 
+   <td style="border-top:none;border-left:none">郑霞</td> 
+   <td style="border-top:none;border-left:none">62515229</td> 
+   <td style="border-top:none;border-left:none">zhengxia9665@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">24</td> 
+   <td style="border-top:none;border-left:none">继续教育处</td> 
+   <td style="border-top:none;border-left:none">帖姗宏</td> 
+   <td style="border-top:none;border-left:none">62513305</td> 
+   <td style="border-top:none;border-left:none">ltie0531@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">25</td> 
+   <td style="border-top:none;border-left:none">公共艺术教育中心</td> 
+   <td style="border-top:none;border-left:none">成瑶</td> 
+   <td style="border-top:none;border-left:none">82504533</td> 
+   <td style="border-top:none;border-left:none">cy13614657558@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">26</td> 
+   <td style="border-top:none;border-left:none">共青团中国人民大学委员会</td> 
+   <td style="border-top:none;border-left:none">曾瑶</td> 
+   <td style="border-top:none;border-left:none">62512971</td> 
+   <td style="border-top:none;border-left:none">tw@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">27</td> 
+   <td style="border-top:none;border-left:none">国医学院筹建工作领导小组办公室</td> 
+   <td style="border-top:none;border-left:none">张珂</td> 
+   <td style="border-top:none;border-left:none">82507289</td> 
+   <td style="border-top:none;border-left:none">zhangkezk@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">28</td> 
+   <td style="border-top:none;border-left:none">基础教育处</td> 
+   <td style="border-top:none;border-left:none">高寒</td> 
+   <td style="border-top:none;border-left:none">62515843</td> 
+   <td style="border-top:none;border-left:none">gaohan1201@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">29</td> 
+   <td style="border-top:none;border-left:none">实验室建设与设备管理处</td> 
+   <td style="border-top:none;border-left:none">于媛</td> 
+   <td style="border-top:none;border-left:none">62511205</td> 
+   <td style="border-top:none;border-left:none">rucyuyuan@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">30</td> 
+   <td style="border-top:none;border-left:none">离退休工作处</td> 
+   <td style="border-top:none;border-left:none">谷从容</td> 
+   <td style="border-top:none;border-left:none">62513720</td> 
+   <td style="border-top:none;border-left:none">1228065573@qq.com</td> 
+  </tr> 
+  <tr height="19" style=";height:19px"> 
+   <td colspan="5" height="19" width="864" style="border-right-width: 1px; border-right-color: black;">教学单位</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" width="47" style="border-top: none;">序号</td> 
+   <td width="375" style="border-top: none; border-left: none;">单位名称</td> 
+   <td width="79" style="border-top: none; border-left: none;">科研秘书</td> 
+   <td width="120" style="border-top: none; border-left: none;">电话</td> 
+   <td width="244" style="border-top: none; border-left: none;">E-mail</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">1</td> 
+   <td style="border-top:none;border-left:none">马克思主义学院</td> 
+   <td style="border-top:none;border-left:none">张青平</td> 
+   <td style="border-top:none;border-left:none">13810963842</td> 
+   <td style="border-top:none;border-left:none">zhangqingping@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">2</td> 
+   <td style="border-top:none;border-left:none">纪检监察学院</td> 
+   <td style="border-top:none;border-left:none">陈庆花</td> 
+   <td style="border-top:none;border-left:none">62510038</td> 
+   <td style="border-top:none;border-left:none">chenqinghua@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">3</td> 
+   <td style="border-top:none;border-left:none">中共党史党建学院</td> 
+   <td style="border-top:none;border-left:none">蒋海媛</td> 
+   <td style="border-top:none;border-left:none">62515645</td> 
+   <td style="border-top:none;border-left:none">jianghaiyuan@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">4</td> 
+   <td style="border-top:none;border-left:none">外国语学院</td> 
+   <td style="border-top:none;border-left:none">董玉琪</td> 
+   <td style="border-top:none;border-left:none">62510161</td> 
+   <td style="border-top:none;border-left:none">dongyuqi96@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">5</td> 
+   <td style="border-top:none;border-left:none">哲学院</td> 
+   <td style="border-top:none;border-left:none">庞宇</td> 
+   <td style="border-top:none;border-left:none">62511273</td> 
+   <td style="border-top:none;border-left:none">yu.pang@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">6</td> 
+   <td style="border-top:none;border-left:none">国学院</td> 
+   <td style="border-top:none;border-left:none">陈露</td> 
+   <td style="border-top:none;border-left:none">62515652</td> 
+   <td style="border-top:none;border-left:none">icey1985@126.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">7</td> 
+   <td style="border-top:none;border-left:none">历史学院</td> 
+   <td style="border-top:none;border-left:none">李静</td> 
+   <td style="border-top:none;border-left:none">62511281</td> 
+   <td style="border-top:none;border-left:none">li_jing1025@126.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">8</td> 
+   <td style="border-top:none;border-left:none">文学院</td> 
+   <td style="border-top:none;border-left:none">张红领</td> 
+   <td style="border-top:none;border-left:none">62515295</td> 
+   <td style="border-top:none;border-left:none">hlzhang323@126.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">9</td> 
+   <td style="border-top:none;border-left:none">艺术学院</td> 
+   <td style="border-top:none;border-left:none">郝雯雯</td> 
+   <td style="border-top:none;border-left:none">82501692</td> 
+   <td style="border-top:none;border-left:none">haowenwen@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">10</td> 
+   <td style="border-top:none;border-left:none">国际文化交流学院</td> 
+   <td style="border-top:none;border-left:none">夏小娜</td> 
+   <td style="border-top:none;border-left:none">62511170</td> 
+   <td style="border-top:none;border-left:none">25339225@qq.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">11</td> 
+   <td style="border-top:none;border-left:none">劳动人事学院</td> 
+   <td style="border-top:none;border-left:none">刘雯</td> 
+   <td style="border-top:none;border-left:none">62511394</td> 
+   <td style="border-top:none;border-left:none">Liuwen@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td rowspan="2" height="38" style="border-bottom-width: 1px; border-bottom-color: black; border-top: none;">12</td> 
+   <td rowspan="2" style="border-bottom-width: 1px;border-bottom-color: black;border-top: none">财政金融学院</td> 
+   <td style="border-top:none;border-left:none">何雅琪</td> 
+   <td style="border-top:none;border-left:none">82509289</td> 
+   <td style="border-top:none;border-left:none">finance@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none; border-left: none;">郑舒婷</td> 
+   <td style="border-top:none;border-left:none">82509289</td> 
+   <td style="border-top:none;border-left:none">zheng_shuting@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">13</td> 
+   <td style="border-top:none;border-left:none">经济学院</td> 
+   <td style="border-top:none;border-left:none">常松岩</td> 
+   <td style="border-top:none;border-left:none">62511058</td> 
+   <td style="border-top:none;border-left:none">hellowanglu@foxmail.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">14</td> 
+   <td style="border-top:none;border-left:none">生态环境学院</td> 
+   <td style="border-top:none;border-left:none">丁蔓</td> 
+   <td style="border-top:none;border-left:none">62511042</td> 
+   <td style="border-top:none;border-left:none">dingman.2008@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">15</td> 
+   <td style="border-top:none;border-left:none">应用经济学院</td> 
+   <td style="border-top:none;border-left:none">韩馥朱</td> 
+   <td style="border-top:none;border-left:none">82500261</td> 
+   <td style="border-top:none;border-left:none">hanfuzhu@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td rowspan="2" height="38" style="border-bottom-width: 1px; border-bottom-color: black; border-top: none;">16</td> 
+   <td rowspan="2" style="border-bottom-width: 1px;border-bottom-color: black;border-top: none">法学院（知识产权学院、律师学院）</td> 
+   <td style="border-top:none;border-left:none">任嘉宁</td> 
+   <td style="border-top:none;border-left:none">82504808</td> 
+   <td style="border-top:none;border-left:none">rjianing@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none; border-left: none;">李婷</td> 
+   <td style="border-top:none;border-left:none">62513709</td> 
+   <td style="border-top:none;border-left:none">researchlaw@126.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">17</td> 
+   <td style="border-top:none;border-left:none">新闻学院</td> 
+   <td style="border-top:none;border-left:none">吕紫爱</td> 
+   <td style="border-top:none;border-left:none">62510353</td> 
+   <td style="border-top:none;border-left:none">lvziai@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">18</td> 
+   <td style="border-top:none;border-left:none">国际关系学院</td> 
+   <td style="border-top:none;border-left:none">高皓月</td> 
+   <td style="border-top:none;border-left:none">82509384</td> 
+   <td style="border-top:none;border-left:none">ruc_ghy@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">19</td> 
+   <td style="border-top:none;border-left:none">社会学院</td> 
+   <td style="border-top:none;border-left:none">杨泽晖</td> 
+   <td style="border-top:none;border-left:none">62510752</td> 
+   <td style="border-top:none;border-left:none">yzh8210258@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">20</td> 
+   <td style="border-top:none;border-left:none">人口与健康学院</td> 
+   <td style="border-top:none;border-left:none">张媛媛</td> 
+   <td style="border-top:none;border-left:none">62517575</td> 
+   <td style="border-top:none;border-left:none">1054968426@qq.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">21</td> 
+   <td style="border-top:none;border-left:none">商学院</td> 
+   <td style="border-top:none;border-left:none">邓莎莎</td> 
+   <td style="border-top:none;border-left:none">62519155</td> 
+   <td style="border-top:none;border-left:none">research@rmbs.ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">22</td> 
+   <td style="border-top:none;border-left:none">公共管理学院</td> 
+   <td style="border-top:none;border-left:none">杨笑天</td> 
+   <td style="border-top:none;border-left:none">62512262</td> 
+   <td style="border-top:none;border-left:none">yangxiaotian@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">23</td> 
+   <td style="border-top:none;border-left:none">信息资源管理学院</td> 
+   <td style="border-top:none;border-left:none">张传波</td> 
+   <td style="border-top:none;border-left:none">62511461</td> 
+   <td style="border-top:none;border-left:none">zhangchuanbo2016@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">24</td> 
+   <td style="border-top:none;border-left:none">农业与农村发展学院</td> 
+   <td style="border-top:none;border-left:none">张巧云</td> 
+   <td style="border-top:none;border-left:none">62511064</td> 
+   <td style="border-top:none;border-left:none">zhqy@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">25</td> 
+   <td style="border-top:none;border-left:none">教育学院</td> 
+   <td style="border-top:none;border-left:none">秦佳丽</td> 
+   <td style="border-top:none;border-left:none">62515916</td> 
+   <td style="border-top:none;border-left:none">jialiqin@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">26</td> 
+   <td style="border-top:none;border-left:none">心理学系</td> 
+   <td style="border-top:none;border-left:none">姜晓妍</td> 
+   <td style="border-top:none;border-left:none">62513887</td> 
+   <td style="border-top:none;border-left:none">xlbkjw@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">27</td> 
+   <td style="border-top:none;border-left:none">信息学院</td> 
+   <td style="border-top:none;border-left:none">张晓莹</td> 
+   <td style="border-top:none;border-left:none">62510649</td> 
+   <td style="border-top:none;border-left:none">xiaoyingzhang1987@126.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">28</td> 
+   <td style="border-top:none;border-left:none">高瓴人工智能学院</td> 
+   <td style="border-top:none;border-left:none">刘士元</td> 
+   <td style="border-top:none;border-left:none">62511257</td> 
+   <td style="border-top:none;border-left:none">20179254@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">29</td> 
+   <td style="border-top:none;border-left:none">统计学院</td> 
+   <td style="border-top:none;border-left:none">钱扬</td> 
+   <td style="border-top:none;border-left:none">62515146</td> 
+   <td style="border-top:none;border-left:none">tjkeyan@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">30</td> 
+   <td style="border-top:none;border-left:none">统计与大数据研究院</td> 
+   <td style="border-top:none;border-left:none">徐清田</td> 
+   <td style="border-top:none;border-left:none">62516849</td> 
+   <td style="border-top:none;border-left:none">xuqingtian@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">31</td> 
+   <td style="border-top:none;border-left:none">物理学院</td> 
+   <td style="border-top:none;border-left:none">许瑞</td> 
+   <td style="border-top:none;border-left:none">62513851</td> 
+   <td style="border-top:none;border-left:none">ruixu@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">32</td> 
+   <td style="border-top:none;border-left:none">数学学院、数学科学研究院</td> 
+   <td style="border-top:none;border-left:none">康恺</td> 
+   <td style="border-top:none;border-left:none">82507075</td> 
+   <td style="border-top:none;border-left:none">kangkai@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">33</td> 
+   <td style="border-top:none;border-left:none">化学与生命资源学院</td> 
+   <td style="border-top:none;border-left:none">高玉红</td> 
+   <td style="border-top:none;border-left:none">62512822</td> 
+   <td style="border-top:none;border-left:none">gyh@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">34</td> 
+   <td style="border-top:none;border-left:none">体育部</td> 
+   <td style="border-top:none;border-left:none">冯硕</td> 
+   <td style="border-top:none;border-left:none">62511047</td> 
+   <td style="border-top:none;border-left:none">fengshuoruc@sina.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">35</td> 
+   <td style="border-top:none;border-left:none">深圳研究院</td> 
+   <td style="border-top:none;border-left:none">赖晓丽</td> 
+   <td style="border-top:none;border-left:none">0755-27789965</td> 
+   <td style="border-top:none;border-left:none">rucszzk@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">36</td> 
+   <td style="border-top:none;border-left:none">国际学院（苏州研究院）</td> 
+   <td style="border-top:none;border-left:none">董振岩</td> 
+   <td style="border-top:none;border-left:none">0512-62605230</td> 
+   <td style="border-top:none;border-left:none">d_zhenyan@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">37</td> 
+   <td style="border-top:none;border-left:none">中法学院（远见书院）</td> 
+   <td style="border-top:none;border-left:none">董振岩</td> 
+   <td style="border-top:none;border-left:none">0512-62605230</td> 
+   <td style="border-top:none;border-left:none">d_zhenyan@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">38</td> 
+   <td style="border-top:none;border-left:none">丝路学院</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">39</td> 
+   <td style="border-top:none;border-left:none">智慧治理学院</td> 
+   <td style="border-top:none;border-left:none">董振岩</td> 
+   <td style="border-top:none;border-left:none">0512-62605230</td> 
+   <td style="border-top:none;border-left:none">d_zhenyan@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">40</td> 
+   <td style="border-top:none;border-left:none">继续教育学院</td> 
+   <td style="border-top:none;border-left:none">王红丽</td> 
+   <td style="border-top:none;border-left:none">0512-62605233</td> 
+   <td style="border-top:none;border-left:none">wanghongli@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">41</td> 
+   <td style="border-top:none;border-left:none">交叉科学研究院</td> 
+   <td style="border-top:none;border-left:none">周欣怡</td> 
+   <td style="border-top:none;border-left:none">62510183</td> 
+   <td style="border-top:none;border-left:none">rdcy2021@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">42</td> 
+   <td style="border-top:none;border-left:none">吴玉章学院</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">43</td> 
+   <td style="border-top:none;border-left:none">明德书院</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">44</td> 
+   <td style="border-top:none;border-left:none">明理书院</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">45</td> 
+   <td style="border-top:none;border-left:none">崇实书院</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">46</td> 
+   <td style="border-top:none;border-left:none">求是书院</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="">47</td> 
+   <td style="border-top:none;border-left:none">新民书院</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style=";height:19px"> 
+   <td colspan="5" height="19" width="864" style="border-right-width: 1px; border-right-color: black;">研究机构</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" width="47" style="border-top: none;">序号</td> 
+   <td width="375" style="border-top: none; border-left: none;">单位名称</td> 
+   <td width="79" style="border-top: none; border-left: none;">科研秘书</td> 
+   <td width="120" style="border-top: none; border-left: none;">电话</td> 
+   <td width="244" style="border-top: none; border-left: none;">E-mail</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">1</td> 
+   <td style="border-top:none;border-left:none">习近平新时代中国特色社会主义思想研究院</td> 
+   <td style="border-top:none;border-left:none">石玥</td> 
+   <td style="border-top:none;border-left:none">62516629</td> 
+   <td style="border-top:none;border-left:none">shiyue2018@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">2</td> 
+   <td style="border-top:none;border-left:none">国家发展与战略研究院</td> 
+   <td style="border-top:none;border-left:none">王梦瑶</td> 
+   <td style="border-top:none;border-left:none">62510529</td> 
+   <td style="border-top:none;border-left:none">Valentina_wangmy@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">3</td> 
+   <td style="border-top:none;border-left:none">区域国别研究院（重阳金融研究院）</td> 
+   <td style="border-top:none;border-left:none">马勇</td> 
+   <td style="border-top:none;border-left:none">62516305—8300</td> 
+   <td style="border-top:none;border-left:none">mayong9208@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">4</td> 
+   <td style="border-top:none;border-left:none">全国中国特色社会主义政治经济学研究中心</td> 
+   <td style="border-top:none;border-left:none">何晴晴</td> 
+   <td style="border-top:none;border-left:none">62514866</td> 
+   <td style="border-top:none;border-left:none">20229668@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">5</td> 
+   <td style="border-top:none;border-left:none">数据工程与知识工程教育部重点实验室</td> 
+   <td style="border-top:none;border-left:none">李一佳</td> 
+   <td style="border-top:none;border-left:none">62515228</td> 
+   <td style="border-top:none;border-left:none">li1jia@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">6</td> 
+   <td style="border-top:none;border-left:none">中国经济改革与发展研究院</td> 
+   <td style="border-top:none;border-left:none">刘婷婷</td> 
+   <td style="border-top:none;border-left:none">82509079</td> 
+   <td style="border-top:none;border-left:none">13426488207@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">7</td> 
+   <td style="border-top:none;border-left:none">刑事法律科学研究中心</td> 
+   <td style="border-top:none;border-left:none">张婷婷</td> 
+   <td style="border-top:none;border-left:none">82509256</td> 
+   <td style="border-top:none;border-left:none">rccj@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">8</td> 
+   <td style="border-top:none;border-left:none">伦理学与道德建设研究中心</td> 
+   <td style="border-top:none;border-left:none">陈亚娟</td> 
+   <td style="border-top:none;border-left:none">62516093</td> 
+   <td style="border-top:none;border-left:none">yjchen06@aliyun.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">9</td> 
+   <td style="border-top:none;border-left:none">佛教与宗教学理论研究所</td> 
+   <td style="border-top:none;border-left:none">王丹</td> 
+   <td style="border-top:none;border-left:none">62512242</td> 
+   <td style="border-top:none;border-left:none">rdzj@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">10</td> 
+   <td style="border-top:none;border-left:none">清史研究所</td> 
+   <td style="border-top:none;border-left:none">李静</td> 
+   <td style="border-top:none;border-left:none">62511281</td> 
+   <td style="border-top:none;border-left:none">li_jing1025@126.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">11</td> 
+   <td style="border-top:none;border-left:none">中国财政金融政策研究中心</td> 
+   <td style="border-top:none;border-left:none">何雅琪</td> 
+   <td style="border-top:none;border-left:none">82509289</td> 
+   <td style="border-top:none;border-left:none">finance@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">12</td> 
+   <td style="border-top:none;border-left:none">民商事法律科学研究中心</td> 
+   <td style="border-top:none;border-left:none">卢淑贞</td> 
+   <td style="border-top:none;border-left:none">82509219</td> 
+   <td style="border-top:none;border-left:none">alu000@126.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">13</td> 
+   <td style="border-top:none;border-left:none">人口与发展研究中心</td> 
+   <td style="border-top:none;border-left:none">张媛媛</td> 
+   <td style="border-top:none;border-left:none">62517575</td> 
+   <td style="border-top:none;border-left:none">zhangyuany@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">14</td> 
+   <td style="border-top:none;border-left:none">新闻与社会发展研究中心</td> 
+   <td style="border-top:none;border-left:none">张怡</td> 
+   <td style="border-top:none;border-left:none">62513022</td> 
+   <td style="border-top:none;border-left:none">zhangyi_xw@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">15</td> 
+   <td style="border-top:none;border-left:none">应用统计科学研究中心</td> 
+   <td style="border-top:none;border-left:none">崔丽君</td> 
+   <td style="border-top:none;border-left:none">82500131</td> 
+   <td style="border-top:none;border-left:none">cuilijun@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">16</td> 
+   <td style="border-top:none;border-left:none">欧洲问题研究中心</td> 
+   <td style="border-top:none;border-left:none">宋宝雯</td> 
+   <td style="border-top:none;border-left:none">62511232</td> 
+   <td style="border-top:none;border-left:none">songbw@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">17</td> 
+   <td style="border-top:none;border-left:none">社会学理论与方法研究中心</td> 
+   <td style="border-top:none;border-left:none">李锁成</td> 
+   <td style="border-top:none;border-left:none">62511143</td> 
+   <td style="border-top:none;border-left:none">lisc@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">18</td> 
+   <td style="border-top:none;border-left:none">中国特色社会主义理论体系研究中心</td> 
+   <td style="border-top:none;border-left:none">秦睿</td> 
+   <td style="border-top:none;border-left:none">62511356</td> 
+   <td style="border-top:none;border-left:none">qinrui@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">19</td> 
+   <td style="border-top:none;border-left:none">中国人民大学人权研究中心</td> 
+   <td style="border-top:none;border-left:none">陆海娜</td> 
+   <td style="border-top:none;border-left:none">82509831</td> 
+   <td style="border-top:none;border-left:none">luhaina123@sina.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">20</td> 
+   <td style="border-top:none;border-left:none">数字政府与国家治理实验室</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="36" style="height:36px"> 
+   <td height="36" style="border-top: none;">21</td> 
+   <td width="375" style="border-top: none; border-left: none;">高等学校哲学社会科学教材研究国家教材建设重点研究基地</td> 
+   <td rowspan="3" width="79" style="border-bottom-width: 1px; border-bottom-color: black; border-top: none;"><br></td> 
+   <td rowspan="3" width="120" style="border-bottom-width: 1px; border-bottom-color: black; border-top: none;"><br></td> 
+   <td rowspan="3" style="border-bottom-width: 1px;border-bottom-color: black;border-top: none"><br></td> 
+  </tr> 
+  <tr height="36" style="height:36px"> 
+   <td height="36" style="border-top: none;">22</td> 
+   <td width="375" style="border-top: none; border-left: none;">高等学校思想政治理论课教材研究国家教材建设重点研究基地</td> 
+  </tr> 
+  <tr height="36" style="height:36px"> 
+   <td height="36" style="border-top: none;">23</td> 
+   <td width="375" style="border-top: none; border-left: none;">高等学校社会学（含人口学）国家教材建设重点研究基地</td> 
+  </tr> 
+  <tr height="36" style="height:36px"> 
+   <td height="36" style="border-top: none;">24</td> 
+   <td width="375" style="border-top: none; border-left: none;">中国国家博物馆—中国人民大学国家革命文物协同研究中心</td> 
+   <td style="border-top:none;border-left:none">张传波</td> 
+   <td style="border-top:none;border-left:none">62511461</td> 
+   <td style="border-top:none;border-left:none">zhangchuanbo2016@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">25</td> 
+   <td style="border-top:none;border-left:none">数据库与商务智能教育部工程研究中心</td> 
+   <td style="border-top:none;border-left:none">张晓莹</td> 
+   <td style="border-top:none;border-left:none">62510649</td> 
+   <td style="border-top:none;border-left:none">xiaoyingzhang1987@126.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">26</td> 
+   <td style="border-top:none;border-left:none">铸牢中华民族共同体意识研究基地</td> 
+   <td style="border-top:none;border-left:none">李茹茹</td> 
+   <td style="border-top:none;border-left:none">18513615299</td> 
+   <td style="border-top:none;border-left:none">17335150512@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">27</td> 
+   <td style="border-top:none;border-left:none">欧盟研究中心</td> 
+   <td style="border-top:none;border-left:none">宋宝雯</td> 
+   <td style="border-top:none;border-left:none">62511232</td> 
+   <td style="border-top:none;border-left:none">songbw@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">28</td> 
+   <td style="border-top:none;border-left:none">文化品牌评测技术文化和旅游部重点实验室</td> 
+   <td style="border-top:none;border-left:none">张孟曦</td> 
+   <td style="border-top:none;border-left:none">62519147</td> 
+   <td style="border-top:none;border-left:none">971657034@qq.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">29</td> 
+   <td style="border-top:none;border-left:none">文化产业研究院</td> 
+   <td style="border-top:none;border-left:none">张孟曦</td> 
+   <td style="border-top:none;border-left:none">62519147</td> 
+   <td style="border-top:none;border-left:none">971657034@qq.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">30</td> 
+   <td style="border-top:none;border-left:none">北京高校思想政治理论课高精尖创新中心</td> 
+   <td style="border-top:none;border-left:none">李英</td> 
+   <td style="border-top:none;border-left:none">62516559</td> 
+   <td style="border-top:none;border-left:none">932265402@qq.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">31</td> 
+   <td style="border-top:none;border-left:none">首都发展与战略研究院</td> 
+   <td style="border-top:none;border-left:none">赵静</td> 
+   <td style="border-top:none;border-left:none">62519962</td> 
+   <td style="border-top:none;border-left:none">20189456@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">32</td> 
+   <td style="border-top:none;border-left:none">北京接诉即办改革与社会治理创新中心</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">33</td> 
+   <td style="border-top:none;border-left:none">北京人口发展与治理研究创新中心</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">34</td> 
+   <td style="border-top:none;border-left:none">人文北京研究基地</td> 
+   <td style="border-top:none;border-left:none">祝振媛</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none">zhuzhenyuan@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">35</td> 
+   <td style="border-top:none;border-left:none">马克思主义研究基地</td> 
+   <td style="border-top:none;border-left:none">郑吉伟</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none">zhengjw@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style=";height:19px"> 
+   <td height="19" style="border-top: none;">36</td> 
+   <td style="border-top:none;border-left:none">北京社会建设研究基地</td> 
+   <td style="border-top:none;border-left:none">李锁成</td> 
+   <td style="border-top:none;border-left:none">62511143</td> 
+   <td style="border-top:none;border-left:none">lisc@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">37</td> 
+   <td style="border-top:none;border-left:none">中国人民大学21世纪中国马克思主义研究协同创新中心</td> 
+   <td style="border-top:none;border-left:none">石玥</td> 
+   <td style="border-top:none;border-left:none">62516629</td> 
+   <td style="border-top:none;border-left:none">shiyue2018@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="36" style="height:36px"> 
+   <td height="36" style="border-top: none;">38</td> 
+   <td width="375" style="border-left: none;">北京市习近平新时代中国特色社会主义思想研究中心中国人民大学研究基地</td> 
+   <td>石玥</td> 
+   <td style="border-left:none">62516629</td> 
+   <td style="border-top:none">shiyue2018@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">39</td> 
+   <td width="375" style="border-top: none; border-left: none;">中国统一战线理论研究会政党理论北京研究基地</td> 
+   <td style="border-top:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none"><br></td> 
+  </tr> 
+  <tr height="19" style=";height:19px"> 
+   <td colspan="5" height="19" width="864" style="border-right-width: 1px; border-right-color: black;">教学科研支持单位</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" width="47" style="border-top: none;">序号</td> 
+   <td width="375" style="border-top: none; border-left: none;">单位名称</td> 
+   <td width="79" style="border-top: none; border-left: none;">科研秘书</td> 
+   <td width="120" style="border-top: none; border-left: none;">电话</td> 
+   <td width="244" style="border-top: none; border-left: none;">E-mail</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">1</td> 
+   <td style="border-top:none;border-left:none">图书馆</td> 
+   <td style="border-top:none;border-left:none">席芮</td> 
+   <td style="border-top:none;border-left:none">62516337</td> 
+   <td style="border-top:none;border-left:none">roxie327@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">2</td> 
+   <td style="border-top:none;border-left:none">信息技术中心</td> 
+   <td style="border-top:none;border-left:none">王斌斌</td> 
+   <td style="border-top:none;border-left:none">62516284</td> 
+   <td style="border-top:none;border-left:none">bbw1010@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">3</td> 
+   <td style="border-top:none;border-left:none">美育中心</td> 
+   <td style="border-top:none;border-left:none">张星</td> 
+   <td style="border-top:none;border-left:none">62519536</td> 
+   <td style="border-top:none;border-left:none">cindy_zx@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">4</td> 
+   <td style="border-top:none;border-left:none">评价研究中心</td> 
+   <td style="border-top:none;border-left:none">刘妮娜</td> 
+   <td style="border-top:none;border-left:none">62512097</td> 
+   <td style="border-top:none;border-left:none">ninaliu@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">5</td> 
+   <td style="border-top:none;border-left:none">期刊管理中心</td> 
+   <td style="border-top:none;border-left:none">翟文忠</td> 
+   <td style="border-top:none;border-left:none">62519157</td> 
+   <td style="border-top:none;border-left:none">zhaiwz@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">6</td> 
+   <td style="border-top:none;border-left:none">采购与招标管理中心</td> 
+   <td style="border-top:none;border-left:none">葛静</td> 
+   <td style="border-top:none;border-left:none">62514818</td> 
+   <td style="border-top:none;border-left:none">yuweixing818@163.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">7</td> 
+   <td style="border-top:none;border-left:none">大型科学仪器共享平台</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">8</td> 
+   <td style="border-top:none;border-left:none">档案馆</td> 
+   <td style="border-top:none;border-left:none">田岩</td> 
+   <td style="border-top:none;border-left:none">62512968</td> 
+   <td style="border-top:none;border-left:none">tianyanruc@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">9</td> 
+   <td style="border-top:none;border-left:none">校史馆</td> 
+   <td style="border-top:none;border-left:none">吕鹏军</td> 
+   <td style="border-top:none;border-left:none">82509553</td> 
+   <td style="border-top:none;border-left:none">pengjunlv@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">10</td> 
+   <td style="border-top:none;border-left:none">博物馆</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">11</td> 
+   <td style="border-top:none;border-left:none">校医院</td> 
+   <td style="border-top:none;border-left:none">崔芳囡</td> 
+   <td style="border-top:none;border-left:none">62510090-8226</td> 
+   <td style="border-top:none;border-left:none">cuifangnan@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">12</td> 
+   <td style="border-top:none;border-left:none">餐饮服务中心</td> 
+   <td style="border-top:none;border-left:none">张馨</td> 
+   <td style="border-top:none;border-left:none">62512785</td> 
+   <td style="border-top:none;border-left:none">zhangxin1@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td rowspan="2" height="38" style="border-bottom-width: 1px; border-bottom-color: black; border-top: none;">13</td> 
+   <td rowspan="2" style="border-bottom-width: 1px;border-bottom-color: black;border-top: none">校园建设中心</td> 
+   <td style="border-top:none;border-left:none">徐青</td> 
+   <td style="border-top:none;border-left:none">62513159</td> 
+   <td style="border-top:none;border-left:none">yinglunyang@sohu.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none; border-left: none;">崔永佳</td> 
+   <td style="border-top:none;border-left:none">62511005</td> 
+   <td style="border-top:none;border-left:none">1095906701@qq.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">14</td> 
+   <td style="border-left:none">服务保障中心</td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+   <td style="border-top:none;border-left:none"><br></td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">15</td> 
+   <td style="border-left:none">物业管理中心</td> 
+   <td style="border-top:none;border-left:none">王慎</td> 
+   <td style="border-top:none;border-left:none">62514305</td> 
+   <td style="border-top:none;border-left:none">20190009@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">16</td> 
+   <td style="border-top:none;border-left:none">学宿保障中心</td> 
+   <td style="border-top:none;border-left:none">雒心平</td> 
+   <td style="border-top:none;border-left:none">62511504</td> 
+   <td style="border-top:none;border-left:none">651572684@qq.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">17</td> 
+   <td style="border-top:none;border-left:none">书报资料中心</td> 
+   <td style="border-top:none;border-left:none">杨英伦</td> 
+   <td style="border-top:none;border-left:none">82504550-2505</td> 
+   <td style="border-top:none;border-left:none">xixi_1520@sina.com</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">18</td> 
+   <td style="border-top:none;border-left:none">北京人大文化科技园建设发展有限公司</td> 
+   <td style="border-top:none;border-left:none">韩莹</td> 
+   <td style="border-top:none;border-left:none">82500120</td> 
+   <td style="border-top:none;border-left:none">aries2005@sina.com</td> 
+  </tr> 
+  <tr height="19" style=";height:19px"> 
+   <td height="19" style="">19</td> 
+   <td style="border-top:none;border-left:none">中国人民大学出版社有限公司</td> 
+   <td style="border-top:none;border-left:none">侯心</td> 
+   <td style="border-top:none;border-left:none">62515397</td> 
+   <td style="border-top:none;border-left:none">houqinxinxi@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="">20</td> 
+   <td rowspan="2" style="border-bottom-width: 1px;border-bottom-color: black;border-top: none">明德物业公司</td> 
+   <td style="border-top:none;border-left:none">陈曦</td> 
+   <td style="border-top:none;border-left:none">62514305</td> 
+   <td style="border-top:none;border-left:none">20120060@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="">21</td> 
+   <td style="border-top:none;border-left:none">罗义锦</td> 
+   <td style="border-top:none;border-left:none">82507380</td> 
+   <td style="border-top:none;border-left:none">hanying98@ruc.edu.cn</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="">22</td> 
+   <td style="border-top:none;border-left:none">后勤集团</td> 
+   <td style="border-top:none;border-left:none">罗舒雯</td> 
+   <td style="border-top:none;border-left:none">62511124</td> 
+   <td style="border-top:none;border-left:none">hyx88@163.com</td> 
+  </tr> 
+  <tr height="19" style=";height:19px"> 
+   <td colspan="5" height="19" width="864" style="border-right-width: 1px; border-right-color: black;">教学科研支持单位</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" width="47" style="border-top: none;">序号</td> 
+   <td width="375" style="border-top: none; border-left: none;">单位名称</td> 
+   <td width="79" style="border-top: none; border-left: none;">科研秘书</td> 
+   <td width="120" style="border-top: none; border-left: none;">电话</td> 
+   <td width="244" style="border-top: none; border-left: none;">E-mail</td> 
+  </tr> 
+  <tr height="19" style="height:19px"> 
+   <td height="19" style="border-top: none;">1</td> 
+   <td style="border-top:none;border-left:none">人大附中</td> 
+   <td style="border-top:none;border-left:none">李桦</td> 
+   <td style="border-top:none;border-left:none">62513936</td> 
+   <td style="border-top:none;border-left:none">lihua@rdfz.cn</td> 
+  </tr> 
+ </tbody> 
+</table> 
+<p><br></p>
+						  
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 底部 -->
+
+        <div class="footer">
+            <div class="footer-wrapper">
+                <div class="footer_wrapper_l">
+                    <div class="comprehensive">
+                        <div class="all_management">
+                            <h6>
+                                综合管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1108
+                            </p>
+                            <span>
+                                82509386
+                            </span>
+                        </div>
+                        <div class="project">
+                            <h6>
+                                项目管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1109
+                            </p>
+                            <span>
+                                62511037
+                            </span>
+                        </div>
+                        <div class="Research">
+                            <h6>
+                                研究机构与智库管理办公室
+                            </h6>
+                            <p>
+                                明德主楼1101
+                            </p>
+                            <span>
+                                82509381
+                            </span>
+                        </div>
+                        <div class="Achievements">
+                            <h6>
+                                成果管理办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p class="p1">
+                                明德主楼1107
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62513695
+                            </span>
+                        </div>
+                        <div class="Scientific">
+                            <h6>
+                                科研服务平台办公室
+                            </h6>
+                            <p>
+                            </p>
+                            <p>
+                                学校综合服务中心
+                            </p>
+                            <p>
+                            </p>
+                            <span>
+                                62515625/82501759
+                            </span>
+                        </div>
+                        <div class="cooperation">
+                            <h6>
+                                合作拓展办公室
+                            </h6>
+                            <p>
+                                明德主楼1107
+                            </p>
+                            <span>
+                                82504518
+                            </span>
+                        </div>
+                    </div>
+                    <div class="Support">
+                        <p class="text">
+                            Copyright ©2018中国人民大学科学研究处
+                            <a herf="http://www.soogee.com/">
+                                升星时代提供服务
+                            </a>
+                        </p>
+                        <div class="join">
+                            <div class="bdsharebuttonbox bdshare-button-style0-16" data-bd-bind="1598883181765">
+                                <a class="bds_more" data-cmd="more" href="http://keyan.ruc.edu.cn/#">
+                                </a>
+                                <a class="bds_tsina" data-cmd="tsina" href="http://keyan.ruc.edu.cn/#" title="分享到新浪微博">
+                                </a>
+                                <a class="bds_weixin" data-cmd="weixin" href="http://keyan.ruc.edu.cn/#" title="分享到微信">
+                                </a>
+                                <a class="bds_qzone" data-cmd="qzone" href="http://keyan.ruc.edu.cn/#" title="分享到QQ空间">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_wrapper_r">
+                    <p class="pic">
+                        <img alt="" height="100" src="../../../images/erweima.jpeg" width="100">
+                            <span>
+                                官方微信
+                            </span>
+                        </img>
+                    </p>
+                    <!-- pc隐藏友情连接 -->
+                    <div class="hide_join">
+                        <div class="form_box">
+                            <p>
+                                友情链接
+                                <span>
+                                </span>
+                            </p>
+                        </div>
+                        <ul style="display: none;">
+ 
+                            <li>
+                                <a href="http://www.nopss.gov.cn/">
+                                    全国哲学社会科学工作办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.nsfc.gov.cn/">
+                                    国家自然科学基金委员会
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://onsgep.moe.edu.cn/">
+                                    全国教育科学规划领导小组
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A13/">
+                                    教育部社会科学司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.moe.gov.cn/s78/A16/">
+                                    教育部科学技术司
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.sinoss.net/">
+                                    中国高校人文社会科学信息网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://shekzx.moe.edu.cn/">
+                                    教育部高校社科发展研究中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://cssrac.nju.edu.cn/index.html">
+                                    中国社会科学研究评价中心
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.bjsk.org.cn/">
+                                    北京市社会科学界联合会   北京市哲学社会科学规划办公室
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.gh.bjedu.cn/">
+                                    北京教育科学规划网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://www.ruc.edu.cn">
+                                    中国人民大学官网
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://fo.ruc.edu.cn/">
+                                    中国人民大学财务处
+                                </a>
+                            </li>
+                            <li>
+                                <a href="http://v.ruc.edu.cn/">
+                                    微人大
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        		<script src="../../../js/jquery.min.js">
+        </script>
+        <script src="../../../js/swiper-4.1.6.min.js">
+        </script>
+        <script src="../../../js/jquery.SuperSlide.2.1.1.js" type="text/javascript">
+        </script>
+        <script type="text/javascript">
+            jQuery(".slideTxtBox").slide();
+        </script>
+        <script src="../../../js/moment.js">
+        </script>
+        <script>
+            $(function(){
+        $(".text_conment table").attr('align','center');
+
+    })
+        </script>
+        <script>
+            $(function(){
+    $(".nav_list>ul>li>a").click(function(){
+        $(this).parent().find(">ul").toggle(500);
+     })
+    })
+        </script>
+        <script>
+            window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];
+        </script>
+        <script>
+            $(function(){
+    $(".text_conment>table").attr("width","100%");
+    })
+        </script>
+    <script type="text/javascript">
+    jQuery.ajax({
+        url: '/wm/api/visit/write/channel',
+        type: 'get',
+        data: {
+            siteID: 'a60122d9dfa94581ac8ef87e99a1803c',
+            channelID:'b60723f496314ce181ea68230dd53b1a',
+            channelName:encodeURIComponent("科研秘书通讯录")
+        }
+    })
+</script><script type='text/javascript' src='../../../g_style/g_list.js'></script><script type='text/javascript' src='../../../g_style/b60723f496314ce181ea68230dd53b1a_g_channel_index.js'></script><script src='/cms/web/writeLog.jsp?siteID=0adfa1438c26494f90483faf3432a121&channelID=b60723f496314ce181ea68230dd53b1a' async='async'></script><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

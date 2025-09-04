@@ -1,0 +1,464 @@
+http://xsc.ruc.edu.cn/info/1021/1235.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>关于开展中国人民大学学业辅导项目招标工作的通知-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,关于开展中国人民大学学业辅导项目招标工作的通知" />
+<META Name="description" Content="各相关单位、各学院分党委：为深入贯彻中共北京市委教育工作委员会、北京市教育委员会联合下发的《关于全面推进北京高校学业辅导工作意见》的文件精神，落实学校本科人才培养路线图，深入开展学业辅导活动，营造优良..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',1235,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>关于开展中国人民大学学业辅导项目招标工作的通知</h3>
+            <i>发布日期：2016-10-19　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<div><div><p class="vsbcontent_start">各相关单位、各学院分党委：</p>
+</div><div><p>为深入贯彻中共北京市委教育工作委员会、北京市教育委员会联合下发的《关于全面推进北京高校学业辅导工作意见》的文件精神，落实学校本科人才培养路线图，深入开展学业辅导活动，营造优良学风，帮助学生提升学业水平，积淀厚重底蕴，现以招标形式提供部分经费支持相关单位、学院开展具有针对性的学业辅导活动，请各单位积极组织参加投标工作。现将有关事项通知如下：</p>
+</div><div><p><strong> 一、投标单位</strong></p>
+</div><div><p>此次招标只面向校内各学院、单位进行。各级学生组织、学生社团不能单独投标，须上报指导单位或所在学院，由指导单位或所在学院按照规定流程投标。 </p>
+</div><div><p>此次招标只面向单个学院或单位进行，如多个单位联合举办活动，请自行推选一个单位作为主责单位投标，或合作单位根据各自承担的工作模块分别投标，以便明晰权责、划拨经费、验收成果。</p>
+</div><div><p><strong> 二、投标项目</strong></p>
+</div><div><p>此次招标分为推荐项目和自选项目两类。推荐项目均为现有品牌活动，有明确的内容安排、验收要求及预算额度，通知后附有推荐项目的基本方案。自选项目由各学院、单位在学校学业辅导总体工作目标和指导思路下，结合自身优势、特色和学生需求自行策划,投标单位须提供详细的内容策划、预期成果及预算额度。</p>
+</div><div><p><strong> （一）推荐项目</strong></p>
+</div><div><p><strong> 1. 马克思主义经典研习</strong></p>
+</div><div><p>侧重理想信念教育与发展辅导，旨在通过组织学生精读马克思主义经典的代表性著作，追本溯源，把握马克思主义基本原理；学好马克思主义哲学，学会客观看待事物、正确看待历史，科学把握事物发展方向；学以致用，理论联系实际，研究社会问题，开展社会实践，全面深化对马克思主义原理和中国特色社会主义理论体系的理解和认识，实现对马克思主义及其中国化成果的真学、真懂、真信、真用，进一步树立和增强中国特色社会主义的道路自信、理论自信和制度自信。“红船领航”计划已连续5年开展这一活动，得到学生好评。</p>
+</div><div><p>投标要求：能邀请专业教师指导，需配备专业的经典研习辅导员、指导外出实践调研的小组辅导员，研习规模至少30人。</p>
+</div><div><p>支持经费：按人均100元标准拨付，用于支持图书购买、资料印制、实践租车交通等相关业务费。</p>
+</div><div><p>验收要求：提交经典研习读书报告集，经典研习会和外出实践的照片、新闻、学员感悟，优秀辅导员、优秀小组、优秀学员总结评优结果。</p>
+</div><div><p><strong> 2. “达人来啦”经验分享主题活动及视频节目录制</strong></p>
+</div><div><p>侧重个性化的经验分享，通过设定分享主题，邀请在该主题领域有特别经历、突出成绩的师生前来，以轻松的访谈式综艺节目的形式，分享自己的经历感悟和经验教训，并将节目录制剪辑视频，放在网上供学生点播观看。旨在搭建朋辈交流平台，宣传榜样力量，帮助有需求的同学提升相关领域的技能，应对大学学习生活各方面的挑战。分享内容可以根据学生的需求多元化设计，例如学习、考试、记笔记、时间管理、论文写作、演讲、发表、实践调研、实习、创新创业、国际交流等等均可。</p>
+</div><div><p>投标要求：具有新闻编导、视频剪辑的专业学习背景，参与或组织过访谈类视频节目的团队优先。</p>
+</div><div><p>支持经费：每场专题1000-1500元，包括前期宣传、设备租赁、现场物资等业务费，以及摄影摄像等专业技术人员的部分学生劳务费。</p>
+</div><div><p>验收要求：提交总结材料涵盖活动实施方案、嘉宾访谈问题和环节设计、现场嘉宾问答实录、新闻照片等详实内容；每场活动均须提交一个完整的、剪辑设计后的访谈视频，并配字幕。</p>
+</div><div><p><strong> 3. “手拉手”朋辈辅导补习培训班</strong></p>
+</div><div><p>侧重课业辅导和发展辅导，选拔学习能力突出，在某门课程学习上有突出表现，或具备某方面能力特长，能够承担相关领域教学辅导的学生，以开办朋辈辅导补习培训班的形式，为有需求的同学提供针对性辅导。例如信息学院开办的数学补习班，外国语学院开办的英语培训班，艺术学院开办的艺术教育培训班等。</p>
+</div><div><p>投标要求：由具备组织条件的学院承办相应辅导内容，能招募一批具有相关专业学习背景的辅导人员，根据不同辅导内容，每次辅导班额至少20人次，每学期辅导次数不少于20课时。</p>
+</div><div><p>支持经费：上限5000元，用于支持前期宣传、辅导材料购买、印制、总结评估等业务费。</p>
+</div><div><p>验收要求：总结辅导内容、辅导数字、辅导效果，不少于2000字，提交现场照片、学员反馈调查报告、学员感受等支撑材料。</p>
+</div><div><p><strong> 4. “领航1+1”朋辈学业发展项目</strong></p>
+</div><div><p>侧重课业辅导，旨在满足我校部分在学业上有困难、有需求的同学，帮助他们适应大学学习模式，提高学业成绩。该项目面向全校同学招募一批成绩优良,具备辅导能力,且具有关爱和奉献精神的同学，特别是学生党员，参与这一项目，担任朋辈学业辅导志愿者，主要通过 “1+1”结对帮扶的形式，为同学提供专题辅导服务。</p>
+</div><div><p>投标要求：具有学业辅导活动组织能力的团队，有相关活动经验者优先。</p>
+</div><div><p>支持经费：根据辅导的学生规模，按每学期每个学生100元标准拨付，支持图书资料购买、印制，宣传及总结评估等业务费。</p>
+</div><div><p>验收要求：提交工作总结，涵盖辅导的科目、志愿者、学员名单、组队情况、辅导次数、辅导效果、工作照片等素材，同时，提交学员学习感悟、辅导员经验总结及感受的支撑材料。</p>
+</div><div><p><strong> 5. 学业辅导主题微课程</strong></p>
+</div><div><p>结合不同学院学科特色，针对新生或高年级学生需要了解的学术规范、获取学习资源的方式途径等符合主题要求的内容，例如，围绕入学适应、学习模式转换，学业发展方面容易出现的问题，以及专业入门、课程导学、荐书导读等专题，以一个问题一堂课的形式制作篇幅简短，10至15分钟左右的，内容具有针对性的微课程，方便学生查询、点播学习。课程呈现形式可为视频或动画。</p>
+</div><div><p>投标要求：具有微课策划、视频剪辑的学习背景或能力，参与或组织过微课视频的团队优先。</p>
+</div><div><p>支持经费：每集“微视频”支持1000-1500元，包括：设备租赁、场地布置等业务费，学生技术人员的劳务费等。</p>
+</div><div><p>验收要求：各课程制作团队根据课程点播次数等，结合课程制作经验，提交“微课”总结报告。学业辅导项目主办单位根据实际情况对优秀课程及团队进行奖励。</p>
+</div><div><p><strong> （二）自选项目</strong></p>
+</div><div><p>自选项目应在学校学业辅导总体指导思路下设计，以营造优良学风，帮助学生完成从中学到大学的学习模式转换，提升学业成绩与学习能力，引领学生积淀厚重底蕴为目标。具体内容由各单位、学院结合学科优势、特色及学生需求，自主设计策划。各单位、学院可从学风建设、课程辅导、方法辅导和发展辅导等方面切入策划活动投标。</p>
+</div><div><p><strong> 1. 学风建设类</strong></p>
+</div><div><p>结合科学道德与学风建设总体要求以及学生学习成长需要，从学生的日常学习习惯培养、学术规范意识培养、考试和学术诚信意识培养，以及课堂礼仪、师生礼节等方面入手，开展有针对性的教育辅导活动，塑造优良学风。</p>
+</div><div><p><strong> 2. 课程辅导类</strong></p>
+</div><div><p>针对学生课程学习中的具体困难和问题，开展有针对性的辅导，帮助学生顺利完成课业。主要面向数学、英语、计算机或专业课等重点、难点课程，以及少数民族学生、家庭经济困难等特殊学生群体开展。</p>
+</div><div><p><strong> 3. 方法辅导类</strong></p>
+</div><div><p>可根据不同年级的学生群体设计具体项目，例如，促进新生适应自主学习方式、改进学习方法、养成良好习惯的活动；帮助高年级学生增强学习能力，切实提高学习效果的活动；帮助研究生掌握科学研究方法的项目等等。</p>
+</div><div><p><strong> 4. 发展辅导类</strong></p>
+</div><div><p>着力培养学生的创新精神、实践能力和社会责任感，全面提高综合素质。例如竞赛或调研辅导、学业规划指导、交换学习指导、语言能力辅导、创新创业指导等增强发展能力的辅导活动。可采用讲座、沙龙、主题咨询、工作坊、经验分享会、视频微课等形式。如有上述类别未涵盖的、主题和学业辅导相关的项目，也可参与投标。</p>
+</div><div><p><strong> 三、投标要求</strong></p>
+</div><div><p><strong> （一）投标材料</strong></p>
+</div><div><p><strong> 投标单位须提交投标书（其中须写明实施方案、详细的经费预算，财务报销将严格遵循项目申报的预算明细）。投标书在微人大服务中心上（http://v.ruc.edu.cn/servcenter#/form/draw/6615 ）先填报电子版材料并由单位主管领导（党政副职及以上）签批，并打印生成一份纸质版，由主管领导签字并加盖单位公章，提交至学生处629办公室。</strong></p>
+</div><div><p><strong> （二）投标时间</strong></p>
+</div><div><p><strong> 投标截止日期：2016年10月26日（周三）下午17：00</strong></p>
+</div><div><p>学工部届时将组织相关专家，对各单位投标项目进行评审，投标单位依据实际需求在标书中提出经费申请及详细预算<strong>（此经费可用于业务费、学生或校外人员的劳务费，不得用于支出校内教师人员费）</strong>，学工部对经费预算进行审批，并在公布中标结果时予以公布。</p>
+</div><div><p><strong> 四、项目管理</strong></p>
+</div><div><p>以上项目由中国人民大学党委学生工作部（处）按照相关管理办法具体管理。</p>
+</div><div><p>项目批准后，中标者要按照有关要求，认真组织实施，努力形成卓有成效的学业辅导工作机制。经费划拨后，由项目管理方根据成果提交情况进行验收，验收不合格者视程度停止1-2年的申办资格。</p>
+</div><div><p>活动举办时须在微人大学务中心创建活动，分类选择学业辅导类活动，发布提交所在单位审核，积分认证提交学生处金添处理，活动结束后一周内在学务中心所创建活动中发布新闻，按照验收要求提交总结及项目成果至学生处629办公室，同时将电子版照片及总结材料发送至学生工作部公邮rucxuegongbu@163.com，主题请注明“学业辅导项目结项”。</p>
+</div></div><div> </div><div><p>附件：<a href="/__local/5/CF/AB/9E95EDC49B16C0898F6520F160B_B3181ED9_9FA4.docx?e=.docx">各推荐项目基本方案指南下载</a></p>
+</div><div><p>联系人：金添 联系电话：62512772</p>
+</div><div><p>党委学生工作部 </p>
+<p class="vsbcontent_end">2016年10月13日</p>
+</div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

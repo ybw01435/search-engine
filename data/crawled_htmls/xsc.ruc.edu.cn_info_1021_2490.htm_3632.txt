@@ -1,0 +1,600 @@
+http://xsc.ruc.edu.cn/info/1021/2490.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>“学习党史，坚定信念”第四届国情知识竞赛晋级复赛名单-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,“学习党史,坚定信念”第四届国情知识竞赛晋级复赛名单" />
+<META Name="description" Content="晋级复赛名单（按照初赛得分排序）排名队名队员1队员2队员31党史悟昔陈媛孔维烨庹晓芹2虹霓跃进倪霄汉罗鸿廖越3无名小草王斯璇郑易林王斌4云中山河彭春杨王鹏李骁5红星闪闪翟福生刘琨..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',2490,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>“学习党史，坚定信念”第四届国情知识竞赛晋级复赛名单</h3>
+            <i>发布日期：2011-05-19　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<div><div><p class="vsbcontent_start">晋级复赛名单</p>
+<p>（按照初赛得分排序）</p>
+<table align="center"><tr><td><p>排名</p>
+</td><td><p>队名</p>
+</td><td><p>队员1</p>
+</td><td><p>队员2</p>
+</td><td><p>队员3</p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>党史悟昔</p>
+</td><td><p>陈媛</p>
+</td><td><p>孔维烨</p>
+</td><td><p>庹晓芹</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>虹霓跃进</p>
+</td><td><p>倪霄汉</p>
+</td><td><p>罗鸿</p>
+</td><td><p>廖越</p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>无名小草</p>
+</td><td><p>王斯璇</p>
+</td><td><p>郑易林</p>
+</td><td><p>王斌</p>
+</td></tr><tr><td><p>4</p>
+</td><td><p>云中山河</p>
+</td><td><p>彭春杨</p>
+</td><td><p>王鹏</p>
+</td><td><p>李骁</p>
+</td></tr><tr><td><p>5</p>
+</td><td><p>红星闪闪</p>
+</td><td><p>翟福生</p>
+</td><td><p>刘琨仑</p>
+</td><td><p>刘春林</p>
+</td></tr><tr><td><p>6</p>
+</td><td><p>良驹添翼</p>
+</td><td><p>张翼鹏</p>
+</td><td><p>管田欣</p>
+</td><td><p>傅晓骏</p>
+</td></tr><tr><td><p>7</p>
+</td><td><p>壮哉华夏</p>
+</td><td><p>郑东晚</p>
+</td><td><p>李垚</p>
+</td><td><p>戈弋</p>
+</td></tr><tr><td><p>8</p>
+</td><td><p>新闻小组</p>
+</td><td><p>江政奇</p>
+</td><td><p>陈国韵</p>
+</td><td><p>王世卓</p>
+</td></tr><tr><td><p>9</p>
+</td><td> 
+</td><td><p>王芳</p>
+</td><td><p>顾飞飞</p>
+</td><td><p>常青</p>
+</td></tr><tr><td><p>10</p>
+</td><td><p>组工联队</p>
+</td><td><p>李晓阳</p>
+</td><td><p>郑日强</p>
+</td><td><p>武勐</p>
+</td></tr><tr><td><p>11</p>
+</td><td><p>10级1队</p>
+</td><td><p>史代罗</p>
+</td><td><p>高长健</p>
+</td><td><p>王伟民</p>
+</td></tr><tr><td><p>12</p>
+</td><td> 
+</td><td><p>孙雪</p>
+</td><td><p>肖一凡</p>
+</td><td><p>黄志刚</p>
+</td></tr><tr><td><p>13</p>
+</td><td><p>五星战队</p>
+</td><td><p>刘长鑫</p>
+</td><td><p>刘文举</p>
+</td><td><p>蔡啸天</p>
+</td></tr><tr><td><p>14</p>
+</td><td> 
+</td><td><p>张琬琦</p>
+</td><td><p>荆伟</p>
+</td><td><p>郑沁仪</p>
+</td></tr><tr><td><p>15</p>
+</td><td><p>战旗</p>
+</td><td><p>贾元昊</p>
+</td><td><p>张弛</p>
+</td><td><p>孙玥</p>
+</td></tr><tr><td><p>16</p>
+</td><td><p>10级3队</p>
+</td><td><p>杜家丞</p>
+</td><td><p>王乔</p>
+</td><td><p>张雪君</p>
+</td></tr><tr><td><p>17</p>
+</td><td><p>红旗飘飘</p>
+</td><td><p>刘睿</p>
+</td><td><p>严诗喆</p>
+</td><td><p>董思捷</p>
+</td></tr><tr><td><p>18</p>
+</td><td><p>10级2队</p>
+</td><td><p>渠爽</p>
+</td><td><p>李若辰</p>
+</td><td><p>张萌</p>
+</td></tr><tr><td><p>19</p>
+</td><td><p>南湖队</p>
+</td><td><p>张靖乐</p>
+</td><td><p>向婷</p>
+</td><td><p>王雪</p>
+</td></tr><tr><td><p>20</p>
+</td><td><p>苦难辉煌</p>
+</td><td><p>熊海君</p>
+</td><td><p>姬泰然</p>
+</td><td><p>钟徐楼芳</p>
+</td></tr><tr><td><p>21</p>
+</td><td><p>历史2010</p>
+</td><td><p>张翼</p>
+</td><td><p>姚婷</p>
+</td><td><p>王玖玲</p>
+</td></tr><tr><td><p>21</p>
+</td><td><p>人大紫</p>
+</td><td><p>王奕韬</p>
+</td><td><p>高翯</p>
+</td><td><p>蔡露茜</p>
+</td></tr><tr><td><p>23</p>
+</td><td><p>温古知新队</p>
+</td><td><p>吴储岐</p>
+</td><td><p>王坤</p>
+</td><td><p>齐志明</p>
+</td></tr><tr><td><p>23</p>
+</td><td><p>党史2班队</p>
+</td><td><p>吴文珑</p>
+</td><td><p>魏志奇</p>
+</td><td><p>杨海亮</p>
+</td></tr><tr><td><p>23</p>
+</td><td><p>历史2009</p>
+</td><td><p>王申</p>
+</td><td><p>张轲</p>
+</td><td><p>余甜</p>
+</td></tr><tr><td><p>26</p>
+</td><td><p>和谐号</p>
+</td><td><p>李晓伟</p>
+</td><td><p>赵茂林</p>
+</td><td><p>姜佳星</p>
+</td></tr><tr><td><p>27</p>
+</td><td><p>爱国者</p>
+</td><td><p>梁音</p>
+</td><td><p>罗盘</p>
+</td><td><p>娄赛赛</p>
+</td></tr><tr><td><p>28</p>
+</td><td><p>三人行</p>
+</td><td><p>郑绚彩</p>
+</td><td><p>李明远</p>
+</td><td><p>李享</p>
+</td></tr><tr><td><p>29</p>
+</td><td><p>延安红</p>
+</td><td><p>李晶</p>
+</td><td><p>谷祥楚</p>
+</td><td><p>招佩玲</p>
+</td></tr><tr><td><p>29</p>
+</td><td> 
+</td><td><p>刘欢</p>
+</td><td><p>潘翰旻</p>
+</td><td><p>袁雅珵</p>
+</td></tr><tr><td><p>31</p>
+</td><td><p>三面红旗</p>
+</td><td><p>黄铭建</p>
+</td><td><p>郭栋</p>
+</td><td><p>贾子赫</p>
+</td></tr><tr><td><p>32</p>
+</td><td><p>所向披靡</p>
+</td><td><p>刘轶</p>
+</td><td><p>刘发为</p>
+</td><td><p>孙润男</p>
+</td></tr><tr><td><p>33</p>
+</td><td><p>红色接班人</p>
+</td><td><p>邵丹梅</p>
+</td><td><p>李龙</p>
+</td><td><p>周启泰</p>
+</td></tr><tr><td><p>34</p>
+</td><td><p>09级国商班</p>
+</td><td><p>卿峰</p>
+</td><td><p>谢雪迪</p>
+</td><td><p>晏宏标</p>
+</td></tr><tr><td><p>34</p>
+</td><td> 
+</td><td><p>姚立鑑</p>
+</td><td><p>章晶晶</p>
+</td><td><p>章演</p>
+</td></tr><tr><td><p>36</p>
+</td><td><p>新广之家</p>
+</td><td><p>柏莹</p>
+</td><td><p>高健</p>
+</td><td><p>袁也</p>
+</td></tr><tr><td><p>36</p>
+</td><td><p>红茶</p>
+</td><td><p>章坚彬</p>
+</td><td><p>赖丙阳</p>
+</td><td><p class="vsbcontent_end">李彦志</p>
+</td></tr></table> 
+</div></div>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>

@@ -1,0 +1,416 @@
+http://xsc.ruc.edu.cn/ztzl/xskx/bdtj.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>报到条件-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../dpzw.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1407,'/dpzw.jsp',-1,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1407" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1407" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/a663094cb7881bfef8380fed2ff2e53.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+专题专栏</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../ztzl.htm">专题专栏</a>
+
+                 -&gt; 
+                <a href="../xskx.htm">新生开学</a>
+
+                 -&gt; 
+                <a href="bdtj.htm">报到条件</a>
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="http://zt.bjcipt.com/zzx/index.html" class="s1">北京中轴线上的大思政课</a>
+</li>
+     <li><a href="http://zt.bjcipt.com/dgbj/index.html" class="s1">大国边疆”育人工程</a>
+</li>
+     <li><a href="http://xsc.ruc.edu.cn/yzs_sq.htm" class="s1">“一站式”社区</a>
+</li>
+     <li><a href="../zbgz.htm" class="s1">征兵工作</a>
+</li>
+     <li><a href="../xsjx.htm" class="s1">学生军训</a>
+</li>
+     <li><a href="../jskjx.htm" class="s1">军事课教学</a>
+</li>
+     <li><a href="../lxrd1.htm" class="s1">励学人大</a>
+</li>
+     <li><a href="../xskx.htm" class="s1">新生开学</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+报到条件</h2></div>
+
+<div class="ny_right_con">
+<div class="dpzw">
+
+
+
+
+<script language="javascript" src="/system/resource/js/ajax.js"></script><script language="javascript">_getBatchClickTimes('null',1472610366,'wbnews','u11')</script>
+<script>function seeContenta11(contentid,size,displayid){	document.getElementById(contentid).innerHTML = '[';	for(var i=0;i<=size;i++){		var allcontentid = contentid+(i+1);		if(allcontentid==displayid){			document.getElementById(contentid).innerHTML += " <span id='"+allcontentid+"' name='"+allcontentid+"'  >"+(i+1)+"</span> ";			document.getElementById(displayid).style.display = 'block';		}else{			document.getElementById(contentid).innerHTML += " <span style='cursor:pointer' id='"+allcontentid+"' name='"+allcontentid+"' onclick=seeContenta11('"+contentid+"','"+size+"','"+allcontentid+"')  >"+(i+1)+"</span> ";			document.getElementById(allcontentid).style.display = 'none';		}	}	document.getElementById(contentid).innerHTML += ']';}</script>
+<script language="javascript" src="/system/resource/js/news/mp4video.js"></script>
+<script>_addDynClicks('wbnews',1472610366,5009)</script>
+<p>
+   
+    <div id="vsb_content_5009_u111"><div id="vsb_content"><p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><strong>一</strong><strong>、</strong><strong>符合什么防疫条件</strong><strong>，</strong><strong>可以到校</strong><strong>？</strong></span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><strong><span style="font-family: 宋体;">（一）</span></strong><strong><span style="font-family: 宋体;">到校</span></strong><strong><span style="font-family: 宋体;">前所在区域</span></strong></span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><strong><span style="font-family: 宋体;">1.</span></strong><strong><span style="font-family: 宋体;">到</span></strong><strong><span style="font-family: 宋体;"><span style="font-family: 宋体;">校前</span>7天内一直在京的同学</span></strong></span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-size: 18px; font-family: 宋体;">（</span><span style="font-family: 宋体, SimSun; font-size: 18px;">1）在京内低风险区域及无疫情风险区域的同学，完成入校前连续7天健康打卡，持48小时内核酸检测阴性证明和“双绿码”（北京健康宝绿码、通信大数据行程绿码）到校；</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-size: 18px; font-family: 宋体;">（</span><span style="font-family: 宋体, SimSun; font-size: 18px;">2）在京内中高风险区域的同学暂不安排到校。</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><strong><span style="font-family: 宋体;">2.</span></strong><strong><span style="font-family: 宋体;">到</span></strong><strong><span style="font-family: 宋体;"><span style="font-family: 宋体;">校前</span>7天内有京外旅居经历的同学</span></strong></span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><span style="font-size: 21px; font-family: 宋体;">（</span>1）符合北京市进京防疫政策；</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><span style="font-size: 21px; font-family: 宋体;">（</span>2）7天内有1例及以上本土新冠病毒感染者或中高风险区所在县（市、区、旗）旅居史的同学暂不安排到校；</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><span style="font-size: 21px; font-family: 宋体;">（</span>3）无以上情况的同学，入校前连续7天完成健康打卡，持48小时内核酸检测阴性证明和“双绿码”到京；持48小时内核酸检测阴性证明和“双绿码”到校。</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><strong><span style="font-family: 宋体;">（二）</span></strong><strong><span style="font-family: 宋体;">到校</span></strong><strong><span style="font-family: 宋体;">前健康状况或风险情况</span></strong></span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;">1.本人或共同居住人目前为确诊病例、无症状感染者、密接、密接的密接、高风险人群或涉疫场所暴露人员的，暂不安排到校；</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;">2.本人或共同居住人有发热、干咳、乏力、嗅觉减退、味觉减退、鼻塞、流涕、咽痛、结膜炎、肌痛和腹泻等症状的，暂不安排到校；症状消失后，须完成入校前连续7天健康打卡。</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><strong style="font-family: 宋体, SimSun; font-size: 18px;"><span style="font-family: 宋体;">二</span></strong><strong style="font-family: 宋体, SimSun; font-size: 18px;"><span style="font-family: 宋体;">、</span></strong><strong style="font-family: 宋体, SimSun; font-size: 18px;"><span style="font-family: 宋体;">到校</span></strong><strong style="font-family: 宋体, SimSun; font-size: 18px;"><span style="font-family: 宋体;">前需做哪些准备？</span></strong><br /></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><strong><span style="font-family: 宋体;">1.7天健康打卡，减少流动聚集。</span></strong><span style="font-family: 宋体;"><span style="font-family: 宋体;">到校前须连续</span>7天在“疫情防控通”打卡，非必要不流动、不聚集；如出现不符合到校条件的情况，请第一时间向学院（书院）报告并暂停到校。</span></span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><strong><span style="font-family: 宋体;">2.提交系统申请，签署防疫承诺。</span></strong><span style="font-family: 宋体;"><span style="font-family: 宋体;">提前在微人大</span>“进出校预约系统”提交申请，登记各项必要信息（出发地、行动路线、交通工具等），选择“秋季学期到<span style="font-family: 宋体;">校住宿</span>”，上传核酸检测阴性证明和“双绿码”信息，签署防疫承诺书。</span></span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><strong><span style="font-family: 宋体;">3.提前做好核酸，路途做好防护。</span></strong><span style="font-family: 宋体;">同学们在出发前要按照北京市进京政策做好核酸检测，在途中做好个人防护。全程科学<span style="font-family: 宋体;">佩戴</span>N95口罩，做好手部消毒。</span></span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><strong><span style="font-family: 宋体;">三</span></strong><strong><span style="font-family: 宋体;">、</span></strong><strong><span style="font-family: 宋体;">到</span></strong><strong><span style="font-family: 宋体;">校后有哪些注意事项？</span></strong></span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体; font-size: 18px;">1.到校后应严格遵守学校疫情防控管理规定，做好日常防护和健康管理。根据上级要求，所有到校住宿的同学们到校后7天内为健康观察期，应进行“7天5检”（原则上为第1、2、3、5、7天），原则上不出校、不出京，尽可能减少流动和聚集。到京7天内不聚餐聚会。</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体; font-size: 18px;">2.同学们到校7天后按照常态化疫情防控管理，按要求进行核酸检测。同学们应配合学院（书院）做好核酸检测情况统计，避免漏检漏计。</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体; font-size: 18px;">3.到校后若收到疾控部门通知或发现有涉疫行程的，须及时向学院（书院）报告，按要求采取相应健康管理措施。</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;"><strong><span style="font-family: 宋体;">四</span></strong><strong><span style="font-family: 宋体;">、苏州校区学子有什么需要注意的吗？</span></strong></span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><span style="font-family: 宋体, SimSun; font-size: 18px;">苏州校区学生到校工作安排，由校区根据属地要求和实际情况，自行制订。</span></p>
+<p style="font-family: calibri;font-size: 16px;text-indent: 0;white-space: normal;padding: 0;line-height: 40px"><strong><span style="font-family: 宋体, SimSun; font-size: 18px;">五、<span style="font-family: 宋体, SimSun; font-size: 18px;">境外学生到校要求另行通知。</span></span></strong></p>
+<p style="font-family: calibri;font-size: 16px;white-space: normal;padding: 0;line-height: 40px"><br /></p>
+<p><br /></p></div></div>
+    <span id="vsb_content_5009_u11" name="vsb_content_5009_u11"></span><br /><br />
+    
+</p>
+
+
+</div>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+
+</body>
+</html>

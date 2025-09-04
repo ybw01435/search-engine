@@ -1,0 +1,524 @@
+http://xsc.ruc.edu.cn/info/1021/1457.htm
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>关于转发教育部思想政治工作司《关于举办“第七届全国高校辅导员年度人物”评选活动的通知》的通知-党委学生工作部（处）</title><META Name="keywords" Content="党委学生工作部（处）,通知公告,关于转发教育部思想政治工作司《关于举办“第七届全国高校辅导员年度人物”评选活动的通知》的通知" />
+<META Name="description" Content="各学院分党委、相关部处：为深入贯彻落实党的十八大和十八届三中、四中全会精神及习近平总书记系列重要讲话精神，选树辅导员先进典型，宣传辅导员先进事迹，展示全国高校辅导员队伍建设优秀成果，激励广大高校辅导员..." />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../../style/style.css" />
+<link rel="stylesheet" href="../../style/pc.css" />
+<link rel="stylesheet" href="../../style/ipad.css" />
+<link rel="stylesheet" href="../../style/iphone.css" />
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">  
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<script type="text/javascript" src="../../js/TouchSlide.js"></script>
+<script src="../../js/bdtxk.js" type="text/javascript"></script>
+<!--<script src="js/zy.js" type="text/javascript"></script>!-->
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e78475150555742000100004254 -->
+<link rel="stylesheet" type="text/css" href="../../bqcontent.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1021,'/bqcontent.jsp',1457,1472610366)</script>
+</head>
+
+<body>
+ <!-- 头部 -->
+<div id="nav-over"></div>
+<div class="top">
+<div class="w1200">
+<div class="sjlogo">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+        
+               
+                        <a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1472610366, 42313)">
+                            <img src="../../images/sjlogo.png">
+                        </a>  
+                
+        
+</div>
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+<div class="fr">
+<div class="sj"><script language="javascript" src="/system/resource/js/calendar/simple.js"></script>               
+<script language="JavaScript">
+//阳历
+var c_Calendar205840EnDateString;
+
+var c_Calendar205840WeekDayString;
+
+//阴历
+var c_Calendar205840CnDateString;
+//节气
+var c_Calendar205840JQString;
+//年
+var c_Calendar205840YearString;
+//月
+var c_Calendar205840MonthString;
+//日
+var c_Calendar205840DayString;
+//周
+var c_Calendar205840WeekString;
+//显示
+var c_Calendar205840ShowString;
+function RunGLNL205840()
+{          
+    var  sc =new Simple_Calendar ();
+    sc.init();
+    c_Calendar205840CnDateString=sc.getCnDateString();
+    c_Calendar205840WeekDayString=sc.getCalendarWeekString();
+    c_Calendar205840JQString=sc.getJQString();
+    c_Calendar205840EnDateString=sc.getEnDateString();
+    c_Calendar205840YearString=sc.getYearString();
+    c_Calendar205840MonthString=sc.getMonthString();
+    c_Calendar205840DayString=sc.getDayString();
+    c_Calendar205840WeekString=sc.getWeekString();
+    c_Calendar205840ShowString= "";
+}
+RunGLNL205840();
+      
+c_Calendar205840ShowString+=c_Calendar205840EnDateString; 
+c_Calendar205840ShowString+="&nbsp;&nbsp;"+c_Calendar205840WeekDayString; 
+
+
+
+</script>
+<div id="c_lunar205840" class="fontstyle205840"></div>
+<script>
+	document.getElementById("c_lunar205840").innerHTML = c_Calendar205840ShowString;
+</script>
+</div>
+<div class="ss"> <script type="text/javascript">
+    function _nl_ys_check1(){
+        
+        var keyword = document.getElementById('showkeycode205819').value;
+        if(keyword==null||keyword==""||keyword.trim()=='请输入关键字'){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205819").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205819").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205819").value = base64.encode(document.getElementById("lucenenewssearchkey205819").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205819"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au3a" name="au3a" onsubmit="return _nl_ys_check1()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205819" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205819" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205819" name="searchScope" value="1">
+<input name="showkeycode" id="showkeycode205819" class="ssk" type="text" value="请输入关键字 " onfocus="this.value=''" onblur="if (this.value ==''){value='请输入关键字'}" />
+ <input class="search_btn" type="image" src="../../images/ss.png" width="16" height="16" align="absmiddle" style="cursor: hand" />
+ 
+</form><script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/formfunc.js"></script>
+</div>
+</div>
+ <div class="navHome"><a href="#"><img src="../../images/ico5.png"></a></div>
+ <div class="icon-search"><img src="../../images/ico_s.png"></div>
+<div class="search clearfix" style="display: none">
+
+        <div class="wp-search clearfix">
+<script type="text/javascript">
+    function _nl_ys_check(){
+        
+        var keyword = document.getElementById('showkeycode205820').value;
+        if(keyword==null||keyword==""){
+            alert("请输入你要检索的内容！");
+            return false;
+        }
+        if(window.toFF==1)
+        {
+            document.getElementById("lucenenewssearchkey205820").value = Simplized(keyword );
+        }else
+        {
+            document.getElementById("lucenenewssearchkey205820").value = keyword;            
+        }
+        var  base64 = new Base64();
+        document.getElementById("lucenenewssearchkey205820").value = base64.encode(document.getElementById("lucenenewssearchkey205820").value);
+        new VsbFormFunc().disableAutoEnable(document.getElementById("showkeycode205820"));
+        return true;
+    } 
+</script>
+<form action="../../ssjgy.jsp?wbtreeid=1021" method="post" id="au4a" name="au4a" onsubmit="return _nl_ys_check()" style="display: inline">
+ <input type="hidden" id="lucenenewssearchkey205820" name="lucenenewssearchkey" value=""><input type="hidden" id="_lucenesearchtype205820" name="_lucenesearchtype" value="1"><input type="hidden" id="searchScope205820" name="searchScope" value="0">
+<div class="search-input"><input class="search-title" value="请输入关键字进行搜索 " onfocus="this.value=''" onblur="if (value ==''){value='请输入关键字进行搜索'}" name="showkeycode" id="showkeycode205820"></div>
+<div class="search-btn"><input class="search-submit" type="image" src="../../images/ss.png" align="absmiddle" style="cursor: hand" /></div>
+</form>
+
+</div>
+
+    </div>
+
+
+</div>
+</div>
+<!-- 头部 end--> 
+ 
+ 
+ 
+<div class="menunav">
+<div class="nav_c">
+<ul>
+    <li class="hover"><a href="../../index.htm">首页</a>
+</li>
+    <li><a href="../../bmjj.htm">部门简介</a>
+</li>
+    <li><a href="../../sxjy.htm">思想教育</a>
+</li>
+    <li><a href="http://zz.ruc.edu.cn/" target="_blank">奖励资助</a>
+</li>
+    <li><a href="../../xlzx1.htm">心理咨询</a>
+</li>
+    <li><a href="../../xjgl2.htm">学籍管理</a>
+</li>
+    <li><a href="../../dwjs.htm">队伍建设</a>
+</li>
+    <li><a href="../../xyfd.htm">学业辅导</a>
+</li>
+    <li><a href="../../gfjy.htm">国防教育</a>
+</li>
+    <li><a href="../../yzs_sq.htm">“一站式”社区</a>
+</li>
+</ul>
+</div>  
+</div>
+
+ 
+<div class="ban" style="background-image: url(../../images/ban4.jpg)"> </div>
+<div class="nybox">
+<div class="w1200">
+<div class="ny_left_top">
+
+
+
+首页</div>
+<div class="nytit">
+<b>您当前所在的位置：</b>        
+                <a href="../../index.htm">首页</a>
+
+                 -&gt; 
+                <a href="../../index/tzgg.htm">通知公告</a>
+
+                 -&gt; 
+                正文
+</div>
+<div class="clear"></div>
+</div>
+
+</div>
+
+
+<div class="ny">
+  <div class="ny_left">
+<div class="snav">
+<ul>
+     <li><a href="../../index/bszn.htm" class="s1">办事指南</a>
+</li>
+     <li><a href="../../index/tzgg.htm" class="s1">通知公告</a>
+</li>
+     <li><a href="../../index/xwzx.htm" class="s1">新闻资讯</a>
+</li>
+</ul>
+<div class="clear"></div>
+    </div>
+
+</div>
+
+<div class="ny_right">
+ <div class="nytit1 mt15"><h2 style="background:#fff; padding-right:10px">
+
+
+
+通知公告</h2></div>
+
+<div class="ny_right_con">
+
+
+<script language="javascript" src="../../_dwr/interface/NewsvoteDWR.js"></script><script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="/system/resource/js/news/newscontent.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><form name="_newscontent_fromname"><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script>
+    
+<div class="biaoqian">
+<h2>标签</h2>
+<ul>
+
+</ul>
+
+</div>
+
+
+
+<div class="content1">
+<div class="content-title1">
+          <h3>关于转发教育部思想政治工作司《关于举办“第七届全国高校辅导员年度人物”评选活动的通知》的通知</h3>
+            <i>发布日期：2014-12-15　　 　</i>
+        </div>
+
+   
+    
+<div class="content-con1">
+    <div id="vsb_content"><div class="v_news_content">
+<p class="vsbcontent_start">各学院分党委、相关部处：</p>
+<p>为深入贯彻落实党的十八大和十八届三中、四中全会精神及习近平总书记系列重要讲话精神，选树辅导员先进典型，宣传辅导员先进事迹，展示全国高校辅导员队伍建设优秀成果，激励广大高校辅导员认真履行立德树人的崇高使命，推进辅导员队伍专业化、职业化建设，教育部思想政治工作司下发了《关于举办“第七届全国高校辅导员年度人物”评选活动的通知》（教思政司函【2014】58号），现予以转发，请各学院分党委认真领会通知精神。根据文件要求，为进一步加强我校辅导员专业化、职业化建设，提升我校辅导员整体水平，我校将遴选辅导员参加评选活动，请各学院分党委、相关部处积极组织筹划。</p>
+<p>一、各学院、相关部处可推荐一名辅导员（班主任）参与评选。报名参评辅导员（班主任）原则上连续从事辅导员（班主任）工作时间不低于三年。被推荐的辅导员（班主任）应提交相关材料，供学校作推荐参考，具体材料包括：1、报名表（附件一）、2、事迹材料（3000字以内，分为个人简历、工作情况、所获省级及以上奖励等三部分，主标题要凝练推荐人选事迹的主要特点，副标题为“XX学校辅导员XXX事迹材料”）和数码照片（证件照和生活照各1张）。上述材料电子版即可。提交截止2015年1月9日，材料请发送fdy@ruc.edu.cn。</p>
+<p>二、学校将根据学院提交的报名表及相关材料，对辅导员进行综合评价，并择优推荐参加第七届全国高校辅导员年度人物评选。</p>
+<p><a href="/__local/C/5E/48/59E32B766B456B2561B8925FA6F_2B61173A_F6A0.docx?e=.docx">附件一：《高校辅导员年度人物中国人民大学评选报名表》</a></p>
+<p><a href="/__local/9/7C/0E/3CBE4280887D562F2B50A236289_C4A51222_1A112.docx?e=.docx">附件二：《教育部思想政治工作司关于举办“第七届全国高校辅导员年度人物”评选活动的通知》</a></p>
+<p>（联系人：任宪伟 电话：62512596）</p>
+<p>党委学生工作部</p>
+<p>2014年12月15日</p>
+<p>附件一：</p>
+<p>高校辅导员年度人物中国人民大学评选报名表</p>
+<p>填表日期： 年 月 日</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" width="474"><tr><td><p>姓 名</p>
+</td><td colspan="2"> 
+</td><td><p>性别</p>
+</td><td> 
+</td><td><p>民族</p>
+</td><td colspan="2"> 
+</td><td colspan="2" rowspan="4"><p>照片</p>
+</td></tr><tr><td><p>出生年月</p>
+</td><td colspan="2"> 
+</td><td><p>学校</p>
+</td><td colspan="4"> 
+</td></tr><tr><td><p>院 系</p>
+</td><td colspan="2"> 
+</td><td><p>现任</p>
+<p>职务</p>
+</td><td colspan="4"> 
+</td></tr><tr><td><p>职 称</p>
+</td><td colspan="2"> 
+</td><td><p>岗位</p>
+<p>性质</p>
+</td><td colspan="4"><p>□ 专职</p>
+<p>□ 兼职</p>
+</td></tr><tr><td><p>政治面貌</p>
+</td><td> 
+</td><td><p>学历</p>
+</td><td colspan="2"> 
+</td><td colspan="3"><p>学 位</p>
+</td><td colspan="2"> 
+</td></tr><tr><td><p>连续担任辅导员时间</p>
+</td><td colspan="4"><p>① 年 月— 年 月；② 年 月— </p>
+<p>年 月；③ 年 月— 年 月。</p>
+</td><td colspan="3"><p>2014年负责班级和学生数</p>
+</td><td colspan="2"> 
+</td></tr><tr><td colspan="2"><p>参加省级以上培训情况</p>
+</td><td colspan="8"> 
+</td></tr><tr><td rowspan="3"><p>联系方式</p>
+</td><td><p>手机</p>
+</td><td colspan="2"> 
+</td><td colspan="3"><p>办公电话</p>
+</td><td colspan="3"> 
+</td></tr><tr><td><p>Email</p>
+</td><td colspan="8"> 
+</td></tr><tr><td><p>地址</p>
+</td><td colspan="5"> 
+</td><td colspan="2"><p>邮编</p>
+</td><td> 
+</td></tr><tr><td><p>事迹简介</p>
+<p>(限300字)</p>
+</td><td colspan="9"> 
+</td></tr><tr><td><p>工作简历</p>
+</td><td colspan="9"> 
+</td></tr><tr><td><p>本人获得校级以上奖励情况</p>
+</td><td colspan="9"> 
+</td></tr><tr><td><p>所带班级及学生获奖校级以上奖励情况</p>
+</td><td colspan="9"> 
+</td></tr><tr><td><p>本人签名</p>
+</td><td colspan="9"><p>以上所填情况完全属实。</p>
+<p>签名：</p>
+<p>年 月 日</p>
+</td></tr><tr><td><p>学院推荐意见</p>
+</td><td colspan="9"><p>学院分党委盖章</p>
+<p>年 月 日</p>
+</td></tr><tr height="0"><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td></tr></table><div> </div><p>填表说明</p>
+<p>1．“出生年月”的格式为“X年X月”，如“1975年6月”；</p>
+<p>2．“现任职务”请写明准确职务名称，如“院党委副书记”、“院学工办主任”等，无具体行政职务的请全部填写“辅导员”；</p>
+<p>3．“政治面貌”请填写“中共党员”、“共青团员”或“群众”；</p>
+<p>4．“学历”请填写最终学历，如“本科”、“研究生”；</p>
+<p>5．“学位”请填写“学士”、“硕士”或“博士”；</p>
+<p>6．“职称”请写明具体专业技术职务名称，如“教授”、“研究员”等，不要仅填写“初级”、“中级”或“高级”；</p>
+<p>7．“连续担任辅导员时间”截至2015年2月，请按照从事辅导员工作的起止时间进行填写，如果有多段辅导员工作经历请分段填写；</p>
+<p>8．“2014年负责班级和学生数”为直接带的班级和学生，并注明班级数目和学生年级，如“2012级本科2个班，共78人”或“2012级硕士1个班，2013级本科3个班，共165人”，如为院（系）党委（总支）副书记或团委书记等且不直接带班、带学生的，请填写“负责全院学生工作”；</p>
+<p>9．“参加省级以上培训情况”请注明参加时间及培训名称，如“2013年7月，参加第五十一期全国高校辅导员骨干培训班”；</p>
+<p>10．“办公电话”请注明区号，如“010—12345678”；“E-mail”请取消自动形成的超链接。</p>
+<p>11.本人及所带班级、学生获得校级以上奖励情况，请注明获奖时间。</p>
+<p>附件二：</p>
+<p>教育部思想政治工作司关于举办“第七届全国高校</p>
+<p>辅导员年度人物”评选活动的通知</p>
+<p>教思政司函[2014]58号</p>
+<p>各省、自治区、直辖市党委教育工作部门、教育厅（教委），新疆生产建设兵团教育局，部属各高等学校：</p>
+<p>为深入贯彻落实党的十八大和十八届三中、四中全会精神及习近平总书记系列重要讲话精神，选树辅导员先进典型，宣传辅导员先进事迹，展示全国高校辅导员队伍建设优秀成果，激励广大高校辅导员认真履行立德树人的崇高使命，推进辅导员队伍专业化、职业化建设，经研究，决定举办“第七届全国高校辅导员年度人物”评选活动。现就有关事项通知如下：</p>
+<p><strong> 一、组织机构</strong></p>
+<p>指导单位：教育部思想政治工作司</p>
+<p>主办单位：全国高校辅导员工作研究会（以下简称辅导员研究会）、中国教育报</p>
+<p>网络支持：新华网、中国大学生在线</p>
+<p><strong> 二、评选时间</strong></p>
+<p>即日起至2015年4月。</p>
+<p><strong> 三、参评范围</strong></p>
+<p>原则上为高校专职辅导员。已获得往届全国高校“辅导员年度人物”或提名奖荣誉称号的辅导员不再参评。</p>
+<p><strong> 四、奖项设置</strong></p>
+<p>本次活动将评选“第七届全国高校辅导员年度人物”10名，“第七届全国高校辅导员年度人物”提名奖和入围奖各若干名。</p>
+<p><strong> 五、报名条件</strong></p>
+<p>1．具有坚定正确的政治方向和过硬的思想政治素质，坚持以邓小平理论、“三个代表”重要思想、科学发展观为指导，积极践行社会主义核心价值观，全面贯彻党的教育方针，在思想上、政治上、行动上同党中央保持高度一致。</p>
+<p>2．热爱辅导员工作，恪守职业规范，情系学生成长，道德品质高尚，参加过省级以上专业培训，专业素养突出。</p>
+<p>3．遵循大学生思想政治教育规律和人才成长规律，能够创造性地开展大学生思想政治教育工作，积极探索工作新方式、新载体，努力拓展工 作途径，自觉提高工作的针对性、实效性和吸引力、感染力，促进大学生健康成长成才。</p>
+<p>4．连续从事辅导员工作时间原则上不低于三年。2014年在履行《普通高等学校辅导员队伍建设规定》提出的辅导员主要工作职责和要求方面取得突出成绩，特别是在为人师表、爱岗敬业、无私奉献等方面有突出表现，受到充分肯定和广泛好评，并获得过省级以上与辅导员工作相关的奖励。</p>
+<p><strong> 六、评选程序</strong></p>
+<p>1．推荐报名。部属各高校负责组织本校辅导员进行报名，并在本校范围内进行初评，限推荐1名辅导员。各省（区、市）教育工作部门负责组织本地区地方院校辅导员报名和进行初评，本地区地方院校10所（含10所）以下的限报3人，10所以上的按本地区地方院校数量的30%申报，并注明本地区地方院校数量及申报数量，每校限报1人。</p>
+<p>本次评选申报时间截止为2015年3月10日，请将推荐人选报名表、事迹材料（3000字以内，分为个人简历、工作情况、所获省级及以上奖励等三部分，主标题要凝练推荐人选事迹的主要特点，副标题为“XX学校辅导员XXX事迹材料”）和数码照片（证件照和生活照各1张）发送至fdyndrw@163.com（邮件标题为“XX学校辅导员XXX事迹材料”），同时将报名表邮寄至辅导员研究会（以邮戳日期为准）。地方院校推荐人选报名表加盖本省（区、市）教育工作部门公章后，由各省教育工作部门连同汇总表一并邮寄至辅导员研究会。附件可在教育部思想政治工作司和辅导员研究会网站上下载。</p>
+<p>2．组织评审。评审分为入围、提名、终评答辩三个阶段。组织评审专家，按照公平、公正、公开以及坚持标准、宁缺毋滥的原则开展评审工作。</p>
+<p>3．结果公示。2014年4月确定最终人选予以公示；优秀辅导员事迹在新华网、中国大学生在线上进行展示。</p>
+<p><strong> 七、联系人及联系方式</strong></p>
+<p>田丹丹：0531-88366713 孙大永：0531-88362836</p>
+<p>传 真：0531-88362836 电子邮箱：<a href="mailto:fdyndrw@163.com">fdyndrw@163.com</a></p>
+<hr><p>通信地址：山东省济南市历城区山东大学中心校区明德楼C507室“第七届全国高校辅导员年度人物”评选组委会（邮编：250100）</p>
+<p>教育部思想政治工作司</p>
+<p class="vsbcontent_end">2014年12月2日</p>
+</div></div><div id="div_vote_id"></div>
+     </div>
+        <div class="clear"></div>
+        
+        <div class="m-share">
+                    <span>分享到：</span>
+                    <div class="bdsharebuttonbox bdshare-button-style0-32" data-bd-bind="1528279585349"><a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a><a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a><a href="#" class="bds_sqq" data-cmd="sqq" title="分享到QQ好友"></a><a href="#" class="bds_more" data-cmd="more"></a></div>
+                    <script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"32"},"share":{},"image":{"viewList":["tsina","weixin","sqq","douban","print"],"viewText":"分享到：","viewSize":"16"},"selectShare":{"bdContainerClass":null,"bdSelectMiniList":["tsina","weixin","sqq","douban","print"]}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='http://bdimg.share.baidu.com/static/api/js/share.js?v=89860593.js?cdnversion='+~(-new Date()/36e5)];</script>
+                </div>
+         <div class="clear"></div>
+
+    
+   
+</div>
+</form>
+
+      </div>
+
+</div>
+
+<div class="clear"></div>
+
+</div>
+    
+  
+  
+  
+   
+   
+<div class="foot mt20">
+<div class="w1200">
+<div class="bq">
+<span>友情链接：<script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="http://www.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43525)">中国人民大学</a>
+    <a href="http://news.ruc.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1472610366, 43526)">中国人民大学新闻网</a>
+</span>
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright © 2018-2022 中国人民大学党委学生工作部（处），党委人民武装部 版权所有</p><p>地址：北京市海淀区中关村大街59号中国人民大学 &nbsp;知行F楼6层</p><p>邮编：100872 &nbsp; &nbsp; &nbsp;联系电话：010-62513855&nbsp; &nbsp; &nbsp;电子邮箱：xsc@ruc.edu.cn</p>
+</div>
+<div class="fr ewm">
+    <ul>
+         
+                <li>
+                         <img src="../../images/1eb00be6cbe3cefd14fd93f02241364.jpg"><p>官方微信</p>
+                </li>
+        
+</ul>
+</div>
+
+</div>
+</div>
+   
+        
+ <nav id="nav" class="nav"> 
+    <div id="scrollerBox" class="scrollerBox">
+        <div class="scroller">
+            
+            
+            <div class="container">
+                <div class="leftsidebar_box">
+<dl>
+<dt><span><a href="../../index.htm">首页</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../bmjj.htm">部门简介</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../sxjy.htm">思想教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="http://zz.ruc.edu.cn/">奖励资助</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xlzx1.htm">心理咨询</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xjgl2.htm">学籍管理</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../dwjs.htm">队伍建设</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../xyfd.htm">学业辅导</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../gfjy.htm">国防教育</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+<dl>
+<dt><span><a href="../../yzs_sq.htm">“一站式”社区</a></span> <em><img src="../../images/select_xl01.png"></em></dt>
+</dl>
+</div>
+            </div>
+            
+            
+        </div>
+    </div>
+</nav>       
+<script type="text/javascript" src="../../js/index.js"></script>
+
+<script type="text/javascript">
+$(".leftsidebar_box dt").css({"background-color":"#ae0c2a"});
+$(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+$(function(){
+    $(".leftsidebar_box dd").hide();
+    $(".leftsidebar_box dt em").click(function(){
+        $(".leftsidebar_box dt").css({"background-color":"#ae0c2a"})
+        
+        $(this).parent().parent().find('dd').removeClass("menu_chioce");
+        
+        $(".leftsidebar_box dt img").attr("src","/images/select_xl01.png");
+        
+        if($(this).parent().parent().find('dd').css("display") == "none")
+        {
+            $(this).parent().parent().find('img').attr("src","/images/select_xl.png");
+            $(this).parent().css({"background-color": "#bd0728"});
+        }
+        $(".menu_chioce").slideUp(); 
+        $(this).parent().parent().find('dd').slideToggle();
+        $(this).parent().parent().find('dd').addClass("menu_chioce");
+    });
+})
+</script>
+
+<script type="text/javascript">   
+
+    jQuery(function($){
+        
+    });
+    $(".icon-search").click(function(){
+        $(this).next(".search").toggle();
+    });
+</script>
+<script type="text/javascript"> 
+   var h = parseInt( $(".snav").height() ) - 29 ;  
+   $(".biaoqian").css("top", h + "px")
+</script>
+
+</body>
+</html>
